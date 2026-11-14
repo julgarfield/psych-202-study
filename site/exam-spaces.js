@@ -11,6 +11,10 @@
   const modeLabels={learn:'Learn',cards:'Flashcards',groups:'Groups & functions',practice:'Practice',diagrams:'Diagrams',labs:'Interactive lab',reference:'Textbook notes',coverage:'Course map'};
   const key='psych202-selected-exam';
   const dates={exam1:'Tuesday, October 6',exam2:'Tuesday, October 27',exam3:'Tuesday, November 17',final:'Monday, December 14'};
+  const iso={exam1:'2026-10-06',exam2:'2026-10-27',exam3:'2026-11-17',final:'2026-12-14'};
+  /* Whole calendar days from today (local time) to the exam; negative once it has passed. */
+  function daysUntil(id,now=new Date()){const [y,m,d]=iso[get(id).id].split('-').map(Number);return Math.round((new Date(y,m-1,d)-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/86400000);}
+  const countdown=id=>{const n=daysUntil(id);return n<0?'done':n===0?'today':n===1?'tomorrow':'in '+n+' days';};
   const get=id=>exams.find(e=>e.id===id)||exams[0];
   function initial(){try{return get(localStorage.getItem(key)).id;}catch{return 'exam1';}}
   function remember(id){try{localStorage.setItem(key,get(id).id);}catch{}}
@@ -19,8 +23,8 @@
     for(const k of ['ink','accent','mint','paper','soft','muted'])root.style.setProperty('--'+k,e[k]);
     document.querySelector('meta[name="theme-color"]').content=e.ink;
     document.title='Psych 202 · '+e.label+' Study Lab';
-    document.querySelector('#courseLabel').textContent='PSYCH 202 / '+e.short;
-    document.querySelector('#examDate').textContent=dates[e.id];
+    document.querySelector('#courseLabel').textContent='Study lab';
+    document.querySelector('#examDate').textContent=dates[e.id];const chip=document.querySelector('#examCountdown');if(chip)chip.textContent=countdown(e.id);
     document.querySelector('#examFormat').textContent=e.id==='exam1'?'56 multiple-choice questions':e.id==='exam2'?'Emotion & motivation · Memory I & II · Learning I & II':e.id==='exam3'?'Language · Development · Social Psychology':'Material not yet added';
     document.querySelector('#examSelector').value=e.id;
   }
@@ -43,5 +47,5 @@
     }
     return body.map((p,i)=>{let out='',at=0;for(const [a,b] of marks[i].sort((x,y)=>x[0]-y[0])){out+=esc(p.slice(at,a))+'<strong>'+esc(p.slice(a,b))+'</strong>';at=b;}return '<p>'+out+esc(p.slice(at))+'</p>';}).join('');
   }
-  globalThis.ExamSpaces={exams,get,initial,remember,header,renderEmpty,modeLabels,paragraphs};
+  globalThis.ExamSpaces={exams,get,initial,remember,header,renderEmpty,modeLabels,paragraphs,dates,daysUntil,countdown};
 })();

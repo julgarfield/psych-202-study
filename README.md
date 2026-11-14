@@ -26,4 +26,12 @@ Includes the October 22, 2026 audit of all five Exam 2 slide decks, 87 review pr
 
 `site/exam3-gap-fill.js` (November 12) audits Exam 3 against the five lecture decks and the instructor review sheet. With its data files (`exam3-gap-language.js`, `exam3-gap-development.js`, `exam3-gap-social.js`) it appends 24 lessons and 221 practice questions, adds 14 recall groups and all 15 assigned clips, links every review-sheet prompt to a lesson, and replaces filler distractors on 17 earlier questions. Existing lesson and question IDs are unchanged. Study results not written on the slides (Moon 2013, Gollan 2014, Koeser 2015, Nyhan 2014) were checked against the published abstracts. Content marked "background research" goes beyond the supplied slides. The assigned clips and the eText were not available for this audit. `node scripts/audit-exam3.mjs` checks the structure.
 
+## Design layer and shared features (November 14)
+
+`site/design.css` loads after `style.css` and re-skins every exam space; layout behaviour stays in `style.css`. The look borrows from the answer sheet: each exam keeps its own ink colour (set in `exam-spaces.js`), answer letters are bubbles that fill in, the progress strip is a track with one mark per section, and flashcards are ruled index cards. Type is Archivo (interface, condensed for headings) and Literata (reading), self-hosted in `site/assets/fonts` so the offline copy matches; the Google Fonts request is gone. A dark theme hangs off `:root[data-theme="dark"]` and follows the system setting until the header switch is used.
+
+`site/features.js` adds the theme switch, the section track, and keyboard shortcuts (A–D or 1–4 answer, arrows move through a session, Space turns a flashcard, `/` searches, `?` lists them) for all exams. Exam 3 also gains, in `exam3-study.js`: a Today tab (countdown, sections per day, weak spots, next steps), a mock exam (25 or 50 questions, answers hidden until scored, results by unit), and weak-spot practice. The review sheet has a saved "I can answer this" bubble per prompt; those marks ride on the existing lesson-review event with ids starting `exam3-prompt-`, so they sync without a schema change and are ignored by lesson counts.
+
+The sign-in and access pages served by `worker/` are unchanged.
+
 Sites project: `appgprj_6abc330e6534819199785fbb210e759b`.

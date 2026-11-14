@@ -130,17 +130,31 @@ m.reviewMap=[
 ];
 m.reviewLessons=text=>(m.reviewMap.find(([key])=>text.includes(key))||[,[]])[1].filter(id=>lesson(id));
 
-/* Each review-sheet question links straight to the lesson that answers it. */
+/* Stable id for a review-sheet prompt, so "I can answer this" marks are saved and synced with the rest of Exam 3 progress.
+   They ride on the existing lesson-review event type; lesson counts ignore ids that are not lessons. */
+m.promptId=text=>{let h=5381;for(const ch of text.trim())h=(Math.imul(h,33)^ch.codePointAt(0))>>>0;return 'exam3-prompt-'+h.toString(36);};
+
+/* Each review-sheet question gets a self-check bubble and links to the section that answers it. */
 const sheet=globalThis.Exam3ReviewSheet;
 if(sheet&&!sheet.linked){
  const render=sheet.render;
  sheet.render=(root,esc)=>{
   render(root,esc);
-  root.querySelectorAll('.review-questions li').forEach(li=>{
-   const ids=m.reviewLessons(li.textContent);if(!ids.length)return;
-   const span=document.createElement('span');span.className='review-links';
-   for(const id of ids){const b=document.createElement('button');b.type='button';b.className='text-btn';b.textContent='Study: '+lesson(id).title;b.onclick=()=>globalThis.Exam3Study?.openLesson(id);span.append(b);}
-   li.append(span);
+  const store=globalThis.Exam3Store,checked=()=>new Set(store?.state().completed||[]);
+  const count=chapter=>{const all=chapter.querySelectorAll('.review-check'),on=chapter.querySelectorAll('.review-check[aria-pressed="true"]'),el=chapter.querySelector('.review-count');if(el)el.textContent=on.length+' of '+all.length+' checked';};
+  const done=checked();
+  root.querySelectorAll('.review-chapter').forEach(chapter=>{
+   const heading=chapter.querySelector('.review-chapter-heading');if(heading){const c=document.createElement('span');c.className='review-count';heading.append(c);}
+   chapter.querySelectorAll('.review-questions li').forEach(li=>{
+    const text=li.textContent,id=m.promptId(text),ids=m.reviewLessons(text);
+    if(store){const check=document.createElement('button');check.type='button';check.className='review-check';check.textContent='✓';check.setAttribute('aria-pressed',String(done.has(id)));check.setAttribute('aria-label','I can answer this: '+text);check.title='Mark when you can answer this from memory';
+     check.onclick=()=>{const on=check.getAttribute('aria-pressed')!=='true';try{store.record('lesson',id,{value:on});check.setAttribute('aria-pressed',String(on));count(chapter);}catch{}};li.prepend(check);}
+    if(!ids.length)return;
+    const span=document.createElement('span');span.className='review-links';
+    for(const lid of ids){const b=document.createElement('button');b.type='button';b.className='text-btn';b.textContent='Study: '+lesson(lid).title;b.onclick=()=>globalThis.Exam3Study?.openLesson(lid);span.append(b);}
+    li.append(span);
+   });
+   count(chapter);
   });
  };
  sheet.linked=true;

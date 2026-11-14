@@ -1,6 +1,6 @@
 import fs from 'node:fs';import path from 'node:path';import zlib from 'node:zlib';
 const root=path.resolve(import.meta.dirname,'..'),source=path.join(root,'site'),output=path.join(root,'dist');
-const assets={};const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.jpg':'image/jpeg','.png':'image/png','.txt':'text/plain; charset=utf-8'};
+const assets={};const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.jpg':'image/jpeg','.png':'image/png','.txt':'text/plain; charset=utf-8','.woff2':'font/woff2'};
 function walk(dir){for(const ent of fs.readdirSync(dir,{withFileTypes:true})){if(ent.name.startsWith('.')||ent.name==='server'||ent.name==='offline.html')continue;const full=path.join(dir,ent.name);if(ent.isDirectory())walk(full);else{const key='/'+path.relative(source,full).split(path.sep).join('/');assets[key]={type:types[path.extname(key)]||'application/octet-stream',body:fs.readFileSync(full).toString('base64')};}}}
 walk(source);
 const configText=fs.readFileSync(path.join(source,'sync-config.js'),'utf8');const config=JSON.parse(configText.match(/const SYNC_CONFIG=(.*);/)[1]);
