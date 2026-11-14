@@ -387,3 +387,8 @@ main>*{animation:none!important}
   .question,.panel,.review-chapter,.figure,.terms{break-inside:avoid}
   .recall{background:none;color:#000;border:1px solid #999}.recall h2,.recall .eyebrow{color:#000}
 }
+
+/* Psychology mark: a custom psi in plum and lavender. */
+.brand .mark{width:36px;height:36px;padding:0;display:block;background:none;border-radius:0;flex:0 0 36px}
+.brand .mark svg{display:block;width:100%;height:100%}
+@media(max-width:700px){.brand .mark{width:32px;height:32px;flex-basis:32px}}
