@@ -70,3 +70,27 @@ assert(!m.lessons.some(l=>l.questions.some(q=>/groupthink|Janis|Pearl Harbor/i.t
 assert(m.transcriptScope.includes('1:07:11'));
 assert(m.lessons.find(l=>l.id==='exam3-gapfill-social-milgram').body.some(p=>p.includes('people without power')));
 console.log('PASS: instructor email exclusions, victim deindividuation, and required catch-up resources.');
+
+// November 12 lecture and answer-length balance (November 14).
+const beforeBalance=new Map(m.lessons.flatMap(l=>l.questions.map(q=>[q.id,[q.prompt,q.correct]])));
+vm.runInContext(fs.readFileSync(new URL('exam3-nov12-lecture.js',site),'utf8'),c,{filename:'exam3-nov12-lecture.js'});
+assert.deepEqual([...(m.nov12Warnings||[])],[],'November 12 patches did not find their questions');
+const milgram=m.lessons.find(l=>l.id==='exam3-gapfill-social-milgram'),conformity=m.lessons.find(l=>l.id==='exam3-gapfill-social-conformity');
+assert(milgram.body.some(p=>p.includes('imperative to the experiment'))&&milgram.body.some(p=>p.includes('Darby'))&&milgram.body.some(p=>p.includes('people without power')));
+assert(conformity.body.some(p=>p.includes('37%')));
+assert(!m.lessons.some(l=>l.questions.some(q=>/groupthink|Janis|Pearl Harbor/i.test(q.prompt+' '+q.choices[q.correct]))));
+const lectureState=new Map(m.lessons.flatMap(l=>l.questions.map(q=>[q.id,[q.prompt,q.choices[q.correct]]])));
+vm.runInContext(fs.readFileSync(new URL('exam3-balance.js',site),'utf8'),c,{filename:'exam3-balance.js'});
+assert.deepEqual([...m.balanced.missing],[],'Balance edits point at questions that no longer exist');
+let total=0,longest=0,correctLength=0,otherLength=0;const seenIds=new Set(),seenPrompts=new Set();
+for(const l of m.lessons)for(const q of l.questions){
+ assert(!seenIds.has(q.id),'Duplicate question id '+q.id);seenIds.add(q.id);assert(!seenPrompts.has(q.prompt),'Duplicate prompt: '+q.prompt);seenPrompts.add(q.prompt);
+ assert.equal(q.choices.length,4,q.id);assert.equal(new Set(q.choices).size,4,q.id);assert(q.correct>=0&&q.correct<4&&q.explanation.length>25,q.id);
+ const now=lectureState.get(q.id);assert(now&&now[0]===q.prompt,'Balance pass must not change prompts: '+q.id);
+ const lengths=q.choices.map(x=>x.length),own=lengths[q.correct];total++;correctLength+=own;otherLength+=(lengths.reduce((a,b)=>a+b)-own)/3;
+ if(lengths.every((n,i)=>i===q.correct||n<own))longest++;
+}
+for(const [id,[prompt,correct]] of beforeBalance){const q=m.lessons.flatMap(l=>l.questions).find(q=>q.id===id);assert(q,'Question removed: '+id);if(q.prompt===prompt)assert.equal(q.correct,correct,'Correct option moved: '+id);}
+assert(longest/total>.12&&longest/total<.33,'Correct answer is the single longest option in '+Math.round(longest/total*100)+'% of questions');
+assert(Math.abs(correctLength-otherLength)/total<4,'Correct answers and distractors should have similar average length');
+console.log(`PASS: November 12 lecture and CNN article integrated; ${total} questions; correct answer is the single longest option in ${Math.round(longest/total*100)}% (chance 25%); mean length ${Math.round(correctLength/total)} vs ${Math.round(otherLength/total)} characters.`);
