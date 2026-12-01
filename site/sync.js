@@ -1,6 +1,6 @@
 'use strict';
 // The Worker derives ownership from Sites' trusted ChatGPT identity on every request.
-const chapterStores=()=>[globalThis.Exam2Store,globalThis.Exam3Store].filter(Boolean);
+const chapterStores=()=>[globalThis.Exam2Store,globalThis.Exam3Store,globalThis.Exam4Store].filter(Boolean);
 let syncUser=null,syncGeneration=0,syncBusy=false,syncAgain=false,syncTimer=null,syncIdentityAttempt=0,syncMessage='Connecting your ChatGPT progress…',syncFailure='';
 const offlineEdition=document.documentElement.dataset.offline==='true'||location.protocol==='file:';
 function renderSync(){
@@ -66,6 +66,6 @@ function startSync(){
   requestSync(0);setInterval(()=>requestSync(0),20000);
   window.addEventListener('online',()=>{renderSync();requestSync(0);});window.addEventListener('offline',renderSync);window.addEventListener('focus',()=>requestSync(0));
   document.addEventListener('visibilitychange',()=>{if(!document.hidden)requestSync(0);});
-  window.addEventListener('storage',e=>{if(chapterStores().some(store=>store.onStorage(e.key))){if(['exam2','exam3'].includes(selectedExamId))render();requestSync();return;}if(e.key!==PROGRESS_PREFIX+progressScope)return;try{const incoming=readEnvelope(e.key);state=mergeCloudEvents(incoming);if(!quiz)render();else{sidebar();updateProgress();}requestSync();}catch{toast('Another tab’s progress could not be read. Export a recovery copy.');}});
+  window.addEventListener('storage',e=>{if(chapterStores().some(store=>store.onStorage(e.key))){if(['exam2','exam3','final'].includes(selectedExamId))render();requestSync();return;}if(e.key!==PROGRESS_PREFIX+progressScope)return;try{const incoming=readEnvelope(e.key);state=mergeCloudEvents(incoming);if(!quiz)render();else{sidebar();updateProgress();}requestSync();}catch{toast('Another tab’s progress could not be read. Export a recovery copy.');}});
 }
 startSync();

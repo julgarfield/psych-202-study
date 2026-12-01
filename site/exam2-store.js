@@ -22,7 +22,7 @@ function createExamStore(examId) {
       events=read(prefix+scope);
       if(userId){const owner=localStorage.getItem(prefix+'guest-owner');if(!owner){localStorage.setItem(prefix+'guest-owner',userId);}if(!owner||owner===userId)events=StudyProgress.merge(events,read(prefix+'guest'));}
     }catch{ok=false;}
-    persist();const study=globalThis[examId==='exam2'?'Exam2Study':'Exam3Study'];if(study)study.resetSession();return state();
+    persist();const study=globalThis[{exam2:'Exam2Study',exam3:'Exam3Study',final:'Exam4Study'}[examId]];if(study)study.resetSession();return state();
   }
   function importFile(data){
     if(data?.version!==2||data.examId!==examId||!Array.isArray(data.events)||!data.events.every(belongs))throw Error('Choose an export for the selected exam. This file belongs to another exam or is invalid.');
@@ -36,3 +36,4 @@ function createExamStore(examId) {
 }
 globalThis.Exam2Store=createExamStore('exam2');
 globalThis.Exam3Store=createExamStore('exam3');
+globalThis.Exam4Store=createExamStore('final');

@@ -1,12 +1,11 @@
 /* New exam material can be attached to the empty slots below without changing Exam 1 identities. */
 (() => {
   'use strict';
-  const emptyMaterial=()=>({lessons:[],questions:[],cards:[],groups:[],diagrams:[],labs:[],textbookSections:[],courseMap:[]});
   const exams=[
     {id:'exam1',label:'Exam 1',short:'EXAM 01',color:'Green',ink:'#122b36',accent:'#087963',mint:'#7ee3c0',paper:'#f5f8f8',soft:'#e9f3ee',muted:'#50666e',material:null},
     {id:'exam2',label:'Exam 2',short:'EXAM 02',color:'Blue',ink:'#183657',accent:'#205dad',mint:'#badbfd',paper:'#f4f7fc',soft:'#e8f0fa',muted:'#47617c',material:globalThis.EXAM2_CONTENT},
     {id:'exam3',label:'Exam 3',short:'EXAM 03',color:'Purple',ink:'#39244f',accent:'#7841a0',mint:'#dec9f0',paper:'#faf6fc',soft:'#f2e9f7',muted:'#6d597b',material:globalThis.EXAM3_CONTENT},
-    {id:'final',label:'Final exam',short:'FINAL EXAM',color:'Amber',ink:'#4a331c',accent:'#9b4d09',mint:'#ffd48f',paper:'#fcf8f1',soft:'#fbefd9',muted:'#735c45',material:emptyMaterial()}
+    {id:'final',label:'Final exam',short:'FINAL EXAM',color:'Amber',ink:'#4a331c',accent:'#9b4d09',mint:'#ffd48f',paper:'#fcf8f1',soft:'#fbefd9',muted:'#735c45',material:globalThis.EXAM4_CONTENT}
   ];
   const modeLabels={learn:'Learn',cards:'Flashcards',groups:'Groups & functions',practice:'Practice',diagrams:'Diagrams',labs:'Interactive lab',reference:'Textbook notes',coverage:'Course map'};
   const key='psych202-selected-exam';
@@ -25,7 +24,7 @@
     document.title='Psych 202 · '+e.label+' Study Lab';
     document.querySelector('#courseLabel').textContent='Study lab';
     document.querySelector('#examDate').textContent=dates[e.id];const chip=document.querySelector('#examCountdown');if(chip)chip.textContent=countdown(e.id);
-    document.querySelector('#examFormat').textContent=e.id==='exam1'?'56 multiple-choice questions':e.id==='exam2'?'Emotion & motivation · Memory I & II · Learning I & II':e.id==='exam3'?'Language · Development · Social Psychology':'Material not yet added';
+    document.querySelector('#examFormat').textContent=e.id==='exam1'?'56 multiple-choice questions':e.id==='exam2'?'Emotion & motivation · Memory I & II · Learning I & II':e.id==='exam3'?'Language · Development · Social Psychology':'Exam 4 · 56 questions · 7:25–9:25 p.m. CT';
     document.querySelector('#examSelector').value=e.id;
   }
   function renderEmpty(root,id,mode,esc){

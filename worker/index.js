@@ -81,10 +81,16 @@ export function makeApp({assets=ASSETS,gateway=signedGateway,fetcher=fetch}={}) 
 }
 export function makeOffline(assets){
  let html=assetText(assets['/index.html']).replace('<html lang="en">','<html lang="en" data-offline="true">');
- html=html.replace(/<link rel="stylesheet" href="style\.css(?:\?[^\"]*)?">/,'<style>'+assetText(assets['/style.css'])+'</style>');
+ html=html.replace(/<link rel="stylesheet" href="((?:style|design)\.css)(?:\?[^"]*)?">/g, (_all,file) => {
+  const css=assetText(assets['/'+file]).replace(/url\("(assets\/fonts\/[^"]+\.woff2)"\)/g, (_match,font) => {
+    const asset=assets['/'+font];
+    return asset ? 'url("data:font/woff2;base64,'+asset.body+'")' : 'url("'+font+'")';
+  });
+  return '<style>'+css+'</style>';
+ });
  html=html.replace(/<script src="([^"]+)"><\/script>/g,(_all,src)=>{
   const name=src.split('?')[0];if(['assets/supabase.js','access-monitor.js'].includes(name))return '';
-  let code=assetText(assets['/'+name]);for(const [p,a] of Object.entries(assets))if(/\.(png|jpg)$/.test(p))code=code.split(p.slice(1)).join('data:'+a.type+';base64,'+a.body);
+  let code=assetText(assets['/'+name]);for(const [p,a] of Object.entries(assets))if(/\.(png|jpg|docx)$/.test(p))code=code.split(p.slice(1)).join('data:'+a.type+';base64,'+a.body);
   return '<script>'+code.replace(/<\/script/gi,'<\\/script')+'</script>';
  });
  return html.replace('id="offlineDownload"','id="offlineDownload" hidden');

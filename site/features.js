@@ -20,12 +20,12 @@
     const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     const draw=()=>{
       let html='';
-      const exam3=root.dataset.exam==='exam3'&&globalThis.Exam3Study?.lessonStatus;
-      if(exam3){let unit=null;html=Exam3Study.lessonStatus().map(s=>{const gap=unit&&s.unit!==unit?'<span class="gap"></span>':'';unit=s.unit;return gap+`<button class="m${s.done?' done':''}" tabindex="-1" data-section="${esc(s.id)}" title="${esc(s.title)}${s.done?' (reviewed)':''}"></button>`;}).join('');}
+      const study=chapterStudy();
+      if(study?.lessonStatus){let unit=null;html=study.lessonStatus().map(s=>{const gap=unit&&s.unit!==unit?'<span class="gap"></span>':'';unit=s.unit;return gap+`<button class="m${s.done?' done':''}" tabindex="-1" data-section="${esc(s.id)}" title="${esc(s.title)}${s.done?' (reviewed)':''}"></button>`;}).join('');}
       else{const max=Math.round(+bar.max)||0,value=Math.round(+bar.value)||0;if(max>1&&max<=80)html=Array.from({length:max},(_,i)=>`<span class="m${i<value?' done':''}"></span>`).join('');}
       if(track.innerHTML!==html)track.innerHTML=html;
     };
-    track.onclick=e=>{const id=e.target.closest('[data-section]')?.dataset.section;if(id)Exam3Study.openLesson(id);};
+    track.onclick=e=>{const id=e.target.closest('[data-section]')?.dataset.section;if(id)chapterStudy()?.openLesson(id);};
     let queued=false;const later=()=>{if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;draw();});};
     new MutationObserver(later).observe(bar,{attributes:true});
     const text=$('#progressLabel');if(text)new MutationObserver(later).observe(text,{childList:true,characterData:true,subtree:true});

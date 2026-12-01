@@ -82,7 +82,7 @@ nav{gap:2px;padding-top:2px;margin:0 -6px;scrollbar-width:none}
 nav button{font-family:var(--ui);font-size:14px;font-weight:600;padding:10px 13px 11px;border-radius:6px 6px 0 0;color:color-mix(in srgb,var(--on-band) 76%,transparent)}
 nav button:hover:not(.active){color:var(--on-band);background:color-mix(in srgb,var(--on-band) 10%,transparent)}
 nav button.active{background:var(--paper);color:var(--heading);box-shadow:none}
-[data-exam="exam3"] nav button[data-view="labs"]{display:none}
+:is([data-exam="exam3"],[data-exam="final"]) nav button[data-view="labs"], [data-exam="final"] nav button[data-view="textbook"]{display:none}
 
 /* ───── Progress strip: a timing track with one mark per section ───── */
 .progress-strip{background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none;padding:10px clamp(16px,3vw,40px);gap:10px 18px;font-size:13.5px;font-weight:600;color:var(--text);border-bottom:1px solid var(--rule)}
