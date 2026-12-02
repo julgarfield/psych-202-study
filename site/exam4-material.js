@@ -5,7 +5,7 @@
   const promptId = text => 'final-review-' + StudyProgress.fingerprint(text);
   const reviewPath = 'assets/exam4/exam-4-review.docx';
   const scope = 'Social Psychology 13-10 and 13-11, Stress and Health ch. 16 (skip 16-5), Personality ch. 12 (skip 12-7), and Disorders and Treatment chs. 14–15.';
-  const provisional = 'The Disorders and Treatment lectures and assigned textbook pages were unavailable for this update. Those notes are a provisional companion to the review sheet and include links to clinical references. Check them against the course materials when available.';
+  const coverageNote = 'Assigned textbook notes are integrated in all four units. The Disorders and Treatment lessons also use the instructor review sheet and clinical references. Check lecture-specific wording and watch the assigned clips.';
   const videos = [
     ['How to make stress your friend', 'https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend', 'Which cardiovascular result was measured in a lab? Which findings came from observation?', 'body-social', 1],
     ['ASD repetitive behavior (stimming)', 'https://www.youtube.com/watch?v=4ALy6I1J1uo', 'What behavior is repeated and what sensory or regulatory function might it serve?', 'asd', 3],
@@ -87,6 +87,19 @@
     'The table uses organized versus disorganized as an illustration of conscientiousness.',
     'Conscientiousness',['Neuroticism','Agreeableness','Extraversion']);
 
+  figure('textbook-dilemma','dilemma','The dilemma in prison years','textbook-dilemma.png',
+    'Original study figure · Discovering Psychology §13-10, Fig. 13.17',
+    'Years for A and B: mutual silence 1 and 1, mutual confession 10 and 10, A alone confesses 0 and 20, B alone confesses 20 and 0.',
+    'Which outcome is better for both prisoners than mutual confession?',
+    'Mutual silence gives each one year. Mutual confession gives each ten years.',
+    'Each stays silent',['Each confesses','A alone confesses','B alone confesses']);
+  figure('textbook-hpa-feedback','sam-hpa','SAM and HPA with negative feedback','textbook-hpa-feedback.png',
+    'Original study figure · Discovering Psychology §16-2, Fig. 16.4',
+    'Threat appraisal can start overlapping pathways. SAM releases epinephrine and norepinephrine. HPA releases cortisol, which helps limit further HPA activation through feedback.',
+    'Which part of the chart shows a signal helping to slow the response?',
+    'Cortisol participates in feedback that helps limit further HPA activation.',
+    'Cortisol’s feedback on the HPA axis',['The perception of an initial threat','The fast sympathetic signal to the adrenal medulla','Release of norepinephrine into the bloodstream']);
+
   const byId = new Map(lessons.map(l => [l.id, l]));
   const groups = [
     ['Explanations for helping','altruism'], ['Aggression concepts','aggression'],
@@ -96,18 +109,21 @@
     ['Mood disorders','mood'], ['Personality disorder patterns','personality-disorders'],
     ['Psychosis and schizophrenia','psychosis']
   ].map(([title,id]) => {
-    const {source,terms} = byId.get('final-' + id);
-    return {title,source,items:terms.map(({term,definition}) => ({name:term,function:definition}))};
+    const {source,terms,textbookNotes} = byId.get('final-' + id);
+    return {
+      title, source: source + ' · ' + textbookNotes.source,
+      items: terms.map(({term,definition}) => ({name:term,function:definition}))
+    };
   });
   const prompts = chapters.flatMap(ch => [...ch.lecture,...ch.text]);
   const sources = [
-    {title:'Social Psychology III', detail:'Slides and two caption tracks'},
-    {title:'Stress and Health', detail:'Slides and two caption tracks, including the in-class TED talk'},
-    {title:'Personality', detail:'Slides'},
-    {title:'Disorders and Treatment', detail:'Review sheet with provisional clinical-reference notes'}
+    {title:'Social Psychology III', detail:'Slides, two caption tracks and textbook §§13-10–13-11'},
+    {title:'Stress and Health', detail:'Slides, two caption tracks including the in-class TED talk, and textbook §§16-1–16-4 and 16-6'},
+    {title:'Personality', detail:'Slides and textbook §§12-1–12-6'},
+    {title:'Disorders and Treatment', detail:'Review sheet, textbook Chapters 14–15 and clinical references'}
   ];
 
-  globalThis.EXAM4_CONTENT = {lessons,groups,diagrams,videos,sources,prompts,promptId,scope,provisional,reviewPath};
+  globalThis.EXAM4_CONTENT = {lessons,groups,diagrams,videos,sources,prompts,promptId,scope,coverageNote,reviewPath};
 
   function renderReview(root, esc, completed, onCheck, onLesson) {
     const section = (heading, items) => items.length ? `<div class="review-block"><h3>${heading}</h3><ol class="review-questions">${items.map(p => {
@@ -124,7 +140,7 @@
       ${chapters.map((c,i) => {
         const clips = displayVideos(i);
         return `<section class="review-chapter" id="final-review-ch-${i}"><h2>${esc(c.title)}</h2>
-          ${i === 3 ? `<p class="notice">${esc(provisional)}</p>` : ''}
+          ${i === 3 ? `<p class="notice">${esc(coverageNote)}</p>` : ''}
           ${section('Lecture questions',c.lecture)}
           ${section('Textbook questions',c.text)}
           ${clips ? `<div class="review-block"><h3>Assigned videos</h3><ul>${clips}</ul></div>` : ''}

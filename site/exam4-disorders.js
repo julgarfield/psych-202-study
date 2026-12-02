@@ -6,7 +6,7 @@
     url: 'https://www.nimh.nih.gov/health/topics/' + path
   });
   const clinical = (id, title, ...detail) => add('Disorders and Treatment', id, title,
-    'Chapters 14–15 review prompts · Provisional companion notes', 'provisional', ...detail);
+    'Exam 4 review prompts · Clinical-reference companion', 'provisional', ...detail);
   const stimulation = nimh('Brain stimulation therapies', 'brain-stimulation-therapies/brain-stimulation-therapies');
   const dsm = {title:'American Psychiatric Association · DSM',url:'https://www.psychiatry.org/patients-families/what-is-the-dsm/'};
 

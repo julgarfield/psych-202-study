@@ -29,6 +29,14 @@ test('Exam 4 review prompts, source assets, and practice resolve in page load or
   assert.deepEqual(Array.from(new Set(material.lessons.map(l=>l.unit))),[
     'Social Psychology III','Stress and Health','Personality','Disorders and Treatment'
   ]);
+  assert.equal(lessonIds.size,32);
+  for (const lesson of material.lessons) {
+    assert.match(lesson.textbookNotes.source,/Discovering Psychology/);
+    assert.ok(lesson.textbookNotes.body.length);
+    assert.notEqual(lesson.kind,'provisional');
+    assert.ok(lesson.questions.some(q=>q.id.startsWith(lesson.id+'-text-q') && q.kind==='textbook'));
+    assert.equal(new Set(lesson.terms.map(t=>t.term.toLowerCase())).size,lesson.terms.length,lesson.id);
+  }
   assert.equal(material.prompts.length,97);
   assert.equal(new Set(material.prompts.map(p=>material.promptId(p.text))).size,97);
   for (const {lessons} of material.prompts) {
@@ -36,6 +44,7 @@ test('Exam 4 review prompts, source assets, and practice resolve in page load or
     for (const id of lessons) assert.ok(lessonIds.has(id), id);
   }
   assert.ok(fs.existsSync(new URL(material.reviewPath,site)));
+  assert.equal(material.diagrams.filter(f=>f.id.startsWith('final-diagram-textbook-')).length,2);
   for (const figure of material.diagrams) assert.ok(fs.existsSync(new URL(figure.image,site)));
   assert.equal(material.videos.length,9);
   for (const video of material.videos) assert.ok(lessonIds.has(video.lessonId));
@@ -56,10 +65,12 @@ test('Final Exam marks round-trip without entering the Exam 3 store', () => {
   const prompt = a.EXAM4_CONTENT.promptId(a.EXAM4_CONTENT.prompts[0].text);
   final.record('lesson',prompt,{value:true});
   final.record('answer','final-dilemma-q1',{correct:true});
+  final.record('answer','final-dilemma-text-q1',{correct:false});
   a.Exam3Store.merge(final.events());
   assert.equal(a.Exam3Store.events().length,0);
   b.Exam4Store.importFile(final.exportFile());
   assert.ok(b.Exam4Store.state().completed.includes(prompt));
   assert.equal(b.Exam4Store.state().questions['final-dilemma-q1'].lastCorrect,true);
+  assert.equal(b.Exam4Store.state().questions['final-dilemma-text-q1'].lastCorrect,false);
   assert.throws(()=>b.Exam3Store.importFile(final.exportFile()), /another exam/);
 });
