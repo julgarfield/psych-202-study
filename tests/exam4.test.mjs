@@ -45,6 +45,17 @@ test('Exam 4 review prompts, source assets, and practice resolve in page load or
   }
   assert.ok(fs.existsSync(new URL(material.reviewPath,site)));
   assert.equal(material.diagrams.filter(f=>f.id.startsWith('final-diagram-textbook-')).length,2);
+  const slideLessons = material.lessons.filter(l=>l.source.startsWith('Disorders and Treatment I'));
+  assert.deepEqual(Array.from(slideLessons,l=>l.id),[
+    'final-diagnosis','final-asd','final-adhd','final-anxiety','final-anxiety-treatment'
+  ]);
+  for (const lesson of slideLessons) {
+    assert.equal(lesson.kind,'combined');
+    assert.ok(lesson.questions.some(q=>q.id.startsWith(lesson.id+'-lecture-i-q') && q.source===lesson.source));
+  }
+  const slideFigures = material.diagrams.filter(f=>f.id.startsWith('final-diagram-lecture-i-'));
+  assert.equal(slideFigures.length,5);
+  assert.ok(slideFigures.every(f=>slideLessons.some(l=>l.extraFigures?.includes(f))));
   for (const figure of material.diagrams) assert.ok(fs.existsSync(new URL(figure.image,site)));
   assert.equal(material.videos.length,9);
   for (const video of material.videos) assert.ok(lessonIds.has(video.lessonId));

@@ -5,22 +5,21 @@
   const promptId = text => 'final-review-' + StudyProgress.fingerprint(text);
   const reviewPath = 'assets/exam4/exam-4-review.docx';
   const scope = 'Social Psychology 13-10 and 13-11, Stress and Health ch. 16 (skip 16-5), Personality ch. 12 (skip 12-7), and Disorders and Treatment chs. 14–15.';
-  const coverageNote = 'Assigned textbook notes are integrated in all four units. The Disorders and Treatment lessons also use the instructor review sheet and clinical references. Check lecture-specific wording and watch the assigned clips.';
+  const coverageNote = 'Disorders and Treatment I covers diagnosis, neurodevelopmental disorders, anxiety, OCD and PTSD. The rest of the unit currently draws on the assigned textbook, review sheet and clinical references. Use the review sheet for the assigned clips.';
   const videos = [
     ['How to make stress your friend', 'https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend', 'Which cardiovascular result was measured in a lab? Which findings came from observation?', 'body-social', 1],
-    ['ASD repetitive behavior (stimming)', 'https://www.youtube.com/watch?v=4ALy6I1J1uo', 'What behavior is repeated and what sensory or regulatory function might it serve?', 'asd', 3],
-    ['Autistic savant · Steven Wiltshire', 'https://www.youtube.com/watch?v=CqKRfZHpYBs', 'What narrow skill is demonstrated and why does it illustrate savantism?', 'asd', 3],
+    ['ASD repetitive behavior (stimming)', 'https://www.youtube.com/watch?v=4ALy6I1J1uo', 'Describe the repeated movement and a possible sensory or regulatory function.', 'asd', 3],
+    ['Autistic savant · Stephen Wiltshire', 'https://www.youtube.com/watch?v=CqKRfZHpYBs', 'What narrow skill is demonstrated and why does it illustrate savantism?', 'asd', 3],
     ['ABA treatment for ASD', 'http://go.wisc.edu/965559', 'Identify an antecedent, an observable skill and the consequence that follows it.', 'asd', 3],
     ['Obsessive-compulsive disorder', 'https://www.youtube.com/watch?v=obJMeV_ESj8', 'Distinguish the intrusive thought from the behavior or ritual that follows.', 'anxiety', 3],
-    ['Systematic desensitization for snake phobia', 'http://go.wisc.edu/cw53kd', 'Identify the progression from less feared to more feared steps.', 'anxiety-treatment', 3],
+    ['Systematic desensitization for snake phobia', 'http://go.wisc.edu/cw53kd', 'Identify the fear hierarchy and the response paired with each step.', 'anxiety-treatment', 3],
     ['Virtual reality treatment for phobia', 'http://go.wisc.edu/xb2636', 'How does the virtual setting let a clinician vary the level of exposure?', 'anxiety-treatment', 3],
     ['Manic episode', 'http://go.wisc.edu/00m3b9', 'Which changes in activity, speech or judgment distinguish the example from ordinary good mood?', 'mood', 3],
     ['Narcissistic personality disorder', 'http://go.wisc.edu/su472a', 'What enduring interpersonal patterns does the clip illustrate?', 'personality-disorders', 3]
   ].map(([title,url,prompt,lesson,chapter]) => ({title,url,prompt,lessonId:'final-'+lesson,chapter,source:'Exam 4 review sheet'}));
 
   const diagrams = [];
-  function figure(id, lesson, title, filename, source, alt, prompt, answer, choice, distractors) {
-    const image = 'assets/exam4/' + filename;
+  function figure(id, lesson, title, image, source, alt, prompt, answer, choice, distractors) {
     const diagramId = 'final-diagram-' + id;
     const entry = {
       id: diagramId, image, title, alt, caption: source, source, prompt, answer,
@@ -31,74 +30,100 @@
     (target.extraFigures ||= []).push(entry);
   }
 
-  figure('position','aggression','Intrauterine position','fetal-position.png','Social Psychology III · slide 26',
+  figure('position','aggression','Intrauterine position','assets/exam4/fetal-position.png','Social Psychology III · slide 26',
     'Diagram of a mouse litter with 0M, 1M and 2M fetal positions. The left side marks female examples.',
     'What does 2M identify in the female examples on the left?',
     'A female between two male fetuses is classified 2M. The example compares naturally differing exposure before birth.',
     'A female fetus with two male neighbors',['A male with two female neighbors','A female with no male neighbors','A litter with two pregnant mothers']);
-  figure('gas','gas','General Adaptation Syndrome','gas.jpg','Stress and Health · slide 7',
+  figure('gas','gas','General Adaptation Syndrome','assets/exam4/gas.jpg','Stress and Health · slide 7',
     'Stress resistance rises after initial alarm, remains elevated during resistance, then declines during exhaustion.',
     'What does the late decline represent?',
     'The model’s exhaustion phase represents dwindling resources after a sustained demand.',
     'Exhaustion after a prolonged stressor',['Primary appraisal of an unfamiliar cue','Resistance immediately after the initial alarm','Low demand before the stressor']);
-  figure('amygdala','sam-hpa','The amygdala and learned fear','fear.jpg','Stress and Health · slide 8',
+  figure('amygdala','sam-hpa','The amygdala and learned fear','assets/exam4/fear.jpg','Stress and Health · slide 8',
     'Tone and shock information converge on the amygdala, connected to the rodent’s freezing response.',
     'Which structure helps process the learned fear significance of a cue?',
     'The amygdala is the lecture focus. The labeled sensory relays and conditioning terminology are supporting context.',
     'Amygdala',['Adrenal cortex','Auditory thalamus alone','Anterior pituitary']);
-  figure('sam-hpa','sam-hpa','SAM and HPA pathways','sam-hpa.jpg','Stress and Health · slide 9',
+  figure('sam-hpa','sam-hpa','SAM and HPA pathways','assets/exam4/sam-hpa.jpg','Stress and Health · slide 9',
     'Comparison of faster sympathetic SAM signaling with the slower hormonal HPA pathway.',
     'Which pathway is slower and associated with cortisol?',
     'HPA is slower and associated with cortisol. SAM is the faster pathway associated with epinephrine and norepinephrine.',
     'HPA axis',['SAM system','Motor cortex pathway','Sympathetic spinal reflex']);
-  figure('hostility','status-heart','Hostility and heart disease','hostility.jpg','Stress and Health · slide 15',
+  figure('hostility','status-heart','Hostility and heart disease','assets/exam4/hostility.jpg','Stress and Health · slide 15',
     'Bar chart of coronary heart disease incidents by hostility percentile. The highest hostility group has the most incidents.',
     'What is the appropriate inference from the chart?',
     'The highest hostility group had the most observed incidents. The chart describes an association and cannot alone establish cause.',
     'The highest hostility group had the most observed incidents',['Incidents fall steadily across all groups','The chart directly tests competitive striving','The chart proves hostility causes every incident']);
-  figure('iceberg','freud','Freud’s iceberg model','iceberg.jpg','Personality · slide 8',
+  figure('iceberg','freud','Freud’s iceberg model','assets/exam4/iceberg.jpg','Personality · slide 8',
     'The iceberg illustrates conscious awareness above water and preconscious and unconscious material below.',
     'What does the submerged portion of the iceberg represent?',
     'The submerged portion depicts material outside current awareness. Preconscious content can be recalled, while unconscious content is outside direct awareness.',
     'Mental content outside current awareness',['Only the superego’s moral rules','All information currently in awareness','Differences between personality inventories']);
-  figure('defenses','defenses-stages','Freudian defenses','defenses.jpg','Personality · slide 10',
+  figure('defenses','defenses-stages','Freudian defenses','assets/exam4/defenses.jpg','Personality · slide 10',
     'Table lists defensive responses and examples, including repression, projection and displacement.',
     'Which mechanism redirects an emotion to a safer target?',
     'Displacement changes the target of an emotion. Projection attributes the emotion to another person.',
     'Displacement',['Projection','Repression','Reaction formation']);
-  figure('stages','defenses-stages','Psychosexual stages','psychosexual.png','Personality · slide 12',
+  figure('stages','defenses-stages','Psychosexual stages','assets/exam4/psychosexual.png','Personality · slide 12',
     'Table of Freud’s proposed oral, anal, phallic, latency and genital stages.',
     'Which stage follows the phallic stage in the historical model?',
     'In Freud’s proposal, latency follows the phallic stage and precedes the genital stage.',
     'Latency',['Anal','Oral','Genital']);
-  figure('needs','approaches','Maslow’s hierarchy of needs','needs.png','Personality · slide 19',
+  figure('needs','approaches','Maslow’s hierarchy of needs','assets/exam4/needs.png','Personality · slide 19',
     'Pyramid from physiological needs through safety, belonging and esteem to self-actualization.',
     'What concept is shown at the highest level?',
     'Maslow’s model puts self-actualization above physiological, safety, belonging and esteem needs.',
     'Self-actualization',['Belonging','Safety','Esteem']);
-  figure('eysenck','traits','Eysenck’s two-factor model','eysenck.jpg','Personality · slide 23',
+  figure('eysenck','traits','Eysenck’s two-factor model','assets/exam4/eysenck.jpg','Personality · slide 23',
     'Two intersecting axes represent introversion to extraversion and emotional stability to neuroticism.',
     'Which two dimensions organize the diagram?',
     'The horizontal axis is introversion–extraversion. The vertical axis is emotional stability–neuroticism.',
     'Extraversion and neuroticism',['Openness and conscientiousness','Agreeableness and openness','Extraversion and agreeableness']);
-  figure('big-five','traits','The Big Five traits','big-five.jpg','Personality · slide 25',
+  figure('big-five','traits','The Big Five traits','assets/exam4/big-five.jpg','Personality · slide 25',
     'Table contrasts traits and sample descriptions on five personality dimensions.',
     'Which trait includes a contrast between organization and disorganization?',
     'The table uses organized versus disorganized as an illustration of conscientiousness.',
     'Conscientiousness',['Neuroticism','Agreeableness','Extraversion']);
 
-  figure('textbook-dilemma','dilemma','The dilemma in prison years','textbook-dilemma.png',
+  figure('textbook-dilemma','dilemma','The dilemma in prison years','assets/exam4/textbook-dilemma.png',
     'Original study figure · Discovering Psychology §13-10, Fig. 13.17',
     'Years for A and B: mutual silence 1 and 1, mutual confession 10 and 10, A alone confesses 0 and 20, B alone confesses 20 and 0.',
     'Which outcome is better for both prisoners than mutual confession?',
     'Mutual silence gives each one year. Mutual confession gives each ten years.',
     'Each stays silent',['Each confesses','A alone confesses','B alone confesses']);
-  figure('textbook-hpa-feedback','sam-hpa','SAM and HPA with negative feedback','textbook-hpa-feedback.png',
+  figure('textbook-hpa-feedback','sam-hpa','SAM and HPA with negative feedback','assets/exam4/textbook-hpa-feedback.png',
     'Original study figure · Discovering Psychology §16-2, Fig. 16.4',
     'Threat appraisal can start overlapping pathways. SAM releases epinephrine and norepinephrine. HPA releases cortisol, which helps limit further HPA activation through feedback.',
     'Which part of the chart shows a signal helping to slow the response?',
     'Cortisol participates in feedback that helps limit further HPA activation.',
     'Cortisol’s feedback on the HPA axis',['The perception of an initial threat','The fast sympathetic signal to the adrenal medulla','Release of norepinephrine into the bloodstream']);
+
+  figure('lecture-i-adhd','adhd','ADHD medication and observed behavior','assets/exam4/adhd-medication.jpg','Disorders and Treatment I · slide 20',
+    'Two groups of bars compare medication with placebo. Medication shows higher rates of the three positive behaviors and fewer of the four negative behaviors.',
+    'How do the positive and negative behavior measures differ in direction?',
+    'The medication group had more positive behaviors and fewer negative behaviors on the measures shown.',
+    'Positive behaviors increased while negative behaviors decreased',['Both categories increased','Both categories decreased','Positive behaviors decreased while negative behaviors increased']);
+  figure('lecture-i-ocd-cycle','anxiety','The OCD cycle','assets/exam4/ocd-cycle.jpg','Disorders and Treatment I · slide 32',
+    'Four arrows loop from obsessions to anxiety, then to compulsions and temporary relief, and back to obsessions.',
+    'Which part of the cycle helps maintain the compulsion?',
+    'Temporary relief after the ritual can strengthen the behavior through negative reinforcement.',
+    'Temporary relief after a ritual',['The initial intrusive thought alone','The gradual introduction of feared cues','A drop in worry before the trigger appears']);
+  figure('lecture-i-cbt','anxiety-treatment','CBT and the links between thoughts, feelings and actions','assets/exam4/cbt-cycle.jpg','Disorders and Treatment I · slide 38',
+    'Thoughts, feelings and behavior are connected by arrows pointing in both directions.',
+    'What does the direction of the arrows illustrate?',
+    'Thoughts, feelings and actions influence one another. CBT can intervene at more than one point.',
+    'Changes can spread in either direction',['Behavior always changes first','Thoughts alone determine the outcome','Emotions never affect behavior']);
+  figure('lecture-i-panic','anxiety-treatment','Panic treatment comparison','assets/exam4/panic-treatment.jpg','Disorders and Treatment I · slide 43',
+    'Percentage with reduced panic symptoms after treatment. CBT plus imipramine has the highest bar, followed by CBT, imipramine and placebo.',
+    'Which bar represents the largest observed response at the treatment endpoint?',
+    'CBT plus imipramine had the highest observed response. The chart does not report significance tests or follow-up after discontinuation.',
+    'CBT plus imipramine',['Imipramine alone','Placebo alone','CBT alone']);
+  figure('lecture-i-ocd-treatment','anxiety-treatment','OCD treatment across 12 weeks','assets/exam4/ocd-treatment.jpg','Disorders and Treatment I · slide 45',
+    'Symptom scores decline over time in all four groups. Exposure and ritual prevention, with or without clomipramine, shows the largest declines. Medication alone improves more than placebo.',
+    'Which treatment component is shared by the two lowest symptom lines at week 12?',
+    'Both groups received exposure and ritual prevention. The two ERP groups had similar outcomes in this study.',
+    'Exposure and ritual prevention',['Clomipramine','Pill placebo','Relaxation training alone']);
 
   const byId = new Map(lessons.map(l => [l.id, l]));
   const groups = [
@@ -120,7 +145,7 @@
     {title:'Social Psychology III', detail:'Slides, two caption tracks and textbook §§13-10–13-11'},
     {title:'Stress and Health', detail:'Slides, two caption tracks including the in-class TED talk, and textbook §§16-1–16-4 and 16-6'},
     {title:'Personality', detail:'Slides and textbook §§12-1–12-6'},
-    {title:'Disorders and Treatment', detail:'Review sheet, textbook Chapters 14–15 and clinical references'}
+    {title:'Disorders and Treatment', detail:'Disorders and Treatment I slides, review sheet, textbook Chapters 14–15 and clinical references'}
   ];
 
   globalThis.EXAM4_CONTENT = {lessons,groups,diagrams,videos,sources,prompts,promptId,scope,coverageNote,reviewPath};
