@@ -18,7 +18,7 @@
     ['If Player B cooperates, what does Player A earn by defecting in the class matrix?', '5 points', ['3 points','1 point','0 points'], 'The lone defector gets 5 and the cooperator gets 0.'],
     ['What makes the Prisoner’s Dilemma a dilemma?', 'Individually attractive choices can produce a worse joint outcome', ['Both players benefit most when both defect','Cooperation earns more regardless of the partner’s choice','Each player’s payoff is independent of the other’s choice'], 'Defection dominates in one round, but mutual defection yields 1 each versus 3 each for mutual cooperation.'],
     ['A tit-for-tat player’s partner defected last round and cooperates this round. What does the tit-for-tat player do this round?', 'Defects in response to last round', ['Cooperates because the partner cooperates this round','Cooperates because the strategy is always forgiving','Defects for all remaining rounds'], 'The strategy responds to the previous move, then returns to cooperation after seeing one.']
-  ]);
+  ], [{title:'Brosnan and de Waal (2003) · Capuchin responses to unequal rewards',url:'https://www.nature.com/articles/nature01963'}]);
 
   social('altruism', 'Altruism and three explanations for helping', '9–15', [
     'Altruism benefits another individual at a possible cost to the helper. It poses an evolutionary puzzle when helping reduces the helper’s own survival or reproduction. The lecture gives three routes by which apparently costly helping can still benefit the helper or the propagation of shared genes.',
@@ -33,7 +33,10 @@
     ['Why can helping close relatives increase inclusive fitness?', 'Relatives are more likely to carry some of the helper’s genes', ['Relatives are guaranteed to repay help','Helping requires no expenditure for a relative','Relatives receive fewer benefits from aid'], 'Benefits to relatives can contribute to the propagation of shared genes.'],
     ['What did Ferguson’s blood donation example show?', 'Expected personal benefits predicted future donation better than expected societal benefits', ['Expected societal benefits predicted donation better than personal benefits','Donors were randomly assigned to help relatives or strangers','Personal benefits predicted stated intentions only, with actual donation unmeasured'], 'The lecture highlights prediction of later donation from beliefs about personal benefit.'],
     ['Two unrelated bats take turns sharing food when one has failed to feed. Which account fits best?', 'Reciprocal altruism', ['Inclusive fitness','Diffusion of responsibility','Instrumental aggression'], 'Repeated encounters make it possible for the recipient to return the benefit later.']
-  ]);
+  ]).shortAnswers = [
+    ['Give an example of helping motivated by an internal reward.', 'A student gives up an evening to tutor a classmate because seeing the classmate improve makes the student feel proud.'],
+    ['Give an example of costly helping that could increase the helper’s inclusive fitness.', 'A person risks injury to pull their sibling to safety, improving the survival chances of a close relative who shares some of their genes.']
+  ];
 
   social('bystanders', 'The bystander effect and helping', '16–21', [
     'The murder of Kitty Genovese prompted research on how witnesses respond to emergencies. The original press account overstated what witnesses saw and what they did. Darley and Latané tested helping in staged emergencies, such as a participant hearing what seemed to be another person having a medical emergency over an intercom. People who thought others could also hear it were slower or less likely to respond. The case motivated research, and the controlled studies tested the effect.',
@@ -47,7 +50,11 @@
     ['Several witnesses all assume someone else has called for assistance. What explains their inaction?', 'Diffusion of responsibility', ['Reciprocal altruism','Inclusive fitness','Social responsibility norm'], 'Responsibility feels spread across the group.'],
     ['Which change most directly reduces ambiguity?', 'The person clearly states that they need immediate help', ['The same emergency occurs in a larger crowd','The location becomes more familiar to witnesses','A witness learns the person’s name'], 'A clear statement helps witnesses decide that the situation requires action.'],
     ['Why might a cohesive group show more helping than a group of strangers?', 'Members may feel a stronger obligation to one another', ['All cohesive groups are smaller','Members have fewer cues about what is happening','A group identity makes individual action impossible'], 'A shared connection can strengthen responsibility and willingness to act.']
-  ], [{title:'Manning et al. · Historical evidence on the Genovese account',url:'https://pubmed.ncbi.nlm.nih.gov/17874896/'}]);
+  ], [
+    {title:'Manning et al. · Historical evidence on the Genovese account',url:'https://pubmed.ncbi.nlm.nih.gov/17874896/'},
+    {title:'Levine et al. · Public conflicts and group size',url:'https://doi.org/10.1177/0956797611398495'},
+    {title:'Philpot et al. · Bystander intervention in public conflicts',url:'https://doi.org/10.1037/amp0000469'}
+  ]);
 
   social('aggression', 'Aggression, hormones and social behavior', '22–27', [
     'Aggression is behavior intended to harm. Physical, verbal and relational describe forms. Relational aggression harms social ties or standing through actions such as exclusion or spreading rumors. Instrumental aggression describes a motive: harm is used to obtain a goal. A threat used to gain status can be both instrumental and relational. Hostile aggression is driven primarily by anger and intent to hurt.',
@@ -61,7 +68,11 @@
   ], 'Separate form from motive, then explain what 0M, 1M and 2M refer to and what the rodent comparison can show.', [
     ['Someone spreads a rumor to exclude a rival and secure a leadership role. How can the act be classified?', 'Relational in form and instrumental in motive', ['Physical in form and instrumental in motive','Relational in form and necessarily noninstrumental','Verbal in form and unrelated to social standing'], 'The action damages reputation and serves a separate goal.'],
     ['What distinguishes the 2M and 0M female mice in the example?', 'Whether two or zero adjacent fetuses were male', ['Whether the mothers produced two or zero litters','Whether the pups were assigned to two or zero days of testing','Whether two or zero adult strangers were presented'], 'The names identify the number of male fetal neighbors, which can affect prenatal exposure.'],
-    ['What can be concluded from the reported serotonin findings?', 'Lower levels were associated with higher aggression measures', ['Low serotonin determines which individual becomes aggressive','Lower serotonin proved that aggressive behavior cannot be learned','Aggression was randomly assigned to serotonin groups'], 'The lecture used correlates, which do not establish causation.']
+    ['What can be concluded from the reported serotonin findings?', 'Lower levels were associated with higher aggression measures', ['Low serotonin determines which individual becomes aggressive','Lower serotonin proved that aggressive behavior cannot be learned','Aggression was randomly assigned to serotonin groups'], 'The lecture used correlates, which do not establish causation.'],
+    ['A club member circulates a damaging rumor about a newcomer and pressures friends to leave them out of gatherings. Which form of aggression is most directly illustrated?', 'Relational aggression', ['Physical aggression','Defensive aggression','Maternal aggression'], 'The harm is directed at the newcomer’s reputation and relationships.']
+  ], [
+    {title:'Dabbs et al. · Testosterone and behavior in a male prison sample',url:'https://doi.org/10.1016/0191-8869(94)00177-T'},
+    {title:'Dabbs and Hargrove · Testosterone and behavior in a female prison sample',url:'https://pubmed.ncbi.nlm.nih.gov/9316179/'}
   ]);
 
   social('learning-aggression', 'Learning aggression and the Lee study', '28–31', [
@@ -88,7 +99,9 @@
     ['Which was the independent variable in Bushman’s experiment?', 'Assigned activity after the provocation', ['How angry each person reported feeling','The intensity of the selected noise','The duration of the selected noise'], 'Activity type and focus were assigned. The responses were measured afterward.'],
     ['Which result most directly contradicts the catharsis prediction?', 'The punching-bag rumination group was the most aggressive', ['The fitness group thought about exercise','The control group did not use a punching bag','The participants received criticism before the activity'], 'Catharsis predicts relief after expression, but the rumination group showed more anger and aggression.'],
     ['Which pair of groups isolates the difference between rumination and distraction most directly?', 'The two punching-bag groups', ['Rumination and the no-bag control','Distraction and the no-bag control','All three groups collapsed together'], 'Both groups performed the same physical activity while focusing on different thoughts.']
-  ], [{title:'Bushman (2002) · Catharsis, rumination and distraction',url:'https://public.websites.umich.edu/bbushman/PSPB02.pdf'}]);
+  ], [{title:'Bushman (2002) · Catharsis, rumination and distraction',url:'https://public.websites.umich.edu/bbushman/PSPB02.pdf'}]).shortAnswers = [
+    ['Predict what happens to anger if someone hits a punching bag while replaying a supervisor’s criticism, and explain why.', 'Hitting the bag while dwelling on the criticism is unlikely to relieve anger and can intensify it because the activity keeps attention on the provocation.']
+  ];
 
   stress('gas', 'Stressors, stress and Selye’s model', '5–7', [
     'Stressors are demands or threats, including acute events and chronic pressures. Stress is the physical and psychological response to those demands. For example, an approaching deadline is the stressor and muscle tension and worry are parts of the response.',
@@ -148,7 +161,8 @@
   stress('body-social', 'Body management, social support and the TED talk', '23–26', [
     'Body management approaches include deliberate muscle relaxation, aerobic exercise and biofeedback. Biofeedback presents a physiological signal from a device, such as muscle tension or heart rate, so a person can practice changing their response. Situation management changes the circumstances, including seeking practical or emotional support.',
     'The lecture uses “tend and befriend” for tending to others and seeking affiliation under stress, a pattern discussed as more common among women on average. People of any gender can use social support, and context affects what they do.',
-    'In the assigned Kelly McGonigal talk, interpreting arousal as preparation was linked to a different response during a lab stress task, including less blood-vessel constriction despite a faster heart rate. Distinguish this experiment from the observational findings in the talk about stress beliefs, helping and mortality. The talk also links oxytocin to affiliation and points to reaching out or helping others as ways social connection can support coping. The instructor emphasized three takeaways: interpretation of arousal, measurable cardiovascular changes, and giving or receiving social support. The observational examples linked perceived harm and giving help to different stress–mortality patterns. They do not show that beliefs or helping alone caused those outcomes.'
+    'In the assigned Kelly McGonigal talk, treating stress as inherently harmful can encourage people to interpret a racing heart as a sign of danger. In Jamieson and colleagues’ lab experiment, participants taught to view arousal as useful showed a more efficient cardiovascular response during the task, including less blood-vessel constriction.',
+    'In Keller and colleagues’ observational study, people reporting both high stress and a large perceived impact of stress on their health had higher mortality in follow-up. The study measured an association, so factors such as prior health could contribute to the pattern. The talk also links oxytocin to affiliation and describes separate observational evidence that the stress–mortality association varied with time spent helping others.'
   ], [
     ['Biofeedback','Information about a measured bodily function helps the person practice regulation.'],
     ['Situation management','Change the circumstances creating the demand, including access to help.'],
@@ -157,7 +171,13 @@
     ['A monitor displays muscle tension while a student practices relaxation. Which approach is this?', 'Biofeedback', ['Situational avoidance','Primary appraisal','Cognitive disputation'], 'The monitor returns information about a bodily function so regulation can be practiced.'],
     ['Which statement describes the reframing study discussed in the talk?', 'Rethinking arousal as helpful was associated with less vessel constriction during the task', ['Reframing eliminated the need for a physiological stress response','Reframing directly established that people live longer','Participants reduced stress by avoiding all interpersonal contact'], 'The lab example concerned immediate cardiovascular responses, not lifespan.'],
     ['Which response is an example of situation management?', 'Recruiting help to cover a shift during exams', ['Monitoring muscle tension','Changing what a racing heart means','Progressively relaxing muscle groups'], 'Asking for help changes the circumstances producing the stress.']
-  ], [{title:'Jamieson et al. · Reappraising arousal',url:'https://pmc.ncbi.nlm.nih.gov/articles/PMC3410434/'}]);
+  ], [
+    {title:'Kelly McGonigal · How to Make Stress Your Friend',url:'https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend'},
+    {title:'Jamieson et al. · Reappraising arousal',url:'https://pmc.ncbi.nlm.nih.gov/articles/PMC3410434/'},
+    {title:'Keller et al. · Perceived harm from stress and mortality',url:'https://pubmed.ncbi.nlm.nih.gov/22201278/'}
+  ]).shortAnswers = [
+    ['Explain why McGonigal argues that giving people a blanket warning about stress can backfire.', 'Telling people that stress is inherently harmful can lead them to interpret arousal as a threat, and McGonigal cites an association between perceiving high stress as harmful and higher mortality.']
+  ];
 
   stress('positive', 'Positive psychology, resilience and flow', '27–34 + review sheet', [
     'Positive psychology studies human strengths, well-being and processes that support thriving. Positive psychotherapy seeks to increase positive emotion, engagement and meaning, three targets distinct from describing symptom reduction alone. Happiness research can measure life satisfaction or experienced positive and negative affect, then test interventions with comparison groups and follow-up. For example, researchers can compare a group recording three good things with a group recording neutral events, then measure well-being over time. Experience sampling asks participants how they feel at different times during ordinary life.',
