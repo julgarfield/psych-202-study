@@ -532,6 +532,7 @@ globalThis.EXAM4_REVIEW = [
       },
       {
         "text": "What are the symptoms of schizophrenia?",
+        "examNote": "Read slides 45 and 47 for general familiarity. Use slides 48–51 to recognize positive and negative examples.",
         "lessons": [
           "final-psychosis"
         ]
@@ -544,12 +545,16 @@ globalThis.EXAM4_REVIEW = [
       },
       {
         "text": "What are some examples of specific types of delusions?",
+        "examEligible": false,
+        "examNote": "Outside exam scope. Slide 50 illustrates types of delusions. Recognize delusions in general.",
         "lessons": [
           "final-psychosis"
         ]
       },
       {
         "text": "What are the different subtypes of schizophrenia?",
+        "examEligible": false,
+        "examNote": "Outside exam scope. The instructor’s updated scope focuses on the positive and negative symptom categories.",
         "lessons": [
           "final-psychosis"
         ]

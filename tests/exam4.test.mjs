@@ -45,7 +45,7 @@ test('Exam 4 review prompts, source assets, and practice resolve in page load or
   }
   assert.ok(fs.existsSync(new URL(material.reviewPath,site)));
   assert.equal(material.diagrams.filter(f=>f.id.startsWith('final-diagram-textbook-')).length,2);
-  const slideLessons = material.lessons.filter(l=>l.source.startsWith('Disorders and Treatment I'));
+  const slideLessons = material.lessons.filter(l=>l.source.startsWith('Disorders and Treatment I ·'));
   assert.deepEqual(Array.from(slideLessons,l=>l.id),[
     'final-diagnosis','final-asd','final-adhd','final-anxiety','final-anxiety-treatment'
   ]);
@@ -68,6 +68,43 @@ test('Exam 4 review prompts, source assets, and practice resolve in page load or
     assert.equal(new Set(q.choices).size,4,q.id);
     assert.ok(q.choices[q.correct] && q.explanation,q.id);
   }
+});
+
+test('The schizophrenia email sets the review and practice scope', () => {
+  const {EXAM4_CONTENT:material,Exam4ReviewSheet} = load();
+  const slideLessons = material.lessons.filter(l=>l.source.startsWith('Disorders and Treatment II and III ·'));
+  assert.deepEqual(Array.from(slideLessons,l=>l.id),[
+    'final-mood','final-mood-therapy','final-mood-medication',
+    'final-personality-disorders','final-psychosis','final-schizophrenia-treatment'
+  ]);
+  assert.ok(slideLessons.every(l=>l.kind==='combined'));
+  const [symptoms,treatment] = slideLessons.slice(-2);
+  assert.match(symptoms.examNote,/Class ended at slide 43/);
+  assert.match(treatment.examNote,/Concordance rates.*schizovirus theory.*outside the exam scope/);
+  assert.ok(symptoms.background.length && treatment.background.length);
+  const practice = [...symptoms.questions,...treatment.questions];
+  assert.ok(practice.some(q=>q.choices[q.correct].includes('Dopamine antagonists')));
+  assert.ok(practice.some(q=>q.choices[q.correct].includes('voice is a hallucination')));
+  assert.ok(!practice.some(q=>/subtypes|concordance|delusion of|relative strength of antipsychotic/i.test(q.prompt)));
+  assert.deepEqual(Array.from(symptoms.questions.filter(q=>/^final-psychosis-q/.test(q.id)),q=>q.id),['final-psychosis-q2']);
+  assert.ok(treatment.questions.some(q=>q.id==='final-schizophrenia-treatment-text-q2'));
+  for (const lesson of slideLessons) {
+    assert.equal(new Set(lesson.terms.map((term,i)=>term.id || lesson.id+'-c'+i)).size,lesson.terms.length);
+  }
+
+  const outsideScope = material.prompts.filter(p=>p.examEligible===false);
+  assert.deepEqual(Array.from(outsideScope,p=>p.text),[
+    'What are some examples of specific types of delusions?',
+    'What are the different subtypes of schizophrenia?'
+  ]);
+  const root = {innerHTML:'',querySelectorAll:()=>[]};
+  Exam4ReviewSheet.render(root, text=>text, outsideScope.map(p=>material.promptId(p.text)), ()=>{}, ()=>{});
+  assert.match(root.innerHTML,/Outside the exam scope.*slide 55.*slide 56/);
+  for (const prompt of outsideScope) {
+    assert.ok(root.innerHTML.includes(prompt.text));
+    assert.ok(!root.innerHTML.includes(`data-review-prompt="${material.promptId(prompt.text)}"`));
+  }
+  assert.equal((root.innerHTML.match(/data-review-prompt=/g)||[]).length,95);
 });
 
 test('Final Exam marks round-trip without entering the Exam 3 store', () => {

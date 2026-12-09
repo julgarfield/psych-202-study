@@ -9,9 +9,9 @@
     lesson.textbookNotes = {body, source};
     if (lesson.kind === 'lecture') lesson.kind = 'combined';
     if (lesson.kind === 'provisional') lesson.kind = 'review-textbook';
-    lesson.terms.push(...terms.map(([term, definition]) => ({term, definition})));
-    lesson.questions.push(...practice.map(([prompt, answer, alternatives, explanation], index) => ({
-      id: lesson.id + '-text-q' + (index + 1),
+    lesson.terms.push(...terms.map(([term, definition, id]) => ({term, definition, ...(id ? {id} : {})})));
+    lesson.questions.push(...practice.map(([prompt, answer, alternatives, explanation, number], index) => ({
+      id: lesson.id + '-text-q' + (number ?? index + 1),
       prompt, choices: [answer, ...alternatives], correct: 0, explanation, kind: 'textbook', source
     })));
   };
@@ -263,7 +263,7 @@
   ]);
 
   integrate('mood', '§§14-6–14-7, pp. 568–576', [
-    'A major depressive episode involves at least five symptoms during the same two-week period, including depressed mood or loss of interest or pleasure. Symptoms can involve appetite, sleep, energy, attention, worthlessness or thoughts of death. Ordinary sadness can be painful without meeting the full pattern. Mania involves an abnormally elevated, expansive or irritable mood with increased energy or activity, such as less need for sleep, rapid speech, grandiosity or high-risk decisions. The textbook emphasizes these core mood changes. The review lesson supplies the additional Bipolar I, Bipolar II and other mood-disorder distinctions.',
+    'A major depressive episode involves at least five symptoms during the same two-week period, including depressed mood or loss of interest or pleasure. Symptoms can involve appetite, sleep, energy, attention, worthlessness or thoughts of death. Ordinary sadness can be painful without meeting the full pattern. Mania involves an abnormally elevated, expansive or irritable mood with increased energy or activity, such as less need for sleep, rapid speech, grandiosity or high-risk decisions. The textbook emphasizes these core mood changes. Use slides 10–17 for the course comparison of Bipolar I, Bipolar II and other mood patterns.',
     'The learning account highlights loss of rewarding activities and perceived uncontrollability. The textbook contrasts the classic learned-helplessness interpretation with the later account in which passivity can be an initial response and experience can teach controllability. Beck’s cognitive triad is negative beliefs about self, world and future. A pessimistic explanatory style attributes adversity to internal, stable and global causes. Rumination can crowd out problem solving. Loneliness and depressive symptoms can occur independently and also influence risk.',
     'Biological and social explanations can operate together. Genetic vulnerabilities, disrupted circadian rhythms and stressful events are possible contributors. Serotonin involvement is not a complete cause. The textbook’s facial-expression comparison found greater sensitivity to subtle sadness in the MDD group, rather than a general advantage for recognizing faces. Cross-national seafood data in the bipolar discussion also cannot establish that diet caused individual differences.'
   ], [
@@ -276,7 +276,7 @@
 
   integrate('mood-therapy', 'Ch. 15, pp. 609–615, 626–628', [
     'Psychoanalysis seeks insight into unconscious conflict. Free association invites thoughts as they arise. Transference refers to applying earlier relationship patterns to the therapist, and resistance is avoidance of uncomfortable material in that theoretical framework. Humanistic person-centered therapy uses empathy, reflection and unconditional positive regard to support the client’s own understanding and goals. Behavioral therapy changes learned patterns, such as scheduling meaningful activities and increasing opportunities for reinforcement.',
-    'Beck’s cognitive restructuring tests a thought against evidence and generates a more accurate interpretation. Ellis’s rational emotive behavior therapy uses a more direct style of disputation. CBT combines cognitive work with changes in behavior. The ABCDE mnemonic in the review sheet fits the explanatory-style and disputation themes, although the assigned text treats these through its discussions of attributions and restructuring.',
+    'Beck’s cognitive restructuring tests a thought against evidence and generates a more accurate interpretation. Ellis’s rational emotive behavior therapy uses a more direct style of disputation. CBT combines cognitive work with changes in behavior. Use slide 26 for the exam wording of Seligman’s ABCDE mnemonic. The textbook discusses related techniques through attributions and cognitive restructuring.',
     'Mindfulness-based cognitive therapy teaches awareness and distance from distressing thoughts. The textbook’s recurrence study found a clearer benefit among people who had already experienced several depressive episodes. Studying relapse after recovery answers a different question from testing symptom change during an initial treatment.'
   ], [
     ['Transference','A prior relationship pattern is brought into the therapeutic relationship.'],
@@ -298,35 +298,31 @@
   ]);
 
   integrate('personality-disorders', '§14-13, pp. 586–595 and ch. 15, pp. 632–636', [
-    'The textbook emphasizes enduring difficulties in identity, traits, empathy or intimacy. Its age-18 generalization reflects caution about diagnosing a pattern while personality is still developing. The review asks for five course descriptors. Use the prior review summary for the broad features and check the exact lecture list when available. Keep it separate from current diagnostic nuance and the specific minimum age for antisocial personality disorder.',
+    'The textbook emphasizes enduring difficulties in identity, traits, empathy or intimacy. Its age-18 generalization reflects caution about diagnosing a pattern while personality is still developing. Use slide 32 for the five course characteristics. Its onset characteristic describes when the pattern begins, while diagnostic criteria can set separate age requirements. Antisocial personality disorder has a minimum diagnostic age of 18.',
     'ASPD emphasizes persistent disregard for rights and behavior such as deceit or irresponsibility. Psychopathy emphasizes interpersonal and affective features as well as behavior. BPD involves broad instability in relationships, identity and emotion with sensitivity to abandonment. Bipolar disorder is organized around sustained episodes. NPD centers on grandiosity, admiration and empathy difficulties. Grandiose and vulnerable narcissism are research constructs rather than official subtypes. A trait questionnaire or one interpersonal incident cannot establish a diagnosis.',
     'The textbook treats outcomes as disorder-specific. DBT for BPD develops skills for managing distress, emotion and relationships. Its priorities include immediate safety, behaviors that block treatment, and functioning. Treatment evidence for ASPD and NPD is more limited. The text discusses building a strong therapeutic alliance in NPD and targeting specific behaviors in ASPD. Medication may address symptoms or co-occurring conditions.'
   ], [
-    ['Therapeutic alliance','A collaborative working relationship between a clinician and the person receiving care.']
+    ['Therapeutic alliance','A collaborative working relationship between a clinician and the person receiving care.','final-personality-disorders-c4']
   ], [
     ['Why can grandiose and vulnerable narcissism be useful concepts without being diagnoses?', 'They describe patterns of trait expression in research', ['Each is an official mutually exclusive DSM subtype', 'They can each be established from one episode of defensiveness', 'A personality questionnaire is equivalent to a diagnostic interview'], 'The research labels help describe variation. Their use does not turn each trait pattern into a separate diagnostic category.'],
     ['In the textbook’s DBT priority order, which target should receive attention before a behavior interfering with therapy?', 'Immediate safety', ['A long-term preference about hobbies', 'A narrow trait-score difference', 'The choice between two personality inventories'], 'DBT prioritizes dangerous behavior, then behaviors that interfere with therapy, then quality-of-life problems.']
   ]);
 
   integrate('psychosis', '§14-5, pp. 561–564', [
-    'Schizophrenia can affect perception, thinking, movement and emotional expression. Delusions concern beliefs such as persecution, grandiosity or outside control. Hallucinations concern perceptual experiences without matching external input and are often auditory. Disorganized speech can shift between loosely related meanings. Changes in movement may include catatonia. Diminished outward emotional expression and reduced initiation of goal-directed activity are negative symptoms. A flat expression provides limited evidence about someone’s private feelings.',
-    'Psychosis occurs in more than one condition. The textbook presents a spectrum and symptom dimensions. The older subtypes named in the review sheet are historical terminology, with the symptom domain approach used for the textbook comparison.'
+    'Schizophrenia can affect perception, thought, movement and emotional expression. A delusion is a belief. A hallucination is a perception without corresponding external input. Diminished outward emotional expression and avolition, or reduced initiation of goal-directed activity, are examples of negative symptoms. A flat expression provides limited evidence about someone’s private feelings.',
+    'The textbook describes a schizophrenia spectrum and notes that psychosis can also occur in other conditions. For this class, use psychosis as the distinguishing feature emphasized in the lecture deck.'
   ], [
-    ['Avolition','Reduced initiation or pursuit of goal-directed activity.'],
-    ['Catatonia','A syndrome involving marked changes in movement or responsiveness.']
+    ['Avolition','Reduced initiation or pursuit of goal-directed activity.']
   ], [
-    ['Someone initiates few goal-directed activities despite having the opportunity and physical ability. Which schizophrenia symptom is illustrated?', 'Avolition', ['Grandiosity', 'An auditory hallucination', 'A delusion of control'], 'Avolition is a negative symptom involving reduced motivation and initiation.']
+    ['Someone initiates few goal-directed activities despite having the opportunity and physical ability. Which schizophrenia symptom is illustrated?', 'Avolition', ['Unusually expansive confidence', 'An auditory hallucination', 'A fixed false belief'], 'Avolition is a negative symptom involving reduced motivation and initiation.']
   ]);
 
   integrate('schizophrenia-treatment', '§14-5, pp. 562–568 and ch. 15, pp. 623–624', [
-    'Family, adoption and twin findings support genetic vulnerability. In the textbook’s historical estimate, identical twin concordance is near one half, leaving considerable room for other influences. Enlarged ventricles, lower frontal activity and altered cortical development are group correlates. Stress, the prenatal environment and heavy cannabis use are among studied contributors. Disadvantage can increase exposure to stress, and illness can also make it harder to sustain employment. Associations between cannabis and first-episode psychosis can also reflect shared vulnerability.',
-    'Dopamine-enhancing drugs can produce some psychosis-like symptoms, and dopamine blockade can improve hallucinations and delusions. Incomplete response, weaker effects on some negative symptoms, and findings about glutamate complicate a single-transmitter account. Older antipsychotics can cause movement effects, including tardive dyskinesia. Newer drugs differ in receptor profile and adverse effects, including metabolic effects.',
-    'Medication and psychosocial rehabilitation target different outcomes. Supported employment or housing, family education and practice with social or daily-living skills can improve functioning. Symptom relief and sustained functional recovery are distinct results.'
-  ], [
-    ['Tardive dyskinesia','Involuntary movements that can develop with exposure to some antipsychotic medications and may persist.']
-  ], [
-    ['One identical twin develops schizophrenia and the other does not. How does this fit the evidence?', 'Genetic vulnerability can contribute without determining outcome', ['Different outcomes rule out any genetic contribution', 'The diagnosis must result from one unique environmental event', 'Identical twins should always receive the same diagnosis'], 'Concordance is elevated among identical twins but remains well below certainty.'],
-    ['Why can hallucinations decline while a person still benefits from rehabilitation?', 'Daily functioning can need support even as symptoms improve', ['Rehabilitation only adjusts dopamine reception', 'Improved symptoms establish full functional recovery', 'Rehabilitation is only relevant before the first psychotic episode'], 'Skills training, education and practical support can address life outcomes beyond the severity of positive symptoms.']
+    'Family, adoption and twin findings support a substantial genetic contribution to risk. Brain imaging finds structural differences at the group level. The diathesis–stress model explains how vulnerability and stress can contribute together.',
+    'The textbook’s evidence for the dopamine hypothesis includes psychosis-like experiences after some dopamine-enhancing drugs and improvement with medications that reduce dopamine signaling. The course emphasizes excess dopamine activity and receptor blockade by typical antipsychotics.',
+    'Medication and psychosocial rehabilitation target different outcomes. Family education and practice with social or daily-living skills can support functioning alongside medication.'
+  ], [], [
+    ['Why can hallucinations decline while a person still benefits from rehabilitation?', 'Daily functioning can need support even as symptoms improve', ['Rehabilitation only adjusts dopamine reception', 'Improved symptoms establish full functional recovery', 'Rehabilitation is only relevant before the first psychotic episode'], 'Skills training, education and practical support can address life outcomes beyond the severity of positive symptoms.', 2]
   ]);
 
   integrate('additional-disorders', '§§14-9, 14-11–14-12 and ch. 15, pp. 630–632', [

@@ -5,7 +5,7 @@
   const promptId = text => 'final-review-' + StudyProgress.fingerprint(text);
   const reviewPath = 'assets/exam4/exam-4-review.docx';
   const scope = 'Social Psychology 13-10 and 13-11, Stress and Health ch. 16 (skip 16-5), Personality ch. 12 (skip 12-7), and Disorders and Treatment chs. 14–15.';
-  const coverageNote = 'Disorders and Treatment I covers diagnosis, neurodevelopmental disorders, anxiety, OCD and PTSD. The rest of the unit currently draws on the assigned textbook, review sheet and clinical references. Use the review sheet for the assigned clips.';
+  const coverageNote = 'Disorders and Treatment I covers diagnosis, neurodevelopmental disorders, anxiety, OCD and PTSD. Parts II and III cover mood and personality disorders through slide 43. Use Becky A.’s exam update on the review sheet for the assigned schizophrenia material.';
   const videos = [
     ['How to make stress your friend', 'https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend', 'Which cardiovascular result was measured in a lab? Which findings came from observation?', 'body-social', 1],
     ['ASD repetitive behavior (stimming)', 'https://www.youtube.com/watch?v=4ALy6I1J1uo', 'Describe the repeated movement and a possible sensory or regulatory function.', 'asd', 3],
@@ -145,7 +145,7 @@
     {title:'Social Psychology III', detail:'Slides, two caption tracks and textbook §§13-10–13-11'},
     {title:'Stress and Health', detail:'Slides, two caption tracks including the in-class TED talk, and textbook §§16-1–16-4 and 16-6'},
     {title:'Personality', detail:'Slides and textbook §§12-1–12-6'},
-    {title:'Disorders and Treatment', detail:'Disorders and Treatment I slides, review sheet, textbook Chapters 14–15 and clinical references'}
+    {title:'Disorders and Treatment', detail:'Disorders and Treatment I–III slides, Becky A.’s schizophrenia exam update, the review sheet and textbook Chapters 14–15'}
   ];
 
   globalThis.EXAM4_CONTENT = {lessons,groups,diagrams,videos,sources,prompts,promptId,scope,coverageNote,reviewPath};
@@ -153,19 +153,35 @@
   function renderReview(root, esc, completed, onCheck, onLesson) {
     const section = (heading, items) => items.length ? `<div class="review-block"><h3>${heading}</h3><ol class="review-questions">${items.map(p => {
       const id = promptId(p.text);
-      return `<li><label><input type="checkbox" data-review-prompt="${id}" ${completed.includes(id)?'checked':''}> ${esc(p.text)}</label><div class="review-links">${p.lessons.map(id => `<button class="text-btn" data-review-lesson="${id}">Study ${esc(byId.get(id).title)}</button>`).join('')}</div></li>`;
+      const prompt = p.examEligible === false ? `<span>${esc(p.text)}</span>` :
+        `<label><input type="checkbox" data-review-prompt="${id}" ${completed.includes(id)?'checked':''}> ${esc(p.text)}</label>`;
+      const note = p.examNote ? `<p class="subtle">${esc(p.examNote)}</p>` : '';
+      return `<li>${prompt}${note}<div class="review-links">${p.lessons.map(id => `<button class="text-btn" data-review-lesson="${id}">Study ${esc(byId.get(id).title)}</button>`).join('')}</div></li>`;
     }).join('')}</ol></div>` : '';
     const displayVideos = chapter => videos.filter(v => v.chapter === chapter).map(v => `<li><a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a><p>${esc(v.prompt)}</p></li>`).join('');
     const download = `<a class="btn review-download" href="${reviewPath}" download="Exam 4 review sheet.docx">Download original review sheet</a>`;
+    const schizophreniaUpdate = `<section class="review-scope" id="final-schizophrenia-scope">
+      <h3>Becky A.’s exam update · Schizophrenia</h3>
+      <p>Class ended at slide 43, the last personality disorders slide. Study these schizophrenia slides and use Chapters 14 and 15 to supplement them.</p>
+      <ul>
+        <li><strong>Slide 44.</strong> Psychosis means losing touch with reality. It distinguishes schizophrenia from the other disorders as presented in this unit.</li>
+        <li><strong>Slides 45 and 47.</strong> Read for the general characteristics. Individual symptom lists on these slides are for familiarity.</li>
+        <li><strong>Slide 46.</strong> Distinguish a delusion (a fixed false belief) from a hallucination (a perception without a corresponding outside stimulus).</li>
+        <li><strong>Slides 48–51.</strong> Recognize examples of positive symptoms (added or distorted functions) and negative symptoms (reduced functions).</li>
+        <li><strong>Slides 54 and 57.</strong> Know the lecture’s excess-dopamine account and how dopamine antagonists reduce signaling. Know that schizophrenia has fairly high heritability and is associated with structural brain differences. Enlarged ventricles are an example from the photo. Specific structures are optional.</li>
+        <li><strong>Slides 56 and 59.</strong> Apply the diathesis–stress model and remember that the course emphasizes medication plus psychotherapy as the most effective treatment.</li>
+      </ul>
+      <p class="review-exclusion"><strong>Outside the exam scope</strong>Specific delusion types (slide 50), all of slides 52–53 and 58, concordance rates (slide 55), the schizovirus theory (slide 56), and historical schizophrenia subtypes listed on the original review sheet.</p>
+    </section>`;
     root.innerHTML = `<div class="exam3-review"><h1>Exam 4 review sheet</h1>
       <p>Monday, December 14, 7:25–9:25 p.m. Central in the regular classroom. 56 questions. Exam 4 is noncumulative.</p>
       ${download}
-      <section class="review-scope"><h2>Exam scope</h2><p>${esc(scope)}</p><p>These instructor prompts are a sample of the material. Check an item when you can explain it from memory.</p></section>
+      <section class="review-scope"><h2>Exam scope</h2><p>${esc(scope)}</p><p>These instructor prompts are a sample of the material. Check an item when you can explain it from memory.</p><a href="#final-schizophrenia-scope">Schizophrenia exam update</a></section>
       <nav class="review-jump" aria-label="Jump to a chapter">${chapters.map((c,i) => `<a href="#final-review-ch-${i}">${esc(c.title.split(': ')[1].split(' (')[0])}</a>`).join('')}</nav>
       ${chapters.map((c,i) => {
         const clips = displayVideos(i);
         return `<section class="review-chapter" id="final-review-ch-${i}"><h2>${esc(c.title)}</h2>
-          ${i === 3 ? `<p class="notice">${esc(coverageNote)}</p>` : ''}
+          ${i === 3 ? schizophreniaUpdate : ''}
           ${section('Lecture questions',c.lecture)}
           ${section('Textbook questions',c.text)}
           ${clips ? `<div class="review-block"><h3>Assigned videos</h3><ul>${clips}</ul></div>` : ''}

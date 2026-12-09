@@ -6,9 +6,9 @@
     const lesson = {
       id: lessonId, unit, title, source, kind, body, recall, links,
       answer: body.join(' '),
-      terms: terms.map(([term, definition]) => ({term, definition})),
-      questions: practice.map(([prompt, answer, distractors, explanation], i) => ({
-        id: lessonId + '-q' + (i + 1), prompt, choices: [answer, ...distractors],
+      terms: terms.map(([term, definition, id]) => ({term, definition, ...(id ? {id} : {})})),
+      questions: practice.map(([prompt, answer, distractors, explanation, suffix], i) => ({
+        id: lessonId + '-' + (suffix ?? 'q' + (i + 1)), prompt, choices: [answer, ...distractors],
         correct: 0, explanation, kind, source
       }))
     };
