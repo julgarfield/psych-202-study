@@ -1,0 +1,63 @@
+WEBVTT
+The presentation slide features a photograph of two toddlers on stone steps, one handing the other an apple. An inset video of the lecturer appears in the bottom right, and the University of Wisconsin Madison logo is in the top right. Text: Social Psychology 3. Psychology 1, 0, 5, November 19th, 2026.
+Green leaf illustrations appear on the left side of the slide, while the lecturer's inset video remains in the bottom right. Text: Lecture Overview. Cooperation and competition. Altruism and helping. Aggression.
+A professor stands behind a wooden lectern in a lecture hall, with a lecture slide visible behind them.
+The professor is standing at a podium in the classroom, shown in a small inset video on the right. Text: Announcements and Reminders.
+A lecturer stands behind a wooden lectern. Text: Prisoner's Dilemma. University of Wisconsin Madison. Psychology 105 Nov 19, 2026.
+A slide features a circular image of green limes on the left. Text: Competition and Cooperation. Prisoner's Dilemma. Game theory model for understanding cooperation and competition.
+The lecturer walks to the chalkboard and begins to write.
+The lecturer writes on the chalkboard.
+A two by two payoff matrix. The rows represent Player A's choices: Cooperate, labeled Not Aggressive, and Defect, labeled Aggressive. The columns represent Player B's choices: Cooperate, labeled Not Aggressive, and Defect, labeled Aggressive. The cell for both cooperating shows A equals 3 and B equals 3. The cell for A cooperating and B defecting shows A equals 0 and B equals 5. The cell for A defecting and B cooperating shows A equals 5 and B equals 0. The cell for both defecting shows A equals 1 and B equals 1.
+A slide displays a large green leaf graphic on the left. Play with a pairmate. Choose cooperate or compete on each of 15 trials. Keep track of points for each person. Maximize points for yourself.
+A lecturer stands behind a wooden lectern. Text: Prisoner's Dilemma.
+A two by two payoff matrix. The columns for Player B are Cooperate, labeled Not Aggressive, and Defect, labeled Aggressive. The rows for Player A are Cooperate, labeled Not Aggressive, and Defect, labeled Aggressive. In the top left cell, both players receive 3. In the top right, Player A receives 0 and Player B receives 5. In the bottom left, Player A receives 5 and Player B receives 0. Text: University of Wisconsin Madison. Psychology 1, 0, 5. November 19, 2026.
+In the bottom right cell, where both players choose Defect, both receive 1. A small inset video displays the lecturer at a podium.
+An image of a leaf appears on the left, with instructions on the right. Text: Play with a pairmate. Choose cooperate or compete on each of 15 trials. Keep track of points for each person. Maximize points for yourself.
+An image of a cluster of small green fruits appears on the left, with two discussion questions on the right. Text: Competition and Cooperation. What happened with your pair's points over trials? Strategies?
+A professor stands at a wooden lectern in a lecture hall. A presentation slide on the left displays the lecture title and points. Text: Competition and Cooperation. Prisoner's Dilemma. Models why cooperation can be rare. Influence of trust. Tit for tat an effective strategy.
+A point matrix appears on the lecture slide, showing outcomes for Player A and Player B. The grid rows and columns are labeled Cooperate Not Aggressive and Defect Aggressive. In the table cells, Cooperate and Cooperate results in A equals 3 and B equals 3. Cooperate and Defect results in A equals 0 and B equals 5. Defect and Cooperate results in A equals 5 and B equals 0. Defect and Defect results in A equals 1 and B equals 1.
+A slide appears with a green leaf graphic on the left and a photograph of a firefighter carrying a child on the right. Text: Cooperation. Altruism. Behavior toward another person that benefits other, at potential cost to self.
+Text: Altruism. Why is altruism hard to explain? Evolutionary theory: Promote your own genes, operates on selfishness.
+The slide lists three explanations for the existence of altruism: Selfishness: Helping actually benefits yourself, Inclusive fitness: Help relatives, and Reciprocal altruism: Help others in return for future help for yourself.
+Evidence for selfishness hypothesis. Ferguson et al. 2008: Beliefs in personal benefit predicted actual future blood donation better than beliefs in societal benefit. An inset image shows a close up of an arm receiving a blood donation.
+The lecturer stands behind a wooden podium on the right side of the screen.
+A bar chart plots the percentage of adoptions against the coefficient of relatedness between adopter and adopted child. Text: Evidence for inclusive fitness hypothesis. Adoption patterns in Oceania, Silk, 1980. Adoption and relatedness. Vertical axis, Percentage of adoptions. Horizontal axis, Coefficient of relatedness between adopter and adopted child. Adopted children are usually nephews or nieces, r equals 0.25. Adoption of relatives confirms prediction fitness advantage.
+The professor writes on the board. Text: Dyads related.
+The lecturer stands at the podium.
+Text: Altruism. Evidence for reciprocal altruism hypothesis. Blood meal donation in vampire bats.
+A photograph on the slide shows a Belding's ground squirrel standing upright on its hind legs in a grassy field. Text: Alarm calls in Belding's ground squirrels.
+Text: Evidence for inclusive fitness hypothesis
+The lecturer stands at a wooden podium. A university logo and course information are displayed on the right. Text: Psychology 1, 0, 5. November 19th, 2026. University of Wisconsin, University of Wisconsin Madison.
+A new slide displays a photograph of a vampire bat's face in the center. Text: Evidence for reciprocal altruism hypothesis. Blood meal donation in vampire bats.
+A lecture slide shows an image of several green limes on the left and a photograph of a vampire bat in the center.
+A slide showing a black and white portrait of Kitty Genovese. Text: Cooperation. Helping behavior. Murder of Kitty Genovese.
+A professor stands at a wooden podium in a lecture hall.
+The projection screen displays the heading Bystander effect, with the text: As the number of people present increases, the likelihood of helping decreases. A line graph shows percentage of people helping on the vertical axis and number of others present on the horizontal axis, with a label reading: Fewer people help if others were present.
+The presentation slide lists three factors influencing the bystander effect. Text: Bystander effect: Influencing factors. Diffusion of responsibility. Ambiguity. Cohesiveness.
+A photograph shows a person lying on the ground while several people stand around them.
+Assume someone else will help, especially if large group of bystanders.
+A photograph of a person helping an elderly man who has fallen to the ground. More helping if clearer that person truly needs help.
+The screen shows the title Helping Behavior and the subheading Cohesiveness, with the text: More helping if member of established group, social responsibility norm. Below is a photograph of a group of diverse young adults smiling and posing together.
+Photographs of a lion, pheasant, and orangutan are shown with the labels Male and Female. Text: Aggression. Sex differences: Sexual dimorphism.
+An image shows two deer locking antlers in a fight. Males more aggressive than females in many species.
+The slide shows the text: Sex differences in children. Beneath are two photos: one on the left of children fighting, and one on the right of children looking distressed.
+Boys and girls equally verbally aggressive. Boys use more physical aggression. Girls use more indirect relational aggression.
+The professor stands at a wooden podium in a large lecture hall. A University of Wisconsin Madison logo is in the top right corner. Text: Psychology 105. Nov 19, 2026.
+The slide displays a green leaf graphic. Text: Aggression: Effects of Testosterone. Intrauterine position effect: Natural testosterone exposure in utero in rodents. Compare females that are: 0 M, 1 M, 2 M.
+A scientific diagram of a female mouse's reproductive tract displays two uterine horns extending from the ovaries to the cervix and vagina. Labels indicate the positions of 0 M, 1 M, and 2 M fetuses.
+The diagram shows Females and Males sections with markers labeled 2 M, 1 M, and 0. Text: Figure 9. The structure and one possible arrangement of the adult female mouse's littermate uteri. Ovaries mark the distal end of the two uterine horns, while the cervix and vagina mark the caudal end. 0 M represents a male or female left surrounded by only females, 1 M represents a male or female left surrounded by one neighbor of each sex, and 2 M represents a male or female surrounded by two males. Source: Ryan and Vandenbergh 2002.
+The PowerPoint software interface appears in slide sorter view, displaying a grid of slide thumbnails.
+A Top Hat question appears. Text: Question 9, 1, 0, 2, 6. Gender of Actor is the example is: A. Your independent variable I, V,. B. An attribute variable I, V,. An attendance code for Top Hat is shown. Text: 6, 6, 2, 9,. To join, enter code 3, 6, 4, 0, 8, 0, or text 6, 6, 2, 9, to 3, 1, 5, 6, 3, 6, 0, 9, 0, 5,.
+The professor sits down at the lectern and navigates on the computer.
+Each slide features a green leaf design. The slide in the second row, second from the right, is selected.
+A graphic of a lime cluster is on the left. Text: Aggression: Effects of serotonin. Low serotonin correlated with: Higher scores on standard aggression tests, Impulsive arson, Animal abuse.
+The slide features a drawing of a Bobo doll, a round punching bag toy. Text: Effects of observational learning: Do children pick up aggressive behavior from adults? Bandura's Bobo doll study.
+Text: Psychology 105, November 19th, 2026. Text: The slide's bullet point changes to Spanking, with an image of an adult raising a hand over a young child lying across his lap.
+A lecture slide titled Aggression. Text: Spanking: Lee et al. 2013. Mothers' and fathers' self report of frequency of spanking within prior month, child age 3. Child aggression at age 5: Aggression subscale of Child Behavior Checklist.
+A slide featuring two bullet points. Text: Being spanked two or more times at age three by mother or father associated with increased risk of aggression at age five. Greatest risk when both parents spanked more than twice in prior month.
+A slide shows an image on the right of a woman looking frustrated while talking on a telephone. The slide includes the text: Reducing Aggression. Does catharsis, venting, help? Catharsis: Releasing, and thereby providing relief from, strong or repressed emotions.
+The study slide by Bushman, 2002, titled I, V, equals Activity Type, lists three experimental conditions: Punching bag plus rumination, where participants think about the person who angered them, Punching bag plus distraction, where they think about becoming physically fit, and a No punching bag control group.
+A slide shows an image of a person wearing headphones. Text: D, V, equals Intensity and duration of noise blast administered to person who initially angered the participant.
+The University of Wisconsin Madison logo is in the top right corner.
+The screen shows two bullet points listing the results. Text: Results. Participants in the rumination group were more aggressive than participants in the other two groups. Participants in the rumination group also felt angrier than participants in the other two groups.
+The professor stands behind a wooden podium at the front of a classroom.

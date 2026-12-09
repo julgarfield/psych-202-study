@@ -1,0 +1,247 @@
+
+ppt/slides/slide1.xml
+1
+Social Psychology III
+
+ppt/slides/slide2.xml
+Lecture Overview
+Cooperation and competition
+Altruism and helping
+Aggression
+2
+
+ppt/slides/slide3.xml
+3
+Announcements and Reminders
+Exam 3 scores posted by this weekend
+Drop deadline M, 11/23
+Last Extra Credit quiz (#3) on Thursday, 12/3
+Last day for XC research participation is Wednesday, 12/9 (last day of classes)
+
+ppt/slides/slide4.xml
+Competition and Cooperation
+4
+Prisoner’s Dilemma
+Game theory model for understanding cooperation and competition
+
+ppt/slides/slide5.xml
+5
+Prisoner’s Dilemma
+Player A
+Player B
+Cooperate
+(Not Aggressive)
+Defect (Aggressive)
+Cooperate
+(Not Aggressive)
+A = 3
+B = 3
+A = 0
+B = 5
+Defect
+(Aggressive)
+A = 5
+B = 0
+A = 1
+B = 1
+
+ppt/slides/slide6.xml
+Prisoner’s Dilemma
+Play with a pairmate
+Choose cooperate or compete on each of 15 trials
+Keep track of points for each person
+Maximize points for yourself
+
+ppt/slides/slide7.xml
+Competition and Cooperation
+7
+Prisoner’s Dilemma
+What happened with your pair’s points over trials?
+Strategies?
+
+ppt/slides/slide8.xml
+Competition and Cooperation
+8
+Prisoner’s Dilemma
+Models why cooperation can be rare
+Influence of trust
+Tit-for-tat an effective strategy
+
+ppt/slides/slide9.xml
+Cooperation
+Altruism
+Behavior toward another person that benefits other, at potential cost to self
+
+ppt/slides/slide10.xml
+Altruism
+Why is altruism hard to explain?
+Evolutionary theory: Promote your own genes; operates on selfishness
+
+ppt/slides/slide11.xml
+Altruism
+Three explanations for the existence of altruism:
+Selfishness: Helping actually benefits yourself
+Inclusive fitness: Help relatives
+Reciprocal altruism: Help others in return for future help for yourself
+11
+
+ppt/slides/slide12.xml
+Altruism
+12
+Evidence for selfishness hypothesis
+Ferguson et al. (2008):  Beliefs in personal benefit predicted actual future blood donation better than beliefs in societal benefit
+
+ppt/slides/slide13.xml
+Altruism
+13
+Evidence for inclusive fitness hypothesis
+Adoption patterns in Oceania (Silk, 1980)
+
+ppt/slides/slide14.xml
+Altruism
+14
+Evidence for inclusive fitness hypothesis
+Alarm calls in Belding’s ground squirrels
+
+ppt/slides/slide15.xml
+Altruism
+15
+Evidence for reciprocal altruism hypothesis
+Blood meal donation in vampire bats
+
+ppt/slides/slide16.xml
+Cooperation
+Helping behavior
+Murder of Kitty Genovese
+
+ppt/slides/slide17.xml
+Helping Behavior
+Bystander effect
+As the number of people present increases, the likelihood of helping decreases
+
+ppt/slides/slide18.xml
+Helping Behavior
+Bystander effect: Influencing factors
+Diffusion of responsibility
+Ambiguity
+Cohesiveness
+
+ppt/slides/slide19.xml
+Helping Behavior
+19
+Diffusion of responsibility: 
+Assume someone else will help, especially if large group of bystanders
+
+ppt/slides/slide20.xml
+Helping Behavior
+20
+Ambiguity: 
+More helping if clearer that person truly needs help
+
+ppt/slides/slide21.xml
+Helping Behavior
+21
+Cohesiveness: 
+More helping if member of established group; social responsibility norm
+
+ppt/slides/slide22.xml
+22
+Aggression
+Sex differences: Sexual dimorphism
+
+ppt/slides/slide23.xml
+Aggression
+Sex differences
+Males more aggressive than females in many species
+
+ppt/slides/slide24.xml
+Aggression
+Sex differences in children
+Boys and girls equally verbally aggressive
+Boys use more physical aggression
+Girls use more indirect (relational) aggression
+
+ppt/slides/slide25.xml
+Aggression: Effects of Testosterone
+Intrauterine position effect: Natural testosterone exposure in utero in rodents. Compare females that are:
+0 M
+1 M
+2 M
+25
+
+ppt/slides/slide26.xml
+26
+Aggression
+Effects of testosterone
+
+ppt/slides/slide27.xml
+Aggression
+27
+Effects of serotonin
+Low serotonin correlated with:
+Higher scores on standard aggression tests
+Impulsive arson
+Animal abuse
+
+ppt/slides/slide28.xml
+Aggression
+Effects of observational learning: Do children pick up aggressive behavior from adults?
+Bandura’s Bobo doll study
+
+ppt/slides/slide29.xml
+Aggression
+Effects of observational learning: Do children pick up aggressive behavior from adults?
+Spanking
+
+ppt/slides/slide30.xml
+Aggression
+30
+Spanking: Lee et al. (2013)
+Mothers’ and fathers’ self-report of frequency of spanking within prior month; child age 3
+Child aggression at age 5: Aggression subscale of Child Behavior Checklist
+
+ppt/slides/slide31.xml
+Aggression
+31
+Lee et al. (2013): Results
+Being spanked 2+ times at age 3 by mother or father associated with increased risk of aggression at age 5
+Greatest risk when both parents spanked more than twice in prior month
+
+ppt/slides/slide32.xml
+Reducing Aggression
+32
+Does catharsis (‘venting’) help?
+Catharsis: Releasing, and thereby providing relief from, strong or repressed emotions
+
+ppt/slides/slide33.xml
+Reducing Aggression
+33
+Bushman (2002):
+Anger participants in lab setting. Then:
+IV = Activity Type
+Punching bag + rumination (think about person that angered you)
+Punching bag + distraction (think about becoming physically fit)
+No punching bag (control)
+
+ppt/slides/slide34.xml
+Reducing Aggression
+34
+Bushman (2002):
+DV = Intensity and duration of noise blast administered to person who initially angered the participant
+
+ppt/slides/slide35.xml
+Reducing Aggression
+35
+Bushman (2002)
+Results:
+Ps in rumination group were more aggressive than Ps in other two groups
+Ps in rumination group also felt angrier than Ps in other two groups
+
+ppt/slides/slide36.xml
+Credits
+Special thanks to all the people who made and released these awesome resources for free:
+Presentation template by SlidesCarnival
+Photographs by Unsplash
+36
+http://www.slidescarnival.com/
+http://unsplash.com/

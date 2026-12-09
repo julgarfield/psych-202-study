@@ -1,0 +1,221 @@
+
+ppt/slides/slide1.xml
+1
+Stress and Health
+
+ppt/slides/slide2.xml
+2
+Announcements and Reminders
+Exam 3 available for review after class today
+Last Extra Credit quiz (#3) on Thursday, 12/3
+Last day for XC research participation is Wednesday, 12/9 (last day of classes)
+
+ppt/slides/slide3.xml
+3
+Announcements and Reminders
+Exam 4 review sheet posted
+Don’t forget that Quiz and Short Essay 11 due Thursday after break (12/3)
+My office hours: Regular hours today; none tomorrow
+
+ppt/slides/slide4.xml
+Lecture Overview
+Biological bases of stress reactions
+Stress and health
+Coping with stress
+Positive psychology
+4
+
+ppt/slides/slide5.xml
+Stress
+5
+Stressors: Specific events or chronic pressures that place demands on a person or threaten the person’s well-being
+Stress: Physical and psychological response to internal or external stressors
+Both can have immediate and cumulative effects on health
+
+ppt/slides/slide6.xml
+Selye’s General Adaptation Response (GAS)
+Alarm reaction: Fight or flight; mobilize resources
+Resistance: Cope with stressor
+Exhaustion: Reserves depleted
+
+ppt/slides/slide7.xml
+7
+Selye’s General Adaptation Response
+
+ppt/slides/slide8.xml
+8
+The Amygdala and Fear
+
+ppt/slides/slide9.xml
+9
+SAM System and HPA Axis
+
+ppt/slides/slide10.xml
+Stress and Social Status
+10
+Abbott et al. (2003): Are subordinates more stressed than dominants?
+Comparative study of primate species
+Dominance status and cortisol
+
+ppt/slides/slide11.xml
+Stress and Social Status
+11
+Abbott et al.: Results across species highly variable
+Subordinates had higher cortisol than dominants
+Dominant had higher cortisol than subordinates
+Dominants and subordinates had same cortisol levels
+
+ppt/slides/slide12.xml
+Stress and Social Status
+12
+Abbott et al.
+Predictors of higher cortisol in subordinates?
+Higher rates of stressors
+Decreased opportunities for social support
+
+ppt/slides/slide13.xml
+Stress and Cardiovascular Health
+Intensity, drive, anger and hostility linked to increased rates of heart disease
+
+ppt/slides/slide14.xml
+Stress and Cardiovascular Health
+Type A behavior pattern: Tendency toward easily aroused hostility, impatience, a sense of time urgency, and competitive achievement striving
+BUT: Hostility more predictive of heart disease than competitiveness
+
+ppt/slides/slide15.xml
+15
+Hostility and Heart Disease
+
+ppt/slides/slide16.xml
+Stress Interpretation
+16
+Primary appraisal: The interpretation of a stimulus as stressful or not
+Secondary appraisal: Determining whether the stressor is something you can handle/have control over or not
+
+ppt/slides/slide17.xml
+Stress Interpretation
+17
+Negative appraisal: The response to a stressor as a threat
+Positive appraisal: The response to a stressor as a challenge
+
+ppt/slides/slide18.xml
+Coping Strategies
+Mind management 
+Body management
+Situation management
+18
+
+ppt/slides/slide19.xml
+Mind Management
+Repressive coping: Avoiding situations or thoughts that are reminders of a stressor; maintaining an artificially positive viewpoint
+Rational coping: Facing a stressor and working to overcome it
+
+ppt/slides/slide20.xml
+Mind Management
+Problem-focused coping: Address specific problems by finding solutions
+Emotion-focused coping: Target negative emotions
+Relationship-focused coping: Maintain and protect social relationships
+
+ppt/slides/slide21.xml
+Mind Management
+Importance of perceived control:
+Perceived control of  stressful events can be related to more effective coping
+Perceived lack of control can add to stress
+
+ppt/slides/slide22.xml
+Mind Management
+22
+Reframing: Finding a new or creative way to think about a stressor that reduces its threat
+Stress Inoculation Training: (SIT): A therapy that helps people to cope with stressful situations by developing positive ways to think about the situation
+
+ppt/slides/slide23.xml
+Body Management
+23
+Relaxation therapy: A technique for reducing tension by consciously relaxing muscles of the body
+Biofeedback: The use of an external monitoring device to obtain information about a bodily function and possibly gain control over that function
+
+ppt/slides/slide24.xml
+Body Management
+24
+Aerobic exercise: Promotes stress relief and  psychological well-being
+May increase serotonin and endorphins
+
+ppt/slides/slide25.xml
+Situation Management
+Changing your life situation to reduce stress
+Social support: Aid gained through interacting with others
+Women are more likely to seek support under stress (“tend and befriend” response)
+
+ppt/slides/slide26.xml
+Coping with Stress
+26
+Kelly McGonigal
+https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend
+
+ppt/slides/slide27.xml
+Positive Psychology
+Approach that emphasizes normal behavior and human strengths
+What are factors that create resilience?
+What helps us find happiness?
+27
+
+ppt/slides/slide28.xml
+Positive Psychotherapy (PPT)
+Treatment for depression that focuses on increasing positive emotion, engagement and meaning
+Differs from targeting negative symptoms
+
+ppt/slides/slide29.xml
+Positive Psychology Exercises
+Obituary/biography
+Active/constructive responding
+Savoring 
+Blessings
+Gratitude visit
+29
+
+ppt/slides/slide30.xml
+Positive Psychology Exercises
+30
+Obituary/biography:
+Imagine what you would want your obituary to say at the end of a long and positive life
+Write a brief essay on what you would like to be remembered for the most
+
+ppt/slides/slide31.xml
+Positive Psychology Exercises
+31
+Active/constructive responding:
+React in a visibly positive and enthusiastic way to good news from someone else
+Respond actively and constructively to someone you know at least once a day
+
+ppt/slides/slide32.xml
+Positive Psychology Exercises
+32
+Savoring:
+Once a day, take the time to enjoy something you usually hurry through
+Examples: eating, talking with family, walking to class
+Then, write down what you did differently and how it felt
+
+ppt/slides/slide33.xml
+Positive Psychology Exercises
+33
+Blessings:
+Each evening, write down three good things that happened
+Write down why you think they happened
+Different than focusing on negative events and recording efforts to change them
+
+ppt/slides/slide34.xml
+Positive Psychology Exercises
+34
+Gratitude visit:
+Think of someone to whom you are grateful, but have never properly thanked
+Write a letter to them describing your gratitude
+Read or give the letter to them
+
+ppt/slides/slide35.xml
+Credits
+Special thanks to all the people who made and released these awesome resources for free:
+Presentation template by SlidesCarnival
+Photographs by Unsplash
+35
+http://www.slidescarnival.com/
+http://unsplash.com/

@@ -1,0 +1,422 @@
+
+SLIDE 1
+1
+Disorders and Treatment I
+  IMAGE: 
+  RESOURCE ../media/image1.jpg
+
+SLIDE 2
+Lecture Overview: Disorders and Treatment I
+Disorder types:
+Childhood disorders (neurodevelopmental)
+Anxiety disorders
+2
+  IMAGE: 
+  RESOURCE ../media/image2.jpg
+
+SLIDE 3
+Lecture Overview
+Disorder symptoms and characteristics
+Causal factors
+Treatment
+3
+  IMAGE: 
+  RESOURCE ../media/image2.jpg
+
+SLIDE 4
+Psychological Disorders
+4
+Cautionary note:
+‘Armchair’ diagnoses
+BUT:
+Resources if you have concerns about yourself or another person
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 5
+Disorders: Diagnosis
+5
+What qualifies as a disorder?
+Statistical abnormality?
+Deviation from ‘ideal’ behavior?
+Abnormal behavior as distressing and harmful to self and others
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 6
+Disorders: Diagnosis
+Two main systems for diagnosis:
+DSM (American Psychiatric Association)
+ICD (World Health Organization)
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 7
+Disorders: Diagnosis
+Labeling and diagnosis:
+Facilitates professional communication
+BUT:
+Can stigmatize and lead to self-fulfilling prophecies
+  IMAGE: 
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+  RESOURCE ../media/image5.jpg
+
+SLIDE 8
+Disorders: Diagnosis
+Labeling and language
+Person-first vs. identity-first
+  IMAGE: 
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+  RESOURCE ../media/image6.png
+
+SLIDE 9
+Childhood Disorders
+9
+Children can have most disorders that adults have (except for personality disorders)
+Focus on:
+Autism (ASD)
+Attention Deficit Hyperactivity Disorder (ADHD)
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 10
+Autism Spectrum Disorder (ASD)
+Wide spectrum of impairment
+Impairment in:
+Social ability and interpretation of social situations
+Communication skills; language delays
+Sometimes cognitive impairments
+Theory of Mind
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 11
+Autism Spectrum Disorder (ASD)
+11
+Repetitive behavior: Rocking, spinning, hand movements
+'Stimming' example
+Sensitivity to environmental stimuli
+Desire for routine
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+  RESOURCE https://www.youtube.com/watch?v=4ALy6I1J1uo
+
+SLIDE 12
+Autism Spectrum Disorder (ASD)
+12
+Autistic savants
+Relatively rare
+Remarkable abilities in a narrow area: Art, memory, arithmetic, music, spatial skills
+Stephen Wiltshire
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+  RESOURCE https://www.youtube.com/watch?app=desktop&v=CqKRfZHpYBs
+
+SLIDE 13
+Autism Spectrum Disorder (ASD)
+Causes of ASD
+Primarily biological: Concordance rates for MZ twins between 70-90%
+Parental age a risk factor
+Differences in brain structure
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 14
+Autism Spectrum Disorder (ASD)
+Causes of ASD
+Brain growth during the first two years tends to be very fast but becomes abnormally slow during adolescence
+NOT due to vaccinations
+Are rates of ASD increasing?
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 15
+Autism Spectrum Disorder (ASD)
+15
+ASD: Treatment
+Applied Behavioral Analysis (ABA)
+Developed by Ivar Lovaas and colleagues; based on operant conditioning
+Intensive therapy: Requires a minimum of 40 hours/wk. of treatment
+ABA treatment
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+  RESOURCE https://cdnapisec.kaltura.com/html5/html5lib/v2.81.1/mwEmbedFrame.php/p/1660902/uiconf_id/27975451/entry_id/0_0laddetp?wid=_1660902&iframeembed=true&playerId=kaltura_player&entry_id=0_0laddetp&flashvars%5bleadWithHTML5%5d=true&amp;flashvars%5bsideBarContainer.plugin%5d=true&amp;flashvars%5bsideBarContainer.position%5d=left&amp;flashvars%5bsideBarContainer.clickToClose%5d=true&amp;flashvars%5bchapters.plugin%5d=true&amp;flashvars%5bchapters.layout%5d=vertical&amp;flashvars%5bchapters.thumbnailRotator%5d=false&amp;flashvars%5bstreamSelector.plugin%5d=true&amp;flashvars%5bEmbedPlayer.SpinnerTarget%5d=videoHolder&amp;flashvars%5bdualScreen.plugin%5d=true&amp;&wid=1_gqk658ir
+
+SLIDE 16
+Attention Deficit Hyperactivity Disorder (ADHD)
+Impulse control disorder
+Restless, impulsive, inattentive
+Can have inattention + hyperactivity or just one
+Difficulty in following instructions, maintaining attention on tasks, maintaining friendships
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 17
+Attention Deficit Hyperactivity Disorder (ADHD)
+Estimated that 11% of boys and 4% of girls have ADHD in U.S.
+BUT
+Possibility of over-diagnosis (psychologist vs. educational setting)
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 18
+Attention Deficit Hyperactivity Disorder (ADHD)
+18
+Causes of ADHD
+Biological: MZ twin concordance rate of 55%
+Impairment in the connection between frontal lobes and the limbic system
+Environmental risk factors: Lead contamination; low birth weight; prenatal exposure to alcohol, tobacco
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 19
+Attention Deficit Hyperactivity Disorder (ADHD)
+19
+ADHD: Treatment
+Medications: Ritalin, Dexedrine, Adderall
+Meds increase dopamine, norepinephrine
+Why are stimulants used?
+Underactivity in frontal lobes controlling impulsivity
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 20
+20
+ADHD Treatment
+  IMAGE: 
+  RESOURCE ../media/image7.jpg
+
+SLIDE 21
+Attention Deficit Hyperactivity Disorder (ADHD)
+21
+ADHD: Treatment
+Treatment using operant conditioning
+Parent training
+Classroom management
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 22
+Disorders and Treatment
+Before discussing other types of disorders, we want to understand the diathesis-stress model
+General framework for understanding causes of disorders
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 23
+Disorders and Treatment
+Diathesis: Predisposing factors
+Genetics, personality traits, environment, early and prolonged stressors
+Stress: Precipitating or triggering factors
+Stressful major life events associated with the onset of psychopathological symptoms in adulthood
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 24
+Anxiety Disorders
+24
+Anxiety
+Strong negative emotions
+Physical tension because of anticipation of danger
+  IMAGE: 
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+  RESOURCE ../media/image8.jpg
+
+SLIDE 25
+Generalized Anxiety Disorder (GAD)
+25
+Excessive anxiety and worry more days than not for 6 months
+Person finds it difficult to control the worry
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 26
+Generalized Anxiety Disorder (GAD)
+26
+Anxiety/worry associated with at least 3 of the following symptoms:
+Restlessness/feeling keyed up or on edge
+Being easily fatigued
+Difficulty concentrating or mind going blank
+Irritability
+Muscle tension
+Sleep disturbance
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 27
+Panic Disorder
+Panic disorder: Sudden occurrence of multiple physiological symptoms that contribute to a feeling of stark terror; panic attacks
+Agoraphobia: An extreme fear of venturing into public or open spaces; correlates with panic disorder
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 28
+Panic Disorder
+Panic disorder can occur with or without agoraphobia
+Approximately 22% of the U.S. population reports having at least one panic attack
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 29
+Anxiety Disorders
+Generalized Anxiety Disorder (GAD)
+Panic Disorder
+Phobic disorders
+Obsessive-compulsive Disorder (OCD)
+Post-traumatic Stress Disorder (PTSD)
+29
+  IMAGE: 
+  RESOURCE ../media/image2.jpg
+
+SLIDE 30
+Phobic Disorders
+30
+Phobia: Excessive fear of an object or situation
+Specific phobias: Snakes, heights, elevators, germs, etc.
+Social anxiety: Fear of being scrutinized and criticized by others; meeting new people; public speaking
+Agoraphobia
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 31
+Obsessive-Compulsive Disorder (OCD)
+31
+Obsessions: Repetitive, intrusive thoughts
+Compulsions: Ritualistic behaviors designed to fend off obsessions
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 32
+Obsessive-Compulsive Disorder (OCD)
+32
+  IMAGE: 
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+  RESOURCE ../media/image9.jpg
+
+SLIDE 33
+Obsessive-Compulsive Disorder (OCD)
+33
+OCD example
+  IMAGE: 
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+  RESOURCE ../media/image10.jpg
+  RESOURCE https://cdnapisec.kaltura.com/html5/html5lib/v2.81.1/mwEmbedFrame.php/p/1660902/uiconf_id/27975451/entry_id/1_lx1td4cw?wid=_1660902&iframeembed=true&playerId=kaltura_player&entry_id=1_lx1td4cw&flashvars%5bstreamerType%5d=auto&amp;flashvars%5bleadWithHTML5%5d=true&amp;flashvars%5bsideBarContainer.plugin%5d=true&amp;flashvars%5bsideBarContainer.position%5d=left&amp;flashvars%5bsideBarContainer.clickToClose%5d=true&amp;flashvars%5bchapters.plugin%5d=true&amp;flashvars%5bchapters.layout%5d=vertical&amp;flashvars%5bchapters.thumbnailRotator%5d=false&amp;flashvars%5bstreamSelector.plugin%5d=true&amp;flashvars%5bEmbedPlayer.SpinnerTarget%5d=videoHolder&amp;flashvars%5bdualScreen.plugin%5d=true&amp;&wid=0_geefhhgr
+
+SLIDE 34
+Obsessive-Compulsive Disorder (OCD)
+Possible causes of OCD
+MZ twin concordance 63-87%
+Dysfunction in caudate nucleus of basal ganglia; involved in impulse suppression
+Low serotonin
+Strep infection as a young child
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 35
+Post-Traumatic Stress Disorder (PTSD)
+35
+Occurs after traumatic event
+Hypervigilance
+Avoidance of stimuli associated with the trauma
+Flashbacks, intrusive thoughts, nightmares
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 36
+Anxiety Disorders: Treatment
+Treatments that focus on behavior and cognition are important
+36
+  IMAGE: 
+  IMAGE: 
+  RESOURCE ../media/image2.jpg
+  RESOURCE ../media/image11.jpg
+
+SLIDE 37
+Cognitive and Cognitive Behavioral Therapy
+37
+Cognitive therapy: Helping a client identify and correct distorted thinking about self, others or the world
+Cognitive restructuring/reframing: Teaches clients to question the automatic beliefs, assumptions and predictions that often lead to negative thinking; replace with more realistic and positive beliefs
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 38
+Cognitive and Cognitive Behavioral Therapy
+38
+Cognitive Behavioral Therapy (CBT): A blend of cognitive and behavioral therapeutic strategies
+  IMAGE: 
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+  RESOURCE ../media/image12.jpg
+
+SLIDE 39
+Anxiety Disorders: Treatment
+39
+Example of behavioral therapy: Systematic desensitization
+Change conditioned emotional response (CER) to anxiety-producing stimulus using classical counterconditioning
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 40
+Anxiety Disorders: Treatment
+40
+Snake phobia counterconditioning
+Therapy using virtual reality (VR)
+  IMAGE: 
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+  RESOURCE ../media/image13.jpg
+  RESOURCE https://cdnapisec.kaltura.com/html5/html5lib/v2.81.1/mwEmbedFrame.php/p/1660902/uiconf_id/27975451/entry_id/0_fyizxmqj?wid=_1660902&iframeembed=true&playerId=kaltura_player&entry_id=0_fyizxmqj&flashvars%5bleadWithHTML5%5d=true&amp;flashvars%5bsideBarContainer.plugin%5d=true&amp;flashvars%5bsideBarContainer.position%5d=left&amp;flashvars%5bsideBarContainer.clickToClose%5d=true&amp;flashvars%5bchapters.plugin%5d=true&amp;flashvars%5bchapters.layout%5d=vertical&amp;flashvars%5bchapters.thumbnailRotator%5d=false&amp;flashvars%5bstreamSelector.plugin%5d=true&amp;flashvars%5bEmbedPlayer.SpinnerTarget%5d=videoHolder&amp;flashvars%5bdualScreen.plugin%5d=true&amp;&wid=1_gqk658ir
+  RESOURCE https://cdnapisec.kaltura.com/html5/html5lib/v2.81.1/mwEmbedFrame.php/p/1660902/uiconf_id/27975451/entry_id/0_5rt5raff?wid=_1660902&iframeembed=true&playerId=kaltura_player&entry_id=0_5rt5raff&flashvars%5bleadWithHTML5%5d=true&amp;flashvars%5bsideBarContainer.plugin%5d=true&amp;flashvars%5bsideBarContainer.position%5d=left&amp;flashvars%5bsideBarContainer.clickToClose%5d=true&amp;flashvars%5bchapters.plugin%5d=true&amp;flashvars%5bchapters.layout%5d=vertical&amp;flashvars%5bchapters.thumbnailRotator%5d=false&amp;flashvars%5bstreamSelector.plugin%5d=true&amp;flashvars%5bEmbedPlayer.SpinnerTarget%5d=videoHolder&amp;flashvars%5bdualScreen.plugin%5d=true&amp;&wid=1_gqk658ir
+
+SLIDE 41
+Anxiety Disorders: Treatment
+Recall effect of neurotransmitter GABA: inhibitory
+Medication for anxiety disorders often act to increase GABA (agonists)
+Example: Benzodiazepines (Valium, Xanax)
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 42
+Anxiety Disorders: Treatment
+Medication: SSRIs help with social phobia, but cognitive and behavioral methods are treatments of choice
+Panic Disorder treatments often combine medication and CBT
+  IMAGE: 
+  RESOURCE ../media/image4.jpg
+
+SLIDE 43
+43
+Treatment of Panic Disorder
+  IMAGE: 
+  RESOURCE ../media/image14.jpg
+
+SLIDE 44
+Anxiety Disorders: Treatment
+44
+Treatment of OCD:
+OCD treatments blend medication and CBT with focus on Exposure and Response Prevention (ERP)
+Expose client to triggering stimulus
+Client learns not to engage in compulsion as response to trigger
+  IMAGE: 
+  RESOURCE ../media/image3.jpg
+
+SLIDE 45
+45
+Treatment of OCD
+  IMAGE: 
+  RESOURCE ../media/image15.jpg
+
+SLIDE 46
+Credits
+Special thanks to all the people who made and released these awesome resources for free:
+Presentation template by SlidesCarnival
+Photographs by Unsplash
+46
+  IMAGE: 
+  RESOURCE http://www.slidescarnival.com/
+  RESOURCE ../media/image2.jpg
+  RESOURCE http://unsplash.com/

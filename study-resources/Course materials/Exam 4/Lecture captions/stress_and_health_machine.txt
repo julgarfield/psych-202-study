@@ -1,0 +1,65 @@
+WEBVTT
+A slide titled Stress and Health features an image of a hand placing a wooden block labeled WELLN onto a stack of blocks that spell STRESS. The University of Wisconsin Madison logo is in the top right. Text in the bottom right reads Psychology 1, 0, 5, November 24th, 2026.
+A slide titled Announcements and Reminders lists three bullet points: Exam 3 available for review after class today. Last Extra Credit quiz number 3 on Thursday, December 3rd. Last day for X, C, research participation is Wednesday, December 9th, the last day of classes.
+The slide lists three new announcements. Text: Exam 4 review sheet posted. Don't forget that Quiz and Short Essay 11 due Thursday after break, December 3rd. My office hours: Regular hours today. None tomorrow.
+A slide titled Lecture Overview lists four topics: biological bases of stress reactions, stress and health, coping with stress, and positive psychology.
+Three definitions are listed. Text: Stressors: Specific events or chronic pressures that place demands on a person or threaten the person's well being. Stress: Physical and psychological response to internal or external stressors. Both can have immediate and cumulative effects on health.
+The Selye's General Adaptation Response model, or GAS, details three periods of a stress response. Text: Alarm reaction: Fight or flight, mobilize resources. Resistance: Cope with stressor. Exhaustion: Reserves depleted.
+A line graph plots stress resistance over time. The curve rises during the alarm reaction phase, remains high during the resistance phase, and drops during exhaustion. Text: Stress occurs, positioned near the start of the curve.
+The instructor stands near a desk on the right side of the screen, while the presentation slide occupies the left two thirds.
+A diagram titled The Amygdala and Fear shows two pathways to the amygdala. On the left, the conditioned stimulus pathway for tone leads through the auditory thalamus and auditory cortex to the amygdala. On the right, the unconditioned stimulus pathway for shock leads through the somatosensory thalamus and somatosensory cortex to the amygdala. A mouse graphic at the bottom is labeled Freezing. In the video feed on the right, the professor is visible.
+A diagram of two stress response pathways. On the left, the H, P, A, axis shows the pituitary and adrenal glands. On the right, the S, A, M, system depicts brain structures including the cerebral cortex, hypothalamus, sympathetic nerve, and heart. Text: S, A, M, System and H, P, A, Axis.
+The S, A, M, system diagram is contained within a box labeled faster, and it lists norepinephrine and epinephrine as neurotransmitters. The H, P, A, axis diagram is contained within a yellow box labeled slower.
+Two photographs of primates are shown. Text: Stress and Social Status. Abbott et al. 2003. Are subordinates more stressed than dominants? Comparative study of primate species. Dominance status and cortisol.
+The slide uses a three bullet list to compare cortisol results across species. Text: Abbott et al.: Results across species highly variable. Subordinates had higher cortisol than dominants. Dominant had higher cortisol than subordinates. Dominants and subordinates had same cortisol levels.
+A blackboard is visible on the wall behind the lecturer. On the left side of the screen, a vertical leaf shaped graphic is filled with a cluster of green limes. Text: University of Wisconsin Madison. Psychology 105 November 24th, 2026.
+A bulleted list shows two predictors of higher cortisol in subordinates. Text: Predictors of higher cortisol in subordinates? Higher rates of stressors. Decreased opportunities for social support.
+A slide displays a photo of a man in a suit yelling at another man. Text: Stress and Cardiovascular Health. Intensity, drive, anger and hostility linked to increased rates of heart disease.
+The slide displays two bullet points regarding the behavior pattern. Text: Type A behavior pattern: Tendency toward easily aroused hostility, impatience, a sense of time urgency, and competitive achievement striving. BUT: Hostility more predictive of heart disease than competitiveness.
+A bar chart titled Hostility and Heart Disease plots C, H, D, incidents on the vertical axis against the percentile of hostility scores on the horizontal axis. The bars show that C, H, D, incidents increase as the percentile of hostility scores rises.
+A slide shows an image of green limes on the left and a person touching their chin in a thoughtful expression on the right. Text: Stress Interpretation. Primary appraisal: The interpretation of a stimulus as stressful or not. Secondary appraisal: Determining whether the stressor is something you can handle or have control over or not.
+The slide lists two types of appraisal: Negative appraisal, the response to a stressor as a threat and Positive appraisal, the response to a stressor as a challenge.
+A triangular diagram on screen shows the interconnections between Stress, Physical Health, and Mental Health. Text: Coping Strategies.
+The leaf shaped graphic on the left now features a forest scene. Text: Mind Management. Repressive coping: Avoiding situations or thoughts that are reminders of a stressor. Maintaining an artificially positive viewpoint. Rational coping: Facing a stressor and working to overcome it.
+The lecture slide updates to outline three new coping strategies. Problem focused coping: Address specific problems by finding solutions. Emotion focused coping: Target negative emotions. Relationship focused coping: Maintain and protect social relationships.
+The slide outlines the importance of perceived control with two bullet points. Text: Importance of perceived control: Perceived control of stressful events can be related to more effective coping. Perceived lack of control can add to stress.
+The slide lists two new concepts: Reframing and Stress Inoculation Training. Text: Reframing: Finding a new or creative way to think about a stressor that reduces its threat. Stress Inoculation Training: S, I, T, : A therapy that helps people to cope with stressful situations by developing positive ways to think about the situation.
+A slide titled Body Management lists two therapeutic techniques. Text: Relaxation therapy: A technique for reducing tension by consciously relaxing muscles of the body. Biofeedback: The use of an external monitoring device to obtain information about a bodily function and possibly gain control over that function.
+Aerobic exercise: Promotes stress relief and psychological well being. May increase serotonin and endorphins. An image of a person jogging outdoors appears on the right.
+A slide titled Situation Management features an image of fern leaves in the top left. Text: Situation Management. Changing your life situation to reduce stress. Social support: Aid gained through interacting with others. Women are more likely to seek support under stress, tend and befriend response.
+An illustration of a hand holding a needle about to pop a red balloon labeled STRESS, with a cluster of limes on the left. Text: Coping with Stress. Kelly McGonigal. University of Wisconsin Madison. Psychology 105, Nov 24, 2026.
+A web browser shows the YouTube page for the TED Talk, 'How to make stress your friend' by Kelly McGonigal, with a sidebar of suggested videos. Within the video player, a montage of various life scenes plays.
+The TED logo appears above the text: Institute for Mental Fitness, University of Michigan. Stylized red particles drift across the screen.
+Text: Kelly McGonigal. On screen text reads June 2013 and Edinburgh Scotland.
+In a small inset, the university instructor is visible at her podium in the lecture hall, watching the presentation.
+The large digital screen behind the speaker shows glowing connected nodes.
+Wide shot of the stage with the TED logo visible on the background structure.
+The video cuts to a medium close up of the speaker.
+The screen displays a glowing blue wireframe outline of a human body.
+Return to a wide shot of the speaker on stage.
+A graphic behind the speaker displays a human body with red and blue blood vessels highlighted. Text: People who experienced a lot of stress in the previous year. Keller, Litzelman, Wisk, et al. 2012. University of Wisconsin School of Medicine and Public Health. Large red text reads 43 percent, with the caption: had a 43 percent increased risk of dying.
+A slide titled Top Causes of Death U, S, from the C, D, C, 2012, lists fifteen causes of death, including heart disease, cancer, and respiratory diseases, with stress highlighted in red at the bottom with 20,231 deaths. The camera then pulls back to reveal the full TED stage, which features a circular red floor.
+The screen behind the speaker displays the math problem. Text: 996 minus 7.
+A wide shot shows the audience in a darkened auditorium.
+A medical illustration of a human heart appears on a black background. Text: Jamieson, Nock, and Mendes 2012, Harvard University Department of Psychology.
+A red circular outline beside the 3D heart model pulses inward, representing blood vessel constriction.
+A wide shot shows the speaker on the circular TED stage, addressing the audience in the dark auditorium.
+Behind the speaker, a large screen displays an abstract yellow and orange background with dark lines.
+A diagram on the screen shows a profile silhouette of a human head with a highlighted brain area, and an arrow pointing from the brain to a molecular model. Text: Oxytocin.
+The large screen behind the speaker displays a human heart next to a complex molecular structure.
+A slide showing two photographs: on the left, a man with an arm around an older man. On the right, a woman hugging an older woman. Text: Poulin, Brown, Dillard and Smith 2013. University at Buffalo, New York, Department of Psychology.
+A large, red 30 percent is now superimposed over the study slide, visually emphasizing the statistic.
+A slide features a cluster of green limes on the left and an illustration of a hand holding a needle popping a red balloon. Text: Coping with Stress. Stress.
+Text: Coping with Stress by Kelly McGonigal.
+A presentation slide is on the left, and the lecturer stands at a wooden podium in a large lecture hall on the right. The University of Wisconsin Madison logo is in the top right corner, and Psychology 105 and November 24th, 2026 are displayed in the bottom right corner.
+Three bullet points are listed. An image in the corner shows a blue smiley face surrounded by other faces. Text: Positive Psychology. Approach that emphasizes normal behavior and human strengths. What are factors that create resilience? What helps us find happiness?
+A multiple choice question appears on the Top Hat platform reading Question 9 point 10 point 26. Gender of Actor is the example is: A, Your independent variable. B, An attribute variable.
+The Top Hat screen displays the attendance code 9, 4, 7, 1. The instructor stands up from the podium, walks to the whiteboard at the back of the room, writes something, and walks back to the podium.
+The slide Positive Psychotherapy P, P, T, lists two points: Treatment for depression that focuses on increasing positive emotion, engagement, and meaning, and Differs from targeting negative symptoms.
+A presentation slide titled Positive Psychology Exercises lists five bullet points: Obituary or biography, Active or constructive responding, Savoring, Blessings, and Gratitude visit.
+The slide displays two prompts for the Obituary or biography exercise. Text: Imagine what you would want your obituary to say at the end of a long and positive life. Write a brief essay on what you would like to be remembered for the most.
+React in a visibly positive and enthusiastic way to good news from someone else. Respond actively and constructively to someone you know at least once a day.
+Text: Savoring. Once a day, take the time to enjoy something you usually hurry through. Examples: eating, talking with family, walking to class. Then, write down what you did differently and how it felt.
+Text: Blessings: Each evening, write down three good things that happened. Write down why you think they happened. Different than focusing on negative events and recording efforts to change them.
+A slide lists steps for a gratitude visit, with an image of a pile of limes on the left. Text: Gratitude visit: Think of someone to whom you are grateful, but have never properly thanked. Write a letter to them describing your gratitude. Read or give the letter to them.
+A student walks into the frame from the bottom left corner and sits down.

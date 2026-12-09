@@ -1,0 +1,2377 @@
+INSTRUCTOR: Our third social
+psychology section today.
+So we're going to look at
+cooperation and competition.
+We're going to look at
+altruism and helping.
+And then our third set of stuff
+will be on aggressive behavior
+or aggression.
+So a bunch of
+announcements here.
+I do expect as our
+usual routine is
+I will get exam three scores
+posted by this weekend.
+Especially if anybody is needing
+to consider the drop deadline,
+which is this coming
+Monday, the 23rd.
+You'll have your exam
+3 score by that time.
+And although this is
+not till after break,
+just get a heads up that
+the final extra credit quiz
+opportunity that's quiz 3 is
+going to be on the Thursday
+after break from on the 3
+again, from 5 to six PM.
+So again, just consult
+the extra credit document
+if you want to
+grab those points.
+And then the final day, you
+can participate in research
+for extra credit is
+the last day of class.
+So that's the 9 of December.
+So again, just
+keep that in mind.
+And again, even though
+research opportunities
+will be still offered
+between now and that date,
+they'll really
+start winding down.
+So the sooner the better to grab
+participation opportunities,
+if you're still
+interested in that.
+Questions about anything
+before we get started.
+So we're going to
+start with looking
+at aspects of human
+cooperation and competition.
+And we're going to start
+with a theoretical issue.
+You may have encountered
+this in other places.
+So want to talk about
+something called game theory.
+It's a way of
+theoretical modeling
+to better understand
+lots of different things.
+You'll encounter game theory
+in math, economics, psychology,
+animal behavior, lots
+of different areas.
+We're going to use it to try to
+understand a behavioral issue.
+And we're going to try to use it
+to model when people cooperate
+and when people don't, when
+people compete with one another.
+So modelers have
+devised different games
+within game theory to
+model particular things.
+We're going to look at the game
+called the prisoner's dilemma.
+So let me read you the
+original conceptualization
+of the prisoner's dilemma.
+And it involves people who
+have been arrested for a crime
+and now they're
+getting interrogated.
+OK, so here's the background.
+Two suspects are taken
+into custody and separated.
+The district attorney
+is certain they're
+guilty of a specific
+crime, but he
+doesn't have adequate evidence
+to convict them at trial.
+He points out to each
+prisoner that each
+has two alternatives to
+confess to the crime,
+the police are sure they
+have done or not to confess.
+If they both do not confess,
+then the district attorney
+states that he will book them
+on some very minor trumped up
+charge, such as petty larceny
+and illegal possession
+of a weapon, and they'll both
+receive a minor punishment.
+If they both confess,
+they'll be prosecuted,
+but he'll recommend less than
+the most severe sentence.
+However, if one confesses
+and the other doesn't, then
+the confessor will
+receive lenient treatment
+for turning state's evidence,
+whereas the latter will
+get the book slapped at him.
+OK, so we will call
+this, again, there's
+lots of different kinds
+of games and game theory.
+We would call this
+one a dyadic game
+because it's between two people.
+And we're also going
+to refer to it,
+or we're going to use
+it as an iterated game.
+And iterated just means you
+play a number of trials.
+The basic concept behind
+any game, theory game
+is that they're going to run the
+model through, like a computer
+simulation, and see if they
+can predict certain outcomes.
+But you can also play
+this game for real.
+So we are going
+to play this game.
+And I need to first explain
+how it's going to work.
+So don't worry about
+getting set up just yet.
+Let me explain the background
+and then you can get set up.
+And again, it's pretty simple.
+So we're going to have
+people try this out.
+You're going to find
+a partner next to you.
+Just designate one of you
+player A and the other person
+can be player B.
+You'll end up wanting to
+have one person just come up
+with a tally sheet, or
+you can use your screen
+to tally up the points that
+you're getting on each trial.
+So this is a payout matrix.
+So these games
+often require again,
+you're going to be earning
+points during the game.
+And this is going to tell us how
+are you going to earn points.
+So within each box it
+tells you how many points
+player A will get and how
+many points player B will get.
+So let's walk through this.
+And again this
+game has been used
+for lots of different
+kinds of behaviors.
+So in the little
+thing I just read,
+you're thinking about
+literal prisoner's
+deciding whether to turn
+on their partner or not.
+So if you think about
+cooperate and defect,
+as we were talking about in
+the little paragraph here,
+cooperate means
+that they are going
+to cooperate with the partner.
+We're both going to
+keep our mouths shut
+and not say anything
+about our crime.
+OK, so in that conception,
+that's what cooperate is.
+Defect in this conception is
+I'm going to turn on my partner,
+I'm going to confess.
+So I'm going to tell on them,
+because I potentially am going
+to get something out of that.
+Does that make sense?
+We can also use that
+to model aggression.
+So you could think
+of cooperating being,
+I'm not going to be
+aggressive with my partner.
+And then defecting,
+you can think
+of I am going to be
+aggressive towards my partner.
+So either way works.
+So let's look at the left
+hand, top left hand box.
+So this says player a
+decides to cooperate.
+So each player is going to
+have a separate decision.
+And I'll explain how
+that works in a second.
+So each of you are going
+to decide separately
+on a given trial what to do.
+You're not going to tell your
+partner ahead of time what
+you're choosing.
+So if player A and player
+B, both decide to cooperate,
+that's the upper left hand box.
+Notice that both and person A
+and person B get three points.
+Does that make sense?
+If both people defect, I turn
+on you and you turn on me.
+So that's the lower right box.
+We will both earn one point.
+And this is modeling
+the punishments
+and the leniencies they were
+talking about in the paragraph.
+So we'll each earn one point if
+we both defect on each other.
+But now if you look at the other
+two boxes so at the upper right,
+player A cooperates
+but player B defects.
+That's going to pay off
+for player B turning
+on their partner.
+They're going to get 5 points.
+But the cooperator is
+going to get nothing, 0.
+And then the opposite would
+occur in the lower left box.
+If the player A defects
+and player B cooperates,
+that's going to pay
+off for the defector.
+A is going to get five.
+Player B is going
+to get nothing.
+Any questions so far?
+So the game itself
+is really simple.
+So again, just wait to get set
+up until I tell you what to do.
+So you're going to find somebody
+next to you to play with,
+the game with.
+You're going to each need just
+two little slips of paper.
+So hopefully somebody has
+got some scratch paper.
+All you need to do is
+on one piece of paper
+for each person write
+cooperate or C or whatever.
+And then the other piece
+of paper should say defect.
+So you just got two
+slips of paper each.
+You're going to keep those
+face down because you're not
+going to let the
+other partner know,
+your partner know what you're
+choosing ahead of time.
+So on a given trial, you
+yourself are going to just
+choose, what do I want to do?
+Cooperate in effect,
+that's all you're doing.
+So if you choose cooperate,
+you'll show your C card.
+If you choose defect,
+you'll show your D card.
+Your partner is going
+to do the same thing.
+Hang on.
+Just don't get too loud yet.
+Guys, hold on.
+OK, so let's go through
+the rules first.
+So then once you know
+what each player shows,
+then calculate the
+points for that trial.
+Somebody write it down.
+Player A is getting 0.
+Player B is getting
+five or whatever.
+And then we're going to
+do that for 15 trials.
+It goes real fast, so
+it won't take very long.
+So you want to keep track.
+Somebody wants to keep track
+of the points for each person.
+And then the goal, guys hold on.
+The goal is can you maximize
+the points for yourself?
+Can I work this so that I
+will get the most points
+possible for my own self?
+Any questions about
+how this is working?
+OK.
+So go ahead and find somebody.
+Have at it, and we'll come
+back together in a few minutes.
+[SIDE CONVERSATIONS]
+INSTRUCTOR: All right, guys,
+let's get back together.
+And if you didn't
+finish, it's no big deal.
+You hopefully got
+the idea behind it.
+OK, so let's see what happened.
+And then we'll talk about why
+the heck are we doing this?
+So I want to see just if
+any pair will volunteer
+what happened with
+their particular group
+in terms of what happened
+with your decision over trials
+or what happened with
+your point accumulation.
+Anybody want to share what
+happened in your group?
+Yeah.
+STUDENT: Every other
+move, the same thing
+or we switched to
+the same thing.
+It was like rock,
+paper, scissors.
+You're trying to take over.
+INSTRUCTOR: So you
+said you're saying
+you're trying to anticipate what
+your partner is going to choose.
+So did you end up doing a
+lot of one person cooperated
+and the other defected a lot?
+Any other feedback for what
+happened in your group?
+They kind of switched
+back and forth.
+STUDENT: [INAUDIBLE]
+INSTRUCTOR: I'm sorry.
+STUDENT: Ton of mirroring.
+INSTRUCTOR: Oh, a
+ton of mirroring.
+So, if the other
+person chose one thing,
+you'd choose the other.
+You'd--
+STUDENT: Choose the same.
+INSTRUCTOR: Choose the same.
+Anything else?
+OK, yeah.
+STUDENT: One person tends to
+lie alot in the beginning.
+It really involves
+trusting one another.
+INSTRUCTOR: And
+that's good feedback
+because that's
+what often happens.
+And I think that's also
+what's happening with some
+of the other comments.
+So again, what's the point here?
+Why are we talking about
+the prisoner's dilemma?
+So again, although it can
+model lots of things for us,
+it's helping us to model why
+cooperation in social groups
+can actually be rare.
+Do humans cooperate with one
+another with one another?
+Sure they do.
+But the modeling says that it
+requires certain factors to be
+in place before that happens.
+And I want to get back
+to some of your comments.
+Meaning, I really like how
+you mentioned this really
+involves lots of trust.
+If we go back to
+the point matrix.
+The point matrix is
+completely arbitrary,
+like the modeler
+sets up something.
+You can change it.
+But based on this
+particular matrix,
+you could say, well,
+if we both wanted
+to maximize our points, you
+would really both cooperate
+every time, because then you
+could rack up a guaranteed three
+points every time.
+But that usually doesn't happen.
+Because if I decide to cooperate
+and you decide to defect on me,
+I came into it thinking
+that we'd both get three.
+But if I cooperate and
+you don't, then I lose.
+I don't get anything,
+and you get five.
+So it requires trusting the
+other person to cooperate.
+And that doesn't always happen.
+So that just makes it
+hard for cooperation
+to evolve in social
+groups, because you
+have to have a really
+strong influence of trust.
+We won't go into
+details about this,
+but we see that
+cooperation tends,
+if you look at an
+evolutionary standpoint,
+you have to have systems in
+place in that social group,
+whether it's a human group
+or an animal group where you
+can punish defectors who cheat.
+We have a really
+strong social group
+and we recognize each other.
+And so if you don't cooperate,
+I can get back at you later.
+So there's lots of
+different factors in place
+that require trust.
+So if you can't totally trust
+the other person is going
+to always cooperate, we
+know that this strategy
+called the tit for tat
+strategy is an effective one.
+Modelers will come
+up with, again,
+once they run things through
+the computer simulation,
+they will find a particular
+strategy or strategies
+that actually we call stable,
+like, oh, they're actually
+really effective for solving
+the puzzle or solving the game.
+And tit for tat is one of them.
+And it really reflects what some
+of you guys were talking about,
+which is due to your
+partner, what they
+did to you on the last round.
+So that's called tit for tat.
+And again, that doesn't
+necessarily mean I'm cooperate.
+I'm like, if you cooperate
+with me I'll cooperate back.
+But if you defect on me, if
+you turn me, turn against me,
+I'll turn against you too.
+So that gives us, at least
+in a theoretical sense,
+some insight into things
+like cooperation and trust
+and competition.
+Any questions about that?
+So let's get much
+more practical here.
+Moving away from the
+super theoretical model,
+let's take a look at altruism.
+OK, just to make sure
+we're clear on what
+the definition here
+is, that's going
+to be a behavior towards
+another person that
+benefits the other person, but
+at a potential cost to yourself.
+So you're being selfless.
+So the classic examples
+here are like a firefighter
+runs into a burning
+building to save a child.
+Even if they're a
+professional firefighter
+and they've been
+well trained and well
+equipped to handle fires, that's
+certainly a very risky thing.
+They're putting their
+self at great risk
+to help someone else, this
+child who needs to get rescued.
+Somebody jumps in the pool
+to save a drowning person.
+It doesn't necessarily
+have to be that dramatic,
+but those are a
+couple of examples.
+If you look at altruism from
+an evolutionary perspective,
+people who theorize
+about evolution,
+were originally stuck trying
+to explain why it happens.
+We know altruism occurs.
+It occurs in people.
+It occurs in animals.
+But trying to explain it kind of
+from an evolutionary viewpoint
+was tough originally.
+Because if you know something
+about evolutionary theory,
+it works on not selflessness,
+but selfishness.
+Everything we do as individuals,
+if in an evolutionary sense,
+you do it to promote your
+own genetic material,
+getting as much of
+your genetic material
+into the next
+generation as possible.
+And so again, that operates on
+selfishness, not selflessness.
+So theorists were
+kind of like, well,
+how do you reconcile
+those two things?
+How can you get
+selfless behavior
+when evolutionary theory says
+you should always be selfish?
+So there are three
+different explanations
+for how to get
+around this problem.
+So we want to look
+at those next.
+So three explanations
+that help us
+explain why altruism
+still occurs,
+even if evolution
+works on selfishness.
+And we want to look at the
+selfishness hypothesis.
+The inclusive fitness hypothesis
+and the reciprocal altruism
+hypothesis.
+So these three explanations
+are not mutually exclusive.
+We, researchers don't
+try to figure out,
+is it A or B or C. We think
+all three explanations work.
+It just depends on which
+situation you're looking at.
+Which one fits best.
+And again, we're going
+to actually consider
+both human examples
+and animal examples.
+And which example
+fits depends on again,
+the species and the situation.
+So let's start with the
+selfishness hypothesis.
+Essentially, this hypothesis
+just redefines altruism.
+So if we go back
+to the definition,
+well, you're doing a behavior
+towards another person that
+benefits them at a
+potential cost to yourself.
+That could still be true,
+but now we're adding on.
+Well, it may be the
+case that you're getting
+some benefit out of it as well.
+You're helping the other person,
+but you also can get a benefit.
+we'll look at examples
+of each one in a moment.
+Inclusive fitness,
+just recognizes
+that if you're trying
+to promote your genes
+into the next generation,
+you can do that
+by reproducing yourself.
+But all your relatives
+also share your genes.
+So if I help a
+relative, that's also
+getting to the goal
+of moving my genes
+on into the next generation.
+So maybe helping is
+helping relatives
+and then everything
+fits together.
+The third explanation
+is reciprocal altruism.
+That's the I'll
+scratch your back,
+if you scratch mine explanation.
+Meaning, I will help
+other people in return
+for their promise to help me
+back in the future if I need it.
+Any questions so far about
+the ideas, basic kind of ideas
+behind each hypothesis?
+So let's look at what evidence
+do we have for each hypothesis.
+Again, we've got some
+evidence for each one,
+depending on the
+situation and species.
+The first one we're going to
+look at is a human example.
+And this is a study that
+supported some evidence
+for the selfishness hypothesis.
+This is a study
+by Ferguson et al.
+They actually were gave some
+self-report questionnaires
+to people who were
+donating blood.
+And they asked him lots
+of questions about why.
+What was your reason
+for donating blood?
+So they found out that the
+beliefs that these participants
+had in personal
+benefit predicted
+their actual future
+blood donation
+behavior better than their
+beliefs in societal benefit.
+So this is not measuring
+actual helping.
+It's measuring their thoughts,
+their questionnaire ratings
+on helping.
+But what this means
+is saying, maybe
+I again, it's likely that
+these people are donating blood
+for two different reasons.
+I'm donating blood because
+it will help others.
+That's the societal benefit.
+Other people who need
+blood can get it.
+It's going to the blood bank.
+But there also could be a
+personal benefit from me.
+One, maybe I'm the one who
+needs blood in the future,
+and me donating might
+end up helping me out.
+But there's also some
+really interesting data
+that shows I don't know if
+this study looked at this.
+I don't think this study
+particular looked at this,
+but often people can
+get a personal benefit
+for being selfless, like
+donating blood because it's
+a reputational benefit.
+We actually find that if you
+give people like stickers that
+say I donated blood
+after they donate,
+they're more likely to
+do it in the future,
+because they can advertise.
+They're saying,
+hey, look everybody,
+I donated blood today.
+Aren't I a great person?
+So they're getting a
+social reputational benefit
+out of doing it.
+And again, you
+don't need to worry
+about the details of how they
+calculated the statistics here.
+But again, these people's
+views on their personal benefit
+actually predicted
+their behavior
+better than what they
+thought about in terms
+of societal benefit.
+Any questions about that one?
+So really many of
+the selfishness
+hypotheses don't necessarily
+say that, it's not
+that you don't want
+to help the others,
+but you're helping
+others and you're also
+getting a benefit for yourself.
+The second hypothesis is the
+inclusive fitness hypothesis.
+Again, well, you can get helping
+if you're helping your relatives
+because that will
+still move your genes
+into the next generation.
+This is a study, an
+anthropology study on people.
+So they looked at a particular
+set of Indigenous people
+from what we refer
+to as Oceania, which
+is people who live in the ocean,
+like south Indian Ocean and lots
+of small island nations
+and communities there.
+So this is like south
+Asia, southeast Asia.
+And anthropologists before the
+study we're going to talk about,
+had the hypothesis
+that the behavior
+we're going to talk about
+was really culturally driven.
+They found that in these
+particular Native communities
+that adopting children
+was really, really common.
+And certainly, these original
+anthropological studies
+were older.
+So they were probably
+in the 1960s.
+And they were for probably
+subsistence based communities,
+people who do
+subsistence farming,
+not westernized communities,
+not modernized communities.
+So it's important to know
+that even though we can think
+of well, adoption in the United
+States currently is very common.
+These folks don't have the
+kind of finances that we do,
+so or the just
+infrastructure or resources.
+So he's saying, well, if you're
+coming from a farming community
+that you rely on
+subsistence to get by,
+adopting a child is
+a big potential cost.
+We're going to take on
+some kid that isn't ours
+and try to just make it even
+if we're maybe just getting
+by ourselves and we're only
+relying on food from our farm
+and that's it.
+So they were trying
+to figure out
+why adoption was so common
+because it is quite costly.
+So the original idea that
+the anthropologists had
+was that it's a
+cultural phenomenon.
+There's something about these
+particular set of cultures
+that promote adoption.
+A woman named Joan Silk, who's
+a biological anthropologist,
+came in and looked
+at the data and said,
+she also studies evolution
+and she studies primates.
+And she looked at the data
+and thought, I don't think so.
+I don't think this is
+a cultural phenomenon.
+I think you can explain it
+using evolutionary theory.
+So this is some data
+from hers analysis.
+So what's on the x-axis
+is something called
+the coefficient of relatedness.
+And you measure it.
+The symbol for it
+is like a little r.
+It's a statistical measurement.
+You don't need to know
+how it's calculated,
+but it basically means
+how closely related
+am I to a relative?
+So for example, you are on
+average related to your parents
+by an average of a coefficient
+of relatedness of 0.5, 50%.
+You're related to a full
+sibling by on average 50%.
+You're related to a grandparent
+or grandchild on average by 25%
+and so forth.
+So you can take any
+relative of yours
+and calculate a
+coefficient of relatedness.
+So coefficient of
+relatedness from low to high
+is on the x-axis.
+And then percentage of
+adoptions is on the y-axis.
+And so the categories if
+you can't see them on the x
+are 50%, 25%, 5%, 12.5%
+and 6%, and then there's
+an unknown category at the end.
+So you can easily see that
+the highest coefficient
+of relatedness or the
+highest amount of adoptions
+is in the 0.25 coefficient
+of relatedness.
+Meaning, that there's
+lots and lots of adoptions
+that are happening
+because they're
+adopting a relative, who is at
+least related to them by 25%.
+So something like a grandchild.
+And there's other again,
+there's other coefficients
+of relatedness there too.
+So this is at least
+providing support
+like well, lots of adoptions
+are occurring with relatives.
+That's easy to explain
+using evolutionary theory.
+But then there's
+the last bar which
+says we either didn't know
+the coefficient of relatedness
+or it's real low.
+It's less than 0.06.
+How do you explain that?
+Because now essentially they're
+not related to their adopters.
+Silk proposed that
+in some situations,
+like on that last
+bar, if again, you
+look at their farming
+culture, let's say
+you have a couple
+who is childless.
+We didn't have any kids
+or we couldn't have kids.
+And that type of
+society where again,
+you're dependent on,
+like we have a farm,
+we're dependent on hands and
+workers and everybody helping
+out on the farm just so we
+can again get through the day
+and feed ourselves.
+The more people you have
+in your group, the better,
+because the more people
+are going to help.
+So it might be, gosh,
+if we're a family who's
+there's mom and a dad,
+we only have one kid
+or we don't have any kids,
+or we couldn't have kids.
+Boy, wouldn't it be
+useful to adopt some kids?
+Because then we have more help.
+We'll give them a home
+and we'll care for them.
+But now we have more
+help and more hands
+to work on the farm,
+which benefits us.
+Even though we're
+not getting a benefit
+genetically from these folks.
+So that last bar would kick in
+to the selfishness hypothesis.
+Any questions about that?
+So the main again, the
+main driving factor
+here would be it's an inclusive
+fitness explanation We can also
+look at support for
+inclusive fitness
+using some animal examples.
+This is in a species
+that you see right there.
+It's called a belding's
+ground squirrel.
+It's a little rodent that lives
+in the western United States.
+They're very common
+in California.
+And a behavior that's
+really well studied
+for altruism in
+animal behavior is
+something called an alarm call.
+I think we mentioned it in
+passing for some other reason
+earlier in the semester.
+Again, birds do alarm calls.
+I think that's what we
+were talking about before.
+Lots of different animal
+species who are prey species
+give alarm calls.
+The basic idea
+behind an alarm call
+is, you spot a potential
+predator threat
+and you're going to give a
+big, loud call vocalization
+to let everybody
+else in your group
+know that there's a threat and
+everybody should take cover.
+The belding's ground
+squirrels are ground dwelling,
+so they live in
+big social groups
+with burrow, a burrow system.
+And typically what
+happens is there's
+a bunch of animals that are
+sitting on top of the Burrow.
+They're kind of their job
+is to scan for predators.
+So they're looking
+out for things
+like hawks and eagles, coyotes,
+domestic dogs, domestic cats.
+Lots of different things
+might come to get them.
+if they spot a
+potential predator,
+let's say a ground squirrel
+sees a coyote in the distance,
+it's going to give
+an alarm call.
+And when everybody else
+hears the alarm call,
+they dive for cover.
+They go into the burrow.
+Hopefully it makes
+sense why an alarm call
+is a good candidate for
+looking at altruism,
+because it's a very
+risky behavior.
+I'm doing a really good thing
+for everybody else in my group.
+I'm telling everybody,
+hey, coyote coming!
+Take cover.
+But I'm putting myself at
+great risk because I'm making.
+I'm standing on
+top of the burrow,
+and I'm making this
+big, loud sound.
+Maybe the coyote
+is going to eat me.
+So it's a very risky behavior.
+So it fits kind of that
+altruism definition pretty well.
+Makes sense so far?
+So why do belding's
+ground squirrels do this?
+They could be doing it
+for a number of reasons,
+but one finding from
+this study, this
+is a really neat set of
+experiments or research
+because they've been
+studying the same set
+of social groups, the same
+population for 40 plus years.
+So they actually have
+all sorts of DNA evidence
+on these animals, so they
+know who's related to whom.
+And what they found
+was a Brown squirrel
+would be much more
+likely to make an alarm
+call if relatives are close by.
+So I'm much more likely to
+make that big, loud sound
+and help if it's relatives
+nearby versus if it's not
+a non-relatives nearby.
+So that certainly also fits
+our inclusive fitness idea.
+Does that make sense?
+Now let's look at evidence
+for the reciprocal altruism
+hypothesis.
+We actually think that
+all the three explanations
+that one that mechanism
+is probably the rarest
+one, because if you
+think about it, we said,
+well, reciprocal
+altruism requires trust.
+I'll help you today, if you help
+me back sometime in the future
+if I need it.
+You have to trust that helper
+is going to do it in the future
+or come back.
+So we think that it's somewhat
+rare, but it does exist.
+And we're going to look at
+it in an animal species.
+We'll look at it
+in these fun guys.
+These are vampire bats.
+Vampire bats do not,
+in fact feed on people.
+But they do-- they're
+called vampire bats
+because the only food
+they eat is blood,
+and they're typically
+feeding on livestock.
+So, cows, sheep,
+goats and stuff.
+They're nocturnal.
+They're bats.
+So what they will
+do is they roost
+in a really big social group
+in a cave during the day.
+At night they'll
+come out to feed.
+So they go out and fly
+and find a cow in a field.
+And they typically go
+down to one of their legs
+and then bite into them and
+then suck their blood out.
+That's their food.
+And then they come
+back to roost.
+If you were a bat of any sort,
+vampire bat or other species
+of bat, the trouble
+with being a bat
+is that you have to have an
+incredibly high metabolism,
+because you are a flying mammal.
+Flight just requires really
+high metabolism rate.
+So it turns out that
+if you're a vampire bat
+and you don't eat for 36 hours,
+you can die from starvation
+or just your
+metabolism shuts down.
+So it's essential that
+they eat very often.
+But when they go out to
+look for a blood meal,
+they're not always successful.
+So they might go fly
+out of their cave.
+They didn't get anything and
+they come back empty handed,
+so to speak.
+And what they know
+that they do is
+they'll see a bat coming
+back from a foraging flight.
+They didn't get a blood meal.
+What they'll do is approach
+another bat in the cave
+and they'll beg
+for food from it.
+So this is not already
+gross because it's
+like they're eating blood.
+Now it gets more gross
+because the vampire bat that
+was unsuccessful goes up to
+another fellow bat in the cave,
+and basically not really, but
+says, hey, I'm out of luck.
+Can you give me
+some of your food?
+And the other bat will
+regurgitate some of its blood
+towards the bat in need.
+OK extra rows.
+We'll get a little
+regurgitated blood meal.
+And they found that
+they will reciprocate.
+So if bat A requested a
+meal from bat B tonight,
+maybe three nights from now
+when bat B is unsuccessful,
+it will go back to bat A
+and request helping back.
+And they know that
+again this doesn't
+seem to be too related
+to inclusive fitness
+because they've
+checked the again,
+they know the relationships
+between the bats,
+and it doesn't seem to
+be dependent on who's
+related to whom.
+So there is an interesting
+example of reciprocal altruism.
+Any questions about that one?
+So now let's look a little more
+closely at the larger issue
+of cooperation.
+My guess is if you look at
+any intro psych textbook ever
+published since 1960 something,
+you'll find this example in it.
+Our book has it because
+it's the classic example
+of helping behavior, which
+we want to think about next.
+And that's the story of
+this woman, Kitty Genovese.
+Again, you might have heard
+her story before because it's
+kind of so popularized.
+Unfortunately, Kitty is famous
+because she was murdered.
+Unfortunately, lots of
+people get murdered.
+So why is she so common
+in psych textbooks?
+So she was murdered in 1964.
+She was a bartender.
+She lived in New York City.
+She lived in Queens.
+And as a bartender, she got
+off work late in the evening.
+So she was getting off work.
+She was going, getting
+home to her apartment,
+and apparently a man
+came up behind her.
+I think kind of like in
+the aside from a building,
+maybe it was a parking lot.
+Somebody came up behind her
+and tried to attack her.
+She got away from
+him and she made it
+into the lobby of her
+apartment building,
+but unfortunately,
+he got in there too.
+And over the course of half an
+hour, he stabbed her to death.
+It was a horrible, gruesome,
+long, drawn out murder.
+Very, very violent.
+So unfortunately, people
+get murdered all the time.
+So why is her case
+kind of notable?
+The notable aspect
+of this is that this
+was national news at the time.
+So like the next day or
+two in the newspapers,
+they reported this.
+And the notable
+aspect was they said
+the original story,
+almost 40 people
+saw her die because again,
+it's an urban, highly densely
+populated area, people in
+adjoining or close by buildings.
+It was like I think
+11:00 to 12:00 at night.
+They were awake
+and they could see
+into the lobby of her building.
+So a lot of people
+witnessed this happening.
+And again, the original
+report said almost
+like 40 people saw it happening.
+But the original report said
+nobody called the police.
+So what is going on here?
+How can you watch someone
+getting slowly murdered
+and not say anything?
+So it caused a big stir.
+There were two
+original explanations
+in the news media at the
+time for why this happened.
+Explanation one was the
+so-called urban decay
+explanation.
+It's 1964 because
+society is falling apart.
+Everybody lives in the city now.
+Everybody's just cold and
+hard and doesn't give a crap.
+And they just can watch
+people murdered and not care.
+It's urbanization
+calling, causing
+the decay of human society.
+Nobody has any ethics anymore.
+So that was explanation one.
+Explanation two
+was pretty similar.
+It just blamed New
+Yorkers specifically.
+Like New Yorkers suck.
+New Yorkers are
+cold and unfeeling
+and have broken down all ethics,
+and they can just watch somebody
+murdered and they don't care.
+OK, so those were the
+two common explanations.
+Psychologists at the time of
+got wind of those explanations
+and thought, that does
+not make any sense.
+That just like society is
+suddenly just falling apart,
+we think something
+else is happening.
+So now what you saw was
+lots and lots of research
+from psychologists looking
+at helping behavior.
+How can we understand what
+happens when people do or don't
+decide to help other people?
+So of course, the
+psychologists are not
+going to set up life
+or death situations,
+but what they did
+do in experiments
+was model helping behavior
+in less dire situations.
+So they did lots of
+field experiments.
+Again, manipulations that are
+just out in the real world.
+So a couple of
+different examples
+of those classic
+studies were, they
+would send out a Confederate
+onto the city streets.
+They would be loaded down, like
+with grocery bags or packages.
+The person would pretend
+to trip or something.
+They would spill all their
+packages all over the sidewalk,
+and then they would record.
+The researchers
+would record, like,
+does anybody stop to help them?
+And how likely are they to
+pick up the stuff for them.
+So that was one methodology.
+Another common early study
+was they used a confederate,
+and they planted them in a
+car at the side of the road
+as if they had broken down.
+And does somebody
+stop to help them?
+So we want to think about
+so-called bystanders
+with helping.
+And that just means other people
+who witness somebody in need
+help.
+Intuitively, you might think,
+well, if somebody again,
+not a dire situation like this.
+But, like, again,
+someone was outside.
+Let's say it's winter that
+we're, it's class changing time.
+And you walk outside
+this building
+and you see someone
+just completely wipe out
+on the ice and all
+their stuff goes
+flying, their coffee
+cup, their backpack.
+And you're a bystander to that,
+and it's class changing time.
+So maybe hundreds of
+people are outside.
+You might think, well,
+that person will likely
+get help because there's so many
+people out here, tons of people.
+Almost 100 people
+saw that person fall.
+She'll absolutely get help.
+Make sense?
+So you would think as the
+number of bystanders goes up,
+the amount of
+helping should go up.
+Note what happens.
+The opposite happens.
+And that's something called
+the bystander effect,
+meaning many, many
+studies, this has
+been replicated tons of
+times as you increase
+the number of bystanders,
+the amount or likelihood
+that person will get
+help goes down, not up.
+And the graph just shows that.
+So the x-axis has
+number of others
+presumed available to help.
+So that's just number of
+bystanders and then percentage
+attempting to help.
+Percentage of people
+helping is on the y.
+And you can see again that
+line goes down, not up.
+So that's known as
+the bystander effect.
+Make sense?
+Some of you guys might have
+encountered that this before
+or heard about this before?
+Does anybody happen to know
+what an explanation is for
+why, the amount of helping
+goes down instead of up?
+Any ideas?
+Yeah.
+STUDENT: [INAUDIBLE]
+INSTRUCTOR: That's really it.
+So she's mentioning
+this hypothesis
+called this is the first thing
+listed on the next slide.
+It's called diffusion
+of responsibility.
+You're absolutely right.
+So a hypothesis for why
+this pattern happens
+is well, maybe again, I
+was out there during class
+changing time.
+I saw that person
+falling on the ice.
+But I look around
+again, this might not
+be super conscious of everybody,
+but I look around and go,
+there's hundreds
+of people out here.
+Somebody's bound to help her.
+I don't have to do it.
+Maybe I don't know her.
+I'm in a hurry or
+something else.
+OK I don't have to do it
+because there's plenty
+of other people available here.
+So if everybody thinks that,
+then nobody does anything.
+So the responsibility
+for helping diffuses
+across the whole group
+and you get no helping
+or very little helping.
+So that's a kind of
+a leading hypothesis
+for why that might happen.
+The other two things
+listed on this slide
+are our influencing factors.
+How do these two factors
+influence how much help
+or whether help happens,
+occurs in each situation?
+So we want to consider
+ambiguity as another factor
+and cohesiveness
+as another factor.
+This next slide just explains
+diffusion of responsibility.
+Again, you're
+assuming someone else
+will help even especially if
+you have a big group of people.
+So let's look at ambiguity.
+Again, ambiguity means it's
+unclear what's happening.
+But we actually know that
+if things are more clear,
+if the circumstances are very
+clear that this person really
+needs help, more
+people will help.
+So more helping will happen,
+if it's real, super clear.
+Meaning, it's unambiguous that
+the person truly needs help.
+So if it's an elderly person.
+Somebody with a cane
+or somebody fell out
+a wheelchair, somebody
+who has clear mobility
+issues or something,
+something else
+tells you, like
+this person really
+does need help getting
+up, if they fell.
+It's not maybe somebody
+super able-bodied.
+That will lead to more
+helping rather than less.
+And the other factor
+that has been studied
+that matters is cohesiveness.
+And that just means again,
+your group membership.
+So we find that more
+help will happen
+if the person needing help is a
+member of your own established
+group.
+So I'm more likely to help if
+it's somebody in my own group.
+Again, that could be coming
+from one of those social norms,
+a social responsibility norm.
+I'm obligated to help other
+people in my own group.
+So that's a look at
+helping behavior.
+Any questions about those ideas?
+Just as a kind of
+quick follow up.
+Well, after, again, this
+original case, Kitty Genovese
+case, that started all
+this research again,
+happened in 1964.
+Many, many years after there's
+been books written about this.
+We learned a lot
+more about the case,
+and learned that the original
+reporting in the newspapers
+was actually not
+totally accurate.
+So although the
+original reporting
+was like upwards of 40 people
+saw her die and didn't help.
+It turns out that many,
+many people actually did
+call or tried to help.
+So they didn't necessarily
+run over to the building,
+but they tried to
+call the police.
+It's important to
+know that it was 1964.
+There was no 911 in 1964.
+911 actually didn't get
+implemented countrywide
+in the United States
+until the early 1980s.
+So if it's 1964 and you
+need to call for help
+had to call a specific
+number to the police precinct
+in your area, in New York City.
+And there's probably a guy on
+the other end of the phone.
+There's no voicemail.
+There's no answering machine.
+There's just a guy
+on the other end.
+Many people reported.
+I saw this happening.
+I called for help.
+I couldn't get through since
+there was no call waiting
+or voicemail or anything.
+No 911.
+So that changed things a lot.
+Another really interesting
+thing that they found out later
+was, they had interviewed some
+of the folks that were witnesses
+many years later.
+And one gentleman
+said, I actually
+lived on the first floor.
+So my apartment
+door was actually
+right across from where she
+died, and I didn't help,
+I didn't talk to the police.
+Why didn't you?
+Well, certainly in
+his case, he might
+have feared for his own life.
+The guy was still
+there, stabbing Kitty.
+Maybe that wouldn't
+be a safe thing.
+But he had said I also
+didn't, it wasn't safe
+for me to open the door.
+But after the fact, I
+didn't talk to the police
+because I'm gay.
+And in 1964, if
+you were gay, you
+could be arrested for being gay.
+And he was terrified that
+in speaking to the police
+that they would figure out he's
+gay and they would arrest him,
+just for who he was.
+And so he stayed
+away from the police.
+So there's all sorts of reasons
+why people, maybe people didn't,
+did or didn't help.
+That was much more complicated
+than the original story.
+But again, regardless of
+the individual circumstances
+of Kitty's case, we know that
+all the helping studies again,
+are very well replicated.
+So things like the
+bystander effect
+have happened many, many times
+and lots of different controlled
+studies.
+So let's switch gears now.
+Let's look aggressive behavior.
+We actually know there's lots of
+sex differences in aggression.
+So let's do some
+background on that.
+So this isn't directly,
+it's indirectly
+involved with aggression,
+not directly involved.
+But we want to be aware
+of a concept called
+sexual dimorphism.
+Meaning two morph meaning form.
+So if you look across
+different animal species,
+we know that many animal
+species, not all of them
+are sexually dimorphic.
+And that just means that males
+and females look different
+from one another.
+So you can see, I think you
+probably guessed species
+on most of these here.
+You've got lions on the left
+top, you've got pheasants,
+ring necked pheasants
+on the top right
+and then you've got
+orangutans on the bottom.
+Those are all pretty strongly
+sexually dimorphic species.
+So in mammals it often means
+that the males are quite
+a bit bigger than females,
+they're more muscular.
+So again a male
+line is really big.
+It's only males that
+get that big main.
+Female lions are
+much more slender.
+Their body size is smaller.
+That's true of orangutans too.
+That's a male on the left
+and a female on the right.
+Dominant males get these huge
+cheek pouches and their face
+really transforms
+as they get older.
+Females tend to stay a lot
+more small and slender.
+And then lots and
+lots of bird species
+are very sexually
+dimorphic, meaning
+that's a male bird on the right
+and a female bird on the left.
+So often in birds, the
+males are much more colorful
+or have more patterning
+than the females do,
+and the females are often
+just kind of dull and brown.
+And we won't get into
+why, that's true.
+But they often can look so
+different that you don't even
+know they're the same species.
+So sexual dimorphism is
+often kind of an indication
+that we might learn something
+about aggression here.
+Note that it's not
+dimorphic, just
+means the males and
+females look different.
+Again, you don't need to know
+anything about animal behavior
+details here, but it turns out
+like in fish, it's actually
+the females that are
+bigger and the males that
+are smaller for biological
+various biological reasons.
+We would probably call humans
+somewhat sexually dimorphism.
+Again, your average male tends
+to be more muscular and bulkier
+than your average female,
+although individual males
+and females can really vary.
+So why do we need to
+know about dimorphism?
+It just tells us that
+why, like in mammals,
+why are males often the
+bigger, more muscular ones?
+Why in birds are the males
+often the big colorful ones
+or the highly patterned ones?
+It really gets to
+aggressive behavior.
+OK, meaning males often
+need to use aggression
+for reproductive purposes.
+They use aggression to fight
+with other males for access
+to females.
+That's often a big part
+of a male breeding season.
+So that often drives the
+fact that males are often
+more aggressive than females.
+And lots and lots of species.
+Males need aggression
+to navigate
+their reproductive life.
+We've looked at sex
+differences in kids
+in terms of whether boys and
+girls are differently aggressive
+or ones more aggressive
+than another.
+So what do we know
+about human children?
+Boys and girls tend to be
+equally verbally aggressive,
+where boys and girls are
+equally good at that.
+boys tend to use more physical
+aggression than girls.
+Although girls certainly can
+be physically aggressive.
+Girls tend to use more
+indirect aggression, which
+is also referred to as
+relational aggression.
+Things like gossiping,
+cyberbullying,
+girls are unfortunately
+very good at that.
+So they end up doing again,
+like harming the reputation
+of the other person.
+So although boys and
+girls, both engage
+in physical and
+relational aggression,
+girls tend to more on relational
+aggression side and boys
+trend towards more of
+physical aggression side.
+OK, we want to look next
+at a specific research
+study that looks at the effect
+of a hormone on aggression.
+So it probably isn't surprising
+that testosterone is heavily
+involved in aggressive behavior.
+And we want to look at a
+study called the or the study
+result that ended up being
+called the intrauterine position
+effect.
+So we need to do
+some explanation.
+So bear with me.
+Ask if anything gets confusing.
+So we're going to
+look at rodents,
+I believe this is in mice here.
+And if you're looking at a mouse
+uterus, they look like this.
+This is a an idealized graphic.
+We'll go back to the
+other slide in a minute.
+So there's two different horns
+or sides of a mouse uterus.
+Again, they can have multiple
+babies at the same time.
+On this particular
+graphic, we're
+going to consider
+males and females.
+And they're all lined
+up on different sides.
+So it's going to be a mixture of
+males and females on each side.
+But if you're a
+mouse fetus you're
+going to have other
+fetuses near you.
+We're just going to consider the
+left hand side of this graphic
+here.
+And let me go back a slide.
+So we want to consider three
+different types of fetuses here.
+We're going to-- all the
+fetuses we're thinking about
+are female fetuses.
+And we're going to look at three
+different categories of female
+fetuses as 0M fetus, a
+1M fetus and a 2M fetus.
+OK, so ignore the right
+hand side of the graphic.
+Just look at the left hand side.
+Oops, the wrong way.
+Let's go back over here.
+So I know it can be
+a little hard to see.
+So what's the bottom left there?
+It says 0M and there's
+an arrow there.
+It's pointing to a female fetus.
+And the reason why it's called
+a 0M fetus is if you look
+at the fetuses on
+either side of her,
+there are also other females.
+So 0 m means the fetus
+is on either side of me.
+I don't have any males
+on either side of me.
+No males 0 males.
+They're both females.
+Make sense?
+So that's the 0M female.
+If you go up one, it says 1M.
+You probably get
+the pattern now.
+So that female fetus has a
+female on one side of her
+and a male on the
+other side of her.
+So we'd call her a 1m female.
+And then the top arrow says
+to 2M, I'm a female fetus.
+I have males on
+both sides of me.
+So I have two males
+surrounding me.
+OK, So far?
+Why does this matter?
+Is that obviously you're
+producing some endogenous, which
+just means internally males
+are producing testosterone
+inside their own bodies.
+Females are producing some
+testosterone as well, just less.
+But there's also a
+hormonal environment
+in the amniotic fluid.
+So inside the uterus,
+there is actually
+some hormones circulating.
+So basically you are giving
+off some of your hormones
+into the amniotic fluid.
+And I'm going to actually
+pick up some testosterone
+just from being in the uterus.
+So what they're going to do now
+is they're going to take these,
+they're going to wait till
+these females are born.
+They're going to wait
+till they grow up.
+So now they're adult mice.
+I don't have a slide for this,
+but I'll walk you through it.
+So we've got adult mice now
+that we've got 0M adults,
+1M adults and 2M adults.
+And now you're going to do
+what's called an intruder test.
+This is a common way to test
+for regression, especially
+in something like a rodent.
+So you're going to plop that
+adult female into a little cage.
+And then you're going to put
+a completely unfamiliar adult
+female on the other side of her.
+And there's a barrier there,
+so they can't hurt each other.
+So they can see each other
+and smell each other.
+So now I'm adult female.
+Now I've got a stranger
+female right next to me.
+And that tends to again, that's
+not a comfortable situation
+for them.
+That's probably going
+to be aggressive
+to an unfamiliar stranger.
+And now they're going to
+measure aggressive behavior
+in their target females.
+And this intruder test, and what
+they find is that the females
+that are classified as 2Ms are
+more aggressive during this test
+while they're adults than
+are the 1Ms and the 0 Ms.
+So this must tell us that
+getting exposed to more
+testosterone when
+you're in utero,
+not because your
+body is producing it,
+a lot of it because
+you're a female,
+but you're getting exposed
+to the testosterone basically
+sloughing off from the
+males surrounding you.
+And if I'm a 2M female, there's
+going to be I'm going to get
+exposed to more testosterone
+than a 0M female will.
+And that will end up affecting
+my adult behavior in terms
+of aggressive behavior.
+So there is an example
+of a biological effect
+of testosterone on aggression,
+even though it's not
+your own body producing it.
+Questions about how that works?
+OK, let's go ahead and
+break for our top out,
+check in on a second.
+OK, let's look at some
+other biological impacts
+on aggression.
+This is something we actually
+touched on before, but let's
+go back to it.
+So again, we were just talking
+about a hormonal impact
+in aggression.
+How does testosterone
+impact aggression?
+Now we're going to look at a
+neurotransmitter serotonin.
+Again, we had touched on
+some of these results before,
+but let's just
+reiterate them here.
+A number of different studies.
+These are pretty much
+correlational studies
+have found that people who
+are low on serotonin, that
+tends to correlate
+with particular types
+of aggressive behavior.
+For instance, people who
+score low on serotonin levels
+can have higher scores
+on standardized tests
+of aggression.
+People with low
+serotonin, they have found
+that in impulsive arsonists.
+They have also
+found low serotonin
+in people who abuse animals.
+So a variety of different kind
+of aggression related behaviors.
+So serotonin can have an impact.
+This is something you
+guys, we didn't end up
+having time to talk about it in
+class, during a prior section.
+But you guys read about it.
+And that's the kind of
+famous Bobo doll study.
+So again, we know that
+observational learning
+is a really big.
+So now we're switching
+from a biological
+to an environmental
+influence on aggression.
+So we're going to the
+nurture side of things here.
+Meaning, you guys already
+read about this, but let's
+just recap.
+Do kids pick up aggressive
+behavior from adults?
+And we know the answer is yes.
+Again, that kind of classic
+older study from Albert Bandura.
+This is the one where again kids
+were provided this punching bag
+type of doll.
+Again, the kind that you
+can punch in the face.
+And it's got like sand in the
+bottom so it won't tip over.
+And again, if they had adults
+modeling aggressive behavior
+towards the Bobo doll,
+if they kids watched
+a videotape of adults like
+hitting, punching the Bobo doll
+or hitting it with a hammer or
+something, they mimicked it.
+They modeled it.
+So we know kids easily pick up
+aggressive behavior from adults.
+Here's another impact on
+observational learning.
+And this is a controversial
+issue, meaning people, I think,
+have lots of different
+views on this behavior,
+which is spanking.
+So some people really
+believe spanking is
+a good disciplinary technique.
+They might say, well,
+we've been using
+spanking for hundreds of years.
+My parents spanked me.
+And look at how I turned out.
+I turned out fabulous.
+But some people really think
+that it's acceptable and OK,
+and maybe a good thing to do.
+Other people really
+don't think so.
+Maybe it's problematic.
+And one question that's
+been raised about spanking
+is, are we teaching
+kids to be aggressive?
+Because they're watching
+adults be aggressive to them.
+So this is a study
+on spanking behavior.
+This is a study by Lee et al.
+And again, it's just
+dealing with it's dealing
+with some self-report data OK.
+So they collected some data on
+from both mothers and fathers.
+And they were asked to
+report how frequently they
+spanked their child within
+the prior month of the study.
+And all of the children
+that these parents had
+were three years old.
+So just tell us how
+often, how many times
+have you spanked your kid
+within the last month?
+This is a longitudinal study.
+So they waited till those same
+families had kids that were now
+five years old,
+and they gave them
+something called the aggression
+subscale of the child behavior
+checklist.
+The child behavior checklist
+is a well developed measurement
+of all different kinds
+of behavior in children.
+So there is a specific portion
+of that checklist dealing
+with aggressive behavior.
+And typically again, because
+it's measuring children,
+often it's given to the parents
+of the children to fill out.
+Let me just read
+some of the things
+that the parents
+had to respond to
+from this aggression subscale.
+Again, tell us what extent
+your child does this.
+So to what extent does
+your child argue a lot?
+How cruel is your child?
+Does your child or how much
+do they bully other people
+or mean to other
+people or children?
+Do they destroy things
+belonging to others?
+Do they get in fights or how
+much do they threaten people?
+So the parents are now
+filling out that checklist,
+giving an idea of how
+aggressive the child is.
+And the results were
+somewhat surprising.
+Meaning, these are
+kids who got spanked.
+Really not very often.
+So they found that kids who got
+spanked two or more times at age
+three during the first
+measurement, which
+isn't that many, but either
+the mother or the father
+actually had an associated
+increased risk of aggression
+by age five.
+So again, this study is
+going to be correlational.
+So if I got spanked two or
+more times at time period 1,
+I'm much more likely to be
+measured as more aggressive
+at time point 2.
+And the greatest risk
+of being aggressive
+was with when both parents
+spanked more than twice
+in the prior month.
+And there are other studies
+looking at spanking too.
+So there is some
+concern out there
+that even though spanking
+has been used for a long time
+and some people see
+it as good discipline,
+maybe it's teaching the
+wrong message to children,
+especially if they say, hey,
+you're aggressive to me,
+I'll be aggressive to
+you back or other people.
+Any questions about that study?
+Let's look at this
+issue with aggression.
+Well, if people are aggressive
+often again, although aggression
+is a useful behavior.
+We were talking about how
+it's useful for male animals
+and male humans to get access to
+females or to fight other males.
+Often we see it as
+a negative thing,
+especially if we're feeling
+angry or aggressive.
+So let's look at
+this issue called
+catharsis otherwise kind
+of known as venting.
+OK.
+So one suggestion
+for if I'm feeling
+super aggressive and super mad,
+does venting or catharsis help?
+And that just means if
+you're really pissed off
+and you're really angry
+and you really just are,
+I'm just feeling aggressive.
+Let it all out.
+Punch a pillow, go out
+outside and scream.
+Just do something and let
+out all your feelings.
+So the idea behind catharsis is
+that if you let all that emotion
+out, it certainly can apply
+to other emotional states,
+but we often think of it
+with aggression and anger.
+Releasing all your feelings
+should supposedly provide relief
+from those strong emotions.
+So does the idea behind
+catharsis make sense?
+Commonly, people commonly
+say, oh, do this, do that.
+It'll make you feel better.
+So what do we know about
+whether catharsis works?
+We're actually going to go back
+to one of Brad Bushman study
+that we ended up using as some
+of our operational definition
+examples at the beginning
+of this semester.
+So this should sound
+a bit familiar.
+So here's one of Bushman
+studies where again, they
+deliberately pissed people
+off during their study.
+They made them real angry.
+Then they gave them one of
+three activity types to do.
+So activity type is the
+independent variable.
+So there was one
+particular person,
+like a research assistant in the
+study that just pissed them off
+during the earlier
+part of the experiment.
+So they were told, in case
+1, here's a punching bag.
+Go ahead and punch
+the punching bag.
+And while you do that, just
+think about that person
+who made you pissed off.
+So that's what rumination means.
+I'm going to dwell on boy,
+was that person a jerk?
+Second condition, punching
+bag plus distraction.
+Punch the punching
+bags, but think
+about becoming physically fit.
+So think about something
+else, not about
+the person who pissed you off.
+And then there was
+a control condition
+that didn't get a punching bag.
+Here's the bit we
+talked about before.
+So now again, they do this, and
+now they have another activity.
+This is the one where
+they said you're going
+to do a little competition.
+You're in this cubicle.
+The other person's
+in the other cubicle.
+The other person is
+supposedly the researcher
+who pissed them off.
+You're going to do a little
+trial by trial competition.
+And this was the one where they
+said, if you win a given trial,
+you get to punish the other
+person with a noise blast.
+So this is the
+dependent variable.
+Again, you have a little
+device in front of you.
+You can choose how loud
+to make the noise blast,
+if you want to punish the
+other person because you
+won the trial.
+Turn up how loud you want
+it and then press the button
+and you can hold it down
+for as long as you want.
+Again, everybody
+has headphones on.
+You can also control
+the duration.
+So the dependent
+variable is the intensity
+plus the duration
+of the noise blast
+that this person chose to
+give to this other person.
+Remember that other from
+what we talked about before,
+the other person
+doesn't actually exist.
+So they're not hurting anybody.
+So given these activities
+that I did before,
+did I get all my feelings
+out in the punching bag
+and think about
+ruminate on that.
+Oh, boy.
+That person really
+pissed me off.
+Did I punch the punching
+bag and think about just
+becoming physically fit?
+Or did I not get a punching bag?
+And they looked at two different
+things in the measurements.
+So what did they find?
+They found actually that
+catharsis didn't work at all.
+The participants in
+the rumination group
+who punched the punching bag
+and thought about how pissed off
+they were because of
+this other person,
+were actually more aggressive
+than the people in the other two
+groups.
+And the participants in
+the rumination group,
+again, when they punch the bag
+and thought about how pissed off
+they were at, the
+other person, also
+felt angrier than the people
+in the other two groups.
+So it actually not
+only didn't it work,
+but it actually made
+them worse, not better.
+So that's an interesting
+note to what's happening
+with so-called catharsis.
+OK.
+Thanks, guys.
+We will see you next Tuesday.
+We do have next class next
+Tuesday, not next Thursday,
+of course.

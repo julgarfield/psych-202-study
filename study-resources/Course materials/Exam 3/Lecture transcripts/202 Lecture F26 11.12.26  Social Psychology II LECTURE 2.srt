@@ -1,0 +1,6980 @@
+1
+00:00:00,090 --> 00:00:01,730
+Okay, so we're going
+to continue with
+
+2
+00:00:01,730 --> 00:00:03,850
+our social psychology
+section today.
+
+3
+00:00:05,830 --> 00:00:08,490
+Okay, these are pretty much
+the same things I showed
+
+4
+00:00:08,490 --> 00:00:11,860
+you on Tuesday, but just as
+one more set of reminders.
+
+5
+00:00:13,190 --> 00:00:15,910
+Again, our next exam is
+coming up again already.
+
+6
+00:00:16,050 --> 00:00:18,490
+So our next exam, exam
+three, is next class
+
+7
+00:00:18,490 --> 00:00:21,130
+period, usual routine
+that we have been using.
+
+8
+00:00:21,570 --> 00:00:25,390
+Again, don't forget to bring
+your ID and your pencil.
+
+9
+00:00:27,050 --> 00:00:29,890
+Remember, once again, we'll
+do a review session on
+
+10
+00:00:29,890 --> 00:00:32,510
+Zoom. this coming Sunday
+from 11 to 12.15. Again, just
+
+11
+00:00:32,510 --> 00:00:36,530
+grab the link in the Canvas
+Announcements section.
+
+12
+00:00:37,130 --> 00:00:39,710
+Bring questions with you
+if you want to attend that.
+
+13
+00:00:41,010 --> 00:00:42,890
+And then again,
+remember just to double
+
+14
+00:00:42,890 --> 00:00:46,550
+-check the exam three
+review sheet at the top
+
+15
+00:00:46,750 --> 00:00:49,170
+to remind yourself
+which chapters are fair
+
+16
+00:00:49,170 --> 00:00:51,330
+game for exam three,
+especially with the social
+
+17
+00:00:51,330 --> 00:00:53,550
+psychology stuff, because
+again, we're breaking
+
+18
+00:00:53,550 --> 00:00:56,430
+that whole chapter up
+into three sections.
+
+19
+00:00:56,430 --> 00:00:58,270
+Two of the sections
+are on the upcoming
+
+20
+00:00:58,270 --> 00:01:00,110
+exam. The third section is not.
+
+21
+00:01:00,770 --> 00:01:03,610
+So again, the review sheet
+will clarify what you
+
+22
+00:01:03,610 --> 00:01:06,460
+are and are not responsible
+for for the next exam.
+
+23
+00:01:12,610 --> 00:01:14,350
+Questions about anything
+before we got started?
+
+24
+00:01:19,600 --> 00:01:22,860
+Just a final quick note, I'm
+pretty sure that we're not
+
+25
+00:01:22,860 --> 00:01:24,440
+going to get all the way
+through our Social Psychology
+
+26
+00:01:24,440 --> 00:01:28,120
+2 section today. So just
+like we did before exam 2,
+
+27
+00:01:28,320 --> 00:01:31,740
+whatever we don't get to
+finish today on the slides,
+
+28
+00:01:31,880 --> 00:01:35,100
+I will send out an email
+after class sometime
+
+29
+00:01:35,100 --> 00:01:37,740
+just to clarify for you
+what you do and don't
+
+30
+00:01:37,740 --> 00:01:41,460
+need to know for stuff
+that we may not get to.
+
+31
+00:01:43,940 --> 00:01:46,760
+Okay, so in terms of
+finishing the Social
+
+32
+00:01:46,760 --> 00:01:49,180
+Psych 1 section, we
+are in the middle of
+
+33
+00:01:49,180 --> 00:01:51,960
+talking about this
+attitude change study from
+
+34
+00:01:51,960 --> 00:01:54,120
+Nyhan et al. So we'll
+finish that up first.
+
+35
+00:01:54,690 --> 00:01:56,040
+Then we're going to take a look
+
+36
+00:01:56,040 --> 00:01:57,620
+at prejudice and stereotypes.
+
+37
+00:01:58,600 --> 00:02:01,580
+And then we'll move into
+the Social Psych 2 section.
+
+38
+00:02:03,530 --> 00:02:06,840
+Okay, so I'm not going
+to re-explain the whole
+
+39
+00:02:06,840 --> 00:02:08,740
+Nyhan et al. study
+because we did explain
+
+40
+00:02:09,460 --> 00:02:11,600
+the whole setup of the
+study already, but I'm
+
+41
+00:02:11,600 --> 00:02:14,600
+going to super quickly
+review that for you.
+
+42
+00:02:14,860 --> 00:02:17,460
+Okay, so again, they're
+trying to see if you can
+
+43
+00:02:17,460 --> 00:02:20,600
+change people's attitudes
+on some topic. They're
+
+44
+00:02:20,600 --> 00:02:23,960
+studying people's
+attitudes towards safety of
+
+45
+00:02:23,960 --> 00:02:27,080
+vaccines, specifically in
+this case, the MMR vaccine.
+
+46
+00:02:29,360 --> 00:02:32,900
+We talked about the four
+manipulations on Tuesday.
+
+47
+00:02:32,900 --> 00:02:33,960
+So again, I'm not
+going to go through
+
+48
+00:02:33,960 --> 00:02:35,700
+these again, but super quickly.
+
+49
+00:02:36,040 --> 00:02:39,540
+Again, they get this
+informational intervention.
+
+50
+00:02:39,960 --> 00:02:43,240
+They either get written
+information about the
+
+51
+00:02:43,240 --> 00:02:45,680
+risks of each disease,
+measles, mumps, rubella,
+
+52
+00:02:47,040 --> 00:02:49,740
+information on the
+scientific evidence
+
+53
+00:02:49,740 --> 00:02:52,560
+that we have no
+evidence that the
+
+54
+00:02:52,560 --> 00:02:54,780
+MMR vaccine is
+connected to autism.
+
+55
+00:02:55,820 --> 00:02:58,660
+Third condition, again,
+first-person account
+
+56
+00:02:58,660 --> 00:03:00,980
+from a mom whose
+child got measles
+
+57
+00:03:00,980 --> 00:03:02,700
+because he wasn't
+vaccinated, and she tells
+
+58
+00:03:02,700 --> 00:03:04,840
+her story about how he
+got very, very sick.
+
+59
+00:03:05,300 --> 00:03:08,740
+And then the last condition
+is showing participants
+
+60
+00:03:08,740 --> 00:03:11,580
+photographs of kids
+who do have each of
+
+61
+00:03:11,580 --> 00:03:14,180
+those diseases, measles,
+mumps, and rubella.
+
+62
+00:03:15,400 --> 00:03:18,240
+And then we had finished
+last time by saying
+
+63
+00:03:18,240 --> 00:03:20,860
+the main measurement that
+we're going to look at
+
+64
+00:03:20,860 --> 00:03:24,060
+for us is they're going
+to ask the participants,
+
+65
+00:03:24,060 --> 00:03:25,820
+remember all the
+participants are parents,
+
+66
+00:03:26,900 --> 00:03:29,280
+tell us how likely you would be
+
+67
+00:03:29,280 --> 00:03:31,660
+on a particular rating scale,
+
+68
+00:03:32,040 --> 00:03:34,820
+how likely would you
+vaccinate a future child for
+
+69
+00:03:34,820 --> 00:03:37,920
+MMR, given this information
+we just presented to you.
+
+70
+00:03:39,520 --> 00:03:41,180
+Okay, so were
+there any questions
+
+71
+00:03:41,180 --> 00:03:43,400
+about the layout of the study?
+
+72
+00:03:46,360 --> 00:03:47,280
+Okay.
+
+73
+00:03:48,900 --> 00:03:52,960
+So if you think about
+these four interventions,
+
+74
+00:03:53,040 --> 00:03:55,040
+just want to get your opinion.
+
+75
+00:03:55,570 --> 00:03:57,300
+Which one of them
+do you think might
+
+76
+00:03:57,300 --> 00:03:59,740
+work best to change
+participants'
+
+77
+00:03:59,960 --> 00:04:01,680
+attitudes towards vaccines? So
+
+78
+00:04:01,680 --> 00:04:03,250
+let's just go back
+to the list here.
+
+79
+00:04:03,640 --> 00:04:06,960
+So any ideas for what
+you think will work
+
+80
+00:04:06,960 --> 00:04:10,440
+the best for changing
+the parents' minds?
+
+81
+00:04:12,420 --> 00:04:14,800
+Anybody want to
+volunteer anything?
+
+82
+00:04:16,280 --> 00:04:17,200
+Yeah.
+
+83
+00:04:17,660 --> 00:04:19,300
+The disease images, and why
+
+84
+00:04:19,300 --> 00:04:20,780
+do you think that might work?
+
+85
+00:04:26,060 --> 00:04:27,480
+I'm sorry, the image is what?
+
+86
+00:04:29,780 --> 00:04:31,700
+Oh, images of where, yeah,
+
+87
+00:04:31,700 --> 00:04:33,020
+pictures worth a
+thousand words.
+
+88
+00:04:33,020 --> 00:04:33,640
+Yeah.
+
+89
+00:04:33,640 --> 00:04:37,860
+So someone in my earlier
+class thought the same thing.
+
+90
+00:04:37,860 --> 00:04:40,760
+it's like well maybe you
+know maybe it's a little
+
+91
+00:04:40,760 --> 00:04:43,900
+stale just to read about
+symptoms of the disease but
+
+92
+00:04:43,900 --> 00:04:46,800
+boy if I can see a photograph
+of a kid who looks you
+
+93
+00:04:46,800 --> 00:04:49,380
+know again you don't look
+happy when you get when
+
+94
+00:04:49,380 --> 00:04:52,020
+you have measles or mumps
+or rubella you look pretty
+
+95
+00:04:52,020 --> 00:04:54,720
+sick so maybe that'll hit
+home a little bit more
+
+96
+00:04:54,720 --> 00:04:58,240
+directly okay so that's a
+really reasonable choice yeah
+
+97
+00:05:11,280 --> 00:05:15,000
+okay that's a good
+idea um so your idea
+
+98
+00:05:15,000 --> 00:05:16,960
+is that maybe just
+like maybe because
+
+99
+00:05:16,960 --> 00:05:18,480
+the disease risk
+is more objective
+
+100
+00:05:19,040 --> 00:05:22,100
+yeah so maybe getting a
+more objective viewpoint of
+
+101
+00:05:22,100 --> 00:05:24,120
+like here's all the symptoms
+your kid might experience
+
+102
+00:05:24,120 --> 00:05:27,040
+with these diseases here
+here are the risks of these
+
+103
+00:05:27,040 --> 00:05:29,180
+diseases yeah I mean you
+could say well maybe that's
+
+104
+00:05:29,180 --> 00:05:32,340
+more objective maybe you're
+going to feel more um if
+
+105
+00:05:32,340 --> 00:05:34,980
+it's like autism and you do
+haven't like I my personal
+
+106
+00:05:34,980 --> 00:05:38,160
+opinion is maybe maybe my
+kid could get autism if
+
+107
+00:05:38,160 --> 00:05:40,620
+they get this vaccine maybe
+that I would feel more
+
+108
+00:05:40,620 --> 00:05:44,320
+personally like again you're
+appealing to my personal
+
+109
+00:05:44,320 --> 00:05:46,960
+decision or kind of like a
+fear appeal type of thing.
+
+110
+00:05:46,960 --> 00:05:49,780
+Yeah, so maybe that's
+the way to go. Yeah.
+
+111
+00:05:49,900 --> 00:05:50,540
+Yeah,
+
+112
+00:06:00,000 --> 00:06:01,720
+someone in my other
+class thought the same
+
+113
+00:06:01,720 --> 00:06:03,840
+thing. It's like,
+well, maybe kind of,
+
+114
+00:06:03,840 --> 00:06:06,700
+it's a first-person
+account, right?
+
+115
+00:06:06,700 --> 00:06:08,580
+Maybe I will relate to this.
+
+116
+00:06:08,580 --> 00:06:09,840
+You know, here's a real mom
+
+117
+00:06:09,980 --> 00:06:12,380
+who went through this process,
+and she said, boy, was
+
+118
+00:06:12,380 --> 00:06:14,820
+it horrible. It was really
+scary. My kid almost died.
+
+119
+00:06:14,960 --> 00:06:16,640
+Maybe I'll relate
+to that better
+
+120
+00:06:16,640 --> 00:06:18,720
+than just a list of
+stuff on a sheet.
+
+121
+00:06:19,300 --> 00:06:22,520
+So that might work well,
+okay? And I think you
+
+122
+00:06:22,520 --> 00:06:24,480
+could make good arguments
+for any of these conditions.
+
+123
+00:06:24,480 --> 00:06:26,820
+and that's why they're
+testing them. They really
+
+124
+00:06:26,820 --> 00:06:29,220
+want to know, again, the
+big batch of people in
+
+125
+00:06:29,220 --> 00:06:32,060
+the study are people who
+are involved in public
+
+126
+00:06:32,060 --> 00:06:35,080
+health. We want to see
+if we can educate people
+
+127
+00:06:35,080 --> 00:06:37,880
+about the safety of vaccines
+and change their minds
+
+128
+00:06:37,880 --> 00:06:40,580
+if they're not so sure
+about whether to do this.
+
+129
+00:06:40,580 --> 00:06:43,320
+Okay, so all good ideas.
+
+130
+00:06:45,580 --> 00:06:47,920
+Okay, so what
+actually happened in
+
+131
+00:06:47,920 --> 00:06:50,260
+the study? What
+condition worked best?
+
+132
+00:06:50,480 --> 00:06:52,260
+Nothing worked at all.
+
+133
+00:06:53,980 --> 00:06:57,780
+so it didn't matter if
+you're looking at again kind
+
+134
+00:06:57,780 --> 00:07:00,080
+of that anti-vaccination
+approach either somebody
+
+135
+00:07:00,080 --> 00:07:02,380
+who's really skeptical
+skeptical about giving a
+
+136
+00:07:02,380 --> 00:07:05,260
+vaccine to their child or
+has outright ruled it out
+
+137
+00:07:08,740 --> 00:07:12,740
+none of these things made
+any difference they wouldn't
+
+138
+00:07:12,740 --> 00:07:17,400
+budge okay so um in
+depressing in some ways given
+
+139
+00:07:17,400 --> 00:07:19,500
+the the goal of their
+study was to say again we
+
+140
+00:07:19,500 --> 00:07:21,680
+think we have a public
+health issue here and we hope
+
+141
+00:07:21,680 --> 00:07:24,280
+that we can, you know,
+educate people and inform them
+
+142
+00:07:24,280 --> 00:07:27,600
+and maybe change their
+minds, but not surprising.
+
+143
+00:07:27,740 --> 00:07:30,980
+Brendan Nyhan, again,
+has done research on all
+
+144
+00:07:30,980 --> 00:07:33,240
+different kinds of attitudes,
+not just about vaccines,
+
+145
+00:07:33,240 --> 00:07:35,800
+but he's done studies
+on political attitudes,
+
+146
+00:07:35,960 --> 00:07:37,860
+hot-button issues
+like abortion,
+
+147
+00:07:38,780 --> 00:07:41,340
+other, you know, picking
+political candidates
+
+148
+00:07:41,340 --> 00:07:45,080
+and stuff, and this type
+of response is pretty
+
+149
+00:07:45,080 --> 00:07:48,720
+typical, meaning one of
+the takeaway messages
+
+150
+00:07:48,720 --> 00:07:51,580
+is it's really really
+hard to change people's
+
+151
+00:07:51,580 --> 00:07:53,580
+minds about stuff,
+change their attitudes
+
+152
+00:07:53,920 --> 00:07:56,820
+once they have their mind
+made up it's often very
+
+153
+00:07:56,820 --> 00:08:00,520
+difficult to change them
+a couple other interesting
+
+154
+00:08:00,520 --> 00:08:02,680
+things that happened in
+this study which also were
+
+155
+00:08:02,680 --> 00:08:05,220
+reflected in some other
+studies on attitude change
+
+156
+00:08:07,520 --> 00:08:08,480
+was
+
+157
+00:08:09,820 --> 00:08:12,590
+this idea of
+belief perseverance
+
+158
+00:08:13,600 --> 00:08:17,140
+and that's the tendency to
+kind of hang on or cling to
+
+159
+00:08:17,140 --> 00:08:21,080
+your initial belief even after
+receiving new information
+
+160
+00:08:21,080 --> 00:08:23,780
+that contradicts or
+disconfirms your basis of that
+
+161
+00:08:23,780 --> 00:08:27,540
+belief okay so maybe parents
+were getting new information
+
+162
+00:08:27,540 --> 00:08:29,540
+like gee I really believed
+let's say we've got a
+
+163
+00:08:29,540 --> 00:08:32,540
+parent who really believes
+that autism is connected to
+
+164
+00:08:32,540 --> 00:08:35,280
+getting the MMR vaccine
+now they're getting new
+
+165
+00:08:35,280 --> 00:08:37,860
+information that's saying all
+the scientific data says that
+
+166
+00:08:37,860 --> 00:08:43,880
+there isn't a connection
+okay and in that case even
+
+167
+00:08:43,880 --> 00:08:46,020
+if that's new information
+and that's correcting some
+
+168
+00:08:46,020 --> 00:08:50,240
+false information, that might
+just make me dig in even
+
+169
+00:08:50,240 --> 00:08:52,720
+harder. I'm just going to
+still stick to my initial
+
+170
+00:08:52,720 --> 00:08:57,280
+belief. And that new information
+isn't changing my mind.
+
+171
+00:08:59,780 --> 00:09:00,660
+Okay.
+
+172
+00:09:01,040 --> 00:09:03,720
+Also interesting, if not
+maybe a little depressing,
+
+173
+00:09:03,720 --> 00:09:06,860
+is this thing called the
+backfire effect, which
+
+174
+00:09:06,860 --> 00:09:08,840
+happened in this study, has
+also been shown in other
+
+175
+00:09:08,840 --> 00:09:13,280
+attitude change studies okay
+and that's given some evidence
+
+176
+00:09:13,280 --> 00:09:16,240
+against your belief you
+might actually reject
+
+177
+00:09:16,240 --> 00:09:19,140
+that evidence and not just
+hold your same opinion but
+
+178
+00:09:19,140 --> 00:09:23,780
+get even more extreme with
+your initial position so
+
+179
+00:09:33,780 --> 00:09:36,580
+if you know let's say on
+a scale of one to ten I'm
+
+180
+00:09:36,580 --> 00:09:40,810
+like a six on this issue
+on this particular issue um
+
+181
+00:09:40,980 --> 00:09:43,480
+meaning I'm kind of towards
+the high end of the scale
+
+182
+00:09:43,480 --> 00:09:46,820
+and now I've been given an
+information that goes against
+
+183
+00:09:46,820 --> 00:09:49,520
+what I believe, I might
+shift up to an 8 or a 10.
+
+184
+00:09:49,580 --> 00:09:52,140
+I might just, you know, not
+only hold on to my initial
+
+185
+00:09:52,140 --> 00:09:55,100
+position, but now get more
+extreme with it. So that's
+
+186
+00:09:55,100 --> 00:09:57,980
+called the backfire effect.
+Question, yeah. You're
+
+187
+00:10:13,550 --> 00:10:15,550
+right. I mean, I don't
+know. I'll have to look
+
+188
+00:10:15,550 --> 00:10:17,030
+back at the article
+in terms of what the
+
+189
+00:10:17,030 --> 00:10:19,450
+researchers' ideas were
+for why this happens,
+
+190
+00:10:19,830 --> 00:10:21,950
+but I think definitely
+cognitive dissonance
+
+191
+00:10:21,950 --> 00:10:24,830
+reduction could play
+in. It's like, well,
+
+192
+00:10:25,250 --> 00:10:27,210
+I've got this belief,
+and now I have this
+
+193
+00:10:27,210 --> 00:10:29,730
+information that's
+contradicting what I believe.
+
+194
+00:10:30,090 --> 00:10:32,710
+maybe that, again, is
+going to push me to say,
+
+195
+00:10:32,710 --> 00:10:34,630
+well, to kind of fix
+that imbalance, maybe
+
+196
+00:10:34,630 --> 00:10:36,730
+you have to go even more
+extreme on a reposition.
+
+197
+00:10:36,730 --> 00:10:39,300
+Sure, I think that's
+a potential process.
+
+198
+00:10:40,510 --> 00:10:44,850
+Okay, so what had happened
+in this study was in
+
+199
+00:10:44,850 --> 00:10:46,990
+addition to measuring
+a bunch of kind of
+
+200
+00:10:46,990 --> 00:10:49,390
+quantitative measures like
+this rating that we talked
+
+201
+00:10:49,390 --> 00:10:51,530
+about, they also talked
+to the participants
+
+202
+00:10:51,530 --> 00:10:54,470
+and just kind of got their
+more open-ended answers
+
+203
+00:10:54,470 --> 00:10:56,190
+like, what were you
+thinking during this
+
+204
+00:10:56,190 --> 00:10:59,390
+study? Okay, so they got
+some more data on that.
+
+205
+00:10:59,390 --> 00:11:00,190
+Okay,
+
+206
+00:11:00,310 --> 00:11:03,490
+so something really interesting
+happened in this disease
+
+207
+00:11:03,490 --> 00:11:05,910
+images condition. Again,
+they're looking at photos
+
+208
+00:11:05,910 --> 00:11:09,350
+of kids with measles, kids
+with mumps, or kids with
+
+209
+00:11:09,350 --> 00:11:12,450
+rubella, and they're sick
+because they did not get
+
+210
+00:11:12,450 --> 00:11:17,650
+vaccinated for that, okay?
+And my understanding is those
+
+211
+00:11:17,650 --> 00:11:20,910
+photos were clearly marked,
+meaning that was clear.
+
+212
+00:11:20,910 --> 00:11:24,690
+It says, here's a picture
+of a kid who has measles.
+
+213
+00:11:24,690 --> 00:11:27,770
+This kid was not vaccinated
+for measles, okay?
+
+214
+00:11:27,770 --> 00:11:30,270
+so that information was
+clearly delivered to them
+
+215
+00:11:30,270 --> 00:11:32,770
+okay when they talk to
+those parents and say
+
+216
+00:11:32,770 --> 00:11:34,630
+you know why did you
+make the decision you did
+
+217
+00:11:34,630 --> 00:11:39,810
+they said do you see these
+kids look at how sick
+
+218
+00:11:39,810 --> 00:11:42,890
+they are they look terrible
+I'm not vaccinating
+
+219
+00:11:42,890 --> 00:11:45,350
+my kid look at how sick
+the vaccine made them
+
+220
+00:11:46,830 --> 00:11:50,090
+I was like they're not
+sick because of the vaccine
+
+221
+00:11:50,090 --> 00:11:52,590
+they're sick because they did
+not get vaccinated but they
+
+222
+00:11:52,590 --> 00:11:55,410
+just flipped it around in
+their heads to match kind
+
+223
+00:11:55,410 --> 00:11:57,690
+of what their original
+thought was and that again
+
+224
+00:11:57,690 --> 00:12:02,310
+just pushed them to decide
+no way no how okay so that is
+
+225
+00:12:02,310 --> 00:12:07,200
+illustrative of this so
+-called backfire effect okay
+
+226
+00:12:08,030 --> 00:12:10,610
+and again this happens a lot
+in attitude change studies
+
+227
+00:12:10,610 --> 00:12:13,050
+it's not just when you ask
+people about their ideas
+
+228
+00:12:13,050 --> 00:12:20,190
+about vaccines okay okay so
+let's now look at another
+
+229
+00:12:20,190 --> 00:12:24,310
+really big area of
+attitudes that has been well
+
+230
+00:12:24,310 --> 00:12:27,130
+studied in psychology, which
+is prejudice and stereotypes.
+
+231
+00:12:27,130 --> 00:12:29,650
+Really interesting for a
+lot of people to look at.
+
+232
+00:12:29,970 --> 00:12:33,450
+Okay, let's just clarify
+that there's two related
+
+233
+00:12:33,450 --> 00:12:36,370
+terms here that we often
+interchange, but they're
+
+234
+00:12:36,370 --> 00:12:38,910
+actually a little bit different.
+So we want to consider
+
+235
+00:12:38,910 --> 00:12:41,810
+the difference between a
+prejudice and a stereotype.
+
+236
+00:12:43,100 --> 00:12:44,850
+Okay, so when
+we're talking about
+
+237
+00:12:44,850 --> 00:12:46,690
+prejudice, we're talking
+about an attitude
+
+238
+00:12:46,690 --> 00:12:48,870
+or prejudgment
+about other people
+
+239
+00:12:49,270 --> 00:12:53,960
+okay so that's my opinion
+or perspective okay
+
+240
+00:12:55,090 --> 00:12:58,370
+again we often think about
+prejudices as negative
+
+241
+00:12:58,370 --> 00:12:59,970
+but they don't have to
+be sometimes we have
+
+242
+00:12:59,970 --> 00:13:02,570
+positive prejudices
+against people or groups
+
+243
+00:13:04,030 --> 00:13:07,510
+they're often negative but
+not always okay so that's
+
+244
+00:13:07,510 --> 00:13:10,450
+my belief or attitude
+about another person or
+
+245
+00:13:10,450 --> 00:13:14,510
+another group okay a stereotype
+is a simplified set of
+
+246
+00:13:14,510 --> 00:13:18,250
+traits associated with
+particular group membership.
+
+247
+00:13:18,590 --> 00:13:19,550
+Okay.
+
+248
+00:13:19,750 --> 00:13:22,770
+So I might say, gee, all
+people who belong to group
+
+249
+00:13:22,770 --> 00:13:24,960
+X are all this way.
+They all have these
+
+250
+00:13:24,960 --> 00:13:27,030
+characteristics. They're
+this level of intelligence or
+
+251
+00:13:27,030 --> 00:13:33,490
+this level of motivation
+or this level of, you know,
+
+252
+00:13:33,550 --> 00:13:38,090
+ethical behavior or whatever
+it is. Okay. So that's
+
+253
+00:13:38,090 --> 00:13:41,550
+how do you kind of simplify
+a group by describing
+
+254
+00:13:41,550 --> 00:13:43,430
+what their traits are
+and you kind of consider
+
+255
+00:13:43,430 --> 00:13:45,630
+that everybody in the
+group has the same traits.
+
+256
+00:13:47,650 --> 00:13:49,290
+Okay, difference make sense?
+
+257
+00:13:51,160 --> 00:13:53,290
+Okay, so this is something
+we've talked about
+
+258
+00:13:53,290 --> 00:13:55,650
+before, but let's bring
+it back into the picture
+
+259
+00:13:55,650 --> 00:13:58,430
+here, and that's the issue
+of confirmation bias.
+
+260
+00:14:00,450 --> 00:14:03,150
+Okay, and remember that's
+referring to the fact
+
+261
+00:14:03,150 --> 00:14:08,470
+that it's very common
+for us to, again, search
+
+262
+00:14:08,470 --> 00:14:11,030
+for, interpret, favor,
+and recall information
+
+263
+00:14:11,030 --> 00:14:13,710
+in a way that confirms
+our preexisting beliefs.
+
+264
+00:14:13,830 --> 00:14:14,470
+Let's
+
+265
+00:14:21,280 --> 00:14:23,020
+just look at one more
+example of confirmation
+
+266
+00:14:23,020 --> 00:14:25,020
+bias since it's been quite
+a while since we talked
+
+267
+00:14:25,020 --> 00:14:27,580
+about it the last time
+early in the semester.
+
+268
+00:14:27,920 --> 00:14:31,400
+Okay, so let's imagine I
+have some kind of prejudice
+
+269
+00:14:32,780 --> 00:14:35,000
+against a particular
+group. And I'm just
+
+270
+00:14:35,000 --> 00:14:36,920
+going to put this
+generically type X because
+
+271
+00:14:36,920 --> 00:14:39,120
+there are prejudices and
+biases against pretty
+
+272
+00:14:39,120 --> 00:14:41,840
+much every type of
+person you can imagine,
+
+273
+00:14:42,040 --> 00:14:43,640
+every trait possible.
+
+274
+00:14:44,100 --> 00:14:46,380
+So let's just say,
+okay, I've got a person
+
+275
+00:14:46,380 --> 00:14:49,720
+who says all people of
+type X are bad drivers.
+
+276
+00:14:51,180 --> 00:14:53,160
+whatever group they belong to,
+
+277
+00:14:55,060 --> 00:14:57,200
+okay, so that's their
+pre-existing bias,
+
+278
+00:14:57,420 --> 00:15:00,900
+okay, if they're exhibiting
+confirmation bias, it might
+
+279
+00:15:00,900 --> 00:15:04,820
+be something like they're
+out driving the roads, they
+
+280
+00:15:04,820 --> 00:15:07,010
+notice somebody in front
+of them is driving very
+
+281
+00:15:07,360 --> 00:15:10,460
+badly, very erratically, maybe
+they're blowing red lights
+
+282
+00:15:10,460 --> 00:15:13,780
+or changing lanes randomly
+or just doing something
+
+283
+00:15:13,780 --> 00:15:17,000
+weird, and they happen to
+see who's driving, they look
+
+284
+00:15:17,000 --> 00:15:20,100
+at the driver and go, ah,
+they're a person of type X.
+
+285
+00:15:20,180 --> 00:15:21,020
+See?
+
+286
+00:15:22,100 --> 00:15:24,120
+All people of type X suck.
+
+287
+00:15:24,420 --> 00:15:27,280
+They're all terrible drivers.
+See, there's one, goes
+
+288
+00:15:27,280 --> 00:15:29,960
+one right now, okay? And
+that's going to be pretty
+
+289
+00:15:29,960 --> 00:15:32,000
+relevant to the person
+if they happen to find a
+
+290
+00:15:32,000 --> 00:15:34,980
+person of type X. It might
+be that they don't even,
+
+291
+00:15:36,120 --> 00:15:39,760
+if they find a person
+driving poorly and they're
+
+292
+00:15:39,760 --> 00:15:42,260
+not belonging to group
+X, maybe they don't
+
+293
+00:15:42,260 --> 00:15:44,720
+notice that. It doesn't
+get on their radar.
+
+294
+00:15:44,940 --> 00:15:47,100
+So it's much more
+likely that the person's
+
+295
+00:15:47,100 --> 00:15:49,200
+going to notice, again,
+kind of confirming
+
+296
+00:15:49,200 --> 00:15:51,800
+examples of what they
+believe, and they tend
+
+297
+00:15:51,800 --> 00:15:55,860
+to ignore examples of,
+well, lots of people
+
+298
+00:15:55,920 --> 00:15:58,360
+are bad drivers
+that don't belong to
+
+299
+00:15:58,360 --> 00:15:59,720
+type X, and maybe
+that's just not going
+
+300
+00:15:59,720 --> 00:16:01,860
+to be very salient
+to that person.
+
+301
+00:16:02,400 --> 00:16:03,240
+Okay.
+
+302
+00:16:03,240 --> 00:16:04,940
+So again, we talked
+about this before. Any
+
+303
+00:16:04,940 --> 00:16:08,040
+questions about this concept
+of confirmation bias?
+
+304
+00:16:11,000 --> 00:16:11,920
+Okay. Okay.
+
+305
+00:16:12,260 --> 00:16:14,480
+So here's something
+else that we kind
+
+306
+00:16:14,480 --> 00:16:16,360
+of, kind of a general
+concept we've touched
+
+307
+00:16:16,360 --> 00:16:19,170
+on with other issues,
+meaning, well,
+
+308
+00:16:19,780 --> 00:16:23,520
+stereotyping often leads
+to some bad outcomes.
+
+309
+00:16:23,920 --> 00:16:27,180
+You can think negatively
+about other people or act
+
+310
+00:16:27,180 --> 00:16:30,520
+negatively towards them.
+Okay. Why does it happen?
+
+311
+00:16:33,510 --> 00:16:36,020
+Okay. We were talking
+about this the other day
+
+312
+00:16:36,020 --> 00:16:38,540
+when we were talking
+about why there are such
+
+313
+00:16:38,540 --> 00:16:42,000
+strong gender stereotypes
+about what toys kids
+
+314
+00:16:42,000 --> 00:16:44,420
+are supposed to play
+with. And we said, well,
+
+315
+00:16:44,620 --> 00:16:46,380
+sometimes, again, that
+kind of goes sideways
+
+316
+00:16:46,380 --> 00:16:49,240
+because you end up biasing
+what toys you choose
+
+317
+00:16:49,240 --> 00:16:52,220
+for your child, whether
+they're a boy or a girl,
+
+318
+00:16:52,900 --> 00:16:54,900
+that maybe you're
+limiting their child in
+
+319
+00:16:54,900 --> 00:16:57,840
+some way by limiting
+what they can play with.
+
+320
+00:16:58,800 --> 00:17:01,220
+But we said then
+this, like, well,
+
+321
+00:17:02,220 --> 00:17:04,720
+gender role stereotypes,
+even though they
+
+322
+00:17:04,720 --> 00:17:07,500
+sometimes can end with
+negative consequences,
+
+323
+00:17:07,720 --> 00:17:09,860
+we thought maybe
+it's just reflective
+
+324
+00:17:09,860 --> 00:17:12,640
+of our general
+brain's tendency to
+
+325
+00:17:12,640 --> 00:17:14,660
+like to explain things
+with categories.
+
+326
+00:17:15,680 --> 00:17:18,260
+And that's the same
+thing here, meaning we
+
+327
+00:17:18,260 --> 00:17:21,530
+think that why does our
+brain end up stereotyping?
+
+328
+00:17:21,530 --> 00:17:22,580
+Well, it might
+be a more general
+
+329
+00:17:22,580 --> 00:17:24,740
+tendency, again, that
+we've talked about before,
+
+330
+00:17:24,740 --> 00:17:26,900
+that our brain likes
+to understand stuff.
+
+331
+00:17:26,900 --> 00:17:29,420
+Our brain likes to
+figure out why something
+
+332
+00:17:29,420 --> 00:17:31,290
+is happening. And
+using categorizing
+
+333
+00:17:31,290 --> 00:17:34,080
+and generalizing is
+one way to do that.
+
+334
+00:17:37,380 --> 00:17:39,180
+So even though a stereotyped
+
+335
+00:17:39,180 --> 00:17:41,340
+category is
+sometimes inaccurate,
+
+336
+00:17:42,120 --> 00:17:45,640
+it's just kind of an easy
+classification system
+
+337
+00:17:45,640 --> 00:17:48,500
+that our brain likes to
+use. And again, sometimes
+
+338
+00:17:48,500 --> 00:17:51,300
+it works and sometimes
+it goes sideways on us.
+
+339
+00:17:53,140 --> 00:17:55,950
+So if you've created
+a category that has
+
+340
+00:17:55,950 --> 00:17:58,180
+stereotypes, you say
+all people of type X are
+
+341
+00:17:58,180 --> 00:18:00,800
+this way or all people
+of type Y are that way,
+
+342
+00:18:00,980 --> 00:18:02,440
+sometimes there's some accurate
+
+343
+00:18:02,440 --> 00:18:04,140
+information in there.
+It's not necessarily
+
+344
+00:18:04,140 --> 00:18:06,280
+that all that
+information is bad,
+
+345
+00:18:06,480 --> 00:18:10,350
+okay? But often it's
+inaccurate because you
+
+346
+00:18:10,350 --> 00:18:13,400
+oversimplify. You're taking
+every single person, member
+
+347
+00:18:13,400 --> 00:18:16,100
+of that group is this
+way when that's not true.
+
+348
+00:18:16,100 --> 00:18:19,020
+Well, everybody's a little
+bit different, okay? We
+
+349
+00:18:19,020 --> 00:18:21,820
+might ignore or exclude
+particular information.
+
+350
+00:18:24,020 --> 00:18:25,040
+Okay.
+
+351
+00:18:25,200 --> 00:18:28,920
+So again, might be kind
+of a natural process
+
+352
+00:18:28,920 --> 00:18:32,700
+just arising out of our
+love for categorization.
+
+353
+00:18:33,260 --> 00:18:34,100
+Okay.
+
+354
+00:18:34,640 --> 00:18:37,270
+And again, when I say natural,
+I don't mean that we're
+
+355
+00:18:37,270 --> 00:18:39,820
+judging whether it's good
+or bad. It just says, you
+
+356
+00:18:39,820 --> 00:18:41,980
+know, maybe it's just the
+way our brain's organized.
+
+357
+00:18:42,300 --> 00:18:45,780
+Okay. So on that same
+topic, we also want to
+
+358
+00:18:45,780 --> 00:18:48,160
+look at this process
+called in-group favoritism.
+
+359
+00:18:48,900 --> 00:18:51,760
+Okay. We have a pretty
+strong tendency to favor
+
+360
+00:18:51,760 --> 00:18:54,300
+people who belong to
+the groups we belong to
+
+361
+00:18:54,840 --> 00:18:58,400
+and tend to view people
+who don't belong to our
+
+362
+00:18:58,400 --> 00:19:00,240
+groups, and we would call
+those people in the out
+
+363
+00:19:00,240 --> 00:19:03,280
+-group. We tend to view those
+people more negatively.
+
+364
+00:19:09,700 --> 00:19:12,220
+So just like we were
+talking about, we think
+
+365
+00:19:12,220 --> 00:19:14,260
+that there's a pretty
+strong evolutionary basis
+
+366
+00:19:14,260 --> 00:19:17,560
+for why our brains work
+this way. If you just
+
+367
+00:19:17,560 --> 00:19:20,880
+think about kind of
+humans in earlier history,
+
+368
+00:19:20,880 --> 00:19:25,860
+any ideas for why an
+in-group bias or an out
+
+369
+00:19:25,860 --> 00:19:29,000
+-group negative bias could
+be a beneficial thing?
+
+370
+00:19:30,820 --> 00:19:33,820
+We think about early,
+earlier days of humans. Yeah.
+
+371
+00:19:35,020 --> 00:19:35,980
+Okay.
+
+372
+00:19:38,440 --> 00:19:40,800
+okay well it certainly
+again makes life more
+
+373
+00:19:40,800 --> 00:19:42,920
+predictable okay could
+you see kind of a more
+
+374
+00:19:42,920 --> 00:19:47,100
+practical like usage
+of this again if we're
+
+375
+00:19:47,100 --> 00:19:49,140
+thinking about like
+thousands of years ago yeah I
+
+376
+00:20:03,910 --> 00:20:06,310
+think you're on the right
+track so she's talking
+
+377
+00:20:06,310 --> 00:20:08,950
+about again if you think
+about pre you know humans and
+
+378
+00:20:08,950 --> 00:20:12,150
+earlier history again we're
+very social species so
+
+379
+00:20:12,150 --> 00:20:14,890
+you belong to a social group
+okay but we didn't live
+
+380
+00:20:14,890 --> 00:20:18,670
+live like we do now with
+everybody kind of you know
+
+381
+00:20:18,670 --> 00:20:21,330
+in really barred cities
+and stuff it could be like
+
+382
+00:20:21,330 --> 00:20:25,690
+okay this group is maybe
+lives in their village okay
+
+383
+00:20:25,690 --> 00:20:29,030
+and they know everybody
+in their own group but if
+
+384
+00:20:29,030 --> 00:20:31,310
+you don't live in my village
+again the next group of
+
+385
+00:20:31,310 --> 00:20:34,110
+people might be quite a
+ways away we don't know them
+
+386
+00:20:34,110 --> 00:20:36,850
+they're strangers okay
+we've never seen them before
+
+387
+00:20:37,730 --> 00:20:40,810
+maybe we have our own stuff
+in our village we have
+
+388
+00:20:40,810 --> 00:20:43,030
+our own territory we have
+our own farms we have our
+
+389
+00:20:43,030 --> 00:20:45,790
+own you know livestock
+and we have our own stuff
+
+390
+00:20:45,790 --> 00:20:49,550
+that we need to survive if
+a stranger shows up we don't
+
+391
+00:20:49,550 --> 00:20:54,370
+know them maybe it's kind
+of safer to assume that
+
+392
+00:20:54,370 --> 00:20:56,370
+maybe they're not going to
+be friendly maybe they're
+
+393
+00:20:56,370 --> 00:20:57,950
+going to try to they and
+their group are going
+
+394
+00:20:57,950 --> 00:21:00,210
+to try to take our stuff
+because again people were
+
+395
+00:21:00,210 --> 00:21:04,850
+fighting over resources all
+the time okay maybe they're
+
+396
+00:21:04,850 --> 00:21:06,770
+going to try to come and
+raid our village and take
+
+397
+00:21:06,770 --> 00:21:09,850
+our stuff over I mean
+that happened um so maybe
+
+398
+00:21:09,850 --> 00:21:13,950
+there's reason to fear
+them or to kind of be wary
+
+399
+00:21:13,950 --> 00:21:16,190
+against people we don't
+recognize or don't know or
+
+400
+00:21:16,190 --> 00:21:17,950
+aren't in our group because
+maybe they're going to be
+
+401
+00:21:17,950 --> 00:21:20,850
+a threat, okay? Does that
+kind of make sense, how
+
+402
+00:21:20,850 --> 00:21:24,170
+that might have started,
+okay? And they could have
+
+403
+00:21:24,170 --> 00:21:28,170
+easily been a real threat
+in that environment, okay?
+
+404
+00:21:30,450 --> 00:21:33,470
+Currently, we can say, well,
+is someone in my outgroups
+
+405
+00:21:33,470 --> 00:21:35,870
+a stranger or someone I
+don't know, could that person
+
+406
+00:21:35,870 --> 00:21:38,250
+be a threat to me? They
+could, okay, but they often
+
+407
+00:21:38,250 --> 00:21:41,550
+aren't, but our brains are
+still stuck there, which
+
+408
+00:21:41,550 --> 00:21:44,490
+is, ah, I don't know them.
+They're unfamiliar to me.
+
+409
+00:21:44,950 --> 00:21:47,490
+I mean that that general
+tendency is called
+
+410
+00:21:47,490 --> 00:21:51,550
+xenophobia being afraid of
+of the unknown the unfamiliar
+
+411
+00:21:52,840 --> 00:21:55,130
+okay I don't know them
+I'm not familiar with
+
+412
+00:21:55,130 --> 00:21:56,930
+them never encountered
+a person like that so
+
+413
+00:21:56,930 --> 00:21:58,870
+maybe I need to be afraid
+maybe I need to think
+
+414
+00:21:58,870 --> 00:22:01,610
+that there's a threat
+okay so again this is not
+
+415
+00:22:01,610 --> 00:22:03,790
+saying it's good or bad
+it's just saying that my
+
+416
+00:22:03,790 --> 00:22:06,590
+brain might be pre
+-organized to tend to do that
+
+417
+00:22:08,610 --> 00:22:11,910
+okay really interesting
+study was done about in
+
+418
+00:22:11,910 --> 00:22:14,110
+-group favoritism and out
+-group bias and And this is an
+
+419
+00:22:14,110 --> 00:22:16,790
+old study, so kind of a
+classic one. It's from the
+
+420
+00:22:16,790 --> 00:22:19,710
+early 1950s. It's something
+called the robber's
+
+421
+00:22:19,710 --> 00:22:22,430
+cave experiment. But it's
+still useful to talk about
+
+422
+00:22:22,430 --> 00:22:24,870
+because, again, it really
+formed a lot of our ideas
+
+423
+00:22:24,870 --> 00:22:27,910
+about what's happening
+with in-group favoritism.
+
+424
+00:22:28,650 --> 00:22:32,150
+So we would classify this as
+a field experiment, meaning
+
+425
+00:22:32,150 --> 00:22:34,150
+it's going to be an
+experimental setup, but it's out
+
+426
+00:22:34,150 --> 00:22:40,110
+in the real world, not in
+a lab. okay so a researcher
+
+427
+00:22:40,110 --> 00:22:44,370
+named Sharif did this study
+okay with the consent of
+
+428
+00:22:44,370 --> 00:22:47,830
+the you know directors of
+the camp they went to a boys
+
+429
+00:22:47,830 --> 00:22:52,240
+summer camp again you can
+see kind of classic 1950s
+
+430
+00:22:52,460 --> 00:22:56,910
+clothing there they went to
+a established boys summer
+
+431
+00:22:56,910 --> 00:23:00,310
+camp and they ended up running
+an experiment there okay
+
+432
+00:23:00,310 --> 00:23:02,670
+so they randomly assigned
+the boys who were going to
+
+433
+00:23:02,670 --> 00:23:05,330
+the camp to two one of two
+groups they They either got
+
+434
+00:23:05,330 --> 00:23:09,230
+to assign to the rattlers
+group or the eagles group.
+
+435
+00:23:12,590 --> 00:23:17,010
+I think my understanding
+is these boys didn't know
+
+436
+00:23:17,010 --> 00:23:19,570
+each other prior to going
+to the camp. So essentially
+
+437
+00:23:19,570 --> 00:23:21,750
+they were strangers before
+this whole thing started.
+
+438
+00:23:22,970 --> 00:23:26,670
+And it was a real
+functioning summer camp, but
+
+439
+00:23:26,670 --> 00:23:28,450
+they were just going to
+run an experiment in there.
+
+440
+00:23:28,950 --> 00:23:31,350
+So the experimenters
+had a series of
+
+441
+00:23:31,350 --> 00:23:34,970
+steps they went through
+in the experiment.
+
+442
+00:23:35,290 --> 00:23:37,470
+So at first, when the
+kids arrived at camp,
+
+443
+00:23:37,470 --> 00:23:39,790
+they got separated into
+their respective groups.
+
+444
+00:23:39,850 --> 00:23:42,050
+Probably, you know, like,
+okay, the eagles live
+
+445
+00:23:42,050 --> 00:23:44,670
+in these set of cabins,
+and the rattlers go to
+
+446
+00:23:44,670 --> 00:23:47,290
+the other set of cabins.
+They're separated at
+
+447
+00:23:47,290 --> 00:23:50,170
+first, and they did a
+lot of in-group bonding
+
+448
+00:23:50,170 --> 00:23:52,330
+activities. So you're not
+going to meet the other boys,
+
+449
+00:23:52,330 --> 00:23:53,730
+but you're going to do
+lots and lots of activities
+
+450
+00:23:53,730 --> 00:23:56,490
+to get to know the
+boys in your own group.
+
+451
+00:23:59,570 --> 00:24:02,150
+Then they had the boys
+in the two groups meet
+
+452
+00:24:02,150 --> 00:24:04,610
+each other, but basically
+every time they had an
+
+453
+00:24:04,610 --> 00:24:07,430
+interaction, it was a
+competitive event, so it
+
+454
+00:24:07,430 --> 00:24:09,430
+might be like a sports
+activity, okay, let's play
+
+455
+00:24:09,430 --> 00:24:12,110
+a baseball game, Rattlers
+versus Eagles, or
+
+456
+00:24:12,110 --> 00:24:14,010
+we're going to do a race
+and it's going to be
+
+457
+00:24:14,010 --> 00:24:16,550
+Rattlers versus Eagles, or
+whatever you want to do.
+
+458
+00:24:16,570 --> 00:24:20,590
+So lots and lots of competitive
+events between them.
+
+459
+00:24:22,050 --> 00:24:26,410
+okay as predicted they
+started seeing some in-group
+
+460
+00:24:26,410 --> 00:24:29,370
+favoritism and out-group
+bias at step two that's kind
+
+461
+00:24:29,370 --> 00:24:33,410
+of why they wanted to do
+that step okay so what
+
+462
+00:24:33,410 --> 00:24:36,200
+they started seeing is some
+boys started making negative
+
+463
+00:24:36,200 --> 00:24:38,050
+comments towards the boys
+in the other group they
+
+464
+00:24:38,050 --> 00:24:39,990
+were again originally
+total strangers they didn't
+
+465
+00:24:39,990 --> 00:24:42,470
+have a relationship with
+them the only thing they've
+
+466
+00:24:42,470 --> 00:24:44,970
+you know like we've just
+had a baseball game or
+
+467
+00:24:44,970 --> 00:24:47,890
+just some competitive
+against events with them but
+
+468
+00:24:47,890 --> 00:24:50,830
+they're not in my group and
+I don't know them very well,
+
+469
+00:24:50,910 --> 00:24:53,210
+okay? So they started
+making negative comments.
+
+470
+00:24:53,210 --> 00:24:56,710
+They started, you know,
+insulting the other boys. I
+
+471
+00:24:56,710 --> 00:24:58,810
+think they might have even
+started getting in fights,
+
+472
+00:24:59,560 --> 00:25:02,750
+okay? So although the
+researchers kind of predicted
+
+473
+00:25:02,750 --> 00:25:04,510
+that's what was going to
+happen, that they'd show
+
+474
+00:25:04,510 --> 00:25:07,670
+some in-group bias and some
+out-group negative bias,
+
+475
+00:25:07,830 --> 00:25:09,970
+things started getting
+out of control,
+
+476
+00:25:10,660 --> 00:25:13,390
+meaning the boys got kind
+of really intense with it
+
+477
+00:25:13,390 --> 00:25:16,220
+to the extent that they
+actually kind of stopped
+
+478
+00:25:16,220 --> 00:25:18,250
+what they were going to
+plan on, they didn't kind of
+
+479
+00:25:18,250 --> 00:25:20,630
+really run the full course
+of step two. They were
+
+480
+00:25:20,630 --> 00:25:24,490
+like, hmm, they're getting
+a little too intense with
+
+481
+00:25:24,490 --> 00:25:26,630
+the other group. Let's
+stop what we were doing,
+
+482
+00:25:26,630 --> 00:25:30,070
+okay? So even though they
+planned on step three all
+
+483
+00:25:30,070 --> 00:25:32,410
+along, I think they ended
+up instituting step three
+
+484
+00:25:32,410 --> 00:25:35,810
+faster than they originally
+planned, okay? So now
+
+485
+00:25:35,810 --> 00:25:38,070
+they want to try to
+reintegrate. Now that there's
+
+486
+00:25:38,070 --> 00:25:40,910
+a pretty strong out-group,
+you know, negative bias,
+
+487
+00:25:40,910 --> 00:25:44,210
+can we kind of get these
+boys back together? so
+
+488
+00:25:44,210 --> 00:25:46,110
+now they had social
+activities that required
+
+489
+00:25:46,110 --> 00:25:49,250
+them to work together
+so now instead of having
+
+490
+00:25:49,570 --> 00:25:52,710
+rattlers versus eagles every
+time we met now they're
+
+491
+00:25:52,710 --> 00:25:54,470
+going to do group activities
+well let's do a you
+
+492
+00:25:54,470 --> 00:25:57,650
+know a group art activity
+or all let's go you know
+
+493
+00:25:57,650 --> 00:26:01,510
+swimming together or let's
+you know go canoeing but we're
+
+494
+00:26:01,510 --> 00:26:03,070
+going to mix everybody
+together and it's not a
+
+495
+00:26:03,070 --> 00:26:08,290
+competition okay that ended
+up reducing some of the
+
+496
+00:26:08,290 --> 00:26:12,730
+negative out group bias to
+some extent okay it didn't
+
+497
+00:26:12,730 --> 00:26:15,350
+completely eliminate it.
+What really made a difference
+
+498
+00:26:15,350 --> 00:26:18,610
+was step four. Again, a
+planned, the planned step
+
+499
+00:26:19,050 --> 00:26:22,210
+that you can see it says
+superordinate goals.
+
+500
+00:26:22,740 --> 00:26:25,940
+Okay. So what they did at
+step four was they rigged
+
+501
+00:26:25,990 --> 00:26:30,540
+a fake emergency at the camp.
+The researchers did. They
+
+502
+00:26:30,540 --> 00:26:33,250
+said, they told the boys
+like, oh, there's something
+
+503
+00:26:33,250 --> 00:26:35,470
+really bad happening. All
+our water supply for the
+
+504
+00:26:35,470 --> 00:26:38,470
+camp has, it's been disrupted.
+Like the water system
+
+505
+00:26:38,470 --> 00:26:41,190
+isn't working. So now we
+have to figure out a way
+
+506
+00:26:41,190 --> 00:26:45,130
+for the whole camp to function
+by making sure everybody
+
+507
+00:26:45,130 --> 00:26:47,650
+has water, like the kitchen
+has water for the dining
+
+508
+00:26:47,650 --> 00:26:49,790
+hall and, you know, the
+bathroom has water and stuff
+
+509
+00:26:49,790 --> 00:26:52,210
+like that. So I said, in
+order for this to work,
+
+510
+00:26:52,210 --> 00:26:54,330
+everybody has to band together
+because it's kind of an
+
+511
+00:26:54,330 --> 00:26:56,850
+emergency. The counselors
+are going to help, the boys
+
+512
+00:26:56,850 --> 00:26:58,790
+are going to help, and let's
+all get together and do
+
+513
+00:26:58,790 --> 00:27:01,990
+these tasks to make sure
+that we can make sure water
+
+514
+00:27:01,990 --> 00:27:05,230
+is available for everybody,
+okay? And it was really
+
+515
+00:27:05,230 --> 00:27:09,430
+at that point that they
+really reduced a lot of the
+
+516
+00:27:09,430 --> 00:27:13,290
+negative bias towards the
+other group to require
+
+517
+00:27:13,290 --> 00:27:15,910
+cooperation in this, what
+they thought was an emergency,
+
+518
+00:27:16,290 --> 00:27:18,790
+okay? And this step
+always makes me think of
+
+519
+00:27:18,790 --> 00:27:21,410
+a real-world example
+of what happens when
+
+520
+00:27:21,410 --> 00:27:24,050
+there's like a natural
+disaster in a community.
+
+521
+00:27:24,710 --> 00:27:27,290
+If you take any given
+community, probably anywhere
+
+522
+00:27:27,290 --> 00:27:30,670
+in the world, there's
+always going to be some
+
+523
+00:27:31,900 --> 00:27:34,570
+bias against groups you
+know in group and out group
+
+524
+00:27:34,570 --> 00:27:38,090
+bias going on in that group
+so like you know this side
+
+525
+00:27:38,090 --> 00:27:40,790
+of town doesn't like that
+side of town or this political
+
+526
+00:27:40,790 --> 00:27:42,950
+group doesn't like that
+political group or there's
+
+527
+00:27:42,950 --> 00:27:46,050
+always going to be some
+unrest okay so you always have
+
+528
+00:27:46,050 --> 00:27:48,950
+these biases going on but
+what you often see when
+
+529
+00:27:48,950 --> 00:27:51,690
+like let's say a hurricane
+has hit a particular community
+
+530
+00:27:51,690 --> 00:27:55,330
+and everybody's been very
+badly affected everybody's
+
+531
+00:27:55,330 --> 00:27:57,770
+flooded out maybe people
+have to get rescued because
+
+532
+00:27:57,770 --> 00:28:00,970
+they're at risk of drowning
+everybody's homes are
+
+533
+00:28:00,970 --> 00:28:03,650
+destroyed you often see the
+community pulling together
+
+534
+00:28:03,650 --> 00:28:06,010
+they're just like let's set
+aside our differences for
+
+535
+00:28:06,010 --> 00:28:08,470
+the time being let's get
+the boats out make sure
+
+536
+00:28:08,470 --> 00:28:11,510
+everybody's safely out of
+the flood zone or everybody's
+
+537
+00:28:11,510 --> 00:28:14,450
+home is destroyed so let's
+make sure everybody has help
+
+538
+00:28:14,450 --> 00:28:19,690
+okay which is fantastic that
+that happens but it might
+
+539
+00:28:19,690 --> 00:28:22,410
+be again it takes something
+like this extraordinary
+
+540
+00:28:22,410 --> 00:28:25,730
+kind of emergency situation
+for really people to let
+
+541
+00:28:25,730 --> 00:28:29,490
+go of some of these biases
+and band together yeah I'm
+
+542
+00:28:34,470 --> 00:28:36,550
+sure people have studied
+that I don't know that off
+
+543
+00:28:36,550 --> 00:28:39,310
+the top of my head but my
+guess is yes because if you
+
+544
+00:28:39,310 --> 00:28:42,110
+if you look at communities
+where and again kind of my
+
+545
+00:28:42,110 --> 00:28:44,410
+perspective is they only
+see what's on the news and
+
+546
+00:28:44,410 --> 00:28:47,030
+often after the emergency
+is over like the news stops
+
+547
+00:28:47,030 --> 00:28:50,350
+covering it but I think yeah
+they start probably slowly
+
+548
+00:28:50,350 --> 00:28:53,630
+getting back to normal and
+slowly those those group
+
+549
+00:28:53,630 --> 00:28:56,270
+biases start to show up again
+once they're like, okay,
+
+550
+00:28:56,270 --> 00:28:57,930
+everybody's better again,
+so now let's go back to
+
+551
+00:28:57,930 --> 00:29:00,970
+our old routine. My guess
+is the answer is yes there.
+
+552
+00:29:03,150 --> 00:29:05,730
+Okay, so again, old study,
+but it's still pretty
+
+553
+00:29:05,730 --> 00:29:07,870
+influential in terms of
+how we think about things
+
+554
+00:29:07,870 --> 00:29:10,970
+like in-group favoritism.
+Okay, let's look at a
+
+555
+00:29:10,970 --> 00:29:14,650
+much more modern study,
+and that's addressing
+
+556
+00:29:14,650 --> 00:29:17,790
+stereotypes. Okay, so before
+we talk about this particular
+
+557
+00:29:17,790 --> 00:29:20,270
+test called the implicit
+and association test.
+
+558
+00:29:20,390 --> 00:29:24,810
+Let's deal with the middle
+issue here. Okay. One really
+
+559
+00:29:24,810 --> 00:29:28,310
+tricky thing about studying
+prejudice and stereotypes
+
+560
+00:29:28,310 --> 00:29:31,830
+is something called a
+social desirability effect.
+
+561
+00:29:34,740 --> 00:29:36,390
+Okay. So let's say
+I'm a researcher. I'm
+
+562
+00:29:36,390 --> 00:29:39,490
+interested in measuring
+or studying what kind of
+
+563
+00:29:39,850 --> 00:29:43,750
+prejudices people hold
+against various groups. Okay.
+
+564
+00:29:43,750 --> 00:29:45,570
+Let's say I've got a group
+of participants who I'm
+
+565
+00:29:45,570 --> 00:29:49,670
+fairly sure have some
+prejudices, okay? And I give
+
+566
+00:29:49,670 --> 00:29:51,990
+them, again, a very common
+way that we've talked about
+
+567
+00:29:51,990 --> 00:29:54,070
+before that you measure
+things in psychology, which
+
+568
+00:29:54,070 --> 00:29:57,290
+is one of those self-report
+questionnaires, okay?
+
+569
+00:29:57,770 --> 00:30:00,830
+I want to measure, you
+know, what prejudice
+
+570
+00:30:00,830 --> 00:30:03,450
+people have towards
+group X, group Y,
+
+571
+00:30:03,450 --> 00:30:06,090
+whatever kind of
+situation it is. I'm
+
+572
+00:30:06,090 --> 00:30:07,070
+going to give them
+a questionnaire,
+
+573
+00:30:07,410 --> 00:30:10,290
+okay? You can have
+people who actually do
+
+574
+00:30:10,290 --> 00:30:12,810
+hold pretty strong
+biases and prejudices,
+
+575
+00:30:12,910 --> 00:30:15,610
+but it could be the case
+that as they're taking the
+
+576
+00:30:15,610 --> 00:30:18,150
+questionnaire, they're
+saying, oh, these questions
+
+577
+00:30:18,150 --> 00:30:21,190
+are all asking me about
+prejudice and bias. And
+
+578
+00:30:21,190 --> 00:30:23,010
+somewhere in their brain,
+they may not be thinking about
+
+579
+00:30:23,010 --> 00:30:25,350
+it too consciously, but
+they might kind of decide,
+
+580
+00:30:25,350 --> 00:30:29,210
+you know what, I do feel
+negatively against these
+
+581
+00:30:29,210 --> 00:30:32,070
+people or those people. But
+if I put that on the sheet,
+
+582
+00:30:32,070 --> 00:30:34,550
+even if I've consented
+to the study, and even if
+
+583
+00:30:34,550 --> 00:30:37,410
+they've assured me, which
+again is what we have to do
+
+584
+00:30:37,410 --> 00:30:39,630
+in psychology, they've
+told me that my answers are
+
+585
+00:30:39,630 --> 00:30:41,970
+confidential and that they're
+not going to be linked.
+
+586
+00:30:41,970 --> 00:30:43,510
+They're also anonymous,
+they're not linked to my
+
+587
+00:30:43,510 --> 00:30:46,250
+name, but maybe still I'm
+worried that my answers are
+
+588
+00:30:46,250 --> 00:30:49,550
+going to make me look bad,
+okay, because I'm going
+
+589
+00:30:49,550 --> 00:30:52,070
+to look like a prejudiced
+person. Maybe I am a
+
+590
+00:30:52,070 --> 00:30:54,970
+prejudiced person, but it's
+just going to reflect badly
+
+591
+00:30:54,970 --> 00:30:58,590
+on me if I answer that
+way. Does that kind of make
+
+592
+00:30:58,590 --> 00:31:01,780
+sense? Okay, so you can get
+people who will basically
+
+593
+00:31:01,780 --> 00:31:04,570
+lie on the questionnaire
+because it's like, I just
+
+594
+00:31:04,570 --> 00:31:07,250
+don't want to look that
+bad. I want to look like I'm
+
+595
+00:31:07,250 --> 00:31:09,880
+not prejudiced. I'm going
+of hide my true feelings.
+
+596
+00:31:11,150 --> 00:31:14,170
+Fairly common with this area
+where you're talking about
+
+597
+00:31:14,170 --> 00:31:16,470
+pretty kind of a sensitive
+issue. And it can happen
+
+598
+00:31:16,470 --> 00:31:18,950
+with other sensitive issues
+too that you ask about.
+
+599
+00:31:19,190 --> 00:31:21,370
+So that sometimes
+creates a barrier
+
+600
+00:31:21,370 --> 00:31:23,650
+to understand what's
+really going on.
+
+601
+00:31:23,990 --> 00:31:27,250
+There's a number of ways
+around that, but one way
+
+602
+00:31:27,250 --> 00:31:30,630
+around that is some
+researchers have come up with
+
+603
+00:31:30,630 --> 00:31:33,530
+this idea called the implicit
+association test. And
+
+604
+00:31:33,530 --> 00:31:35,930
+I think, again, just
+without me blabbing too much
+
+605
+00:31:35,930 --> 00:31:38,450
+about it first, let's
+just watch the video and
+
+606
+00:31:38,450 --> 00:31:42,230
+see how they get at
+prejudicial attitudes without
+
+607
+00:31:42,230 --> 00:31:45,250
+having to worry about a
+social desirability effect.
+
+608
+00:32:26,130 --> 00:32:28,770
+one of the words bug
+by pressing the e key
+
+609
+00:32:28,770 --> 00:32:31,770
+with my left hand or
+the I key with my right
+
+610
+00:32:31,920 --> 00:32:35,410
+well I could be heavy in a
+way mazarin has told me to
+
+611
+00:32:35,410 --> 00:32:38,510
+do this as fast as I can
+because it's the time I take
+
+612
+00:32:38,510 --> 00:32:41,410
+to make the associations
+that's critical to the test
+
+613
+00:32:43,450 --> 00:32:45,510
+now the target
+words have changed
+
+614
+00:32:45,510 --> 00:32:47,590
+but the task remains the same
+
+615
+00:32:47,710 --> 00:32:49,790
+to quickly decide
+whether the new
+
+616
+00:32:49,790 --> 00:32:51,910
+words belong to the
+left or the right
+
+617
+00:32:55,270 --> 00:32:57,250
+But things are about
+to get trickier.
+
+618
+00:32:59,310 --> 00:33:01,550
+It's the same thing
+except now any one of
+
+619
+00:33:01,550 --> 00:33:03,610
+these four will show
+up. When it's career or
+
+620
+00:33:03,610 --> 00:33:05,230
+male, you'll press the
+left key. Whether it's
+
+621
+00:33:05,230 --> 00:33:07,430
+family or female, you'll
+press the right key.
+
+622
+00:33:08,350 --> 00:33:10,510
+Career or male? Yes.
+
+623
+00:33:10,970 --> 00:33:13,330
+So now the categories
+are described by
+
+624
+00:33:13,330 --> 00:33:15,930
+two words, making it
+harder to decide where
+
+625
+00:33:15,930 --> 00:33:19,450
+the new words belong.
+But since historically
+
+626
+00:33:19,450 --> 00:33:21,890
+male and career
+have gone together,
+
+627
+00:33:22,390 --> 00:33:30,050
+the point of the test is
+to discover if lurking
+
+628
+00:33:30,050 --> 00:33:32,870
+beneath my feminist
+convictions, I actually
+
+629
+00:33:32,870 --> 00:33:35,350
+harbor a hidden bias
+against women in the
+
+630
+00:33:35,350 --> 00:33:38,470
+workplace based on all
+the associations between
+
+631
+00:33:38,470 --> 00:33:41,790
+man and career, women
+and family that debate
+
+632
+00:33:41,790 --> 00:33:45,270
+the culture I grew up
+in. So now just... Male,
+
+633
+00:33:45,610 --> 00:33:46,970
+male, male, female.
+
+634
+00:33:47,110 --> 00:33:50,170
+Now you're testing me here.
+The implicit association
+
+635
+00:33:50,170 --> 00:33:53,950
+test is designed to ferret
+out any bias by seeing if it
+
+636
+00:33:53,950 --> 00:33:56,810
+takes me fractionally
+longer to figure out where a
+
+637
+00:33:56,810 --> 00:34:00,150
+word belongs when the pairing
+of the target words, in
+
+638
+00:34:00,150 --> 00:34:04,150
+this case family and male
+together and career and female,
+
+639
+00:34:04,150 --> 00:34:07,250
+is slightly more difficult
+for my brain to accept.
+
+640
+00:34:07,790 --> 00:34:09,390
+Operation, family,
+
+641
+00:34:14,150 --> 00:34:15,110
+I
+
+642
+00:34:20,700 --> 00:34:24,060
+could tell because it's
+like this is very good you
+
+643
+00:34:24,060 --> 00:34:26,750
+are so let's see you're
+showing a slight automatic
+
+644
+00:34:26,750 --> 00:34:30,640
+association between male
+and career and only 12
+
+645
+00:34:30,640 --> 00:34:34,960
+% of the population that
+takes this test shows this
+
+646
+00:34:34,960 --> 00:34:38,100
+bias what you're seeing
+is that you're showing a
+
+647
+00:34:38,100 --> 00:34:40,420
+much smaller bias than
+what many other people show
+
+648
+00:34:40,420 --> 00:34:43,540
+I'm up here I make a
+strong association between
+
+649
+00:34:43,540 --> 00:34:46,120
+male and career and female
+and family, even though
+
+650
+00:34:46,120 --> 00:34:49,820
+that's not what I consciously
+express, and that's
+
+651
+00:34:49,820 --> 00:34:52,340
+not what I live, but in my
+world, and I don't know,
+
+652
+00:34:52,340 --> 00:34:55,140
+I'd be interested to
+know, maybe many years of
+
+653
+00:34:55,140 --> 00:34:58,100
+working in feminist causes,
+I do, show this lesson.
+
+654
+00:34:58,100 --> 00:35:00,920
+So all those years of
+working in feminist causes
+
+655
+00:35:00,920 --> 00:35:04,120
+didn't manage to totally
+eliminate my lingering association
+
+656
+00:35:04,120 --> 00:35:07,420
+between female and family,
+and male and career.
+
+657
+00:35:08,760 --> 00:35:10,960
+What's astonishing,
+though, is that
+
+658
+00:35:10,960 --> 00:35:13,140
+Masereth is far
+worse, and she's not
+
+659
+00:35:13,140 --> 00:35:15,340
+only enjoying a very
+successful career,
+
+660
+00:35:15,620 --> 00:35:17,260
+she designed the test.
+
+661
+00:35:18,180 --> 00:35:21,520
+Another of its designers
+is Brian Nozick, who
+
+662
+00:35:21,520 --> 00:35:24,400
+personally developed the test
+he's taking now, intended
+
+663
+00:35:24,400 --> 00:35:27,700
+to reveal hidden racial
+prejudice. Is it the same
+
+664
+00:35:27,700 --> 00:35:30,120
+face as you've seen many,
+many times? Many times.
+
+665
+00:35:30,420 --> 00:35:34,740
+The heart of this
+test is to see whether
+
+666
+00:35:34,740 --> 00:35:36,840
+it's easier for Brian
+to match words or
+
+667
+00:35:36,840 --> 00:35:39,220
+pictures to the pairing
+of African-American
+
+668
+00:35:39,220 --> 00:35:42,400
+with bad and European
+-American with good.
+
+669
+00:35:42,840 --> 00:35:45,280
+Then when the
+pairings are reversed,
+
+670
+00:35:45,520 --> 00:35:48,740
+European-Americans with
+bad and African-Americans
+
+671
+00:36:04,980 --> 00:36:08,320
+You're taking this for
+the umpteenth time,
+
+672
+00:36:08,620 --> 00:36:11,720
+and you still haven't
+caught on to the
+
+673
+00:36:11,720 --> 00:36:18,800
+fact I think part of
+that is the insistence
+
+674
+00:36:18,800 --> 00:36:20,800
+that my conscious
+beliefs still matter.
+
+675
+00:36:20,940 --> 00:36:23,780
+It isn't that the fact
+that I keep showing these
+
+676
+00:36:23,780 --> 00:36:26,120
+implicit biases mean that
+I'm a biased person, so
+
+677
+00:36:26,120 --> 00:36:28,720
+I should just accept that
+and move on. It's that,
+
+678
+00:36:29,280 --> 00:36:31,700
+no, I don't agree
+with those. I do have
+
+679
+00:36:31,700 --> 00:36:34,040
+them, and I will admit
+to having those implicit
+
+680
+00:36:34,040 --> 00:36:35,760
+biases, but I'm not
+going to let that
+
+681
+00:36:35,760 --> 00:36:38,160
+rule what I would
+consciously want to have.
+
+682
+00:36:39,020 --> 00:36:41,140
+It really is
+remarkable that here
+
+683
+00:36:41,140 --> 00:36:42,840
+I am in Cambridge,
+Massachusetts,
+
+684
+00:36:42,840 --> 00:36:45,080
+perhaps the liberal
+capital of the country,
+
+685
+00:36:45,080 --> 00:36:47,240
+with two academics
+who pride themselves
+
+686
+00:36:47,240 --> 00:36:49,080
+on their enlightened attitudes,
+
+687
+00:36:49,200 --> 00:36:51,140
+all to discover that
+they have latent
+
+688
+00:36:51,140 --> 00:36:53,720
+within them biases they
+would furringly deny
+
+689
+00:36:53,720 --> 00:36:56,040
+if their own test
+hadn't revealed them.
+
+690
+00:36:58,660 --> 00:37:00,780
+But all may not be lost.
+
+691
+00:37:01,460 --> 00:37:04,500
+We've found in research
+and also in testing of
+
+692
+00:37:04,500 --> 00:37:07,440
+myself that if I put myself
+in a situation where I
+
+693
+00:37:07,440 --> 00:37:11,180
+think about positive black
+exemplars, I think about
+
+694
+00:37:11,180 --> 00:37:13,920
+Michael Jordan and Colin
+Powell and people in
+
+695
+00:37:13,920 --> 00:37:16,520
+Martin Luther King who
+have had a very positive
+
+696
+00:37:16,520 --> 00:37:19,580
+impact and are also African
+-American, I show much
+
+697
+00:37:19,580 --> 00:37:22,190
+less bias immediately
+after thinking about those
+
+698
+00:37:22,190 --> 00:37:24,140
+exemplars than if I
+hadn't thought about them
+
+699
+00:37:24,140 --> 00:37:27,200
+before. Even simple things,
+like the presence of an
+
+700
+00:37:27,200 --> 00:37:30,840
+African American experimenter,
+reduces race bias.
+
+701
+00:37:30,840 --> 00:37:34,720
+That the presence of a
+competent woman makes
+
+702
+00:37:34,720 --> 00:37:37,500
+women's attitudes to math
+become more positive.
+
+703
+00:37:38,220 --> 00:37:42,180
+Those kinds of studies sit,
+I think, in contradiction
+
+704
+00:37:42,180 --> 00:37:43,760
+to the ways in which
+people like I thought
+
+705
+00:37:43,760 --> 00:37:45,380
+about these. We thought
+they were learned over long
+
+706
+00:37:45,380 --> 00:37:47,080
+periods of time, that
+they were entrenched, they
+
+707
+00:37:47,080 --> 00:37:50,180
+were rigid, flexible, and
+that does not appear to
+
+708
+00:37:50,180 --> 00:37:52,080
+be the case, and I think
+that that's where the room
+
+709
+00:37:52,080 --> 00:37:54,200
+for optimism is. So on
+the one hand, I would like
+
+710
+00:37:54,200 --> 00:37:57,220
+people to take these data
+seriously when we can
+
+711
+00:37:57,220 --> 00:38:00,300
+show the vast numbers of
+people who show the bias.
+
+712
+00:38:00,300 --> 00:38:02,980
+I think we need to contend
+with that. On the other
+
+713
+00:38:02,980 --> 00:38:06,000
+hand, what this work is
+showing is that it might
+
+714
+00:38:06,000 --> 00:38:09,300
+be not that hard to shape
+environments that can
+
+715
+00:38:09,300 --> 00:38:12,720
+change these even automatic
+kinds of attitudes.
+
+716
+00:38:14,210 --> 00:38:15,500
+Okay, so there's a look at
+
+717
+00:38:15,500 --> 00:38:18,500
+the implicit association test.
+
+718
+00:38:20,800 --> 00:38:22,980
+Any questions about
+how that test works?
+
+719
+00:38:25,130 --> 00:38:27,240
+Don't worry too much about
+the details of how the test
+
+720
+00:38:27,240 --> 00:38:30,480
+works, but again, the
+gist of it is that, again,
+
+721
+00:38:30,480 --> 00:38:32,880
+you're not asking someone a
+question on a questionnaire.
+
+722
+00:38:32,880 --> 00:38:35,520
+You're just looking at a
+reaction time experiment.
+
+723
+00:38:36,080 --> 00:38:39,100
+So again, you're pairing
+up words that kind of
+
+724
+00:38:39,330 --> 00:38:42,760
+stereotypically go together.
+How fast do you react to putting
+
+725
+00:38:42,760 --> 00:38:46,100
+words in a category? And
+then you put words in a
+
+726
+00:38:46,100 --> 00:38:51,140
+mismatch category and how
+fast do you categorize those?
+
+727
+00:38:51,460 --> 00:38:53,060
+So it's looking
+at something very
+
+728
+00:38:53,060 --> 00:38:54,800
+objective like reaction time.
+
+729
+00:38:55,300 --> 00:38:57,580
+And what this seems to
+show, again, is that
+
+730
+00:38:57,580 --> 00:38:59,660
+even if someone expresses
+that, like, oh, I
+
+731
+00:38:59,660 --> 00:39:03,600
+don't have an overt bias
+or prejudice against
+
+732
+00:39:03,600 --> 00:39:05,620
+X, Y, or Z, that I
+could have some kind of
+
+733
+00:39:05,620 --> 00:39:09,940
+unconscious or implicit
+bias underneath that.
+
+734
+00:39:11,060 --> 00:39:16,980
+Okay, so an interesting
+way to test things, kind of
+
+735
+00:39:16,980 --> 00:39:19,880
+nicely, Harvard University
+has actually made this
+
+736
+00:39:19,880 --> 00:39:23,540
+whole test available online
+for free so what you guys
+
+737
+00:39:23,540 --> 00:39:26,400
+are going to do on the
+upcoming short essay assignment
+
+738
+00:39:26,400 --> 00:39:28,840
+on the one that'll be due
+next week is you get to
+
+739
+00:39:28,840 --> 00:39:32,320
+take yeah try this out there
+actually are a number of
+
+740
+00:39:32,320 --> 00:39:35,460
+different topics for the
+test they have tons of
+
+741
+00:39:35,460 --> 00:39:38,140
+different choices so you can
+pick whatever choice you want
+
+742
+00:39:38,140 --> 00:39:42,410
+there is tests of racial
+bias gender stereotyping
+
+743
+00:39:42,410 --> 00:39:46,380
+religious association
+ethnicity all sorts of things.
+
+744
+00:39:46,780 --> 00:39:50,040
+So you can pick which topic
+you want to try out, but
+
+745
+00:39:51,240 --> 00:39:53,620
+you'll get to see kind of
+how that works yourself.
+
+746
+00:39:54,460 --> 00:39:57,380
+Okay, a couple other just
+quick takeaways from that.
+
+747
+00:39:57,380 --> 00:40:00,200
+Notice again that even though
+the researchers are the
+
+748
+00:40:00,200 --> 00:40:02,700
+people who developed the
+test, they're also showing
+
+749
+00:40:02,700 --> 00:40:05,820
+moderate to strong biases.
+Again, that still can happen
+
+750
+00:40:05,820 --> 00:40:07,960
+even though, again, they said
+like that's not the reality
+
+751
+00:40:07,960 --> 00:40:11,520
+they're living. They don't
+believe in those biases.
+
+752
+00:40:11,940 --> 00:40:14,300
+Okay, so that can be kind
+of two different aspects
+
+753
+00:40:14,300 --> 00:40:16,980
+of it and they also in
+a positive way say that
+
+754
+00:40:16,980 --> 00:40:19,460
+we know there are lots of
+things that can do to to
+
+755
+00:40:19,460 --> 00:40:23,650
+we can do to change or
+reduce um prejudicial
+
+756
+00:40:25,070 --> 00:40:28,420
+thoughts and biases they
+talk about like you know
+
+757
+00:40:28,420 --> 00:40:33,500
+giving positive exemplars
+of a negatively prejudiced
+
+758
+00:40:33,500 --> 00:40:36,440
+group um can really help
+change attitudes about
+
+759
+00:40:36,440 --> 00:40:40,560
+that okay so that's the
+implicit association test
+
+760
+00:40:40,610 --> 00:40:43,160
+okay the other thing we
+want to consider is this
+
+761
+00:40:43,160 --> 00:40:46,560
+pretty important concept
+called stereotype threat.
+
+762
+00:40:48,260 --> 00:40:49,140
+Okay,
+
+763
+00:40:49,260 --> 00:40:52,420
+there are really stereotype
+sets about any group
+
+764
+00:40:52,420 --> 00:40:55,970
+of people you can think of.
+Any group or membership,
+
+765
+00:40:56,100 --> 00:40:58,060
+there is a stereotype
+about it. Again,
+
+766
+00:40:58,060 --> 00:41:01,040
+they're all not necessarily
+negative, but many are.
+
+767
+00:41:01,720 --> 00:41:02,600
+Okay,
+
+768
+00:41:03,820 --> 00:41:06,840
+so what is stereotype
+threat talking about? Okay,
+
+769
+00:41:06,840 --> 00:41:08,600
+so let me walk you
+through an example. Okay,
+
+770
+00:41:08,600 --> 00:41:12,500
+Although things are
+changing in a positive way,
+
+771
+00:41:12,500 --> 00:41:16,020
+it has long been the
+case that some fields of
+
+772
+00:41:16,020 --> 00:41:18,440
+study, something like
+engineering, has been very
+
+773
+00:41:18,440 --> 00:41:20,760
+heavily male-biased and
+doesn't have a lot of
+
+774
+00:41:20,760 --> 00:41:23,380
+women in it, even though
+it's getting better and
+
+775
+00:41:23,380 --> 00:41:25,640
+better with more kind of
+gender equality there.
+
+776
+00:41:25,940 --> 00:41:29,560
+Let's imagine that we've
+got a new student coming
+
+777
+00:41:29,560 --> 00:41:32,720
+to campus, that it's
+a female student, and
+
+778
+00:41:32,720 --> 00:41:35,900
+she's going to be starting
+her engineering degree.
+
+779
+00:41:36,160 --> 00:41:38,800
+and that she walks into
+her classroom at the
+
+780
+00:41:38,800 --> 00:41:41,600
+beginning of the semester
+and she sees a sea of men,
+
+781
+00:41:41,760 --> 00:41:42,660
+okay?
+
+782
+00:41:42,660 --> 00:41:44,980
+She says, this room has
+almost all men in it. Maybe
+
+783
+00:41:44,980 --> 00:41:48,180
+she sees a woman or two
+or three in the class, but
+
+784
+00:41:48,180 --> 00:41:53,020
+otherwise she sees nobody
+else that is female. This is
+
+785
+00:41:53,020 --> 00:41:56,700
+everybody's male, okay? It
+could easily be the case that
+
+786
+00:41:56,700 --> 00:42:00,340
+she is completely competent.
+She got into the School of
+
+787
+00:42:00,340 --> 00:42:03,360
+Engineering. She's a good
+student that she can easily
+
+788
+00:42:03,360 --> 00:42:05,320
+do well. you know she
+might be confident in her
+
+789
+00:42:05,320 --> 00:42:08,280
+abilities like I know I'm going
+to be good at this at this
+
+790
+00:42:08,460 --> 00:42:11,080
+topic that we're working
+on I'm a good student I
+
+791
+00:42:11,080 --> 00:42:13,860
+don't feel worried about
+it okay so it's not whether
+
+792
+00:42:13,860 --> 00:42:17,330
+she thinks that she's going
+to be bad at it okay but
+
+793
+00:42:17,780 --> 00:42:23,340
+if kind of the stereotype
+of women aren't supposed
+
+794
+00:42:23,340 --> 00:42:28,440
+to be good at engineering
+okay is made very top of
+
+795
+00:42:28,440 --> 00:42:31,760
+mind to her so it deals
+with that idea of priming
+
+796
+00:42:31,760 --> 00:42:34,080
+it's been primed because
+I just see a sea of male
+
+797
+00:42:34,080 --> 00:42:36,800
+faces in this room so now
+it's really relevant to my
+
+798
+00:42:36,800 --> 00:42:40,300
+brain that could set off
+stereotype threat and it's
+
+799
+00:42:40,300 --> 00:42:43,240
+the feeling that like boy
+I know that the stereotype
+
+800
+00:42:43,240 --> 00:42:45,660
+exists that women aren't
+supposed to be good in
+
+801
+00:42:45,660 --> 00:42:48,920
+engineering I know I'm you
+know going to be fine but
+
+802
+00:42:48,920 --> 00:42:52,480
+maybe it's going to be it's
+so relevant to my brain
+
+803
+00:42:52,480 --> 00:42:55,120
+now that I'm going to end
+up kind of falling into
+
+804
+00:42:55,120 --> 00:42:57,480
+a self-fulfilling prophecy
+like I'm going to be the
+
+805
+00:42:57,480 --> 00:43:02,140
+one who shows that women
+are bad at engineering
+
+806
+00:43:02,270 --> 00:43:04,850
+studies because I'm going
+to do badly in this class.
+
+807
+00:43:05,660 --> 00:43:08,720
+Okay. So because it kind
+of primes your thoughts
+
+808
+00:43:08,720 --> 00:43:10,640
+about a stereotype, that
+could actually affect
+
+809
+00:43:10,640 --> 00:43:12,980
+your behavior even if you
+don't personally believe
+
+810
+00:43:12,980 --> 00:43:15,940
+in the stereotype. Does
+that idea make sense?
+
+811
+00:43:16,460 --> 00:43:20,760
+Okay. So here's a video
+looking at some studies
+
+812
+00:43:20,760 --> 00:43:23,320
+of stereotype threat.
+Let's take a look at that.
+
+813
+00:43:33,930 --> 00:43:35,890
+Psychologists have
+found their performance
+
+814
+00:43:35,890 --> 00:43:39,190
+in any given situation
+may be influenced by
+
+815
+00:43:39,190 --> 00:43:41,570
+the threat of being
+negative with stereotype.
+
+816
+00:43:42,530 --> 00:43:46,230
+Stereotype threat is
+disruptive and intimidating.
+
+817
+00:43:46,950 --> 00:43:49,610
+The fear is that when
+facing a negative
+
+818
+00:43:49,610 --> 00:43:52,270
+stereotype, one's
+performance will
+
+819
+00:43:52,270 --> 00:43:54,650
+confirm that the
+stereotype is true.
+
+820
+00:43:55,230 --> 00:43:58,010
+The anxiety that the
+stereotype fosters
+
+821
+00:43:58,010 --> 00:44:00,210
+prevents people from
+doing their best.
+
+822
+00:44:01,110 --> 00:44:04,330
+So as soon as you're
+aware that you could
+
+823
+00:44:04,330 --> 00:44:06,770
+be seen through the
+lens of a negative
+
+824
+00:44:06,770 --> 00:44:08,850
+stereotype by a group
+that you're a part of,
+
+825
+00:44:09,230 --> 00:44:11,870
+if you care about that
+situation, you can feel some
+
+826
+00:44:11,870 --> 00:44:14,770
+sense of threat that you're
+going to be treated in
+
+827
+00:44:14,770 --> 00:44:17,540
+terms of that stereotype or
+perceived in terms of that
+
+828
+00:44:17,540 --> 00:44:20,760
+stereotype or in some way
+reduced to that stereotype.
+
+829
+00:44:21,010 --> 00:44:25,430
+And it's a kind of threat
+that, as you can tell from
+
+830
+00:44:25,430 --> 00:44:28,270
+that, happens to everybody
+because everybody experiences
+
+831
+00:44:28,500 --> 00:44:30,800
+everybody's a member of some
+group that is negatively
+
+832
+00:44:30,800 --> 00:44:33,090
+stereotyped all groups
+have negative stereotypes.
+
+833
+00:44:34,550 --> 00:44:37,830
+In an interesting experiment
+conducted by Dr. Jeff
+
+834
+00:44:37,830 --> 00:44:41,030
+Stone black and white
+athletes were instructed that
+
+835
+00:44:41,030 --> 00:44:43,750
+they were going to be tested
+on a golf related task.
+
+836
+00:44:44,370 --> 00:44:46,930
+When I finish the instructions
+today you'll be going
+
+837
+00:44:46,930 --> 00:44:48,990
+into the adjoining room
+where you'll be given a
+
+838
+00:44:48,990 --> 00:44:51,990
+standardized measure of
+athletic aptitude developed by
+
+839
+00:44:51,990 --> 00:44:54,790
+sports psychologists and
+based on a needle in golf.
+
+840
+00:44:55,130 --> 00:44:57,950
+The test is designed to
+measure personal factors
+
+841
+00:44:57,950 --> 00:45:00,330
+correlated with natural
+athletic ability,
+
+842
+00:45:00,510 --> 00:45:02,280
+such as hand-eye coordination.
+
+843
+00:45:02,690 --> 00:45:04,490
+Any questions about that?
+
+844
+00:45:04,960 --> 00:45:07,010
+When a group was told the task
+
+845
+00:45:07,010 --> 00:45:08,770
+was a test of athletic ability,
+
+846
+00:45:08,770 --> 00:45:10,950
+the African-American
+subjects did
+
+847
+00:45:10,950 --> 00:45:12,650
+better than the white subjects.
+
+848
+00:45:13,570 --> 00:45:16,130
+When I finished the instructions
+today, you'll be going
+
+849
+00:45:16,130 --> 00:45:18,430
+into the adjoining room
+where you'll be given a
+
+850
+00:45:18,430 --> 00:45:21,110
+standardized measure of an
+athletic aptitude developed
+
+851
+00:45:21,110 --> 00:45:23,970
+by sports psychologists and
+based on the game of golf.
+
+852
+00:45:24,270 --> 00:45:26,550
+The test is designed
+to measure personal
+
+853
+00:45:26,550 --> 00:45:29,410
+factors correlated
+with ability to think
+
+854
+00:45:29,410 --> 00:45:32,690
+strategically during an
+athletic performance test.
+
+855
+00:45:33,330 --> 00:45:35,170
+Any questions about
+that? When told the task
+
+856
+00:45:35,170 --> 00:45:38,470
+was a test of sports
+strategy, the white subjects
+
+857
+00:45:38,470 --> 00:45:40,830
+outperformed the African
+-American subjects.
+
+858
+00:45:41,290 --> 00:45:44,810
+In both cases, stereotypes
+triggered beliefs and fears
+
+859
+00:45:44,810 --> 00:45:47,620
+in the participants that
+became self-fulfilling.
+
+860
+00:45:47,620 --> 00:45:49,990
+The cute thing in the study
+is that he reverses the
+
+861
+00:45:49,990 --> 00:45:55,770
+effect by, in a different
+condition, changing the label
+
+862
+00:45:55,770 --> 00:45:58,570
+for the condition. In
+this condition, he says to
+
+863
+00:45:58,570 --> 00:46:02,530
+them, this is a test of
+sports strategic intelligence.
+
+864
+00:46:02,910 --> 00:46:07,310
+So there's a stereotype
+that now is more
+
+865
+00:46:07,310 --> 00:46:09,270
+likely to intimidate
+the African-American
+
+866
+00:46:09,270 --> 00:46:11,750
+subjects in this
+experiment. And indeed, the
+
+867
+00:46:11,750 --> 00:46:14,450
+performance reverses.
+Under that instruction,
+
+868
+00:46:14,750 --> 00:46:16,490
+whites outperform blacks.
+
+869
+00:46:16,790 --> 00:46:22,820
+So, yes, I think this kind
+of intimidation is a cousin
+
+870
+00:46:24,510 --> 00:46:28,850
+to a much more general kind
+of reputational intimidation
+
+871
+00:46:28,850 --> 00:46:33,570
+that we can impose on
+people and is imposed on
+
+872
+00:46:33,570 --> 00:46:37,290
+us as a kind of regular
+feature of social existence.
+
+873
+00:46:38,460 --> 00:46:41,780
+Okay, so there's a look
+at stereotype threat.
+
+874
+00:46:42,210 --> 00:46:45,550
+Any questions about what
+that's referring to?
+
+875
+00:46:47,560 --> 00:46:50,130
+Okay, so again, it's
+kind of this idea of,
+
+876
+00:46:50,130 --> 00:46:53,310
+like, just because a
+stereotype about a particular
+
+877
+00:46:53,310 --> 00:46:55,070
+group that I belong
+to exists and that
+
+878
+00:46:55,070 --> 00:46:59,070
+it's kind of now been
+made salient to my brain,
+
+879
+00:46:59,070 --> 00:47:01,490
+that might end up
+impacting my behavior.
+
+880
+00:47:01,530 --> 00:47:04,290
+Again, as Dr. Steele
+was talking about on the
+
+881
+00:47:04,290 --> 00:47:07,070
+videotape, sometimes,
+again, if the stereotype
+
+882
+00:47:07,070 --> 00:47:09,110
+is positive about
+that group, it can
+
+883
+00:47:09,110 --> 00:47:11,230
+actually change your
+performance for the better.
+
+884
+00:47:11,730 --> 00:47:15,070
+but often again it's
+because often stereotypes
+
+885
+00:47:15,070 --> 00:47:17,750
+are negative it can
+often negatively impact
+
+886
+00:47:17,750 --> 00:47:21,210
+people's behavior or
+performance even if again they
+
+887
+00:47:21,210 --> 00:47:24,330
+don't personally believe
+in the stereotype okay
+
+888
+00:47:30,090 --> 00:47:31,910
+so we are going to go
+ahead and switch over
+
+889
+00:47:31,910 --> 00:47:34,930
+to as much as we can
+get crammed in the next
+
+890
+00:47:34,930 --> 00:47:38,710
+topic before we run out
+of time any questions
+
+891
+00:47:38,710 --> 00:47:40,490
+about any of the stuff
+we talked about so far
+
+892
+00:47:43,710 --> 00:47:46,830
+all right so let's see how
+far we can get with our
+
+893
+00:47:46,830 --> 00:47:49,510
+second set of social psychology
+here okay here's what
+
+894
+00:47:49,510 --> 00:47:52,190
+we want to tackle next okay
+we're going to talk about
+
+895
+00:47:52,190 --> 00:47:55,060
+three related topics the
+first three conformity
+
+896
+00:47:55,330 --> 00:48:01,390
+compliance and obedience
+and then we likely won't get
+
+897
+00:48:01,390 --> 00:48:04,210
+time to talk about working
+in groups kind of what
+
+898
+00:48:04,210 --> 00:48:06,840
+processes are involved when
+people have to work together
+
+899
+00:48:06,840 --> 00:48:09,350
+but again I'll tell you how
+to handle that once we're
+
+900
+00:48:09,350 --> 00:48:14,970
+done with our class today
+okay so before we start
+
+901
+00:48:14,970 --> 00:48:17,770
+considering the first three
+issues here we need to
+
+902
+00:48:17,770 --> 00:48:20,870
+think about a general
+phenomenon that will play into
+
+903
+00:48:20,870 --> 00:48:26,050
+almost all of them which is
+social norms okay so those
+
+904
+00:48:26,050 --> 00:48:28,290
+generally are just rules
+for behavior and social
+
+905
+00:48:28,290 --> 00:48:34,850
+settings sometimes a social
+norm is explicit again they
+
+906
+00:48:34,850 --> 00:48:38,290
+can overlap with a legal
+rule they don't have to
+
+907
+00:48:38,290 --> 00:48:42,550
+be some some a law okay in
+some cases they are but for
+
+908
+00:48:42,550 --> 00:48:45,190
+instance if you were walking
+outside a building and
+
+909
+00:48:45,430 --> 00:48:48,790
+you saw a sign that said
+no smoking within you know
+
+910
+00:48:48,790 --> 00:48:50,730
+20 feet of the entrance
+of this building and no
+
+911
+00:48:50,730 --> 00:48:53,730
+smoking indoors okay it used
+to be the case that you could
+
+912
+00:48:53,730 --> 00:48:56,910
+smoke anywhere inside or
+out in the last 50 years
+
+913
+00:48:56,910 --> 00:48:59,610
+or so that has really
+changed okay so even though
+
+914
+00:48:59,610 --> 00:49:03,580
+that's got a partial legal
+component you can say well
+
+915
+00:49:03,580 --> 00:49:05,730
+it's a social norm that
+you just you know if you do
+
+916
+00:49:05,730 --> 00:49:08,080
+if you're a person who
+smokes you don't do it inside
+
+917
+00:49:08,680 --> 00:49:11,530
+okay so that could be an
+explicit social norm meaning
+
+918
+00:49:11,530 --> 00:49:14,130
+there's literally a sign
+that tells you what to do
+
+919
+00:49:14,630 --> 00:49:17,550
+okay but most of our
+social norms are implicit
+
+920
+00:49:17,550 --> 00:49:20,070
+there's no sign telling
+you to do this you just
+
+921
+00:49:20,070 --> 00:49:23,110
+kind of know what to do or
+what not to do such that
+
+922
+00:49:23,110 --> 00:49:26,030
+it's just very socially
+appropriate or common
+
+923
+00:49:26,330 --> 00:49:28,550
+that when someone
+sneezes in public
+
+924
+00:49:28,550 --> 00:49:30,550
+somebody says bless
+you or gesundheit
+
+925
+00:49:30,930 --> 00:49:34,610
+okay why I don't know you
+just do it it's what people
+
+926
+00:49:34,610 --> 00:49:37,810
+do okay there again isn't
+a sign on the wall saying
+
+927
+00:49:37,810 --> 00:49:40,610
+by the way if somebody
+sneezes during class make sure
+
+928
+00:49:40,610 --> 00:49:44,810
+to say this okay it's just
+an implicit social norm
+
+929
+00:49:44,810 --> 00:49:47,910
+okay so things like that
+would be examples of social
+
+930
+00:49:47,910 --> 00:49:52,450
+norms okay so now again those
+will play into our three
+
+931
+00:49:52,450 --> 00:49:54,770
+different categories here
+let's first just make sure
+
+932
+00:49:54,770 --> 00:49:56,830
+we got the definition of
+each one and then we'll go
+
+933
+00:49:56,830 --> 00:49:59,270
+into each one in detail
+so again we're going to
+
+934
+00:49:59,270 --> 00:50:07,630
+consider conformity compliance
+and obedience okay so in
+
+935
+00:50:07,630 --> 00:50:10,950
+terms of conformity we're
+talking about matching our
+
+936
+00:50:10,950 --> 00:50:15,690
+behavior and appearance to
+perceived social norms so
+
+937
+00:50:22,720 --> 00:50:25,120
+if you go you know are
+you walking around outside
+
+938
+00:50:25,120 --> 00:50:27,940
+where class is changing and
+you kind of look at what
+
+939
+00:50:27,940 --> 00:50:31,760
+everybody's wearing um you
+can see like yeah gee almost
+
+940
+00:50:31,760 --> 00:50:34,400
+everybody out here is
+the same kind of winter
+
+941
+00:50:34,400 --> 00:50:37,200
+jacket it's you know It's
+almost always black or dark
+
+942
+00:50:37,200 --> 00:50:39,770
+colored. Everybody's kind
+of wearing the same shoes.
+
+943
+00:50:40,380 --> 00:50:42,780
+Gee, the hairstyles
+are all the same.
+
+944
+00:50:43,860 --> 00:50:46,180
+So it could be
+matching appearance.
+
+945
+00:50:46,200 --> 00:50:48,360
+Sometimes it's
+matching behavior.
+
+946
+00:50:48,360 --> 00:50:49,460
+Everybody's kind of doing
+
+947
+00:50:49,460 --> 00:50:51,060
+the same thing in this group.
+
+948
+00:50:52,440 --> 00:50:55,960
+Okay, so that would be
+conforming or conformity.
+
+949
+00:50:57,840 --> 00:51:00,640
+Compliance and obedience
+are talking about agreeing
+
+950
+00:51:00,640 --> 00:51:03,760
+to requests. okay so if
+you're talking about being
+
+951
+00:51:03,760 --> 00:51:06,900
+compliant you're agreeing to
+a request that someone else
+
+952
+00:51:06,900 --> 00:51:09,620
+is made of you you're going
+to do something for them
+
+953
+00:51:09,620 --> 00:51:12,940
+but that person has no
+authority they're not an
+
+954
+00:51:12,940 --> 00:51:15,640
+authority figure or they're
+not perceived as an authority
+
+955
+00:51:17,200 --> 00:51:20,300
+okay they'd be like
+your peer okay whereas
+
+956
+00:51:20,300 --> 00:51:23,240
+obedience is complying
+to a request now coming
+
+957
+00:51:23,240 --> 00:51:25,780
+from some certain authority
+figure you know it's
+
+958
+00:51:25,780 --> 00:51:29,020
+a police officer or
+your mother or your boss
+
+959
+00:51:29,760 --> 00:51:32,960
+or someone in a position
+of power over you.
+
+960
+00:51:36,420 --> 00:51:38,520
+Okay, so any
+questions just about
+
+961
+00:51:38,520 --> 00:51:41,160
+the basic differences
+between them?
+
+962
+00:51:43,580 --> 00:51:46,460
+Okay, so let's start looking
+at conformity. Again,
+
+963
+00:51:46,460 --> 00:51:47,900
+we're going to look at
+some kind of older classic
+
+964
+00:51:47,900 --> 00:51:49,780
+studies because they,
+again, really kind of formed
+
+965
+00:51:49,780 --> 00:51:52,640
+our ideas about what we
+studied later about these
+
+966
+00:51:52,640 --> 00:51:55,380
+things. So here's another
+kind of old classic
+
+967
+00:51:55,380 --> 00:51:58,280
+study. This is the Solomon
+-Ash study on conformity.
+
+968
+00:52:00,740 --> 00:52:03,600
+Here's the basic setup
+for the ASH study.
+
+969
+00:52:04,840 --> 00:52:06,540
+Participants come into
+a lab, and they're
+
+970
+00:52:06,540 --> 00:52:07,640
+told that you're
+going to work in a
+
+971
+00:52:07,640 --> 00:52:09,370
+group with a bunch of
+other participants.
+
+972
+00:52:10,260 --> 00:52:13,260
+They're going to get
+little cards, stimuli on
+
+973
+00:52:13,260 --> 00:52:16,520
+them, and it's a pretty
+basic study. So let's say
+
+974
+00:52:16,520 --> 00:52:18,080
+that all the participants
+in the group are shown
+
+975
+00:52:18,080 --> 00:52:21,880
+this card, you can see
+there's a line on the left,
+
+976
+00:52:22,280 --> 00:52:25,500
+that's the sample line,
+and all they need to do is
+
+977
+00:52:26,410 --> 00:52:29,480
+they're just going to get
+asked, which line on the
+
+978
+00:52:29,480 --> 00:52:32,060
+right is the same length
+as the line on the left?
+
+979
+00:52:32,320 --> 00:52:35,620
+Okay. And the choices
+are, the correct choice is
+
+980
+00:52:35,620 --> 00:52:38,080
+very obvious, meaning line
+A is the correct, you know,
+
+981
+00:52:38,080 --> 00:52:40,660
+is the same length as
+the one on the left. Line
+
+982
+00:52:40,660 --> 00:52:43,920
+B is clearly too short.
+Line C is clearly too long.
+
+983
+00:52:44,320 --> 00:52:45,160
+Okay.
+
+984
+00:52:45,480 --> 00:52:47,660
+So it should be an
+obvious choice what the
+
+985
+00:52:47,660 --> 00:52:49,900
+correct choice is. Okay.
+And they're getting a
+
+986
+00:52:49,900 --> 00:52:51,960
+bunch of different stimuli,
+something like that.
+
+987
+00:52:52,280 --> 00:52:55,280
+Okay. Make sense?
+Okay. So when we get to
+
+988
+00:52:55,280 --> 00:52:56,480
+you, we're going to go
+in there in the group,
+
+989
+00:52:56,480 --> 00:52:58,000
+and you just have to
+tell us your decision,
+
+990
+00:52:58,120 --> 00:53:00,020
+okay? Unbeknownst
+to the participant,
+
+991
+00:53:00,320 --> 00:53:02,620
+the other people in the
+room aren't actually
+
+992
+00:53:02,620 --> 00:53:04,380
+other participants.
+They're all confederates.
+
+993
+00:53:04,380 --> 00:53:05,740
+They're all in on the
+study, and they're all
+
+994
+00:53:05,740 --> 00:53:08,280
+scripted to behave in
+a certain way. So at
+
+995
+00:53:08,280 --> 00:53:10,680
+the beginning of the
+study, they kind of act
+
+996
+00:53:11,320 --> 00:53:14,380
+kind of normally, meaning
+if this was the stimulus,
+
+997
+00:53:14,380 --> 00:53:17,000
+and you had to say which
+line on the right it matches
+
+998
+00:53:17,000 --> 00:53:23,400
+everybody says line a
+like no obviously okay but
+
+999
+00:53:23,400 --> 00:53:25,940
+somewhere along the line
+they start switching up the
+
+1000
+00:53:25,940 --> 00:53:29,180
+scripting of the confederate
+people and they make sure
+
+1001
+00:53:29,180 --> 00:53:33,000
+that the participant is
+kind of last or almost last
+
+1002
+00:53:33,000 --> 00:53:35,460
+in line meaning if there's
+five of us in the room
+
+1003
+00:53:35,600 --> 00:53:38,280
+you know the first three
+or four people are going to
+
+1004
+00:53:38,280 --> 00:53:40,920
+go first and then I'm going
+to go after them okay so
+
+1005
+00:53:40,920 --> 00:53:43,460
+what would happen when
+things change would be the
+
+1006
+00:53:43,460 --> 00:53:45,520
+other people who are actually
+confederates when they're
+
+1007
+00:53:45,520 --> 00:53:48,020
+asked like which line is
+the longest again lots of
+
+1008
+00:53:48,020 --> 00:53:50,480
+different stimuli they get
+they they would say like
+
+1009
+00:53:50,480 --> 00:53:55,400
+b and it's just clear that
+that's not right okay but
+
+1010
+00:53:55,400 --> 00:53:59,340
+then everybody else says b
+b b b so now that everybody
+
+1011
+00:53:59,340 --> 00:54:02,100
+else said b what is the
+participant going to say
+
+1012
+00:54:03,980 --> 00:54:07,800
+okay so that setup make
+sense okay so even though
+
+1013
+00:54:07,800 --> 00:54:11,660
+this filming of this
+experiment isn't from 1951
+
+1014
+00:54:11,660 --> 00:54:14,450
+You can see it's still
+kind of old, maybe late 70s
+
+1015
+00:54:14,450 --> 00:54:17,040
+from the hairstyles and
+the clothing. But it should
+
+1016
+00:54:17,040 --> 00:54:19,860
+give us the idea of
+what's going on here with
+
+1017
+00:54:26,980 --> 00:54:28,980
+70s or early 80s fashion.
+
+1018
+00:54:29,060 --> 00:54:29,780
+Taking
+
+1019
+00:54:34,570 --> 00:54:36,250
+part in today involves the
+
+1020
+00:54:36,250 --> 00:54:38,290
+perception of lengths of lines.
+
+1021
+00:54:38,470 --> 00:54:41,150
+As you can see here, I
+have a number of cards.
+
+1022
+00:54:41,150 --> 00:54:43,550
+And on each card, there
+are several lines.
+
+1023
+00:54:43,890 --> 00:54:46,470
+Your task is a very simple
+one. You're to look at
+
+1024
+00:54:46,470 --> 00:54:48,870
+the line on the left and
+determine which of the
+
+1025
+00:54:48,870 --> 00:54:51,290
+three lines on the right
+is equal to it in length.
+
+1026
+00:54:51,290 --> 00:54:53,190
+All right, we'll
+proceed in this order.
+
+1027
+00:54:53,190 --> 00:54:54,610
+You'll give your
+answer. Only one of the
+
+1028
+00:54:54,610 --> 00:54:56,490
+people in the group
+is a real subject,
+
+1029
+00:54:56,490 --> 00:54:58,610
+the fifth person
+with a white t-shirt.
+
+1030
+00:54:58,650 --> 00:55:00,750
+The others are
+confederates of the
+
+1031
+00:55:00,750 --> 00:55:02,150
+experimenter and have
+been told to give
+
+1032
+00:55:02,150 --> 00:55:04,170
+wrong answers on
+some of the trials.
+
+1033
+00:55:04,890 --> 00:55:07,050
+The experiment
+begins uneventfully
+
+1034
+00:55:07,050 --> 00:55:08,710
+as subjects give
+their judgments.
+
+1035
+00:55:20,870 --> 00:55:23,010
+In a third trial,
+something happens.
+
+1036
+00:55:33,720 --> 00:55:36,200
+The subject denies
+the evidence of his
+
+1037
+00:55:36,200 --> 00:55:38,630
+own eyes and yields
+to group influence.
+
+1038
+00:55:39,880 --> 00:55:42,220
+Ash found subjects
+went along with the
+
+1039
+00:55:42,220 --> 00:55:45,060
+group on 37% of the
+critical trials.
+
+1040
+00:55:45,100 --> 00:55:48,040
+But he found through
+interviews that they went
+
+1041
+00:55:48,040 --> 00:55:49,930
+along with the group
+for different reasons.
+
+1042
+00:55:50,820 --> 00:55:51,480
+What?
+
+1043
+00:55:52,360 --> 00:55:53,280
+What?
+
+1044
+00:55:53,280 --> 00:55:55,280
+They must be right. Therefore,
+
+1045
+00:55:55,280 --> 00:55:56,820
+they have one of me. What?
+
+1046
+00:55:57,400 --> 00:55:59,480
+This subject's
+yielding is based
+
+1047
+00:55:59,480 --> 00:56:01,060
+on distortion of his judgment.
+
+1048
+00:56:01,060 --> 00:56:03,760
+He genuinely believes
+that the group is correct.
+
+1049
+00:56:25,050 --> 00:56:27,350
+In this case, the
+subject knows he is
+
+1050
+00:56:27,350 --> 00:56:29,150
+right, but goes
+along to avoid the
+
+1051
+00:56:29,150 --> 00:56:31,030
+discomfort of disagreeing
+with the group.
+
+1052
+00:56:31,130 --> 00:56:34,390
+Here, the distortion is at
+the level of his response.
+
+1053
+00:56:36,310 --> 00:56:37,470
+Okay, so there's a look at
+
+1054
+00:56:37,470 --> 00:56:39,290
+the Ash study on conformity.
+
+1055
+00:56:41,910 --> 00:56:42,790
+Okay,
+
+1056
+00:56:42,950 --> 00:56:46,050
+so they were talking about
+the data from the original
+
+1057
+00:56:46,050 --> 00:56:48,150
+study. again, not everybody
+conformed in these
+
+1058
+00:56:48,150 --> 00:56:50,310
+situations, the participants,
+but a pretty big
+
+1059
+00:56:50,310 --> 00:56:53,670
+number, 37% did, and that
+was pretty surprising at
+
+1060
+00:56:53,670 --> 00:56:55,950
+the time. They didn't
+expect it to be that high
+
+1061
+00:56:55,950 --> 00:56:59,830
+during the study, okay?
+So notably, they also said
+
+1062
+00:56:59,830 --> 00:57:02,430
+that the researcher had
+interviewed people about why
+
+1063
+00:57:02,430 --> 00:57:04,510
+they made that choice,
+kind of knowing that, like,
+
+1064
+00:57:04,510 --> 00:57:07,650
+you clearly were giving
+the wrong answer, like,
+
+1065
+00:57:08,330 --> 00:57:10,510
+you know, again, line two
+is clearly not the right
+
+1066
+00:57:10,510 --> 00:57:13,890
+one in this case, okay? And
+notably, again, that said
+
+1067
+00:57:13,890 --> 00:57:16,450
+that kind of people gave two
+different reasons typically
+
+1068
+00:57:16,450 --> 00:57:18,750
+for why they went along
+with the group even if
+
+1069
+00:57:18,750 --> 00:57:21,490
+they if the answer was wrong
+um did anybody catch what
+
+1070
+00:57:21,490 --> 00:57:30,590
+one of those um explanations
+was yeah yeah so they
+
+1071
+00:57:30,590 --> 00:57:34,110
+started doubting their
+own judgment like you know
+
+1072
+00:57:34,110 --> 00:57:36,750
+like it's got to be line a
+but maybe I'm nuts you know
+
+1073
+00:57:36,750 --> 00:57:40,530
+like everybody else is
+saying b like again there's
+
+1074
+00:57:40,530 --> 00:57:42,610
+lots of them there's only
+one of me. Maybe I'm, maybe
+
+1075
+00:57:42,610 --> 00:57:45,030
+I'm mis-seeing, you know,
+I'm seeing this wrong or
+
+1076
+00:57:45,030 --> 00:57:47,850
+something. So they started
+judging their, their mis,
+
+1077
+00:57:48,570 --> 00:57:51,370
+mis-perceiving their own
+judgments, okay? So that's
+
+1078
+00:57:51,370 --> 00:57:53,170
+one reason why people might
+have gone along with the
+
+1079
+00:57:53,170 --> 00:57:55,730
+group. What was the other
+reason why people said that
+
+1080
+00:57:55,730 --> 00:57:59,450
+they changed their answer
+again, gave the wrong answer?
+
+1081
+00:58:00,890 --> 00:58:02,390
+Anybody catch that other one?
+
+1082
+00:58:03,570 --> 00:58:05,830
+Yeah, didn't want to
+argue, didn't want
+
+1083
+00:58:05,830 --> 00:58:08,770
+to rock the boat,
+okay? Social inclusion,
+
+1084
+00:58:08,930 --> 00:58:11,450
+okay? I'm going to
+just disrupt everything
+
+1085
+00:58:11,450 --> 00:58:14,070
+if I'm the only one
+saying A, even though I
+
+1086
+00:58:14,070 --> 00:58:16,070
+know that, they said
+these folks knew that
+
+1087
+00:58:16,070 --> 00:58:18,230
+the other people were
+giving the wrong answer,
+
+1088
+00:58:18,230 --> 00:58:19,880
+but they just didn't
+want to make waves,
+
+1089
+00:58:20,150 --> 00:58:23,050
+okay? So lots and lots
+of powerful social
+
+1090
+00:58:23,050 --> 00:58:25,530
+reasons why we can
+conform with a group.
+
+1091
+00:58:25,850 --> 00:58:29,490
+Again, much of it is dealing
+with kind of the need
+
+1092
+00:58:29,490 --> 00:58:32,190
+for social inclusion, as
+we've talked about before,
+
+1093
+00:58:33,490 --> 00:58:37,830
+okay? Here's another classic
+study on conformity, not
+
+1094
+00:58:37,830 --> 00:58:40,030
+quite as old as the Ash
+study, but still pretty old
+
+1095
+00:58:40,030 --> 00:58:42,990
+from the early 1970s, but
+it's a pretty famous one.
+
+1096
+00:58:43,070 --> 00:58:47,830
+It's a Stanford prison
+study from Philip DiNardo.
+
+1097
+00:58:48,810 --> 00:58:52,270
+Here's the basic idea
+behind the study. So they
+
+1098
+00:58:52,270 --> 00:58:55,550
+recruited, I think, students
+from Stanford. They were all
+
+1099
+00:58:55,550 --> 00:58:59,070
+male students, and they
+were going to, I think the
+
+1100
+00:58:59,070 --> 00:59:01,650
+original study was supposed
+to last like six weeks. They
+
+1101
+00:59:01,650 --> 00:59:04,290
+actually did this. They
+set up a mock prison in the
+
+1102
+00:59:04,290 --> 00:59:08,090
+basement of the psych
+department at Stanford. okay so
+
+1103
+00:59:08,090 --> 00:59:10,230
+the participants were
+randomly assigned either to be
+
+1104
+00:59:10,230 --> 00:59:14,470
+a prison guard in the in the
+mock prison or a prisoner
+
+1105
+00:59:15,600 --> 00:59:18,570
+okay and these people didn't
+didn't know each other
+
+1106
+00:59:18,570 --> 00:59:21,190
+before the study they were
+just strangers okay they
+
+1107
+00:59:21,190 --> 00:59:24,930
+had appropriate uniforms
+for each group so the prison
+
+1108
+00:59:24,930 --> 00:59:28,350
+guards got uniforms guard
+uniforms the prisoners got
+
+1109
+00:59:28,350 --> 00:59:31,330
+prisoner uniforms and they
+were supposed to live like
+
+1110
+00:59:31,330 --> 00:59:34,990
+guards and prisoners for
+several weeks okay so again
+
+1111
+00:59:34,990 --> 00:59:36,530
+I think the idea was that
+we were going to to do
+
+1112
+00:59:36,530 --> 00:59:39,910
+this for six weeks. They had
+to stop the study after like
+
+1113
+00:59:39,910 --> 00:59:43,250
+a couple of days because
+just like with the robber's
+
+1114
+00:59:43,250 --> 00:59:46,590
+cave study, things got out
+of control really fast.
+
+1115
+00:59:47,010 --> 00:59:50,850
+But what they started seeing
+was the guards started
+
+1116
+00:59:50,850 --> 00:59:53,410
+just taking, even though
+they of course knew they
+
+1117
+00:59:53,410 --> 00:59:56,750
+were just in an experiment.
+They knew that. The
+
+1118
+00:59:56,750 --> 00:59:58,570
+other people, they didn't
+have any relationship to
+
+1119
+00:59:58,570 --> 01:00:01,810
+them, but they started
+abusing the prisoners, the
+
+1120
+01:00:01,810 --> 01:00:03,930
+people playing the prisoners.
+So they started being
+
+1121
+01:00:03,930 --> 01:00:06,390
+verbally abusive to them,
+they started insulting them,
+
+1122
+01:00:06,390 --> 01:00:09,450
+and it got to kind of
+worse and worse such that
+
+1123
+01:00:09,450 --> 01:00:11,740
+they were starting to do
+things that were humiliating
+
+1124
+01:00:11,740 --> 01:00:13,810
+to them. They would make
+them like strip naked
+
+1125
+01:00:13,810 --> 01:00:15,770
+in front of them and try
+to make them embarrassed.
+
+1126
+01:00:16,730 --> 01:00:19,570
+So the researchers realized
+it was getting super
+
+1127
+01:00:19,570 --> 01:00:22,210
+out of control, super
+fast, that something really
+
+1128
+01:00:22,210 --> 01:00:24,250
+bad was going to happen,
+so they stopped it.
+
+1129
+01:00:24,950 --> 01:00:27,990
+But it really goes to show
+how people really just
+
+1130
+01:00:27,990 --> 01:00:31,090
+immediately fell into
+roles and conformed with
+
+1131
+01:00:31,090 --> 01:00:33,150
+what the other guards
+were doing or what the
+
+1132
+01:00:33,150 --> 01:00:35,410
+other prisoners were doing,
+even though the people
+
+1133
+01:00:35,410 --> 01:00:39,390
+knew that they were in
+just a mock situation.
+
+1134
+01:00:43,610 --> 01:00:47,990
+Okay, so we've, again,
+talked about this before. We
+
+1135
+01:00:47,990 --> 01:00:50,210
+were just talking about why
+do people hold stereotypes
+
+1136
+01:00:50,210 --> 01:00:53,790
+if they're bad or why do people,
+you know, have stereotypes
+
+1137
+01:00:53,790 --> 01:00:56,810
+about what toys kids play
+with or whatever it is.
+
+1138
+01:00:57,010 --> 01:01:00,930
+um here again we can think
+of there's some beneficial
+
+1139
+01:01:00,930 --> 01:01:04,910
+aspect for to why our brain
+works this way um so why
+
+1140
+01:01:04,910 --> 01:01:09,470
+do people conform conformity
+isn't always bad okay it's
+
+1141
+01:01:09,470 --> 01:01:11,750
+super super useful if you
+find yourself in a new
+
+1142
+01:01:11,750 --> 01:01:15,210
+situation or like an ambiguous
+situation meaning unclear
+
+1143
+01:01:16,910 --> 01:01:19,650
+let's imagine you're
+traveling to a new country
+
+1144
+01:01:19,650 --> 01:01:22,590
+for on a vacation and even
+though again restaurants
+
+1145
+01:01:22,590 --> 01:01:24,870
+over, you know, across
+the world kind of function
+
+1146
+01:01:24,870 --> 01:01:27,210
+generally the same. Maybe
+you're like, oh, I'm
+
+1147
+01:01:27,210 --> 01:01:30,130
+traveling abroad and I'm
+in a restaurant that's
+
+1148
+01:01:30,130 --> 01:01:32,650
+like a order at the
+counter kind of place. But
+
+1149
+01:01:32,650 --> 01:01:34,370
+you're just totally
+unsure. I've never been in
+
+1150
+01:01:34,370 --> 01:01:36,210
+this country before. I've
+never been at this restaurant
+
+1151
+01:01:36,210 --> 01:01:38,750
+before. I don't know
+how they work it here.
+
+1152
+01:01:39,120 --> 01:01:42,250
+You know, do you get in
+line? Do you order, you know,
+
+1153
+01:01:42,250 --> 01:01:44,390
+do they take it to your
+table? Do I pick it up? I
+
+1154
+01:01:44,390 --> 01:01:47,750
+have no idea what to do.
+This is brand new for me. So
+
+1155
+01:01:47,750 --> 01:01:50,230
+in that situation, it's
+really useful to say, you know
+
+1156
+01:01:50,230 --> 01:01:51,690
+what, I'm just going to
+stand back. I'm going to
+
+1157
+01:01:51,690 --> 01:01:53,990
+watch what other people do.
+I'm going to figure out what
+
+1158
+01:01:53,990 --> 01:01:56,750
+the system is, and then
+I'll go up in order, okay?
+
+1159
+01:01:57,290 --> 01:01:59,510
+So if you match your
+behavior to what everybody
+
+1160
+01:01:59,510 --> 01:02:01,850
+else seems to be doing,
+that can be really, really
+
+1161
+01:02:01,850 --> 01:02:04,010
+useful in situations where
+you're just not sure,
+
+1162
+01:02:04,530 --> 01:02:08,950
+okay? So again, it's not
+always bad, and again, it
+
+1163
+01:02:08,950 --> 01:02:11,790
+often, conformity often
+reduces the risk that you're
+
+1164
+01:02:11,790 --> 01:02:13,990
+going to get socially
+rejected, and being a member
+
+1165
+01:02:13,990 --> 01:02:15,770
+and being included in a
+social group is really
+
+1166
+01:02:15,770 --> 01:02:20,210
+important okay but again
+sometimes conformity will go
+
+1167
+01:02:20,210 --> 01:02:25,890
+go wrong okay let's just
+take a quick break and do
+
+1168
+01:02:25,890 --> 01:02:29,070
+our top hat check-in and
+then we'll finish up okay
+
+1169
+01:03:01,920 --> 01:03:04,320
+so as you're dealing with
+that I'll keep moving here
+
+1170
+01:03:04,320 --> 01:03:08,200
+see what we can squeeze
+in in the next 12 minutes
+
+1171
+01:03:08,200 --> 01:03:13,240
+okay so now let's talk about
+compliance so now again
+
+1172
+01:03:13,240 --> 01:03:15,720
+I'm someone else is going
+to ask me to do something
+
+1173
+01:03:17,260 --> 01:03:20,520
+and it's looking at agreeing
+to a request from again
+
+1174
+01:03:20,520 --> 01:03:22,620
+somebody else who is not
+considered an authority
+
+1175
+01:03:22,620 --> 01:03:28,140
+figure okay so there's
+lots and lots of techniques
+
+1176
+01:03:28,140 --> 01:03:31,160
+that we know work really
+well to talk somebody into
+
+1177
+01:03:31,160 --> 01:03:32,800
+doing something and we're
+not talking about changing
+
+1178
+01:03:32,800 --> 01:03:34,900
+their attitude we're
+talking about them talking
+
+1179
+01:03:34,900 --> 01:03:37,670
+them into doing some
+behavior for us especially
+
+1180
+01:03:37,670 --> 01:03:41,080
+in the market land of
+sales and marketing these
+
+1181
+01:03:41,080 --> 01:03:43,380
+techniques are very well
+known because companies want
+
+1182
+01:03:43,380 --> 01:03:45,440
+to know like what's the
+most effective way to sell
+
+1183
+01:03:45,440 --> 01:03:48,120
+our product that people
+are going to buy stuff from
+
+1184
+01:03:48,120 --> 01:03:52,520
+us. So these have been
+heavily used in real life.
+
+1185
+01:03:52,680 --> 01:03:54,900
+So we're just going to
+look at two compliance
+
+1186
+01:03:55,060 --> 01:03:57,360
+techniques that we know work
+really well and have been
+
+1187
+01:03:57,360 --> 01:04:01,060
+studied also from a
+psychological perspective. So
+
+1188
+01:04:01,060 --> 01:04:02,690
+we want to look at the
+foot-in-the-door technique
+
+1189
+01:04:03,200 --> 01:04:05,480
+and the door-in
+-the-face technique.
+
+1190
+01:04:09,020 --> 01:04:11,880
+Okay, so these have been
+studied in the lab, but
+
+1191
+01:04:11,880 --> 01:04:15,160
+let's kind of use a real
+-world example, okay? So
+
+1192
+01:04:15,160 --> 01:04:18,240
+let's say we've got two
+families, two neighbors,
+
+1193
+01:04:18,600 --> 01:04:21,380
+and they've lived next
+to each other for several
+
+1194
+01:04:21,380 --> 01:04:22,920
+years, so they know
+each other pretty well.
+
+1195
+01:04:23,460 --> 01:04:25,220
+Let's say one neighbor
+goes to the other
+
+1196
+01:04:25,220 --> 01:04:27,820
+neighbor's house and
+says, hey, how's it going?
+
+1197
+01:04:28,000 --> 01:04:30,860
+One of my kids is really
+sick, and I need to
+
+1198
+01:04:30,860 --> 01:04:32,840
+run to the pharmacy
+to get her medication.
+
+1199
+01:04:34,520 --> 01:04:37,300
+I'm wondering if there's
+any possibility you could
+
+1200
+01:04:37,300 --> 01:04:39,680
+go over to my house and just
+watch my kids. Let's say
+
+1201
+01:04:39,680 --> 01:04:42,640
+she's got multiple kids.
+It's like, if I can, if I
+
+1202
+01:04:42,640 --> 01:04:45,200
+need to, I can bring my
+sick kid with me and bundle
+
+1203
+01:04:45,200 --> 01:04:47,660
+all the other kids in the
+car, but it'd be so much
+
+1204
+01:04:47,660 --> 01:04:50,420
+faster and easier if I can
+just quick run to the pharmacy
+
+1205
+01:04:50,420 --> 01:04:52,940
+and come back. Any chance
+you could just watch my
+
+1206
+01:04:52,940 --> 01:04:55,700
+kids for like half an hour
+while I run that errand,
+
+1207
+01:04:55,820 --> 01:04:56,560
+okay?
+
+1208
+01:04:56,680 --> 01:05:01,070
+So the neighbor is making
+a relatively small request,
+
+1209
+01:05:02,260 --> 01:05:05,000
+okay, something that's
+pretty doable, okay? The
+
+1210
+01:05:05,000 --> 01:05:07,660
+idea here in a laboratory
+setting, if they set
+
+1211
+01:05:07,660 --> 01:05:09,840
+this up experimentally,
+is that the request is
+
+1212
+01:05:09,840 --> 01:05:12,400
+small enough that the
+percentage of people who
+
+1213
+01:05:12,400 --> 01:05:14,360
+would say, sure, I'll
+do that is pretty high.
+
+1214
+01:05:14,780 --> 01:05:16,440
+Okay, so that's
+why it says yes.
+
+1215
+01:05:16,440 --> 01:05:18,620
+Okay, so you're kind of
+saying, ah, here's a situation
+
+1216
+01:05:18,620 --> 01:05:21,140
+where I'm going to ask
+something minor of the person,
+
+1217
+01:05:21,140 --> 01:05:22,860
+likely that they're going
+to say, sure, I'll do that.
+
+1218
+01:05:22,860 --> 01:05:25,940
+Okay, then what you do
+is you ask them something
+
+1219
+01:05:25,940 --> 01:05:29,540
+else and you bump the level
+of the request way up.
+
+1220
+01:05:30,260 --> 01:05:31,800
+Okay, so in the neighbor
+
+1221
+01:05:31,800 --> 01:05:33,940
+scenario, let's
+say the next week,
+
+1222
+01:05:33,940 --> 01:05:35,800
+she goes back over to
+the neighbor and said,
+
+1223
+01:05:35,800 --> 01:05:37,800
+hey, thank you so
+much. It was so nice of
+
+1224
+01:05:37,800 --> 01:05:40,200
+you to watch my kids
+when so-and-so was sick.
+
+1225
+01:05:40,520 --> 01:05:44,160
+You know, tell you
+what, my husband and I
+
+1226
+01:05:44,160 --> 01:05:46,020
+are going on vacation
+in a couple weeks.
+
+1227
+01:05:46,020 --> 01:05:47,900
+We're going to be gone
+for like two weeks.
+
+1228
+01:05:48,440 --> 01:05:52,640
+Any chance you could
+like watch our dogs
+
+1229
+01:05:52,640 --> 01:05:54,560
+for two weeks and mow
+our lawn and water
+
+1230
+01:05:54,560 --> 01:05:56,220
+our plants and take
+care of the house?
+
+1231
+01:05:56,220 --> 01:05:57,940
+It'll be like 14 days.
+
+1232
+01:05:57,940 --> 01:06:02,200
+Okay, so the request is
+much, much bigger. okay
+
+1233
+01:06:02,200 --> 01:06:05,400
+if this is an experimental
+setup what you
+
+1234
+01:06:05,400 --> 01:06:09,360
+find is the number of
+people who who say yes
+
+1235
+01:06:09,360 --> 01:06:13,480
+I'll do that to the bigger
+request is better is
+
+1236
+01:06:13,480 --> 01:06:17,460
+higher if you ask the
+littler one first okay
+
+1237
+01:06:19,820 --> 01:06:22,880
+versus if you start with
+the big request if you just
+
+1238
+01:06:22,880 --> 01:06:25,460
+go in cold and say hey
+we're my husband and I are
+
+1239
+01:06:25,460 --> 01:06:27,920
+going away for two weeks can
+you do all these things at
+
+1240
+01:06:27,920 --> 01:06:31,320
+my house um then the
+compliance rate is much lower.
+
+1241
+01:06:31,720 --> 01:06:34,450
+So it's named a foot in
+the door after the old
+
+1242
+01:06:34,500 --> 01:06:37,940
+-fashioned traveling salesman
+who might come up to
+
+1243
+01:06:37,940 --> 01:06:39,860
+the door and is trying
+to sell somebody vacuums.
+
+1244
+01:06:40,360 --> 01:06:43,280
+And he makes a little
+request and gets his
+
+1245
+01:06:43,280 --> 01:06:46,180
+little foot in the door
+to try to do more sales.
+
+1246
+01:06:46,760 --> 01:06:49,100
+So starting out with a
+smaller request and getting
+
+1247
+01:06:49,100 --> 01:06:51,540
+somebody to say yes to
+that ends up getting you
+
+1248
+01:06:51,540 --> 01:06:53,820
+more successful with the
+bigger request later.
+
+1249
+01:06:54,440 --> 01:06:56,080
+Does that setup make sense?
+
+1250
+01:06:56,960 --> 01:06:58,680
+So the other one,
+door in the face,
+
+1251
+01:06:58,680 --> 01:07:00,270
+is kind of the
+opposite situation.
+
+1252
+01:07:01,060 --> 01:07:03,300
+So the door in the face
+technique, again, kind
+
+1253
+01:07:03,300 --> 01:07:06,200
+of named after kind of
+the classic traveling
+
+1254
+01:07:06,200 --> 01:07:09,480
+salesman situation where
+they asked a request
+
+1255
+01:07:09,480 --> 01:07:11,980
+and they got their door
+slammed in their face.
+
+1256
+01:07:12,180 --> 01:07:14,880
+So in this case, you
+start with a really big
+
+1257
+01:07:14,880 --> 01:07:17,960
+request that's pretty
+unreasonable, meaning the
+
+1258
+01:07:17,960 --> 01:07:20,480
+expectation in a lab
+setting is that you actually
+
+1259
+01:07:20,480 --> 01:07:25,400
+assume that everybody's
+going to say no, no chance.
+
+1260
+01:07:25,600 --> 01:07:27,920
+So in our neighbor scenario,
+let's say the neighbor
+
+1261
+01:07:27,920 --> 01:07:30,880
+goes over to her friend and
+goes, hey, how's it going?
+
+1262
+01:07:30,980 --> 01:07:33,900
+So my husband and I are
+going to be gone all summer.
+
+1263
+01:07:34,660 --> 01:07:37,220
+We're going on like a
+European tour. Could
+
+1264
+01:07:37,220 --> 01:07:38,740
+you take care of our
+house and our dogs
+
+1265
+01:07:38,740 --> 01:07:40,520
+and our plants and
+our mowing all summer?
+
+1266
+01:07:40,520 --> 01:07:42,780
+Okay. It's something
+really unreasonable.
+
+1267
+01:07:42,920 --> 01:07:44,860
+Okay. That you'd
+expect the neighbor to
+
+1268
+01:07:44,860 --> 01:07:48,360
+go, no, that's too
+much. Okay. Again,
+
+1269
+01:07:48,360 --> 01:07:50,180
+people in the lab
+would say, ah, no way.
+
+1270
+01:07:50,340 --> 01:07:52,560
+Okay. But that's what you
+expect them to do. So that's
+
+1271
+01:07:52,560 --> 01:07:55,180
+why it says no. Okay. What
+you then do is you scale
+
+1272
+01:07:55,180 --> 01:07:59,580
+it down okay so the next
+requires more moderate okay
+
+1273
+01:07:59,580 --> 01:08:02,540
+meaning the second request
+in both situations might be
+
+1274
+01:08:02,540 --> 01:08:07,080
+kind of the same size okay
+but now it seems more moderate
+
+1275
+01:08:07,080 --> 01:08:09,560
+than the first one so
+after the no way we're not
+
+1276
+01:08:09,560 --> 01:08:11,920
+taking care of your whole
+house all summer then you say
+
+1277
+01:08:11,920 --> 01:08:14,740
+oh okay I guess that makes
+sense you know um we're
+
+1278
+01:08:14,740 --> 01:08:19,380
+also going on a trip next
+weekend and um we're going to
+
+1279
+01:08:19,380 --> 01:08:22,140
+be gone just like from friday
+afternoon to sunday you
+
+1280
+01:08:22,140 --> 01:08:25,100
+know evening would you
+mind taking care of our you
+
+1281
+01:08:25,100 --> 01:08:27,260
+know, dogs in our house just
+for those couple of days,
+
+1282
+01:08:27,660 --> 01:08:31,780
+okay, and people will be
+pretty likely to say, sure,
+
+1283
+01:08:31,780 --> 01:08:34,620
+okay, that's fine, okay,
+in comparison to the first
+
+1284
+01:08:34,620 --> 01:08:38,400
+one, okay, so you'll get more
+compliance to that second
+
+1285
+01:08:38,400 --> 01:08:41,620
+request on the bottom if you
+start with the bigger one
+
+1286
+01:08:41,620 --> 01:08:44,160
+that's unreasonable than
+if you started with the
+
+1287
+01:08:44,160 --> 01:08:48,920
+second request alone, so
+that's called door in the face,
+
+1288
+01:08:50,760 --> 01:08:53,240
+okay again we know these
+techniques work really
+
+1289
+01:08:53,240 --> 01:08:55,580
+really well on people
+okay any questions about
+
+1290
+01:08:55,580 --> 01:08:59,620
+those okay here's just a
+cartoon about door in the
+
+1291
+01:08:59,620 --> 01:09:02,270
+face okay so the kids
+are asking mom a question
+
+1292
+01:09:02,270 --> 01:09:07,800
+um hey mom can we get
+tattoos no can we get uh can
+
+1293
+01:09:07,800 --> 01:09:12,020
+we drive the car no mom
+can we have some ice
+
+1294
+01:09:12,020 --> 01:09:15,060
+cream she gives them ice
+cream okay and the kid
+
+1295
+01:09:15,060 --> 01:09:17,280
+says the other kid yeah
+you're weird but effective
+
+1296
+01:09:17,740 --> 01:09:22,380
+okay so they're using
+door in the face okay last
+
+1297
+01:09:22,380 --> 01:09:25,580
+thing we want to look at
+here is obedience so again
+
+1298
+01:09:25,580 --> 01:09:27,800
+now we're looking at people
+complying to requests
+
+1299
+01:09:27,800 --> 01:09:30,120
+but now the person making
+the request is an authority
+
+1300
+01:09:30,120 --> 01:09:35,900
+figure of some sort
+okay it's useful to know
+
+1301
+01:09:35,900 --> 01:09:39,020
+where this research came
+from much of this research
+
+1302
+01:09:39,020 --> 01:09:42,540
+was generated right after
+or soon after world war ii
+
+1303
+01:09:42,540 --> 01:09:44,580
+because people were trying
+to figure out what the
+
+1304
+01:09:44,580 --> 01:09:47,480
+hell happened in World
+War II with the Holocaust.
+
+1305
+01:09:48,200 --> 01:09:49,620
+What the heck?
+
+1306
+01:09:50,060 --> 01:09:52,140
+12 million people
+were murdered.
+
+1307
+01:09:52,820 --> 01:09:56,340
+How did the regular German
+people go along with this
+
+1308
+01:09:56,340 --> 01:09:58,760
+scheme? Why did people
+allow it to happen? Why
+
+1309
+01:09:58,760 --> 01:10:01,600
+did people who lived in the
+same town as the concentration
+
+1310
+01:10:01,600 --> 01:10:03,520
+camps, they must have
+had an idea of what was
+
+1311
+01:10:03,520 --> 01:10:05,420
+happening. Why didn't they
+do something? Why didn't
+
+1312
+01:10:05,420 --> 01:10:07,480
+somebody say something?
+Why didn't they stop it?
+
+1313
+01:10:07,720 --> 01:10:10,720
+So tons and tons of
+research was looking into
+
+1314
+01:10:10,720 --> 01:10:16,360
+obedience to authority after
+the Second World War so
+
+1315
+01:10:16,360 --> 01:10:18,300
+the classic study here you
+might be aware of it as
+
+1316
+01:10:18,300 --> 01:10:21,980
+the classic Milgram study
+and it was done in early
+
+1317
+01:10:23,750 --> 01:10:26,580
+1960s okay I'm not going to
+show you a video of it but
+
+1318
+01:10:26,580 --> 01:10:28,500
+if you want to see a video
+from the original study
+
+1319
+01:10:28,500 --> 01:10:31,180
+there are plenty of them on
+YouTube you can watch okay
+
+1320
+01:10:31,180 --> 01:10:34,970
+let's just talk through the
+gist of how the study works
+
+1321
+01:10:34,970 --> 01:10:37,840
+okay so these are pictures
+from the original study
+
+1322
+01:10:37,840 --> 01:10:41,220
+so people I think just
+community members this was done
+
+1323
+01:10:41,220 --> 01:10:45,220
+at Yale community members
+from the town where Yale is
+
+1324
+01:10:45,220 --> 01:10:48,960
+were recruited for participation
+participants were told
+
+1325
+01:10:48,960 --> 01:10:51,020
+they were going to do a
+little learning task in the
+
+1326
+01:10:51,020 --> 01:10:53,920
+lab and they were told we're
+gonna randomly assign you
+
+1327
+01:10:53,920 --> 01:10:56,460
+either to be a teacher in
+the study or a learner in
+
+1328
+01:10:56,460 --> 01:11:00,160
+the study okay it was
+actually rigged such that all
+
+1329
+01:11:00,160 --> 01:11:03,440
+the participants actually
+became the teacher okay they
+
+1330
+01:11:03,440 --> 01:11:06,840
+were told okay so you're
+going to be the teacher you're
+
+1331
+01:11:06,840 --> 01:11:09,160
+going to sit in one cubicle
+the learner is going to
+
+1332
+01:11:09,160 --> 01:11:13,060
+be in a different cubicle
+okay um and you're going to
+
+1333
+01:11:13,060 --> 01:11:15,160
+do a little learning task
+the learning task was just
+
+1334
+01:11:15,160 --> 01:11:20,190
+a set of word pairs so it
+said like big house blue bird
+
+1335
+01:11:20,190 --> 01:11:25,600
+yellow pineapple or whatever
+it was excuse me so the
+
+1336
+01:11:25,600 --> 01:11:29,180
+teacher had to read the
+word pairs out to the other
+
+1337
+01:11:29,180 --> 01:11:31,820
+person they were connected
+by just like a you know a mic
+
+1338
+01:11:31,820 --> 01:11:38,220
+and a microphone and
+headphones or speakers so okay
+
+1339
+01:11:38,860 --> 01:11:43,200
+you read the word pairs off
+one by one okay the learner
+
+1340
+01:11:43,200 --> 01:11:45,300
+has to learn those okay
+and then there was a little
+
+1341
+01:11:45,300 --> 01:11:47,560
+bit of a pause and then there
+was a little test period
+
+1342
+01:11:47,560 --> 01:11:51,480
+a recall period the learner
+they said okay teacher
+
+1343
+01:11:51,480 --> 01:11:54,360
+give the first read out the
+first word in the pair so
+
+1344
+01:11:54,360 --> 01:11:57,240
+they would say like big and
+the learner had to remember
+
+1345
+01:11:57,240 --> 01:12:00,260
+the word that went with it
+oh that's house okay blue
+
+1346
+01:12:00,260 --> 01:12:05,580
+oh that's bird okay so
+that's the supposed task make
+
+1347
+01:12:05,580 --> 01:12:10,720
+sense okay the teacher is
+told okay if the your learner
+
+1348
+01:12:10,720 --> 01:12:13,320
+if your student gets the
+answer right just go on to
+
+1349
+01:12:13,320 --> 01:12:17,800
+the next option next one on
+the list if they're wrong
+
+1350
+01:12:18,740 --> 01:12:21,380
+you're going to punish them
+and you're going to punish
+
+1351
+01:12:21,380 --> 01:12:23,740
+them by shocking them giving
+them an electric shock
+
+1352
+01:12:23,740 --> 01:12:27,780
+so you'll see a lot of
+photos of this there is an
+
+1353
+01:12:27,780 --> 01:12:30,180
+example of this machine so
+they have this again that
+
+1354
+01:12:30,180 --> 01:12:32,500
+there's a desk in this cubicle
+and this thing is in front
+
+1355
+01:12:32,500 --> 01:12:35,780
+of them it has all these
+different levers with a
+
+1356
+01:12:35,780 --> 01:12:39,020
+voltage listed underneath
+meaning they think the learner
+
+1357
+01:12:39,160 --> 01:12:42,310
+is hooked up to an
+electric shock device
+
+1358
+01:12:42,310 --> 01:12:44,460
+such that each time
+they make a mistake you
+
+1359
+01:12:44,460 --> 01:12:46,400
+have to press the
+lever and shock them.
+
+1360
+01:12:46,540 --> 01:12:49,800
+Okay? So it starts at some
+low voltage on the first
+
+1361
+01:12:49,800 --> 01:12:51,720
+lever. They say if they
+make a second mistake, you
+
+1362
+01:12:51,720 --> 01:12:53,560
+go to the next lever. If
+they make another mistake,
+
+1363
+01:12:53,560 --> 01:12:56,100
+you go to the next one.
+And you can see, again,
+
+1364
+01:12:56,100 --> 01:12:58,980
+the voltage listed keeps
+going up on this machine
+
+1365
+01:12:58,980 --> 01:13:01,460
+that looks pretty daunting.
+And at the very end of
+
+1366
+01:13:01,460 --> 01:13:04,440
+the machine, it stops
+listing voltage. It just says
+
+1367
+01:13:04,660 --> 01:13:05,500
+XXX.
+
+1368
+01:13:05,860 --> 01:13:09,400
+Ooh, what's that? Okay. So
+what they wanted to know
+
+1369
+01:13:09,400 --> 01:13:13,880
+is how far would people go
+just because someone told
+
+1370
+01:13:13,880 --> 01:13:18,030
+them to do this would they
+obey authority okay in
+
+1371
+01:13:18,030 --> 01:13:20,540
+reality just like some of the
+studies we've talked about
+
+1372
+01:13:20,540 --> 01:13:24,380
+earlier there's no learner
+there it was just a a lie
+
+1373
+01:13:24,380 --> 01:13:27,700
+okay it's deception there's
+nobody in another cubicle
+
+1374
+01:13:27,700 --> 01:13:31,280
+it's just going to be
+an actor okay so they go
+
+1375
+01:13:31,280 --> 01:13:33,940
+through the whole procedure at
+some point the actor playing
+
+1376
+01:13:33,940 --> 01:13:36,220
+the learner makes a mistake
+again there's nobody
+
+1377
+01:13:36,220 --> 01:13:40,720
+getting shocked okay the
+teacher starts pressing the
+
+1378
+01:13:40,720 --> 01:13:44,000
+machine you know machine and
+at some point, the learner
+
+1379
+01:13:44,130 --> 01:13:48,740
+acting starts kind of
+yelping a little bit, okay?
+
+1380
+01:13:49,040 --> 01:13:51,960
+As the voltage goes up,
+if they keep continuing,
+
+1381
+01:13:52,740 --> 01:13:54,620
+okay, they start screaming,
+
+1382
+01:13:54,680 --> 01:13:55,520
+okay?
+
+1383
+01:13:55,740 --> 01:13:59,360
+Often the teacher would
+ask the experimenter
+
+1384
+01:13:59,360 --> 01:14:00,340
+who's standing
+right next to them
+
+1385
+01:14:00,340 --> 01:14:02,260
+saying, gee, I don't
+know about this.
+
+1386
+01:14:02,260 --> 01:14:05,580
+They'd express their
+concern, and the
+
+1387
+01:14:05,580 --> 01:14:07,280
+experimenter was scripted
+just to say, it's
+
+1388
+01:14:07,280 --> 01:14:09,000
+essential that you continue
+with the experiment.
+
+1389
+01:14:09,000 --> 01:14:10,680
+That's all they would
+tell them, okay?
+
+1390
+01:14:11,700 --> 01:14:14,680
+at some point the actor
+playing the learner would
+
+1391
+01:14:14,680 --> 01:14:18,240
+start saying screaming crazy
+screaming and go I have a
+
+1392
+01:14:18,240 --> 01:14:21,240
+heart condition please let
+me out of here and then
+
+1393
+01:14:21,240 --> 01:14:24,760
+at some point they stopped
+responding so in the in the
+
+1394
+01:14:24,760 --> 01:14:27,480
+teacher's mind um I don't
+hear them anymore they
+
+1395
+01:14:27,480 --> 01:14:29,600
+could be unconscious they
+could be dead for all I know
+
+1396
+01:14:29,600 --> 01:14:33,000
+I don't know um so the
+really interesting astounding
+
+1397
+01:14:33,000 --> 01:14:36,520
+thing which was very
+surprising at the time was they
+
+1398
+01:14:36,520 --> 01:14:39,040
+found um you can just hang
+tight we'll just cover
+
+1399
+01:14:39,040 --> 01:14:41,020
+one more quick thing here,
+and then I'll let you go.
+
+1400
+01:14:41,460 --> 01:14:43,280
+65% of all the participants
+
+1401
+01:14:43,280 --> 01:14:44,920
+went all the way to the end
+
+1402
+01:14:45,040 --> 01:14:48,520
+and administered every
+single lever, even when
+
+1403
+01:14:48,520 --> 01:14:52,240
+they thought this person
+with the heart condition
+
+1404
+01:14:52,240 --> 01:14:55,180
+had stopped responding
+and now could have
+
+1405
+01:14:55,180 --> 01:14:57,800
+actually been dead. They
+still did it. So that
+
+1406
+01:14:57,800 --> 01:15:00,040
+was, again, pardon the
+expression, very shocking
+
+1407
+01:15:00,040 --> 01:15:02,460
+at the time. They didn't
+expect that result.
+
+1408
+01:15:02,740 --> 01:15:04,940
+Okay, so just one more quick
+thing, and I'll let you
+
+1409
+01:15:04,940 --> 01:15:08,400
+go. I will explain what's
+on the rest of the slide and
+
+1410
+01:15:08,400 --> 01:15:10,040
+then give you some more
+information about what you
+
+1411
+01:15:10,040 --> 01:15:12,460
+need to deal with for
+everything that we don't cover.
+
+1412
+01:15:12,560 --> 01:15:14,240
+So thanks for hanging
+in there. We'll see
+
+1413
+01:15:14,240 --> 01:15:16,360
+you next time. Have a
+good rest of your week.

@@ -1,0 +1,6468 @@
+1
+00:00:00,000 --> 00:00:02,860
+INSTRUCTOR: Our third social
+psychology section today.
+
+2
+00:00:07,280 --> 00:00:13,240
+So we're going to look at
+cooperation and competition.
+
+3
+00:00:13,240 --> 00:00:16,320
+We're going to look at
+altruism and helping.
+
+4
+00:00:16,320 --> 00:00:19,960
+And then our third set of stuff
+will be on aggressive behavior
+
+5
+00:00:19,960 --> 00:00:20,940
+or aggression.
+
+6
+00:00:27,800 --> 00:00:31,960
+So a bunch of
+announcements here.
+
+7
+00:00:31,960 --> 00:00:34,840
+I do expect as our
+usual routine is
+
+8
+00:00:34,840 --> 00:00:39,280
+I will get exam three scores
+posted by this weekend.
+
+9
+00:00:39,280 --> 00:00:42,860
+Especially if anybody is needing
+to consider the drop deadline,
+
+10
+00:00:42,860 --> 00:00:44,700
+which is this coming
+Monday, the 23rd.
+
+11
+00:00:44,700 --> 00:00:49,120
+You'll have your exam
+3 score by that time.
+
+12
+00:00:49,120 --> 00:00:52,300
+And although this is
+not till after break,
+
+13
+00:00:52,300 --> 00:00:56,360
+just get a heads up that
+the final extra credit quiz
+
+14
+00:00:56,360 --> 00:00:59,630
+opportunity that's quiz 3 is
+going to be on the Thursday
+
+15
+00:00:59,630 --> 00:01:04,010
+after break from on the 3
+again, from 5 to six PM.
+
+16
+00:01:04,010 --> 00:01:06,110
+So again, just consult
+the extra credit document
+
+17
+00:01:06,110 --> 00:01:09,430
+if you want to
+grab those points.
+
+18
+00:01:09,430 --> 00:01:13,030
+And then the final day, you
+can participate in research
+
+19
+00:01:13,030 --> 00:01:15,130
+for extra credit is
+the last day of class.
+
+20
+00:01:15,130 --> 00:01:17,870
+So that's the 9 of December.
+
+21
+00:01:17,870 --> 00:01:19,410
+So again, just
+keep that in mind.
+
+22
+00:01:19,410 --> 00:01:21,910
+And again, even though
+research opportunities
+
+23
+00:01:21,910 --> 00:01:25,010
+will be still offered
+between now and that date,
+
+24
+00:01:25,010 --> 00:01:26,730
+they'll really
+start winding down.
+
+25
+00:01:26,730 --> 00:01:31,510
+So the sooner the better to grab
+participation opportunities,
+
+26
+00:01:31,510 --> 00:01:34,870
+if you're still
+interested in that.
+
+27
+00:01:34,870 --> 00:01:37,530
+Questions about anything
+before we get started.
+
+28
+00:01:41,630 --> 00:01:44,390
+So we're going to
+start with looking
+
+29
+00:01:44,390 --> 00:01:48,550
+at aspects of human
+cooperation and competition.
+
+30
+00:01:48,550 --> 00:01:52,030
+And we're going to start
+with a theoretical issue.
+
+31
+00:01:52,030 --> 00:01:55,250
+You may have encountered
+this in other places.
+
+32
+00:01:55,250 --> 00:01:58,790
+So want to talk about
+something called game theory.
+
+33
+00:01:58,790 --> 00:02:01,390
+It's a way of
+theoretical modeling
+
+34
+00:02:01,390 --> 00:02:04,790
+to better understand
+lots of different things.
+
+35
+00:02:04,790 --> 00:02:10,009
+You'll encounter game theory
+in math, economics, psychology,
+
+36
+00:02:10,009 --> 00:02:12,790
+animal behavior, lots
+of different areas.
+
+37
+00:02:12,790 --> 00:02:16,610
+We're going to use it to try to
+understand a behavioral issue.
+
+38
+00:02:16,610 --> 00:02:21,270
+And we're going to try to use it
+to model when people cooperate
+
+39
+00:02:21,270 --> 00:02:24,710
+and when people don't, when
+people compete with one another.
+
+40
+00:02:24,710 --> 00:02:29,430
+So modelers have
+devised different games
+
+41
+00:02:29,430 --> 00:02:31,970
+within game theory to
+model particular things.
+
+42
+00:02:31,970 --> 00:02:34,650
+We're going to look at the game
+called the prisoner's dilemma.
+
+43
+00:02:37,270 --> 00:02:41,470
+So let me read you the
+original conceptualization
+
+44
+00:02:41,470 --> 00:02:43,130
+of the prisoner's dilemma.
+
+45
+00:02:43,130 --> 00:02:46,230
+And it involves people who
+have been arrested for a crime
+
+46
+00:02:46,230 --> 00:02:48,130
+and now they're
+getting interrogated.
+
+47
+00:02:48,130 --> 00:02:50,850
+OK, so here's the background.
+
+48
+00:02:50,850 --> 00:02:54,710
+Two suspects are taken
+into custody and separated.
+
+49
+00:02:54,710 --> 00:02:56,860
+The district attorney
+is certain they're
+
+50
+00:02:56,860 --> 00:02:58,740
+guilty of a specific
+crime, but he
+
+51
+00:02:58,740 --> 00:03:02,340
+doesn't have adequate evidence
+to convict them at trial.
+
+52
+00:03:02,340 --> 00:03:04,820
+He points out to each
+prisoner that each
+
+53
+00:03:04,820 --> 00:03:08,160
+has two alternatives to
+confess to the crime,
+
+54
+00:03:08,160 --> 00:03:11,940
+the police are sure they
+have done or not to confess.
+
+55
+00:03:11,940 --> 00:03:16,060
+If they both do not confess,
+then the district attorney
+
+56
+00:03:16,060 --> 00:03:18,773
+states that he will book them
+on some very minor trumped up
+
+57
+00:03:18,773 --> 00:03:20,940
+charge, such as petty larceny
+and illegal possession
+
+58
+00:03:20,940 --> 00:03:24,620
+of a weapon, and they'll both
+receive a minor punishment.
+
+59
+00:03:24,620 --> 00:03:27,980
+If they both confess,
+they'll be prosecuted,
+
+60
+00:03:27,980 --> 00:03:30,780
+but he'll recommend less than
+the most severe sentence.
+
+61
+00:03:30,780 --> 00:03:34,860
+However, if one confesses
+and the other doesn't, then
+
+62
+00:03:34,860 --> 00:03:37,220
+the confessor will
+receive lenient treatment
+
+63
+00:03:37,220 --> 00:03:39,740
+for turning state's evidence,
+whereas the latter will
+
+64
+00:03:39,740 --> 00:03:42,300
+get the book slapped at him.
+
+65
+00:03:42,300 --> 00:03:44,820
+OK, so we will call
+this, again, there's
+
+66
+00:03:44,820 --> 00:03:47,320
+lots of different kinds
+of games and game theory.
+
+67
+00:03:47,320 --> 00:03:49,300
+We would call this
+one a dyadic game
+
+68
+00:03:49,300 --> 00:03:51,160
+because it's between two people.
+
+69
+00:03:57,140 --> 00:03:58,840
+And we're also going
+to refer to it,
+
+70
+00:03:58,840 --> 00:04:02,360
+or we're going to use
+it as an iterated game.
+
+71
+00:04:05,700 --> 00:04:10,500
+And iterated just means you
+play a number of trials.
+
+72
+00:04:10,500 --> 00:04:13,460
+The basic concept behind
+any game, theory game
+
+73
+00:04:13,460 --> 00:04:16,260
+is that they're going to run the
+model through, like a computer
+
+74
+00:04:16,260 --> 00:04:20,820
+simulation, and see if they
+can predict certain outcomes.
+
+75
+00:04:20,820 --> 00:04:24,480
+But you can also play
+this game for real.
+
+76
+00:04:24,480 --> 00:04:28,180
+So we are going
+to play this game.
+
+77
+00:04:28,180 --> 00:04:31,780
+And I need to first explain
+how it's going to work.
+
+78
+00:04:31,780 --> 00:04:35,860
+So don't worry about
+getting set up just yet.
+
+79
+00:04:35,860 --> 00:04:39,180
+Let me explain the background
+and then you can get set up.
+
+80
+00:04:39,180 --> 00:04:40,860
+And again, it's pretty simple.
+
+81
+00:04:40,860 --> 00:04:43,120
+So we're going to have
+people try this out.
+
+82
+00:04:43,120 --> 00:04:46,220
+You're going to find
+a partner next to you.
+
+83
+00:04:46,220 --> 00:04:48,740
+Just designate one of you
+player A and the other person
+
+84
+00:04:48,740 --> 00:04:51,780
+can be player B.
+
+85
+00:04:51,780 --> 00:04:54,930
+You'll end up wanting to
+have one person just come up
+
+86
+00:04:54,930 --> 00:04:57,610
+with a tally sheet, or
+you can use your screen
+
+87
+00:04:57,610 --> 00:05:02,610
+to tally up the points that
+you're getting on each trial.
+
+88
+00:05:02,610 --> 00:05:05,430
+So this is a payout matrix.
+
+89
+00:05:05,430 --> 00:05:07,030
+So these games
+often require again,
+
+90
+00:05:07,030 --> 00:05:09,390
+you're going to be earning
+points during the game.
+
+91
+00:05:09,390 --> 00:05:12,850
+And this is going to tell us how
+are you going to earn points.
+
+92
+00:05:12,850 --> 00:05:16,850
+So within each box it
+tells you how many points
+
+93
+00:05:16,850 --> 00:05:21,610
+player A will get and how
+many points player B will get.
+
+94
+00:05:21,610 --> 00:05:24,090
+So let's walk through this.
+
+95
+00:05:24,090 --> 00:05:26,610
+And again this
+game has been used
+
+96
+00:05:26,610 --> 00:05:28,430
+for lots of different
+kinds of behaviors.
+
+97
+00:05:28,430 --> 00:05:30,410
+So in the little
+thing I just read,
+
+98
+00:05:30,410 --> 00:05:32,410
+you're thinking about
+literal prisoner's
+
+99
+00:05:32,410 --> 00:05:35,850
+deciding whether to turn
+on their partner or not.
+
+100
+00:05:35,850 --> 00:05:39,250
+So if you think about
+cooperate and defect,
+
+101
+00:05:39,250 --> 00:05:43,130
+as we were talking about in
+the little paragraph here,
+
+102
+00:05:43,130 --> 00:05:45,690
+cooperate means
+that they are going
+
+103
+00:05:45,690 --> 00:05:47,990
+to cooperate with the partner.
+
+104
+00:05:47,990 --> 00:05:50,850
+We're both going to
+keep our mouths shut
+
+105
+00:05:50,850 --> 00:05:53,210
+and not say anything
+about our crime.
+
+106
+00:05:53,210 --> 00:05:59,410
+OK, so in that conception,
+that's what cooperate is.
+
+107
+00:05:59,410 --> 00:06:03,750
+Defect in this conception is
+I'm going to turn on my partner,
+
+108
+00:06:03,750 --> 00:06:05,210
+I'm going to confess.
+
+109
+00:06:05,210 --> 00:06:08,210
+So I'm going to tell on them,
+because I potentially am going
+
+110
+00:06:08,210 --> 00:06:10,010
+to get something out of that.
+
+111
+00:06:10,010 --> 00:06:11,130
+Does that make sense?
+
+112
+00:06:11,130 --> 00:06:14,230
+We can also use that
+to model aggression.
+
+113
+00:06:14,230 --> 00:06:16,370
+So you could think
+of cooperating being,
+
+114
+00:06:16,370 --> 00:06:19,610
+I'm not going to be
+aggressive with my partner.
+
+115
+00:06:19,610 --> 00:06:21,450
+And then defecting,
+you can think
+
+116
+00:06:21,450 --> 00:06:24,010
+of I am going to be
+aggressive towards my partner.
+
+117
+00:06:24,010 --> 00:06:25,450
+So either way works.
+
+118
+00:06:25,450 --> 00:06:29,570
+So let's look at the left
+hand, top left hand box.
+
+119
+00:06:29,570 --> 00:06:34,190
+So this says player a
+decides to cooperate.
+
+120
+00:06:34,190 --> 00:06:36,790
+So each player is going to
+have a separate decision.
+
+121
+00:06:36,790 --> 00:06:39,015
+And I'll explain how
+that works in a second.
+
+122
+00:06:39,015 --> 00:06:40,890
+So each of you are going
+to decide separately
+
+123
+00:06:40,890 --> 00:06:42,117
+on a given trial what to do.
+
+124
+00:06:42,117 --> 00:06:44,450
+You're not going to tell your
+partner ahead of time what
+
+125
+00:06:44,450 --> 00:06:45,450
+you're choosing.
+
+126
+00:06:45,450 --> 00:06:49,590
+So if player A and player
+B, both decide to cooperate,
+
+127
+00:06:49,590 --> 00:06:51,400
+that's the upper left hand box.
+
+128
+00:06:51,400 --> 00:06:57,920
+Notice that both and person A
+and person B get three points.
+
+129
+00:06:57,920 --> 00:06:59,160
+Does that make sense?
+
+130
+00:06:59,160 --> 00:07:05,440
+If both people defect, I turn
+on you and you turn on me.
+
+131
+00:07:05,440 --> 00:07:07,020
+So that's the lower right box.
+
+132
+00:07:07,020 --> 00:07:09,280
+We will both earn one point.
+
+133
+00:07:09,280 --> 00:07:12,320
+And this is modeling
+the punishments
+
+134
+00:07:12,320 --> 00:07:14,840
+and the leniencies they were
+talking about in the paragraph.
+
+135
+00:07:14,840 --> 00:07:19,040
+So we'll each earn one point if
+we both defect on each other.
+
+136
+00:07:19,040 --> 00:07:23,680
+But now if you look at the other
+two boxes so at the upper right,
+
+137
+00:07:23,680 --> 00:07:27,760
+player A cooperates
+but player B defects.
+
+138
+00:07:27,760 --> 00:07:32,760
+That's going to pay off
+for player B turning
+
+139
+00:07:32,760 --> 00:07:33,820
+on their partner.
+
+140
+00:07:33,820 --> 00:07:35,100
+They're going to get 5 points.
+
+141
+00:07:35,100 --> 00:07:38,940
+But the cooperator is
+going to get nothing, 0.
+
+142
+00:07:38,940 --> 00:07:41,720
+And then the opposite would
+occur in the lower left box.
+
+143
+00:07:41,720 --> 00:07:45,200
+If the player A defects
+and player B cooperates,
+
+144
+00:07:45,200 --> 00:07:47,260
+that's going to pay
+off for the defector.
+
+145
+00:07:47,260 --> 00:07:48,800
+A is going to get five.
+
+146
+00:07:48,800 --> 00:07:50,340
+Player B is going
+to get nothing.
+
+147
+00:07:53,480 --> 00:07:56,320
+Any questions so far?
+
+148
+00:07:56,320 --> 00:07:58,920
+So the game itself
+is really simple.
+
+149
+00:07:58,920 --> 00:08:03,620
+So again, just wait to get set
+up until I tell you what to do.
+
+150
+00:08:03,620 --> 00:08:07,760
+So you're going to find somebody
+next to you to play with,
+
+151
+00:08:07,760 --> 00:08:09,360
+the game with.
+
+152
+00:08:09,360 --> 00:08:12,660
+You're going to each need just
+two little slips of paper.
+
+153
+00:08:12,660 --> 00:08:15,000
+So hopefully somebody has
+got some scratch paper.
+
+154
+00:08:15,000 --> 00:08:19,160
+All you need to do is
+on one piece of paper
+
+155
+00:08:19,160 --> 00:08:23,300
+for each person write
+cooperate or C or whatever.
+
+156
+00:08:23,300 --> 00:08:25,700
+And then the other piece
+of paper should say defect.
+
+157
+00:08:25,700 --> 00:08:28,200
+So you just got two
+slips of paper each.
+
+158
+00:08:28,200 --> 00:08:30,840
+You're going to keep those
+face down because you're not
+
+159
+00:08:30,840 --> 00:08:32,600
+going to let the
+other partner know,
+
+160
+00:08:32,600 --> 00:08:34,960
+your partner know what you're
+choosing ahead of time.
+
+161
+00:08:34,960 --> 00:08:39,480
+So on a given trial, you
+yourself are going to just
+
+162
+00:08:39,480 --> 00:08:40,900
+choose, what do I want to do?
+
+163
+00:08:40,900 --> 00:08:42,980
+Cooperate in effect,
+that's all you're doing.
+
+164
+00:08:42,980 --> 00:08:47,300
+So if you choose cooperate,
+you'll show your C card.
+
+165
+00:08:47,300 --> 00:08:49,290
+If you choose defect,
+you'll show your D card.
+
+166
+00:08:49,290 --> 00:08:52,190
+Your partner is going
+to do the same thing.
+
+167
+00:08:52,190 --> 00:08:52,690
+Hang on.
+
+168
+00:08:52,690 --> 00:08:54,090
+Just don't get too loud yet.
+
+169
+00:08:57,070 --> 00:08:59,390
+Guys, hold on.
+
+170
+00:08:59,390 --> 00:09:02,670
+OK, so let's go through
+the rules first.
+
+171
+00:09:02,670 --> 00:09:06,710
+So then once you know
+what each player shows,
+
+172
+00:09:06,710 --> 00:09:09,130
+then calculate the
+points for that trial.
+
+173
+00:09:09,130 --> 00:09:10,250
+Somebody write it down.
+
+174
+00:09:10,250 --> 00:09:11,410
+Player A is getting 0.
+
+175
+00:09:11,410 --> 00:09:13,710
+Player B is getting
+five or whatever.
+
+176
+00:09:13,710 --> 00:09:16,770
+And then we're going to
+do that for 15 trials.
+
+177
+00:09:16,770 --> 00:09:19,190
+It goes real fast, so
+it won't take very long.
+
+178
+00:09:22,687 --> 00:09:23,770
+So you want to keep track.
+
+179
+00:09:23,770 --> 00:09:26,890
+Somebody wants to keep track
+of the points for each person.
+
+180
+00:09:26,890 --> 00:09:32,890
+And then the goal, guys hold on.
+
+181
+00:09:32,890 --> 00:09:36,350
+The goal is can you maximize
+the points for yourself?
+
+182
+00:09:36,350 --> 00:09:39,190
+Can I work this so that I
+will get the most points
+
+183
+00:09:39,190 --> 00:09:41,310
+possible for my own self?
+
+184
+00:09:41,310 --> 00:09:44,350
+Any questions about
+how this is working?
+
+185
+00:09:44,350 --> 00:09:44,850
+OK.
+
+186
+00:09:44,850 --> 00:09:47,060
+So go ahead and find somebody.
+
+187
+00:09:47,060 --> 00:09:49,960
+Have at it, and we'll come
+back together in a few minutes.
+
+188
+00:09:49,960 --> 00:11:50,858
+[SIDE CONVERSATIONS]
+
+189
+00:15:49,675 --> 00:15:52,190
+INSTRUCTOR: All right, guys,
+let's get back together.
+
+190
+00:15:52,190 --> 00:15:54,790
+And if you didn't
+finish, it's no big deal.
+
+191
+00:15:54,790 --> 00:15:57,550
+You hopefully got
+the idea behind it.
+
+192
+00:15:57,550 --> 00:16:00,715
+OK, so let's see what happened.
+
+193
+00:16:00,715 --> 00:16:03,090
+And then we'll talk about why
+the heck are we doing this?
+
+194
+00:16:06,070 --> 00:16:09,470
+So I want to see just if
+any pair will volunteer
+
+195
+00:16:09,470 --> 00:16:11,510
+what happened with
+their particular group
+
+196
+00:16:11,510 --> 00:16:14,510
+in terms of what happened
+with your decision over trials
+
+197
+00:16:14,510 --> 00:16:17,230
+or what happened with
+your point accumulation.
+
+198
+00:16:17,230 --> 00:16:20,010
+Anybody want to share what
+happened in your group?
+
+199
+00:16:20,010 --> 00:16:21,070
+Yeah.
+
+200
+00:16:21,070 --> 00:16:23,350
+STUDENT: Every other
+move, the same thing
+
+201
+00:16:23,350 --> 00:16:25,330
+or we switched to
+the same thing.
+
+202
+00:16:25,330 --> 00:16:27,010
+It was like rock,
+paper, scissors.
+
+203
+00:16:27,010 --> 00:16:28,408
+You're trying to take over.
+
+204
+00:16:28,408 --> 00:16:29,950
+INSTRUCTOR: So you
+said you're saying
+
+205
+00:16:29,950 --> 00:16:32,658
+you're trying to anticipate what
+your partner is going to choose.
+
+206
+00:16:32,658 --> 00:16:37,550
+So did you end up doing a
+lot of one person cooperated
+
+207
+00:16:37,550 --> 00:16:39,230
+and the other defected a lot?
+
+208
+00:16:39,230 --> 00:16:44,030
+Any other feedback for what
+happened in your group?
+
+209
+00:16:44,030 --> 00:16:46,230
+They kind of switched
+back and forth.
+
+210
+00:16:46,230 --> 00:16:49,464
+STUDENT: [INAUDIBLE]
+
+211
+00:16:51,893 --> 00:16:52,810
+INSTRUCTOR: I'm sorry.
+
+212
+00:16:52,810 --> 00:16:53,670
+STUDENT: Ton of mirroring.
+
+213
+00:16:53,670 --> 00:16:55,128
+INSTRUCTOR: Oh, a
+ton of mirroring.
+
+214
+00:16:55,128 --> 00:16:58,610
+So, if the other
+person chose one thing,
+
+215
+00:16:58,610 --> 00:16:59,610
+you'd choose the other.
+
+216
+00:16:59,610 --> 00:17:00,110
+You'd--
+
+217
+00:17:00,110 --> 00:17:01,610
+STUDENT: Choose the same.
+
+218
+00:17:01,610 --> 00:17:04,334
+INSTRUCTOR: Choose the same.
+
+219
+00:17:04,334 --> 00:17:06,950
+Anything else?
+
+220
+00:17:06,950 --> 00:17:07,878
+OK, yeah.
+
+221
+00:17:07,878 --> 00:17:10,170
+STUDENT: One person tends to
+lie alot in the beginning.
+
+222
+00:17:10,170 --> 00:17:11,869
+It really involves
+trusting one another.
+
+223
+00:17:11,869 --> 00:17:14,713
+INSTRUCTOR: And
+that's good feedback
+
+224
+00:17:14,713 --> 00:17:16,130
+because that's
+what often happens.
+
+225
+00:17:16,130 --> 00:17:18,470
+And I think that's also
+what's happening with some
+
+226
+00:17:18,470 --> 00:17:20,010
+of the other comments.
+
+227
+00:17:20,010 --> 00:17:22,250
+So again, what's the point here?
+
+228
+00:17:22,250 --> 00:17:24,470
+Why are we talking about
+the prisoner's dilemma?
+
+229
+00:17:24,470 --> 00:17:27,970
+So again, although it can
+model lots of things for us,
+
+230
+00:17:27,970 --> 00:17:33,030
+it's helping us to model why
+cooperation in social groups
+
+231
+00:17:33,030 --> 00:17:36,180
+can actually be rare.
+
+232
+00:17:36,180 --> 00:17:39,000
+Do humans cooperate with one
+another with one another?
+
+233
+00:17:39,000 --> 00:17:40,380
+Sure they do.
+
+234
+00:17:40,380 --> 00:17:45,460
+But the modeling says that it
+requires certain factors to be
+
+235
+00:17:45,460 --> 00:17:47,380
+in place before that happens.
+
+236
+00:17:47,380 --> 00:17:50,860
+And I want to get back
+to some of your comments.
+
+237
+00:17:50,860 --> 00:17:55,020
+Meaning, I really like how
+you mentioned this really
+
+238
+00:17:55,020 --> 00:17:56,640
+involves lots of trust.
+
+239
+00:17:56,640 --> 00:18:00,300
+If we go back to
+the point matrix.
+
+240
+00:18:00,300 --> 00:18:02,500
+The point matrix is
+completely arbitrary,
+
+241
+00:18:02,500 --> 00:18:04,860
+like the modeler
+sets up something.
+
+242
+00:18:04,860 --> 00:18:06,320
+You can change it.
+
+243
+00:18:06,320 --> 00:18:08,140
+But based on this
+particular matrix,
+
+244
+00:18:08,140 --> 00:18:10,220
+you could say, well,
+if we both wanted
+
+245
+00:18:10,220 --> 00:18:13,540
+to maximize our points, you
+would really both cooperate
+
+246
+00:18:13,540 --> 00:18:17,220
+every time, because then you
+could rack up a guaranteed three
+
+247
+00:18:17,220 --> 00:18:18,700
+points every time.
+
+248
+00:18:18,700 --> 00:18:20,840
+But that usually doesn't happen.
+
+249
+00:18:20,840 --> 00:18:24,760
+Because if I decide to cooperate
+and you decide to defect on me,
+
+250
+00:18:24,760 --> 00:18:27,280
+I came into it thinking
+that we'd both get three.
+
+251
+00:18:27,280 --> 00:18:30,240
+But if I cooperate and
+you don't, then I lose.
+
+252
+00:18:30,240 --> 00:18:32,780
+I don't get anything,
+and you get five.
+
+253
+00:18:32,780 --> 00:18:35,350
+So it requires trusting the
+other person to cooperate.
+
+254
+00:18:35,350 --> 00:18:37,890
+And that doesn't always happen.
+
+255
+00:18:37,890 --> 00:18:42,530
+So that just makes it
+hard for cooperation
+
+256
+00:18:42,530 --> 00:18:44,490
+to evolve in social
+groups, because you
+
+257
+00:18:44,490 --> 00:18:47,950
+have to have a really
+strong influence of trust.
+
+258
+00:18:47,950 --> 00:18:49,630
+We won't go into
+details about this,
+
+259
+00:18:49,630 --> 00:18:52,190
+but we see that
+cooperation tends,
+
+260
+00:18:52,190 --> 00:18:54,490
+if you look at an
+evolutionary standpoint,
+
+261
+00:18:54,490 --> 00:18:56,990
+you have to have systems in
+place in that social group,
+
+262
+00:18:56,990 --> 00:19:02,250
+whether it's a human group
+or an animal group where you
+
+263
+00:19:02,250 --> 00:19:06,410
+can punish defectors who cheat.
+
+264
+00:19:06,410 --> 00:19:08,570
+We have a really
+strong social group
+
+265
+00:19:08,570 --> 00:19:10,110
+and we recognize each other.
+
+266
+00:19:10,110 --> 00:19:14,210
+And so if you don't cooperate,
+I can get back at you later.
+
+267
+00:19:14,210 --> 00:19:16,090
+So there's lots of
+different factors in place
+
+268
+00:19:16,090 --> 00:19:20,250
+that require trust.
+
+269
+00:19:20,250 --> 00:19:24,130
+So if you can't totally trust
+the other person is going
+
+270
+00:19:24,130 --> 00:19:27,970
+to always cooperate, we
+know that this strategy
+
+271
+00:19:27,970 --> 00:19:31,250
+called the tit for tat
+strategy is an effective one.
+
+272
+00:19:31,250 --> 00:19:33,510
+Modelers will come
+up with, again,
+
+273
+00:19:33,510 --> 00:19:36,850
+once they run things through
+the computer simulation,
+
+274
+00:19:36,850 --> 00:19:39,650
+they will find a particular
+strategy or strategies
+
+275
+00:19:39,650 --> 00:19:42,850
+that actually we call stable,
+like, oh, they're actually
+
+276
+00:19:42,850 --> 00:19:47,510
+really effective for solving
+the puzzle or solving the game.
+
+277
+00:19:47,510 --> 00:19:49,003
+And tit for tat is one of them.
+
+278
+00:19:49,003 --> 00:19:51,670
+And it really reflects what some
+of you guys were talking about,
+
+279
+00:19:51,670 --> 00:19:54,090
+which is due to your
+partner, what they
+
+280
+00:19:54,090 --> 00:19:57,210
+did to you on the last round.
+
+281
+00:19:57,210 --> 00:19:59,578
+So that's called tit for tat.
+
+282
+00:19:59,578 --> 00:20:01,870
+And again, that doesn't
+necessarily mean I'm cooperate.
+
+283
+00:20:01,870 --> 00:20:04,450
+I'm like, if you cooperate
+with me I'll cooperate back.
+
+284
+00:20:04,450 --> 00:20:07,630
+But if you defect on me, if
+you turn me, turn against me,
+
+285
+00:20:07,630 --> 00:20:10,170
+I'll turn against you too.
+
+286
+00:20:10,170 --> 00:20:13,710
+So that gives us, at least
+in a theoretical sense,
+
+287
+00:20:13,710 --> 00:20:16,370
+some insight into things
+like cooperation and trust
+
+288
+00:20:16,370 --> 00:20:18,650
+and competition.
+
+289
+00:20:18,650 --> 00:20:20,470
+Any questions about that?
+
+290
+00:20:23,110 --> 00:20:25,470
+So let's get much
+more practical here.
+
+291
+00:20:25,470 --> 00:20:27,990
+Moving away from the
+super theoretical model,
+
+292
+00:20:27,990 --> 00:20:30,720
+let's take a look at altruism.
+
+293
+00:20:30,720 --> 00:20:32,560
+OK, just to make sure
+we're clear on what
+
+294
+00:20:32,560 --> 00:20:34,800
+the definition here
+is, that's going
+
+295
+00:20:34,800 --> 00:20:37,040
+to be a behavior towards
+another person that
+
+296
+00:20:37,040 --> 00:20:42,760
+benefits the other person, but
+at a potential cost to yourself.
+
+297
+00:20:42,760 --> 00:20:44,460
+So you're being selfless.
+
+298
+00:20:51,840 --> 00:20:55,000
+So the classic examples
+here are like a firefighter
+
+299
+00:20:55,000 --> 00:20:57,600
+runs into a burning
+building to save a child.
+
+300
+00:20:57,600 --> 00:20:59,537
+Even if they're a
+professional firefighter
+
+301
+00:20:59,537 --> 00:21:01,120
+and they've been
+well trained and well
+
+302
+00:21:01,120 --> 00:21:04,780
+equipped to handle fires, that's
+certainly a very risky thing.
+
+303
+00:21:04,780 --> 00:21:07,640
+They're putting their
+self at great risk
+
+304
+00:21:07,640 --> 00:21:11,040
+to help someone else, this
+child who needs to get rescued.
+
+305
+00:21:11,040 --> 00:21:15,220
+Somebody jumps in the pool
+to save a drowning person.
+
+306
+00:21:15,220 --> 00:21:17,220
+It doesn't necessarily
+have to be that dramatic,
+
+307
+00:21:17,220 --> 00:21:19,100
+but those are a
+couple of examples.
+
+308
+00:21:22,080 --> 00:21:27,200
+If you look at altruism from
+an evolutionary perspective,
+
+309
+00:21:27,200 --> 00:21:30,220
+people who theorize
+about evolution,
+
+310
+00:21:30,220 --> 00:21:35,000
+were originally stuck trying
+to explain why it happens.
+
+311
+00:21:35,000 --> 00:21:36,540
+We know altruism occurs.
+
+312
+00:21:36,540 --> 00:21:37,420
+It occurs in people.
+
+313
+00:21:37,420 --> 00:21:38,820
+It occurs in animals.
+
+314
+00:21:38,820 --> 00:21:42,320
+But trying to explain it kind of
+from an evolutionary viewpoint
+
+315
+00:21:42,320 --> 00:21:44,520
+was tough originally.
+
+316
+00:21:44,520 --> 00:21:47,640
+Because if you know something
+about evolutionary theory,
+
+317
+00:21:47,640 --> 00:21:51,920
+it works on not selflessness,
+but selfishness.
+
+318
+00:21:51,920 --> 00:21:57,700
+Everything we do as individuals,
+if in an evolutionary sense,
+
+319
+00:21:57,700 --> 00:21:59,900
+you do it to promote your
+own genetic material,
+
+320
+00:21:59,900 --> 00:22:01,920
+getting as much of
+your genetic material
+
+321
+00:22:01,920 --> 00:22:04,060
+into the next
+generation as possible.
+
+322
+00:22:07,200 --> 00:22:11,600
+And so again, that operates on
+selfishness, not selflessness.
+
+323
+00:22:11,600 --> 00:22:13,420
+So theorists were
+kind of like, well,
+
+324
+00:22:13,420 --> 00:22:15,100
+how do you reconcile
+those two things?
+
+325
+00:22:15,100 --> 00:22:16,920
+How can you get
+selfless behavior
+
+326
+00:22:16,920 --> 00:22:21,480
+when evolutionary theory says
+you should always be selfish?
+
+327
+00:22:21,480 --> 00:22:24,080
+So there are three
+different explanations
+
+328
+00:22:24,080 --> 00:22:26,640
+for how to get
+around this problem.
+
+329
+00:22:26,640 --> 00:22:28,670
+So we want to look
+at those next.
+
+330
+00:22:28,670 --> 00:22:31,110
+So three explanations
+that help us
+
+331
+00:22:31,110 --> 00:22:33,350
+explain why altruism
+still occurs,
+
+332
+00:22:33,350 --> 00:22:36,390
+even if evolution
+works on selfishness.
+
+333
+00:22:36,390 --> 00:22:39,650
+And we want to look at the
+selfishness hypothesis.
+
+334
+00:22:42,190 --> 00:22:50,270
+The inclusive fitness hypothesis
+and the reciprocal altruism
+
+335
+00:22:50,270 --> 00:22:53,830
+hypothesis.
+
+336
+00:22:53,830 --> 00:23:02,250
+So these three explanations
+are not mutually exclusive.
+
+337
+00:23:02,250 --> 00:23:03,970
+We, researchers don't
+try to figure out,
+
+338
+00:23:03,970 --> 00:23:08,530
+is it A or B or C. We think
+all three explanations work.
+
+339
+00:23:08,530 --> 00:23:12,030
+It just depends on which
+situation you're looking at.
+
+340
+00:23:12,030 --> 00:23:13,758
+Which one fits best.
+
+341
+00:23:13,758 --> 00:23:15,550
+And again, we're going
+to actually consider
+
+342
+00:23:15,550 --> 00:23:17,730
+both human examples
+and animal examples.
+
+343
+00:23:17,730 --> 00:23:20,450
+And which example
+fits depends on again,
+
+344
+00:23:20,450 --> 00:23:23,150
+the species and the situation.
+
+345
+00:23:23,150 --> 00:23:26,890
+So let's start with the
+selfishness hypothesis.
+
+346
+00:23:26,890 --> 00:23:33,550
+Essentially, this hypothesis
+just redefines altruism.
+
+347
+00:23:33,550 --> 00:23:35,670
+So if we go back
+to the definition,
+
+348
+00:23:35,670 --> 00:23:38,190
+well, you're doing a behavior
+towards another person that
+
+349
+00:23:38,190 --> 00:23:41,410
+benefits them at a
+potential cost to yourself.
+
+350
+00:23:41,410 --> 00:23:45,357
+That could still be true,
+but now we're adding on.
+
+351
+00:23:45,357 --> 00:23:47,190
+Well, it may be the
+case that you're getting
+
+352
+00:23:47,190 --> 00:23:49,090
+some benefit out of it as well.
+
+353
+00:23:49,090 --> 00:23:54,510
+You're helping the other person,
+but you also can get a benefit.
+
+354
+00:23:54,510 --> 00:23:58,230
+we'll look at examples
+of each one in a moment.
+
+355
+00:23:58,230 --> 00:24:01,550
+Inclusive fitness,
+just recognizes
+
+356
+00:24:01,550 --> 00:24:03,550
+that if you're trying
+to promote your genes
+
+357
+00:24:03,550 --> 00:24:05,910
+into the next generation,
+you can do that
+
+358
+00:24:05,910 --> 00:24:08,390
+by reproducing yourself.
+
+359
+00:24:08,390 --> 00:24:12,050
+But all your relatives
+also share your genes.
+
+360
+00:24:12,050 --> 00:24:16,230
+So if I help a
+relative, that's also
+
+361
+00:24:16,230 --> 00:24:18,630
+getting to the goal
+of moving my genes
+
+362
+00:24:18,630 --> 00:24:20,290
+on into the next generation.
+
+363
+00:24:20,290 --> 00:24:24,900
+So maybe helping is
+helping relatives
+
+364
+00:24:24,900 --> 00:24:26,600
+and then everything
+fits together.
+
+365
+00:24:26,600 --> 00:24:30,200
+The third explanation
+is reciprocal altruism.
+
+366
+00:24:30,200 --> 00:24:32,500
+That's the I'll
+scratch your back,
+
+367
+00:24:32,500 --> 00:24:35,540
+if you scratch mine explanation.
+
+368
+00:24:35,540 --> 00:24:38,420
+Meaning, I will help
+other people in return
+
+369
+00:24:38,420 --> 00:24:42,720
+for their promise to help me
+back in the future if I need it.
+
+370
+00:24:49,020 --> 00:24:52,860
+Any questions so far about
+the ideas, basic kind of ideas
+
+371
+00:24:52,860 --> 00:24:57,140
+behind each hypothesis?
+
+372
+00:24:57,140 --> 00:25:00,947
+So let's look at what evidence
+do we have for each hypothesis.
+
+373
+00:25:00,947 --> 00:25:02,780
+Again, we've got some
+evidence for each one,
+
+374
+00:25:02,780 --> 00:25:05,020
+depending on the
+situation and species.
+
+375
+00:25:05,020 --> 00:25:08,060
+The first one we're going to
+look at is a human example.
+
+376
+00:25:08,060 --> 00:25:13,460
+And this is a study that
+supported some evidence
+
+377
+00:25:13,460 --> 00:25:15,480
+for the selfishness hypothesis.
+
+378
+00:25:15,480 --> 00:25:17,860
+This is a study
+by Ferguson et al.
+
+379
+00:25:17,860 --> 00:25:21,780
+They actually were gave some
+self-report questionnaires
+
+380
+00:25:21,780 --> 00:25:23,710
+to people who were
+donating blood.
+
+381
+00:25:26,410 --> 00:25:29,250
+And they asked him lots
+of questions about why.
+
+382
+00:25:29,250 --> 00:25:32,110
+What was your reason
+for donating blood?
+
+383
+00:25:32,110 --> 00:25:34,770
+So they found out that the
+beliefs that these participants
+
+384
+00:25:34,770 --> 00:25:37,570
+had in personal
+benefit predicted
+
+385
+00:25:37,570 --> 00:25:39,530
+their actual future
+blood donation
+
+386
+00:25:39,530 --> 00:25:43,930
+behavior better than their
+beliefs in societal benefit.
+
+387
+00:25:43,930 --> 00:25:46,030
+So this is not measuring
+actual helping.
+
+388
+00:25:46,030 --> 00:25:51,330
+It's measuring their thoughts,
+their questionnaire ratings
+
+389
+00:25:51,330 --> 00:25:52,270
+on helping.
+
+390
+00:25:52,270 --> 00:25:56,330
+But what this means
+is saying, maybe
+
+391
+00:25:56,330 --> 00:26:00,290
+I again, it's likely that
+these people are donating blood
+
+392
+00:26:00,290 --> 00:26:03,730
+for two different reasons.
+
+393
+00:26:03,730 --> 00:26:05,830
+I'm donating blood because
+it will help others.
+
+394
+00:26:05,830 --> 00:26:07,690
+That's the societal benefit.
+
+395
+00:26:07,690 --> 00:26:09,550
+Other people who need
+blood can get it.
+
+396
+00:26:09,550 --> 00:26:11,570
+It's going to the blood bank.
+
+397
+00:26:11,570 --> 00:26:16,290
+But there also could be a
+personal benefit from me.
+
+398
+00:26:16,290 --> 00:26:20,270
+One, maybe I'm the one who
+needs blood in the future,
+
+399
+00:26:20,270 --> 00:26:26,570
+and me donating might
+end up helping me out.
+
+400
+00:26:26,570 --> 00:26:28,770
+But there's also some
+really interesting data
+
+401
+00:26:28,770 --> 00:26:31,270
+that shows I don't know if
+this study looked at this.
+
+402
+00:26:31,270 --> 00:26:33,550
+I don't think this study
+particular looked at this,
+
+403
+00:26:33,550 --> 00:26:37,490
+but often people can
+get a personal benefit
+
+404
+00:26:37,490 --> 00:26:40,650
+for being selfless, like
+donating blood because it's
+
+405
+00:26:40,650 --> 00:26:43,090
+a reputational benefit.
+
+406
+00:26:43,090 --> 00:26:46,690
+We actually find that if you
+give people like stickers that
+
+407
+00:26:46,690 --> 00:26:49,590
+say I donated blood
+after they donate,
+
+408
+00:26:49,590 --> 00:26:51,570
+they're more likely to
+do it in the future,
+
+409
+00:26:51,570 --> 00:26:52,790
+because they can advertise.
+
+410
+00:26:52,790 --> 00:26:53,950
+They're saying,
+hey, look everybody,
+
+411
+00:26:53,950 --> 00:26:54,910
+I donated blood today.
+
+412
+00:26:54,910 --> 00:26:56,810
+Aren't I a great person?
+
+413
+00:26:56,810 --> 00:27:00,570
+So they're getting a
+social reputational benefit
+
+414
+00:27:00,570 --> 00:27:04,010
+out of doing it.
+
+415
+00:27:04,010 --> 00:27:05,810
+And again, you
+don't need to worry
+
+416
+00:27:05,810 --> 00:27:09,030
+about the details of how they
+calculated the statistics here.
+
+417
+00:27:09,030 --> 00:27:12,755
+But again, these people's
+views on their personal benefit
+
+418
+00:27:12,755 --> 00:27:14,130
+actually predicted
+their behavior
+
+419
+00:27:14,130 --> 00:27:16,290
+better than what they
+thought about in terms
+
+420
+00:27:16,290 --> 00:27:19,370
+of societal benefit.
+
+421
+00:27:19,370 --> 00:27:23,560
+Any questions about that one?
+
+422
+00:27:23,560 --> 00:27:26,480
+So really many of
+the selfishness
+
+423
+00:27:26,480 --> 00:27:29,115
+hypotheses don't necessarily
+say that, it's not
+
+424
+00:27:29,115 --> 00:27:30,740
+that you don't want
+to help the others,
+
+425
+00:27:30,740 --> 00:27:32,520
+but you're helping
+others and you're also
+
+426
+00:27:32,520 --> 00:27:35,680
+getting a benefit for yourself.
+
+427
+00:27:35,680 --> 00:27:41,200
+The second hypothesis is the
+inclusive fitness hypothesis.
+
+428
+00:27:41,200 --> 00:27:44,240
+Again, well, you can get helping
+if you're helping your relatives
+
+429
+00:27:44,240 --> 00:27:46,200
+because that will
+still move your genes
+
+430
+00:27:46,200 --> 00:27:47,840
+into the next generation.
+
+431
+00:27:47,840 --> 00:27:51,960
+This is a study, an
+anthropology study on people.
+
+432
+00:27:51,960 --> 00:27:58,780
+So they looked at a particular
+set of Indigenous people
+
+433
+00:27:58,780 --> 00:28:00,960
+from what we refer
+to as Oceania, which
+
+434
+00:28:00,960 --> 00:28:08,280
+is people who live in the ocean,
+like south Indian Ocean and lots
+
+435
+00:28:08,280 --> 00:28:12,480
+of small island nations
+and communities there.
+
+436
+00:28:12,480 --> 00:28:17,200
+So this is like south
+Asia, southeast Asia.
+
+437
+00:28:17,200 --> 00:28:21,320
+And anthropologists before the
+study we're going to talk about,
+
+438
+00:28:21,320 --> 00:28:23,800
+had the hypothesis
+that the behavior
+
+439
+00:28:23,800 --> 00:28:26,500
+we're going to talk about
+was really culturally driven.
+
+440
+00:28:26,500 --> 00:28:30,720
+They found that in these
+particular Native communities
+
+441
+00:28:30,720 --> 00:28:35,320
+that adopting children
+was really, really common.
+
+442
+00:28:35,320 --> 00:28:38,840
+And certainly, these original
+anthropological studies
+
+443
+00:28:38,840 --> 00:28:39,420
+were older.
+
+444
+00:28:39,420 --> 00:28:42,280
+So they were probably
+in the 1960s.
+
+445
+00:28:42,280 --> 00:28:46,180
+And they were for probably
+subsistence based communities,
+
+446
+00:28:46,180 --> 00:28:48,680
+people who do
+subsistence farming,
+
+447
+00:28:48,680 --> 00:28:51,628
+not westernized communities,
+not modernized communities.
+
+448
+00:28:51,628 --> 00:28:53,920
+So it's important to know
+that even though we can think
+
+449
+00:28:53,920 --> 00:28:57,960
+of well, adoption in the United
+States currently is very common.
+
+450
+00:28:57,960 --> 00:29:01,480
+These folks don't have the
+kind of finances that we do,
+
+451
+00:29:01,480 --> 00:29:04,580
+so or the just
+infrastructure or resources.
+
+452
+00:29:04,580 --> 00:29:07,440
+So he's saying, well, if you're
+coming from a farming community
+
+453
+00:29:07,440 --> 00:29:12,080
+that you rely on
+subsistence to get by,
+
+454
+00:29:12,080 --> 00:29:16,000
+adopting a child is
+a big potential cost.
+
+455
+00:29:16,000 --> 00:29:18,990
+We're going to take on
+some kid that isn't ours
+
+456
+00:29:18,990 --> 00:29:21,830
+and try to just make it even
+if we're maybe just getting
+
+457
+00:29:21,830 --> 00:29:26,630
+by ourselves and we're only
+relying on food from our farm
+
+458
+00:29:26,630 --> 00:29:28,590
+and that's it.
+
+459
+00:29:28,590 --> 00:29:30,270
+So they were trying
+to figure out
+
+460
+00:29:30,270 --> 00:29:34,190
+why adoption was so common
+because it is quite costly.
+
+461
+00:29:34,190 --> 00:29:37,030
+So the original idea that
+the anthropologists had
+
+462
+00:29:37,030 --> 00:29:38,930
+was that it's a
+cultural phenomenon.
+
+463
+00:29:38,930 --> 00:29:41,990
+There's something about these
+particular set of cultures
+
+464
+00:29:41,990 --> 00:29:46,750
+that promote adoption.
+
+465
+00:29:46,750 --> 00:29:50,590
+A woman named Joan Silk, who's
+a biological anthropologist,
+
+466
+00:29:50,590 --> 00:29:54,670
+came in and looked
+at the data and said,
+
+467
+00:29:54,670 --> 00:29:58,275
+she also studies evolution
+and she studies primates.
+
+468
+00:29:58,275 --> 00:30:00,650
+And she looked at the data
+and thought, I don't think so.
+
+469
+00:30:00,650 --> 00:30:02,483
+I don't think this is
+a cultural phenomenon.
+
+470
+00:30:02,483 --> 00:30:05,190
+I think you can explain it
+using evolutionary theory.
+
+471
+00:30:05,190 --> 00:30:10,590
+So this is some data
+from hers analysis.
+
+472
+00:30:10,590 --> 00:30:13,110
+So what's on the x-axis
+is something called
+
+473
+00:30:13,110 --> 00:30:17,310
+the coefficient of relatedness.
+
+474
+00:30:17,310 --> 00:30:18,530
+And you measure it.
+
+475
+00:30:18,530 --> 00:30:21,510
+The symbol for it
+is like a little r.
+
+476
+00:30:21,510 --> 00:30:23,570
+It's a statistical measurement.
+
+477
+00:30:23,570 --> 00:30:25,370
+You don't need to know
+how it's calculated,
+
+478
+00:30:25,370 --> 00:30:27,590
+but it basically means
+how closely related
+
+479
+00:30:27,590 --> 00:30:29,390
+am I to a relative?
+
+480
+00:30:29,390 --> 00:30:33,750
+So for example, you are on
+average related to your parents
+
+481
+00:30:33,750 --> 00:30:39,390
+by an average of a coefficient
+of relatedness of 0.5, 50%.
+
+482
+00:30:39,390 --> 00:30:45,750
+You're related to a full
+sibling by on average 50%.
+
+483
+00:30:45,750 --> 00:30:50,388
+You're related to a grandparent
+or grandchild on average by 25%
+
+484
+00:30:50,388 --> 00:30:50,930
+and so forth.
+
+485
+00:30:50,930 --> 00:30:53,190
+So you can take any
+relative of yours
+
+486
+00:30:53,190 --> 00:30:57,110
+and calculate a
+coefficient of relatedness.
+
+487
+00:30:57,110 --> 00:31:00,190
+So coefficient of
+relatedness from low to high
+
+488
+00:31:00,190 --> 00:31:02,530
+is on the x-axis.
+
+489
+00:31:02,530 --> 00:31:06,350
+And then percentage of
+adoptions is on the y-axis.
+
+490
+00:31:06,350 --> 00:31:12,470
+And so the categories if
+you can't see them on the x
+
+491
+00:31:12,470 --> 00:31:16,580
+are 50%, 25%, 5%, 12.5%
+and 6%, and then there's
+
+492
+00:31:16,580 --> 00:31:19,260
+an unknown category at the end.
+
+493
+00:31:19,260 --> 00:31:22,740
+So you can easily see that
+the highest coefficient
+
+494
+00:31:22,740 --> 00:31:24,980
+of relatedness or the
+highest amount of adoptions
+
+495
+00:31:24,980 --> 00:31:29,900
+is in the 0.25 coefficient
+of relatedness.
+
+496
+00:31:29,900 --> 00:31:33,083
+Meaning, that there's
+lots and lots of adoptions
+
+497
+00:31:33,083 --> 00:31:34,500
+that are happening
+because they're
+
+498
+00:31:34,500 --> 00:31:40,140
+adopting a relative, who is at
+least related to them by 25%.
+
+499
+00:31:40,140 --> 00:31:43,700
+So something like a grandchild.
+
+500
+00:31:43,700 --> 00:31:47,060
+And there's other again,
+there's other coefficients
+
+501
+00:31:47,060 --> 00:31:49,220
+of relatedness there too.
+
+502
+00:31:49,220 --> 00:31:51,860
+So this is at least
+providing support
+
+503
+00:31:51,860 --> 00:31:54,800
+like well, lots of adoptions
+are occurring with relatives.
+
+504
+00:31:54,800 --> 00:31:57,980
+That's easy to explain
+using evolutionary theory.
+
+505
+00:31:57,980 --> 00:32:00,340
+But then there's
+the last bar which
+
+506
+00:32:00,340 --> 00:32:03,380
+says we either didn't know
+the coefficient of relatedness
+
+507
+00:32:03,380 --> 00:32:04,600
+or it's real low.
+
+508
+00:32:04,600 --> 00:32:07,300
+It's less than 0.06.
+
+509
+00:32:07,300 --> 00:32:08,720
+How do you explain that?
+
+510
+00:32:08,720 --> 00:32:14,300
+Because now essentially they're
+not related to their adopters.
+
+511
+00:32:14,300 --> 00:32:17,040
+Silk proposed that
+in some situations,
+
+512
+00:32:17,040 --> 00:32:20,140
+like on that last
+bar, if again, you
+
+513
+00:32:20,140 --> 00:32:23,980
+look at their farming
+culture, let's say
+
+514
+00:32:23,980 --> 00:32:27,300
+you have a couple
+who is childless.
+
+515
+00:32:27,300 --> 00:32:31,580
+We didn't have any kids
+or we couldn't have kids.
+
+516
+00:32:31,580 --> 00:32:33,720
+And that type of
+society where again,
+
+517
+00:32:33,720 --> 00:32:36,520
+you're dependent on,
+like we have a farm,
+
+518
+00:32:36,520 --> 00:32:39,580
+we're dependent on hands and
+workers and everybody helping
+
+519
+00:32:39,580 --> 00:32:42,420
+out on the farm just so we
+can again get through the day
+
+520
+00:32:42,420 --> 00:32:44,780
+and feed ourselves.
+
+521
+00:32:44,780 --> 00:32:47,190
+The more people you have
+in your group, the better,
+
+522
+00:32:47,190 --> 00:32:48,940
+because the more people
+are going to help.
+
+523
+00:32:48,940 --> 00:32:51,860
+So it might be, gosh,
+if we're a family who's
+
+524
+00:32:51,860 --> 00:32:54,660
+there's mom and a dad,
+we only have one kid
+
+525
+00:32:54,660 --> 00:32:58,120
+or we don't have any kids,
+or we couldn't have kids.
+
+526
+00:32:58,120 --> 00:33:00,300
+Boy, wouldn't it be
+useful to adopt some kids?
+
+527
+00:33:00,300 --> 00:33:01,940
+Because then we have more help.
+
+528
+00:33:01,940 --> 00:33:04,520
+We'll give them a home
+and we'll care for them.
+
+529
+00:33:04,520 --> 00:33:06,660
+But now we have more
+help and more hands
+
+530
+00:33:06,660 --> 00:33:09,980
+to work on the farm,
+which benefits us.
+
+531
+00:33:09,980 --> 00:33:12,730
+Even though we're
+not getting a benefit
+
+532
+00:33:12,730 --> 00:33:14,930
+genetically from these folks.
+
+533
+00:33:14,930 --> 00:33:22,970
+So that last bar would kick in
+to the selfishness hypothesis.
+
+534
+00:33:22,970 --> 00:33:24,510
+Any questions about that?
+
+535
+00:33:27,350 --> 00:33:29,490
+So the main again, the
+main driving factor
+
+536
+00:33:29,490 --> 00:33:34,010
+here would be it's an inclusive
+fitness explanation We can also
+
+537
+00:33:34,010 --> 00:33:36,410
+look at support for
+inclusive fitness
+
+538
+00:33:36,410 --> 00:33:39,010
+using some animal examples.
+
+539
+00:33:39,010 --> 00:33:41,830
+This is in a species
+that you see right there.
+
+540
+00:33:41,830 --> 00:33:43,510
+It's called a belding's
+ground squirrel.
+
+541
+00:33:43,510 --> 00:33:46,550
+It's a little rodent that lives
+in the western United States.
+
+542
+00:33:46,550 --> 00:33:50,570
+They're very common
+in California.
+
+543
+00:33:50,570 --> 00:33:54,010
+And a behavior that's
+really well studied
+
+544
+00:33:54,010 --> 00:33:55,930
+for altruism in
+animal behavior is
+
+545
+00:33:55,930 --> 00:33:57,350
+something called an alarm call.
+
+546
+00:33:57,350 --> 00:34:00,130
+I think we mentioned it in
+passing for some other reason
+
+547
+00:34:00,130 --> 00:34:01,850
+earlier in the semester.
+
+548
+00:34:01,850 --> 00:34:03,230
+Again, birds do alarm calls.
+
+549
+00:34:03,230 --> 00:34:05,610
+I think that's what we
+were talking about before.
+
+550
+00:34:05,610 --> 00:34:07,970
+Lots of different animal
+species who are prey species
+
+551
+00:34:07,970 --> 00:34:09,230
+give alarm calls.
+
+552
+00:34:09,230 --> 00:34:11,040
+The basic idea
+behind an alarm call
+
+553
+00:34:11,040 --> 00:34:13,760
+is, you spot a potential
+predator threat
+
+554
+00:34:13,760 --> 00:34:17,199
+and you're going to give a
+big, loud call vocalization
+
+555
+00:34:17,199 --> 00:34:18,719
+to let everybody
+else in your group
+
+556
+00:34:18,719 --> 00:34:22,000
+know that there's a threat and
+everybody should take cover.
+
+557
+00:34:22,000 --> 00:34:25,380
+The belding's ground
+squirrels are ground dwelling,
+
+558
+00:34:25,380 --> 00:34:26,880
+so they live in
+big social groups
+
+559
+00:34:26,880 --> 00:34:29,080
+with burrow, a burrow system.
+
+560
+00:34:29,080 --> 00:34:30,639
+And typically what
+happens is there's
+
+561
+00:34:30,639 --> 00:34:33,239
+a bunch of animals that are
+sitting on top of the Burrow.
+
+562
+00:34:33,239 --> 00:34:36,425
+They're kind of their job
+is to scan for predators.
+
+563
+00:34:36,425 --> 00:34:37,800
+So they're looking
+out for things
+
+564
+00:34:37,800 --> 00:34:44,960
+like hawks and eagles, coyotes,
+domestic dogs, domestic cats.
+
+565
+00:34:44,960 --> 00:34:48,000
+Lots of different things
+might come to get them.
+
+566
+00:34:48,000 --> 00:34:49,500
+if they spot a
+potential predator,
+
+567
+00:34:49,500 --> 00:34:52,260
+let's say a ground squirrel
+sees a coyote in the distance,
+
+568
+00:34:52,260 --> 00:34:54,600
+it's going to give
+an alarm call.
+
+569
+00:34:54,600 --> 00:34:56,580
+And when everybody else
+hears the alarm call,
+
+570
+00:34:56,580 --> 00:34:57,620
+they dive for cover.
+
+571
+00:34:57,620 --> 00:35:00,160
+They go into the burrow.
+
+572
+00:35:00,160 --> 00:35:02,160
+Hopefully it makes
+sense why an alarm call
+
+573
+00:35:02,160 --> 00:35:04,260
+is a good candidate for
+looking at altruism,
+
+574
+00:35:04,260 --> 00:35:06,498
+because it's a very
+risky behavior.
+
+575
+00:35:06,498 --> 00:35:09,040
+I'm doing a really good thing
+for everybody else in my group.
+
+576
+00:35:09,040 --> 00:35:11,480
+I'm telling everybody,
+hey, coyote coming!
+
+577
+00:35:11,480 --> 00:35:12,600
+Take cover.
+
+578
+00:35:12,600 --> 00:35:16,260
+But I'm putting myself at
+great risk because I'm making.
+
+579
+00:35:16,260 --> 00:35:18,440
+I'm standing on
+top of the burrow,
+
+580
+00:35:18,440 --> 00:35:19,980
+and I'm making this
+big, loud sound.
+
+581
+00:35:19,980 --> 00:35:22,640
+Maybe the coyote
+is going to eat me.
+
+582
+00:35:22,640 --> 00:35:24,740
+So it's a very risky behavior.
+
+583
+00:35:24,740 --> 00:35:31,040
+So it fits kind of that
+altruism definition pretty well.
+
+584
+00:35:31,040 --> 00:35:32,520
+Makes sense so far?
+
+585
+00:35:32,520 --> 00:35:35,622
+So why do belding's
+ground squirrels do this?
+
+586
+00:35:35,622 --> 00:35:37,580
+They could be doing it
+for a number of reasons,
+
+587
+00:35:37,580 --> 00:35:40,160
+but one finding from
+this study, this
+
+588
+00:35:40,160 --> 00:35:44,480
+is a really neat set of
+experiments or research
+
+589
+00:35:44,480 --> 00:35:46,520
+because they've been
+studying the same set
+
+590
+00:35:46,520 --> 00:35:50,440
+of social groups, the same
+population for 40 plus years.
+
+591
+00:35:50,440 --> 00:35:53,040
+So they actually have
+all sorts of DNA evidence
+
+592
+00:35:53,040 --> 00:35:56,240
+on these animals, so they
+know who's related to whom.
+
+593
+00:35:56,240 --> 00:35:58,480
+And what they found
+was a Brown squirrel
+
+594
+00:35:58,480 --> 00:36:00,360
+would be much more
+likely to make an alarm
+
+595
+00:36:00,360 --> 00:36:02,980
+call if relatives are close by.
+
+596
+00:36:06,000 --> 00:36:08,870
+So I'm much more likely to
+make that big, loud sound
+
+597
+00:36:08,870 --> 00:36:12,350
+and help if it's relatives
+nearby versus if it's not
+
+598
+00:36:12,350 --> 00:36:14,750
+a non-relatives nearby.
+
+599
+00:36:14,750 --> 00:36:17,770
+So that certainly also fits
+our inclusive fitness idea.
+
+600
+00:36:21,630 --> 00:36:23,670
+Does that make sense?
+
+601
+00:36:23,670 --> 00:36:27,310
+Now let's look at evidence
+for the reciprocal altruism
+
+602
+00:36:27,310 --> 00:36:28,290
+hypothesis.
+
+603
+00:36:28,290 --> 00:36:30,390
+We actually think that
+all the three explanations
+
+604
+00:36:30,390 --> 00:36:33,030
+that one that mechanism
+is probably the rarest
+
+605
+00:36:33,030 --> 00:36:35,770
+one, because if you
+think about it, we said,
+
+606
+00:36:35,770 --> 00:36:39,750
+well, reciprocal
+altruism requires trust.
+
+607
+00:36:39,750 --> 00:36:43,310
+I'll help you today, if you help
+me back sometime in the future
+
+608
+00:36:43,310 --> 00:36:44,430
+if I need it.
+
+609
+00:36:44,430 --> 00:36:48,470
+You have to trust that helper
+is going to do it in the future
+
+610
+00:36:48,470 --> 00:36:50,470
+or come back.
+
+611
+00:36:50,470 --> 00:36:53,170
+So we think that it's somewhat
+rare, but it does exist.
+
+612
+00:36:53,170 --> 00:36:55,610
+And we're going to look at
+it in an animal species.
+
+613
+00:36:55,610 --> 00:36:58,070
+We'll look at it
+in these fun guys.
+
+614
+00:36:58,070 --> 00:37:01,550
+These are vampire bats.
+
+615
+00:37:01,550 --> 00:37:05,830
+Vampire bats do not,
+in fact feed on people.
+
+616
+00:37:05,830 --> 00:37:07,950
+But they do-- they're
+called vampire bats
+
+617
+00:37:07,950 --> 00:37:10,330
+because the only food
+they eat is blood,
+
+618
+00:37:10,330 --> 00:37:13,150
+and they're typically
+feeding on livestock.
+
+619
+00:37:13,150 --> 00:37:15,980
+So, cows, sheep,
+goats and stuff.
+
+620
+00:37:15,980 --> 00:37:16,730
+They're nocturnal.
+
+621
+00:37:16,730 --> 00:37:17,750
+They're bats.
+
+622
+00:37:17,750 --> 00:37:19,230
+So what they will
+do is they roost
+
+623
+00:37:19,230 --> 00:37:23,270
+in a really big social group
+in a cave during the day.
+
+624
+00:37:23,270 --> 00:37:24,890
+At night they'll
+come out to feed.
+
+625
+00:37:24,890 --> 00:37:29,410
+So they go out and fly
+and find a cow in a field.
+
+626
+00:37:29,410 --> 00:37:32,270
+And they typically go
+down to one of their legs
+
+627
+00:37:32,270 --> 00:37:35,690
+and then bite into them and
+then suck their blood out.
+
+628
+00:37:35,690 --> 00:37:36,670
+That's their food.
+
+629
+00:37:36,670 --> 00:37:39,030
+And then they come
+back to roost.
+
+630
+00:37:39,030 --> 00:37:43,230
+If you were a bat of any sort,
+vampire bat or other species
+
+631
+00:37:43,230 --> 00:37:46,550
+of bat, the trouble
+with being a bat
+
+632
+00:37:46,550 --> 00:37:49,510
+is that you have to have an
+incredibly high metabolism,
+
+633
+00:37:49,510 --> 00:37:51,670
+because you are a flying mammal.
+
+634
+00:37:51,670 --> 00:37:54,990
+Flight just requires really
+high metabolism rate.
+
+635
+00:37:54,990 --> 00:37:58,110
+So it turns out that
+if you're a vampire bat
+
+636
+00:37:58,110 --> 00:38:03,510
+and you don't eat for 36 hours,
+you can die from starvation
+
+637
+00:38:03,510 --> 00:38:05,700
+or just your
+metabolism shuts down.
+
+638
+00:38:05,700 --> 00:38:09,060
+So it's essential that
+they eat very often.
+
+639
+00:38:09,060 --> 00:38:11,950
+But when they go out to
+look for a blood meal,
+
+640
+00:38:11,950 --> 00:38:13,200
+they're not always successful.
+
+641
+00:38:13,200 --> 00:38:15,180
+So they might go fly
+out of their cave.
+
+642
+00:38:15,180 --> 00:38:18,660
+They didn't get anything and
+they come back empty handed,
+
+643
+00:38:18,660 --> 00:38:19,940
+so to speak.
+
+644
+00:38:19,940 --> 00:38:22,540
+And what they know
+that they do is
+
+645
+00:38:22,540 --> 00:38:26,320
+they'll see a bat coming
+back from a foraging flight.
+
+646
+00:38:26,320 --> 00:38:27,860
+They didn't get a blood meal.
+
+647
+00:38:27,860 --> 00:38:30,700
+What they'll do is approach
+another bat in the cave
+
+648
+00:38:30,700 --> 00:38:32,880
+and they'll beg
+for food from it.
+
+649
+00:38:32,880 --> 00:38:35,740
+So this is not already
+gross because it's
+
+650
+00:38:35,740 --> 00:38:37,280
+like they're eating blood.
+
+651
+00:38:37,280 --> 00:38:40,820
+Now it gets more gross
+because the vampire bat that
+
+652
+00:38:40,820 --> 00:38:45,580
+was unsuccessful goes up to
+another fellow bat in the cave,
+
+653
+00:38:45,580 --> 00:38:49,280
+and basically not really, but
+says, hey, I'm out of luck.
+
+654
+00:38:49,280 --> 00:38:51,060
+Can you give me
+some of your food?
+
+655
+00:38:51,060 --> 00:38:55,140
+And the other bat will
+regurgitate some of its blood
+
+656
+00:38:55,140 --> 00:38:57,280
+towards the bat in need.
+
+657
+00:38:57,280 --> 00:39:00,060
+OK extra rows.
+
+658
+00:39:00,060 --> 00:39:02,320
+We'll get a little
+regurgitated blood meal.
+
+659
+00:39:02,320 --> 00:39:04,960
+And they found that
+they will reciprocate.
+
+660
+00:39:04,960 --> 00:39:09,800
+So if bat A requested a
+meal from bat B tonight,
+
+661
+00:39:09,800 --> 00:39:13,240
+maybe three nights from now
+when bat B is unsuccessful,
+
+662
+00:39:13,240 --> 00:39:18,340
+it will go back to bat A
+and request helping back.
+
+663
+00:39:18,340 --> 00:39:20,100
+And they know that
+again this doesn't
+
+664
+00:39:20,100 --> 00:39:24,060
+seem to be too related
+to inclusive fitness
+
+665
+00:39:24,060 --> 00:39:25,765
+because they've
+checked the again,
+
+666
+00:39:25,765 --> 00:39:27,640
+they know the relationships
+between the bats,
+
+667
+00:39:27,640 --> 00:39:29,820
+and it doesn't seem to
+be dependent on who's
+
+668
+00:39:29,820 --> 00:39:32,620
+related to whom.
+
+669
+00:39:32,620 --> 00:39:38,060
+So there is an interesting
+example of reciprocal altruism.
+
+670
+00:39:38,060 --> 00:39:39,560
+Any questions about that one?
+
+671
+00:39:43,180 --> 00:39:47,460
+So now let's look a little more
+closely at the larger issue
+
+672
+00:39:47,460 --> 00:39:49,860
+of cooperation.
+
+673
+00:39:49,860 --> 00:39:54,580
+My guess is if you look at
+any intro psych textbook ever
+
+674
+00:39:54,580 --> 00:39:59,240
+published since 1960 something,
+you'll find this example in it.
+
+675
+00:39:59,240 --> 00:40:02,610
+Our book has it because
+it's the classic example
+
+676
+00:40:02,610 --> 00:40:07,010
+of helping behavior, which
+we want to think about next.
+
+677
+00:40:07,010 --> 00:40:09,670
+And that's the story of
+this woman, Kitty Genovese.
+
+678
+00:40:12,955 --> 00:40:15,330
+Again, you might have heard
+her story before because it's
+
+679
+00:40:15,330 --> 00:40:17,210
+kind of so popularized.
+
+680
+00:40:17,210 --> 00:40:20,410
+Unfortunately, Kitty is famous
+because she was murdered.
+
+681
+00:40:20,410 --> 00:40:23,070
+Unfortunately, lots of
+people get murdered.
+
+682
+00:40:23,070 --> 00:40:27,730
+So why is she so common
+in psych textbooks?
+
+683
+00:40:27,730 --> 00:40:31,850
+So she was murdered in 1964.
+
+684
+00:40:31,850 --> 00:40:34,370
+She was a bartender.
+
+685
+00:40:34,370 --> 00:40:35,850
+She lived in New York City.
+
+686
+00:40:35,850 --> 00:40:38,130
+She lived in Queens.
+
+687
+00:40:38,130 --> 00:40:41,530
+And as a bartender, she got
+off work late in the evening.
+
+688
+00:40:41,530 --> 00:40:43,410
+So she was getting off work.
+
+689
+00:40:43,410 --> 00:40:46,970
+She was going, getting
+home to her apartment,
+
+690
+00:40:46,970 --> 00:40:49,190
+and apparently a man
+came up behind her.
+
+691
+00:40:49,190 --> 00:40:52,910
+I think kind of like in
+the aside from a building,
+
+692
+00:40:52,910 --> 00:40:54,110
+maybe it was a parking lot.
+
+693
+00:40:54,110 --> 00:40:57,370
+Somebody came up behind her
+and tried to attack her.
+
+694
+00:40:57,370 --> 00:40:59,730
+She got away from
+him and she made it
+
+695
+00:40:59,730 --> 00:41:02,870
+into the lobby of her
+apartment building,
+
+696
+00:41:02,870 --> 00:41:05,970
+but unfortunately,
+he got in there too.
+
+697
+00:41:05,970 --> 00:41:09,150
+And over the course of half an
+hour, he stabbed her to death.
+
+698
+00:41:09,150 --> 00:41:13,110
+It was a horrible, gruesome,
+long, drawn out murder.
+
+699
+00:41:13,110 --> 00:41:16,065
+Very, very violent.
+
+700
+00:41:16,065 --> 00:41:18,190
+So unfortunately, people
+get murdered all the time.
+
+701
+00:41:18,190 --> 00:41:21,330
+So why is her case
+kind of notable?
+
+702
+00:41:21,330 --> 00:41:24,210
+The notable aspect
+of this is that this
+
+703
+00:41:24,210 --> 00:41:26,810
+was national news at the time.
+
+704
+00:41:26,810 --> 00:41:29,730
+So like the next day or
+two in the newspapers,
+
+705
+00:41:29,730 --> 00:41:31,250
+they reported this.
+
+706
+00:41:31,250 --> 00:41:33,290
+And the notable
+aspect was they said
+
+707
+00:41:33,290 --> 00:41:37,530
+the original story,
+almost 40 people
+
+708
+00:41:37,530 --> 00:41:42,490
+saw her die because again,
+it's an urban, highly densely
+
+709
+00:41:42,490 --> 00:41:47,570
+populated area, people in
+adjoining or close by buildings.
+
+710
+00:41:47,570 --> 00:41:51,650
+It was like I think
+11:00 to 12:00 at night.
+
+711
+00:41:51,650 --> 00:41:53,770
+They were awake
+and they could see
+
+712
+00:41:53,770 --> 00:41:56,290
+into the lobby of her building.
+
+713
+00:41:56,290 --> 00:41:58,290
+So a lot of people
+witnessed this happening.
+
+714
+00:41:58,290 --> 00:42:00,040
+And again, the original
+report said almost
+
+715
+00:42:00,040 --> 00:42:02,400
+like 40 people saw it happening.
+
+716
+00:42:02,400 --> 00:42:07,000
+But the original report said
+nobody called the police.
+
+717
+00:42:07,000 --> 00:42:08,620
+So what is going on here?
+
+718
+00:42:08,620 --> 00:42:11,160
+How can you watch someone
+getting slowly murdered
+
+719
+00:42:11,160 --> 00:42:13,180
+and not say anything?
+
+720
+00:42:13,180 --> 00:42:15,600
+So it caused a big stir.
+
+721
+00:42:15,600 --> 00:42:18,560
+There were two
+original explanations
+
+722
+00:42:18,560 --> 00:42:22,960
+in the news media at the
+time for why this happened.
+
+723
+00:42:22,960 --> 00:42:26,760
+Explanation one was the
+so-called urban decay
+
+724
+00:42:26,760 --> 00:42:28,200
+explanation.
+
+725
+00:42:28,200 --> 00:42:34,160
+It's 1964 because
+society is falling apart.
+
+726
+00:42:34,160 --> 00:42:35,780
+Everybody lives in the city now.
+
+727
+00:42:35,780 --> 00:42:38,920
+Everybody's just cold and
+hard and doesn't give a crap.
+
+728
+00:42:38,920 --> 00:42:42,600
+And they just can watch
+people murdered and not care.
+
+729
+00:42:42,600 --> 00:42:46,480
+It's urbanization
+calling, causing
+
+730
+00:42:46,480 --> 00:42:48,060
+the decay of human society.
+
+731
+00:42:48,060 --> 00:42:50,180
+Nobody has any ethics anymore.
+
+732
+00:42:50,180 --> 00:42:51,740
+So that was explanation one.
+
+733
+00:42:51,740 --> 00:42:53,980
+Explanation two
+was pretty similar.
+
+734
+00:42:53,980 --> 00:42:56,760
+It just blamed New
+Yorkers specifically.
+
+735
+00:42:56,760 --> 00:42:58,950
+Like New Yorkers suck.
+
+736
+00:42:58,950 --> 00:43:00,830
+New Yorkers are
+cold and unfeeling
+
+737
+00:43:00,830 --> 00:43:03,710
+and have broken down all ethics,
+and they can just watch somebody
+
+738
+00:43:03,710 --> 00:43:05,270
+murdered and they don't care.
+
+739
+00:43:05,270 --> 00:43:09,550
+OK, so those were the
+two common explanations.
+
+740
+00:43:09,550 --> 00:43:13,030
+Psychologists at the time of
+got wind of those explanations
+
+741
+00:43:13,030 --> 00:43:17,990
+and thought, that does
+not make any sense.
+
+742
+00:43:17,990 --> 00:43:20,810
+That just like society is
+suddenly just falling apart,
+
+743
+00:43:20,810 --> 00:43:22,650
+we think something
+else is happening.
+
+744
+00:43:22,650 --> 00:43:25,590
+So now what you saw was
+lots and lots of research
+
+745
+00:43:25,590 --> 00:43:28,810
+from psychologists looking
+at helping behavior.
+
+746
+00:43:28,810 --> 00:43:31,750
+How can we understand what
+happens when people do or don't
+
+747
+00:43:31,750 --> 00:43:34,470
+decide to help other people?
+
+748
+00:43:34,470 --> 00:43:36,270
+So of course, the
+psychologists are not
+
+749
+00:43:36,270 --> 00:43:38,690
+going to set up life
+or death situations,
+
+750
+00:43:38,690 --> 00:43:40,190
+but what they did
+do in experiments
+
+751
+00:43:40,190 --> 00:43:47,470
+was model helping behavior
+in less dire situations.
+
+752
+00:43:47,470 --> 00:43:49,370
+So they did lots of
+field experiments.
+
+753
+00:43:49,370 --> 00:43:51,930
+Again, manipulations that are
+just out in the real world.
+
+754
+00:43:51,930 --> 00:43:53,590
+So a couple of
+different examples
+
+755
+00:43:53,590 --> 00:43:56,990
+of those classic
+studies were, they
+
+756
+00:43:56,990 --> 00:43:59,490
+would send out a Confederate
+onto the city streets.
+
+757
+00:43:59,490 --> 00:44:03,790
+They would be loaded down, like
+with grocery bags or packages.
+
+758
+00:44:03,790 --> 00:44:05,770
+The person would pretend
+to trip or something.
+
+759
+00:44:05,770 --> 00:44:08,685
+They would spill all their
+packages all over the sidewalk,
+
+760
+00:44:08,685 --> 00:44:09,810
+and then they would record.
+
+761
+00:44:09,810 --> 00:44:11,050
+The researchers
+would record, like,
+
+762
+00:44:11,050 --> 00:44:12,530
+does anybody stop to help them?
+
+763
+00:44:12,530 --> 00:44:16,790
+And how likely are they to
+pick up the stuff for them.
+
+764
+00:44:16,790 --> 00:44:19,370
+So that was one methodology.
+
+765
+00:44:19,370 --> 00:44:22,930
+Another common early study
+was they used a confederate,
+
+766
+00:44:22,930 --> 00:44:25,310
+and they planted them in a
+car at the side of the road
+
+767
+00:44:25,310 --> 00:44:27,590
+as if they had broken down.
+
+768
+00:44:27,590 --> 00:44:30,090
+And does somebody
+stop to help them?
+
+769
+00:44:33,190 --> 00:44:41,990
+So we want to think about
+so-called bystanders
+
+770
+00:44:41,990 --> 00:44:42,850
+with helping.
+
+771
+00:44:42,850 --> 00:44:46,150
+And that just means other people
+who witness somebody in need
+
+772
+00:44:46,150 --> 00:44:49,310
+help.
+
+773
+00:44:49,310 --> 00:44:52,850
+Intuitively, you might think,
+well, if somebody again,
+
+774
+00:44:52,850 --> 00:44:55,337
+not a dire situation like this.
+
+775
+00:44:55,337 --> 00:44:56,920
+But, like, again,
+someone was outside.
+
+776
+00:44:56,920 --> 00:45:01,160
+Let's say it's winter that
+we're, it's class changing time.
+
+777
+00:45:01,160 --> 00:45:02,940
+And you walk outside
+this building
+
+778
+00:45:02,940 --> 00:45:05,002
+and you see someone
+just completely wipe out
+
+779
+00:45:05,002 --> 00:45:06,460
+on the ice and all
+their stuff goes
+
+780
+00:45:06,460 --> 00:45:11,180
+flying, their coffee
+cup, their backpack.
+
+781
+00:45:11,180 --> 00:45:15,520
+And you're a bystander to that,
+and it's class changing time.
+
+782
+00:45:15,520 --> 00:45:17,780
+So maybe hundreds of
+people are outside.
+
+783
+00:45:17,780 --> 00:45:20,540
+You might think, well,
+that person will likely
+
+784
+00:45:20,540 --> 00:45:23,580
+get help because there's so many
+people out here, tons of people.
+
+785
+00:45:23,580 --> 00:45:26,620
+Almost 100 people
+saw that person fall.
+
+786
+00:45:26,620 --> 00:45:28,780
+She'll absolutely get help.
+
+787
+00:45:28,780 --> 00:45:30,800
+Make sense?
+
+788
+00:45:30,800 --> 00:45:34,020
+So you would think as the
+number of bystanders goes up,
+
+789
+00:45:34,020 --> 00:45:38,780
+the amount of
+helping should go up.
+
+790
+00:45:38,780 --> 00:45:40,320
+Note what happens.
+
+791
+00:45:40,320 --> 00:45:41,800
+The opposite happens.
+
+792
+00:45:41,800 --> 00:45:45,800
+And that's something called
+the bystander effect,
+
+793
+00:45:45,800 --> 00:45:48,060
+meaning many, many
+studies, this has
+
+794
+00:45:48,060 --> 00:45:51,820
+been replicated tons of
+times as you increase
+
+795
+00:45:51,820 --> 00:45:55,580
+the number of bystanders,
+the amount or likelihood
+
+796
+00:45:55,580 --> 00:46:00,620
+that person will get
+help goes down, not up.
+
+797
+00:46:00,620 --> 00:46:02,360
+And the graph just shows that.
+
+798
+00:46:02,360 --> 00:46:05,860
+So the x-axis has
+number of others
+
+799
+00:46:05,860 --> 00:46:07,160
+presumed available to help.
+
+800
+00:46:07,160 --> 00:46:11,580
+So that's just number of
+bystanders and then percentage
+
+801
+00:46:11,580 --> 00:46:12,520
+attempting to help.
+
+802
+00:46:12,520 --> 00:46:14,720
+Percentage of people
+helping is on the y.
+
+803
+00:46:14,720 --> 00:46:17,680
+And you can see again that
+line goes down, not up.
+
+804
+00:46:20,420 --> 00:46:22,800
+So that's known as
+the bystander effect.
+
+805
+00:46:25,700 --> 00:46:26,940
+Make sense?
+
+806
+00:46:26,940 --> 00:46:30,540
+Some of you guys might have
+encountered that this before
+
+807
+00:46:30,540 --> 00:46:31,720
+or heard about this before?
+
+808
+00:46:31,720 --> 00:46:34,260
+Does anybody happen to know
+what an explanation is for
+
+809
+00:46:34,260 --> 00:46:39,380
+why, the amount of helping
+goes down instead of up?
+
+810
+00:46:39,380 --> 00:46:40,620
+Any ideas?
+
+811
+00:46:40,620 --> 00:46:41,480
+Yeah.
+
+812
+00:46:41,480 --> 00:46:44,959
+STUDENT: [INAUDIBLE]
+
+813
+00:46:47,832 --> 00:46:49,040
+INSTRUCTOR: That's really it.
+
+814
+00:46:49,040 --> 00:46:52,570
+So she's mentioning
+this hypothesis
+
+815
+00:46:52,570 --> 00:46:55,110
+called this is the first thing
+listed on the next slide.
+
+816
+00:46:55,110 --> 00:46:57,070
+It's called diffusion
+of responsibility.
+
+817
+00:46:57,070 --> 00:46:58,370
+You're absolutely right.
+
+818
+00:46:58,370 --> 00:47:04,410
+So a hypothesis for why
+this pattern happens
+
+819
+00:47:04,410 --> 00:47:09,410
+is well, maybe again, I
+was out there during class
+
+820
+00:47:09,410 --> 00:47:10,310
+changing time.
+
+821
+00:47:10,310 --> 00:47:13,850
+I saw that person
+falling on the ice.
+
+822
+00:47:13,850 --> 00:47:15,490
+But I look around
+again, this might not
+
+823
+00:47:15,490 --> 00:47:18,610
+be super conscious of everybody,
+but I look around and go,
+
+824
+00:47:18,610 --> 00:47:20,730
+there's hundreds
+of people out here.
+
+825
+00:47:20,730 --> 00:47:22,570
+Somebody's bound to help her.
+
+826
+00:47:22,570 --> 00:47:24,912
+I don't have to do it.
+
+827
+00:47:24,912 --> 00:47:25,870
+Maybe I don't know her.
+
+828
+00:47:25,870 --> 00:47:27,350
+I'm in a hurry or
+something else.
+
+829
+00:47:27,350 --> 00:47:29,308
+OK I don't have to do it
+because there's plenty
+
+830
+00:47:29,308 --> 00:47:30,650
+of other people available here.
+
+831
+00:47:30,650 --> 00:47:35,290
+So if everybody thinks that,
+then nobody does anything.
+
+832
+00:47:35,290 --> 00:47:38,170
+So the responsibility
+for helping diffuses
+
+833
+00:47:38,170 --> 00:47:40,330
+across the whole group
+and you get no helping
+
+834
+00:47:40,330 --> 00:47:42,530
+or very little helping.
+
+835
+00:47:42,530 --> 00:47:44,370
+So that's a kind of
+a leading hypothesis
+
+836
+00:47:44,370 --> 00:47:46,250
+for why that might happen.
+
+837
+00:47:46,250 --> 00:47:49,490
+The other two things
+listed on this slide
+
+838
+00:47:49,490 --> 00:47:52,690
+are our influencing factors.
+
+839
+00:47:52,690 --> 00:47:55,850
+How do these two factors
+influence how much help
+
+840
+00:47:55,850 --> 00:47:59,750
+or whether help happens,
+occurs in each situation?
+
+841
+00:47:59,750 --> 00:48:02,730
+So we want to consider
+ambiguity as another factor
+
+842
+00:48:02,730 --> 00:48:06,890
+and cohesiveness
+as another factor.
+
+843
+00:48:06,890 --> 00:48:11,592
+This next slide just explains
+diffusion of responsibility.
+
+844
+00:48:11,592 --> 00:48:13,050
+Again, you're
+assuming someone else
+
+845
+00:48:13,050 --> 00:48:16,310
+will help even especially if
+you have a big group of people.
+
+846
+00:48:27,970 --> 00:48:29,650
+So let's look at ambiguity.
+
+847
+00:48:29,650 --> 00:48:33,810
+Again, ambiguity means it's
+unclear what's happening.
+
+848
+00:48:33,810 --> 00:48:36,950
+But we actually know that
+if things are more clear,
+
+849
+00:48:36,950 --> 00:48:40,730
+if the circumstances are very
+clear that this person really
+
+850
+00:48:40,730 --> 00:48:43,850
+needs help, more
+people will help.
+
+851
+00:48:43,850 --> 00:48:47,350
+So more helping will happen,
+if it's real, super clear.
+
+852
+00:48:47,350 --> 00:48:51,200
+Meaning, it's unambiguous that
+the person truly needs help.
+
+853
+00:48:51,200 --> 00:48:53,780
+So if it's an elderly person.
+
+854
+00:48:53,780 --> 00:48:56,040
+Somebody with a cane
+or somebody fell out
+
+855
+00:48:56,040 --> 00:48:59,040
+a wheelchair, somebody
+who has clear mobility
+
+856
+00:48:59,040 --> 00:49:01,183
+issues or something,
+something else
+
+857
+00:49:01,183 --> 00:49:02,600
+tells you, like
+this person really
+
+858
+00:49:02,600 --> 00:49:05,480
+does need help getting
+up, if they fell.
+
+859
+00:49:05,480 --> 00:49:08,100
+It's not maybe somebody
+super able-bodied.
+
+860
+00:49:08,100 --> 00:49:14,080
+That will lead to more
+helping rather than less.
+
+861
+00:49:14,080 --> 00:49:16,600
+And the other factor
+that has been studied
+
+862
+00:49:16,600 --> 00:49:19,420
+that matters is cohesiveness.
+
+863
+00:49:19,420 --> 00:49:22,200
+And that just means again,
+your group membership.
+
+864
+00:49:22,200 --> 00:49:24,080
+So we find that more
+help will happen
+
+865
+00:49:24,080 --> 00:49:27,680
+if the person needing help is a
+member of your own established
+
+866
+00:49:27,680 --> 00:49:28,440
+group.
+
+867
+00:49:28,440 --> 00:49:32,162
+So I'm more likely to help if
+it's somebody in my own group.
+
+868
+00:49:32,162 --> 00:49:34,620
+Again, that could be coming
+from one of those social norms,
+
+869
+00:49:34,620 --> 00:49:36,600
+a social responsibility norm.
+
+870
+00:49:36,600 --> 00:49:40,620
+I'm obligated to help other
+people in my own group.
+
+871
+00:49:44,200 --> 00:49:48,340
+So that's a look at
+helping behavior.
+
+872
+00:49:48,340 --> 00:49:52,480
+Any questions about those ideas?
+
+873
+00:49:52,480 --> 00:49:57,400
+Just as a kind of
+quick follow up.
+
+874
+00:49:57,400 --> 00:50:01,120
+Well, after, again, this
+original case, Kitty Genovese
+
+875
+00:50:01,120 --> 00:50:03,160
+case, that started all
+this research again,
+
+876
+00:50:03,160 --> 00:50:08,120
+happened in 1964.
+
+877
+00:50:08,120 --> 00:50:11,300
+Many, many years after there's
+been books written about this.
+
+878
+00:50:11,300 --> 00:50:13,385
+We learned a lot
+more about the case,
+
+879
+00:50:13,385 --> 00:50:15,760
+and learned that the original
+reporting in the newspapers
+
+880
+00:50:15,760 --> 00:50:18,240
+was actually not
+totally accurate.
+
+881
+00:50:18,240 --> 00:50:20,160
+So although the
+original reporting
+
+882
+00:50:20,160 --> 00:50:25,060
+was like upwards of 40 people
+saw her die and didn't help.
+
+883
+00:50:25,060 --> 00:50:28,200
+It turns out that many,
+many people actually did
+
+884
+00:50:28,200 --> 00:50:30,653
+call or tried to help.
+
+885
+00:50:30,653 --> 00:50:32,820
+So they didn't necessarily
+run over to the building,
+
+886
+00:50:32,820 --> 00:50:34,300
+but they tried to
+call the police.
+
+887
+00:50:34,300 --> 00:50:38,240
+It's important to
+know that it was 1964.
+
+888
+00:50:38,240 --> 00:50:41,240
+There was no 911 in 1964.
+
+889
+00:50:41,240 --> 00:50:45,240
+911 actually didn't get
+implemented countrywide
+
+890
+00:50:45,240 --> 00:50:48,230
+in the United States
+until the early 1980s.
+
+891
+00:50:48,230 --> 00:50:51,070
+So if it's 1964 and you
+need to call for help
+
+892
+00:50:51,070 --> 00:50:55,510
+had to call a specific
+number to the police precinct
+
+893
+00:50:55,510 --> 00:50:57,310
+in your area, in New York City.
+
+894
+00:50:57,310 --> 00:51:00,250
+And there's probably a guy on
+the other end of the phone.
+
+895
+00:51:00,250 --> 00:51:02,570
+There's no voicemail.
+
+896
+00:51:02,570 --> 00:51:04,050
+There's no answering machine.
+
+897
+00:51:04,050 --> 00:51:05,990
+There's just a guy
+on the other end.
+
+898
+00:51:05,990 --> 00:51:08,510
+Many people reported.
+
+899
+00:51:08,510 --> 00:51:09,850
+I saw this happening.
+
+900
+00:51:09,850 --> 00:51:11,010
+I called for help.
+
+901
+00:51:11,010 --> 00:51:15,110
+I couldn't get through since
+there was no call waiting
+
+902
+00:51:15,110 --> 00:51:18,910
+or voicemail or anything.
+
+903
+00:51:18,910 --> 00:51:20,190
+No 911.
+
+904
+00:51:20,190 --> 00:51:22,630
+So that changed things a lot.
+
+905
+00:51:22,630 --> 00:51:25,350
+Another really interesting
+thing that they found out later
+
+906
+00:51:25,350 --> 00:51:29,350
+was, they had interviewed some
+of the folks that were witnesses
+
+907
+00:51:29,350 --> 00:51:30,790
+many years later.
+
+908
+00:51:30,790 --> 00:51:33,110
+And one gentleman
+said, I actually
+
+909
+00:51:33,110 --> 00:51:34,710
+lived on the first floor.
+
+910
+00:51:34,710 --> 00:51:37,230
+So my apartment
+door was actually
+
+911
+00:51:37,230 --> 00:51:42,130
+right across from where she
+died, and I didn't help,
+
+912
+00:51:42,130 --> 00:51:43,870
+I didn't talk to the police.
+
+913
+00:51:43,870 --> 00:51:44,880
+Why didn't you?
+
+914
+00:51:44,880 --> 00:51:46,740
+Well, certainly in
+his case, he might
+
+915
+00:51:46,740 --> 00:51:47,960
+have feared for his own life.
+
+916
+00:51:47,960 --> 00:51:50,520
+The guy was still
+there, stabbing Kitty.
+
+917
+00:51:50,520 --> 00:51:52,420
+Maybe that wouldn't
+be a safe thing.
+
+918
+00:51:52,420 --> 00:51:55,360
+But he had said I also
+didn't, it wasn't safe
+
+919
+00:51:55,360 --> 00:51:56,360
+for me to open the door.
+
+920
+00:51:56,360 --> 00:51:58,420
+But after the fact, I
+didn't talk to the police
+
+921
+00:51:58,420 --> 00:52:00,060
+because I'm gay.
+
+922
+00:52:00,060 --> 00:52:02,900
+And in 1964, if
+you were gay, you
+
+923
+00:52:02,900 --> 00:52:04,780
+could be arrested for being gay.
+
+924
+00:52:04,780 --> 00:52:08,260
+And he was terrified that
+in speaking to the police
+
+925
+00:52:08,260 --> 00:52:10,980
+that they would figure out he's
+gay and they would arrest him,
+
+926
+00:52:10,980 --> 00:52:12,340
+just for who he was.
+
+927
+00:52:12,340 --> 00:52:14,540
+And so he stayed
+away from the police.
+
+928
+00:52:14,540 --> 00:52:17,680
+So there's all sorts of reasons
+why people, maybe people didn't,
+
+929
+00:52:17,680 --> 00:52:18,640
+did or didn't help.
+
+930
+00:52:18,640 --> 00:52:24,060
+That was much more complicated
+than the original story.
+
+931
+00:52:24,060 --> 00:52:27,820
+But again, regardless of
+the individual circumstances
+
+932
+00:52:27,820 --> 00:52:31,000
+of Kitty's case, we know that
+all the helping studies again,
+
+933
+00:52:31,000 --> 00:52:32,920
+are very well replicated.
+
+934
+00:52:32,920 --> 00:52:36,580
+So things like the
+bystander effect
+
+935
+00:52:36,580 --> 00:52:39,500
+have happened many, many times
+and lots of different controlled
+
+936
+00:52:39,500 --> 00:52:41,700
+studies.
+
+937
+00:52:41,700 --> 00:52:44,260
+So let's switch gears now.
+
+938
+00:52:44,260 --> 00:52:46,100
+Let's look aggressive behavior.
+
+939
+00:52:48,900 --> 00:52:52,240
+We actually know there's lots of
+sex differences in aggression.
+
+940
+00:52:52,240 --> 00:52:54,240
+So let's do some
+background on that.
+
+941
+00:52:54,240 --> 00:52:57,580
+So this isn't directly,
+it's indirectly
+
+942
+00:52:57,580 --> 00:52:59,760
+involved with aggression,
+not directly involved.
+
+943
+00:52:59,760 --> 00:53:01,580
+But we want to be aware
+of a concept called
+
+944
+00:53:01,580 --> 00:53:03,860
+sexual dimorphism.
+
+945
+00:53:03,860 --> 00:53:08,580
+Meaning two morph meaning form.
+
+946
+00:53:08,580 --> 00:53:11,260
+So if you look across
+different animal species,
+
+947
+00:53:11,260 --> 00:53:14,100
+we know that many animal
+species, not all of them
+
+948
+00:53:14,100 --> 00:53:15,760
+are sexually dimorphic.
+
+949
+00:53:15,760 --> 00:53:19,460
+And that just means that males
+and females look different
+
+950
+00:53:19,460 --> 00:53:22,980
+from one another.
+
+951
+00:53:22,980 --> 00:53:26,083
+So you can see, I think you
+probably guessed species
+
+952
+00:53:26,083 --> 00:53:27,000
+on most of these here.
+
+953
+00:53:27,000 --> 00:53:31,800
+You've got lions on the left
+top, you've got pheasants,
+
+954
+00:53:31,800 --> 00:53:33,420
+ring necked pheasants
+on the top right
+
+955
+00:53:33,420 --> 00:53:35,740
+and then you've got
+orangutans on the bottom.
+
+956
+00:53:35,740 --> 00:53:41,370
+Those are all pretty strongly
+sexually dimorphic species.
+
+957
+00:53:41,370 --> 00:53:44,050
+So in mammals it often means
+that the males are quite
+
+958
+00:53:44,050 --> 00:53:47,290
+a bit bigger than females,
+they're more muscular.
+
+959
+00:53:47,290 --> 00:53:49,190
+So again a male
+line is really big.
+
+960
+00:53:49,190 --> 00:53:51,290
+It's only males that
+get that big main.
+
+961
+00:53:51,290 --> 00:53:53,430
+Female lions are
+much more slender.
+
+962
+00:53:53,430 --> 00:53:56,310
+Their body size is smaller.
+
+963
+00:53:56,310 --> 00:53:58,210
+That's true of orangutans too.
+
+964
+00:53:58,210 --> 00:54:01,410
+That's a male on the left
+and a female on the right.
+
+965
+00:54:01,410 --> 00:54:04,650
+Dominant males get these huge
+cheek pouches and their face
+
+966
+00:54:04,650 --> 00:54:07,270
+really transforms
+as they get older.
+
+967
+00:54:07,270 --> 00:54:11,330
+Females tend to stay a lot
+more small and slender.
+
+968
+00:54:11,330 --> 00:54:13,370
+And then lots and
+lots of bird species
+
+969
+00:54:13,370 --> 00:54:15,610
+are very sexually
+dimorphic, meaning
+
+970
+00:54:15,610 --> 00:54:21,850
+that's a male bird on the right
+and a female bird on the left.
+
+971
+00:54:21,850 --> 00:54:26,690
+So often in birds, the
+males are much more colorful
+
+972
+00:54:26,690 --> 00:54:30,790
+or have more patterning
+than the females do,
+
+973
+00:54:30,790 --> 00:54:33,330
+and the females are often
+just kind of dull and brown.
+
+974
+00:54:33,330 --> 00:54:36,037
+And we won't get into
+why, that's true.
+
+975
+00:54:36,037 --> 00:54:38,370
+But they often can look so
+different that you don't even
+
+976
+00:54:38,370 --> 00:54:40,650
+know they're the same species.
+
+977
+00:54:40,650 --> 00:54:45,010
+So sexual dimorphism is
+often kind of an indication
+
+978
+00:54:45,010 --> 00:54:48,810
+that we might learn something
+about aggression here.
+
+979
+00:54:48,810 --> 00:54:51,610
+Note that it's not
+dimorphic, just
+
+980
+00:54:51,610 --> 00:54:53,610
+means the males and
+females look different.
+
+981
+00:54:53,610 --> 00:54:56,810
+Again, you don't need to know
+anything about animal behavior
+
+982
+00:54:56,810 --> 00:54:59,933
+details here, but it turns out
+like in fish, it's actually
+
+983
+00:54:59,933 --> 00:55:01,850
+the females that are
+bigger and the males that
+
+984
+00:55:01,850 --> 00:55:05,890
+are smaller for biological
+various biological reasons.
+
+985
+00:55:05,890 --> 00:55:10,650
+We would probably call humans
+somewhat sexually dimorphism.
+
+986
+00:55:10,650 --> 00:55:13,770
+Again, your average male tends
+to be more muscular and bulkier
+
+987
+00:55:13,770 --> 00:55:15,970
+than your average female,
+although individual males
+
+988
+00:55:15,970 --> 00:55:18,670
+and females can really vary.
+
+989
+00:55:18,670 --> 00:55:20,550
+So why do we need to
+know about dimorphism?
+
+990
+00:55:20,550 --> 00:55:24,090
+It just tells us that
+why, like in mammals,
+
+991
+00:55:24,090 --> 00:55:27,750
+why are males often the
+bigger, more muscular ones?
+
+992
+00:55:27,750 --> 00:55:32,010
+Why in birds are the males
+often the big colorful ones
+
+993
+00:55:32,010 --> 00:55:34,050
+or the highly patterned ones?
+
+994
+00:55:34,050 --> 00:55:39,040
+It really gets to
+aggressive behavior.
+
+995
+00:55:39,040 --> 00:55:42,800
+OK, meaning males often
+need to use aggression
+
+996
+00:55:42,800 --> 00:55:44,900
+for reproductive purposes.
+
+997
+00:55:44,900 --> 00:55:48,400
+They use aggression to fight
+with other males for access
+
+998
+00:55:48,400 --> 00:55:49,880
+to females.
+
+999
+00:55:49,880 --> 00:55:56,000
+That's often a big part
+of a male breeding season.
+
+1000
+00:55:56,000 --> 00:55:59,160
+So that often drives the
+fact that males are often
+
+1001
+00:55:59,160 --> 00:56:00,620
+more aggressive than females.
+
+1002
+00:56:00,620 --> 00:56:03,240
+And lots and lots of species.
+
+1003
+00:56:03,240 --> 00:56:05,600
+Males need aggression
+to navigate
+
+1004
+00:56:05,600 --> 00:56:07,060
+their reproductive life.
+
+1005
+00:56:17,840 --> 00:56:20,120
+We've looked at sex
+differences in kids
+
+1006
+00:56:20,120 --> 00:56:23,000
+in terms of whether boys and
+girls are differently aggressive
+
+1007
+00:56:23,000 --> 00:56:25,060
+or ones more aggressive
+than another.
+
+1008
+00:56:25,060 --> 00:56:29,020
+So what do we know
+about human children?
+
+1009
+00:56:29,020 --> 00:56:32,280
+Boys and girls tend to be
+equally verbally aggressive,
+
+1010
+00:56:32,280 --> 00:56:35,800
+where boys and girls are
+equally good at that.
+
+1011
+00:56:35,800 --> 00:56:38,900
+boys tend to use more physical
+aggression than girls.
+
+1012
+00:56:38,900 --> 00:56:41,880
+Although girls certainly can
+be physically aggressive.
+
+1013
+00:56:41,880 --> 00:56:45,200
+Girls tend to use more
+indirect aggression, which
+
+1014
+00:56:45,200 --> 00:56:48,540
+is also referred to as
+relational aggression.
+
+1015
+00:56:48,540 --> 00:56:53,000
+Things like gossiping,
+cyberbullying,
+
+1016
+00:56:53,000 --> 00:56:56,720
+girls are unfortunately
+very good at that.
+
+1017
+00:56:56,720 --> 00:57:00,120
+So they end up doing again,
+like harming the reputation
+
+1018
+00:57:00,120 --> 00:57:01,960
+of the other person.
+
+1019
+00:57:01,960 --> 00:57:05,480
+So although boys and
+girls, both engage
+
+1020
+00:57:05,480 --> 00:57:07,700
+in physical and
+relational aggression,
+
+1021
+00:57:07,700 --> 00:57:11,080
+girls tend to more on relational
+aggression side and boys
+
+1022
+00:57:11,080 --> 00:57:14,060
+trend towards more of
+physical aggression side.
+
+1023
+00:57:18,200 --> 00:57:22,400
+OK, we want to look next
+at a specific research
+
+1024
+00:57:22,400 --> 00:57:26,540
+study that looks at the effect
+of a hormone on aggression.
+
+1025
+00:57:26,540 --> 00:57:29,800
+So it probably isn't surprising
+that testosterone is heavily
+
+1026
+00:57:29,800 --> 00:57:31,740
+involved in aggressive behavior.
+
+1027
+00:57:34,880 --> 00:57:38,070
+And we want to look at a
+study called the or the study
+
+1028
+00:57:38,070 --> 00:57:41,270
+result that ended up being
+called the intrauterine position
+
+1029
+00:57:41,270 --> 00:57:42,090
+effect.
+
+1030
+00:57:45,670 --> 00:57:47,730
+So we need to do
+some explanation.
+
+1031
+00:57:47,730 --> 00:57:48,450
+So bear with me.
+
+1032
+00:57:48,450 --> 00:57:50,450
+Ask if anything gets confusing.
+
+1033
+00:57:50,450 --> 00:57:53,390
+So we're going to
+look at rodents,
+
+1034
+00:57:53,390 --> 00:57:56,310
+I believe this is in mice here.
+
+1035
+00:57:56,310 --> 00:58:02,370
+And if you're looking at a mouse
+uterus, they look like this.
+
+1036
+00:58:02,370 --> 00:58:05,450
+This is a an idealized graphic.
+
+1037
+00:58:05,450 --> 00:58:08,870
+We'll go back to the
+other slide in a minute.
+
+1038
+00:58:08,870 --> 00:58:12,610
+So there's two different horns
+or sides of a mouse uterus.
+
+1039
+00:58:12,610 --> 00:58:15,390
+Again, they can have multiple
+babies at the same time.
+
+1040
+00:58:15,390 --> 00:58:21,030
+On this particular
+graphic, we're
+
+1041
+00:58:21,030 --> 00:58:23,170
+going to consider
+males and females.
+
+1042
+00:58:23,170 --> 00:58:26,730
+And they're all lined
+up on different sides.
+
+1043
+00:58:26,730 --> 00:58:30,070
+So it's going to be a mixture of
+males and females on each side.
+
+1044
+00:58:30,070 --> 00:58:32,670
+But if you're a
+mouse fetus you're
+
+1045
+00:58:32,670 --> 00:58:36,020
+going to have other
+fetuses near you.
+
+1046
+00:58:36,020 --> 00:58:39,700
+We're just going to consider the
+left hand side of this graphic
+
+1047
+00:58:39,700 --> 00:58:41,060
+here.
+
+1048
+00:58:41,060 --> 00:58:43,340
+And let me go back a slide.
+
+1049
+00:58:43,340 --> 00:58:46,480
+So we want to consider three
+different types of fetuses here.
+
+1050
+00:58:46,480 --> 00:58:48,980
+We're going to-- all the
+fetuses we're thinking about
+
+1051
+00:58:48,980 --> 00:58:51,395
+are female fetuses.
+
+1052
+00:58:51,395 --> 00:58:54,020
+And we're going to look at three
+different categories of female
+
+1053
+00:58:54,020 --> 00:59:00,620
+fetuses as 0M fetus, a
+1M fetus and a 2M fetus.
+
+1054
+00:59:00,620 --> 00:59:03,720
+OK, so ignore the right
+hand side of the graphic.
+
+1055
+00:59:03,720 --> 00:59:06,860
+Just look at the left hand side.
+
+1056
+00:59:06,860 --> 00:59:08,020
+Oops, the wrong way.
+
+1057
+00:59:08,020 --> 00:59:11,180
+Let's go back over here.
+
+1058
+00:59:11,180 --> 00:59:13,040
+So I know it can be
+a little hard to see.
+
+1059
+00:59:13,040 --> 00:59:14,900
+So what's the bottom left there?
+
+1060
+00:59:14,900 --> 00:59:17,280
+It says 0M and there's
+an arrow there.
+
+1061
+00:59:17,280 --> 00:59:20,280
+It's pointing to a female fetus.
+
+1062
+00:59:20,280 --> 00:59:23,500
+And the reason why it's called
+a 0M fetus is if you look
+
+1063
+00:59:23,500 --> 00:59:25,860
+at the fetuses on
+either side of her,
+
+1064
+00:59:25,860 --> 00:59:27,900
+there are also other females.
+
+1065
+00:59:27,900 --> 00:59:32,380
+So 0 m means the fetus
+is on either side of me.
+
+1066
+00:59:32,380 --> 00:59:35,100
+I don't have any males
+on either side of me.
+
+1067
+00:59:35,100 --> 00:59:36,640
+No males 0 males.
+
+1068
+00:59:36,640 --> 00:59:38,660
+They're both females.
+
+1069
+00:59:38,660 --> 00:59:40,120
+Make sense?
+
+1070
+00:59:40,120 --> 00:59:42,020
+So that's the 0M female.
+
+1071
+00:59:42,020 --> 00:59:44,500
+If you go up one, it says 1M.
+
+1072
+00:59:44,500 --> 00:59:46,340
+You probably get
+the pattern now.
+
+1073
+00:59:46,340 --> 00:59:49,580
+So that female fetus has a
+female on one side of her
+
+1074
+00:59:49,580 --> 00:59:51,900
+and a male on the
+other side of her.
+
+1075
+00:59:51,900 --> 00:59:54,980
+So we'd call her a 1m female.
+
+1076
+00:59:54,980 --> 00:59:58,840
+And then the top arrow says
+to 2M, I'm a female fetus.
+
+1077
+00:59:58,840 --> 01:00:01,140
+I have males on
+both sides of me.
+
+1078
+01:00:01,140 --> 01:00:03,360
+So I have two males
+surrounding me.
+
+1079
+01:00:07,660 --> 01:00:09,180
+OK, So far?
+
+1080
+01:00:09,180 --> 01:00:10,760
+Why does this matter?
+
+1081
+01:00:10,760 --> 01:00:14,260
+Is that obviously you're
+producing some endogenous, which
+
+1082
+01:00:14,260 --> 01:00:17,740
+just means internally males
+are producing testosterone
+
+1083
+01:00:17,740 --> 01:00:19,200
+inside their own bodies.
+
+1084
+01:00:19,200 --> 01:00:23,020
+Females are producing some
+testosterone as well, just less.
+
+1085
+01:00:23,020 --> 01:00:27,300
+But there's also a
+hormonal environment
+
+1086
+01:00:27,300 --> 01:00:28,920
+in the amniotic fluid.
+
+1087
+01:00:28,920 --> 01:00:31,610
+So inside the uterus,
+there is actually
+
+1088
+01:00:31,610 --> 01:00:33,410
+some hormones circulating.
+
+1089
+01:00:33,410 --> 01:00:38,450
+So basically you are giving
+off some of your hormones
+
+1090
+01:00:38,450 --> 01:00:41,050
+into the amniotic fluid.
+
+1091
+01:00:41,050 --> 01:00:44,650
+And I'm going to actually
+pick up some testosterone
+
+1092
+01:00:44,650 --> 01:00:48,170
+just from being in the uterus.
+
+1093
+01:00:48,170 --> 01:00:52,690
+So what they're going to do now
+is they're going to take these,
+
+1094
+01:00:52,690 --> 01:00:55,230
+they're going to wait till
+these females are born.
+
+1095
+01:00:55,230 --> 01:00:56,950
+They're going to wait
+till they grow up.
+
+1096
+01:00:56,950 --> 01:00:58,950
+So now they're adult mice.
+
+1097
+01:01:06,970 --> 01:01:10,370
+I don't have a slide for this,
+but I'll walk you through it.
+
+1098
+01:01:10,370 --> 01:01:15,030
+So we've got adult mice now
+that we've got 0M adults,
+
+1099
+01:01:15,030 --> 01:01:16,930
+1M adults and 2M adults.
+
+1100
+01:01:16,930 --> 01:01:20,950
+And now you're going to do
+what's called an intruder test.
+
+1101
+01:01:29,770 --> 01:01:32,210
+This is a common way to test
+for regression, especially
+
+1102
+01:01:32,210 --> 01:01:34,070
+in something like a rodent.
+
+1103
+01:01:34,070 --> 01:01:37,190
+So you're going to plop that
+adult female into a little cage.
+
+1104
+01:01:37,190 --> 01:01:41,050
+And then you're going to put
+a completely unfamiliar adult
+
+1105
+01:01:41,050 --> 01:01:42,430
+female on the other side of her.
+
+1106
+01:01:42,430 --> 01:01:44,890
+And there's a barrier there,
+so they can't hurt each other.
+
+1107
+01:01:44,890 --> 01:01:47,470
+So they can see each other
+and smell each other.
+
+1108
+01:01:47,470 --> 01:01:49,550
+So now I'm adult female.
+
+1109
+01:01:49,550 --> 01:01:52,410
+Now I've got a stranger
+female right next to me.
+
+1110
+01:01:52,410 --> 01:01:56,970
+And that tends to again, that's
+not a comfortable situation
+
+1111
+01:01:56,970 --> 01:01:57,470
+for them.
+
+1112
+01:01:57,470 --> 01:01:59,053
+That's probably going
+to be aggressive
+
+1113
+01:01:59,053 --> 01:02:00,610
+to an unfamiliar stranger.
+
+1114
+01:02:00,610 --> 01:02:03,690
+And now they're going to
+measure aggressive behavior
+
+1115
+01:02:03,690 --> 01:02:06,770
+in their target females.
+
+1116
+01:02:06,770 --> 01:02:12,410
+And this intruder test, and what
+they find is that the females
+
+1117
+01:02:12,410 --> 01:02:16,210
+that are classified as 2Ms are
+more aggressive during this test
+
+1118
+01:02:16,210 --> 01:02:20,130
+while they're adults than
+are the 1Ms and the 0 Ms.
+
+1119
+01:02:20,130 --> 01:02:25,690
+So this must tell us that
+getting exposed to more
+
+1120
+01:02:25,690 --> 01:02:27,950
+testosterone when
+you're in utero,
+
+1121
+01:02:27,950 --> 01:02:30,060
+not because your
+body is producing it,
+
+1122
+01:02:30,060 --> 01:02:31,880
+a lot of it because
+you're a female,
+
+1123
+01:02:31,880 --> 01:02:35,280
+but you're getting exposed
+to the testosterone basically
+
+1124
+01:02:35,280 --> 01:02:38,100
+sloughing off from the
+males surrounding you.
+
+1125
+01:02:38,100 --> 01:02:41,080
+And if I'm a 2M female, there's
+going to be I'm going to get
+
+1126
+01:02:41,080 --> 01:02:45,360
+exposed to more testosterone
+than a 0M female will.
+
+1127
+01:02:45,360 --> 01:02:49,640
+And that will end up affecting
+my adult behavior in terms
+
+1128
+01:02:49,640 --> 01:02:51,060
+of aggressive behavior.
+
+1129
+01:02:54,160 --> 01:02:57,920
+So there is an example
+of a biological effect
+
+1130
+01:02:57,920 --> 01:03:01,800
+of testosterone on aggression,
+even though it's not
+
+1131
+01:03:01,800 --> 01:03:05,040
+your own body producing it.
+
+1132
+01:03:05,040 --> 01:03:07,760
+Questions about how that works?
+
+1133
+01:03:07,760 --> 01:03:12,580
+OK, let's go ahead and
+break for our top out,
+
+1134
+01:03:12,580 --> 01:03:14,460
+check in on a second.
+
+1135
+01:03:53,720 --> 01:03:56,720
+OK, let's look at some
+other biological impacts
+
+1136
+01:03:56,720 --> 01:03:58,880
+on aggression.
+
+1137
+01:03:58,880 --> 01:04:01,480
+This is something we actually
+touched on before, but let's
+
+1138
+01:04:01,480 --> 01:04:02,680
+go back to it.
+
+1139
+01:04:02,680 --> 01:04:05,200
+So again, we were just talking
+about a hormonal impact
+
+1140
+01:04:05,200 --> 01:04:06,140
+in aggression.
+
+1141
+01:04:06,140 --> 01:04:10,560
+How does testosterone
+impact aggression?
+
+1142
+01:04:10,560 --> 01:04:14,880
+Now we're going to look at a
+neurotransmitter serotonin.
+
+1143
+01:04:14,880 --> 01:04:17,300
+Again, we had touched on
+some of these results before,
+
+1144
+01:04:17,300 --> 01:04:20,280
+but let's just
+reiterate them here.
+
+1145
+01:04:20,280 --> 01:04:21,580
+A number of different studies.
+
+1146
+01:04:21,580 --> 01:04:23,800
+These are pretty much
+correlational studies
+
+1147
+01:04:23,800 --> 01:04:29,550
+have found that people who
+are low on serotonin, that
+
+1148
+01:04:29,550 --> 01:04:31,670
+tends to correlate
+with particular types
+
+1149
+01:04:31,670 --> 01:04:33,350
+of aggressive behavior.
+
+1150
+01:04:33,350 --> 01:04:37,750
+For instance, people who
+score low on serotonin levels
+
+1151
+01:04:37,750 --> 01:04:40,710
+can have higher scores
+on standardized tests
+
+1152
+01:04:40,710 --> 01:04:43,830
+of aggression.
+
+1153
+01:04:43,830 --> 01:04:46,430
+People with low
+serotonin, they have found
+
+1154
+01:04:46,430 --> 01:04:49,230
+that in impulsive arsonists.
+
+1155
+01:04:49,230 --> 01:04:51,030
+They have also
+found low serotonin
+
+1156
+01:04:51,030 --> 01:04:53,050
+in people who abuse animals.
+
+1157
+01:04:53,050 --> 01:04:56,570
+So a variety of different kind
+of aggression related behaviors.
+
+1158
+01:04:59,150 --> 01:05:02,830
+So serotonin can have an impact.
+
+1159
+01:05:02,830 --> 01:05:05,190
+This is something you
+guys, we didn't end up
+
+1160
+01:05:05,190 --> 01:05:08,570
+having time to talk about it in
+class, during a prior section.
+
+1161
+01:05:08,570 --> 01:05:10,550
+But you guys read about it.
+
+1162
+01:05:10,550 --> 01:05:14,550
+And that's the kind of
+famous Bobo doll study.
+
+1163
+01:05:14,550 --> 01:05:17,710
+So again, we know that
+observational learning
+
+1164
+01:05:17,710 --> 01:05:18,523
+is a really big.
+
+1165
+01:05:18,523 --> 01:05:20,190
+So now we're switching
+from a biological
+
+1166
+01:05:20,190 --> 01:05:22,650
+to an environmental
+influence on aggression.
+
+1167
+01:05:22,650 --> 01:05:25,670
+So we're going to the
+nurture side of things here.
+
+1168
+01:05:25,670 --> 01:05:29,470
+Meaning, you guys already
+read about this, but let's
+
+1169
+01:05:29,470 --> 01:05:30,530
+just recap.
+
+1170
+01:05:30,530 --> 01:05:36,430
+Do kids pick up aggressive
+behavior from adults?
+
+1171
+01:05:36,430 --> 01:05:37,970
+And we know the answer is yes.
+
+1172
+01:05:37,970 --> 01:05:41,910
+Again, that kind of classic
+older study from Albert Bandura.
+
+1173
+01:05:41,910 --> 01:05:45,870
+This is the one where again kids
+were provided this punching bag
+
+1174
+01:05:45,870 --> 01:05:46,570
+type of doll.
+
+1175
+01:05:46,570 --> 01:05:48,610
+Again, the kind that you
+can punch in the face.
+
+1176
+01:05:48,610 --> 01:05:52,910
+And it's got like sand in the
+bottom so it won't tip over.
+
+1177
+01:05:52,910 --> 01:05:58,510
+And again, if they had adults
+modeling aggressive behavior
+
+1178
+01:05:58,510 --> 01:06:01,150
+towards the Bobo doll,
+if they kids watched
+
+1179
+01:06:01,150 --> 01:06:05,350
+a videotape of adults like
+hitting, punching the Bobo doll
+
+1180
+01:06:05,350 --> 01:06:08,010
+or hitting it with a hammer or
+something, they mimicked it.
+
+1181
+01:06:08,010 --> 01:06:10,750
+They modeled it.
+
+1182
+01:06:10,750 --> 01:06:14,290
+So we know kids easily pick up
+aggressive behavior from adults.
+
+1183
+01:06:19,870 --> 01:06:22,370
+Here's another impact on
+observational learning.
+
+1184
+01:06:22,370 --> 01:06:25,400
+And this is a controversial
+issue, meaning people, I think,
+
+1185
+01:06:25,400 --> 01:06:28,480
+have lots of different
+views on this behavior,
+
+1186
+01:06:28,480 --> 01:06:29,640
+which is spanking.
+
+1187
+01:06:32,620 --> 01:06:34,660
+So some people really
+believe spanking is
+
+1188
+01:06:34,660 --> 01:06:37,640
+a good disciplinary technique.
+
+1189
+01:06:37,640 --> 01:06:39,540
+They might say, well,
+we've been using
+
+1190
+01:06:39,540 --> 01:06:41,380
+spanking for hundreds of years.
+
+1191
+01:06:41,380 --> 01:06:42,752
+My parents spanked me.
+
+1192
+01:06:42,752 --> 01:06:43,960
+And look at how I turned out.
+
+1193
+01:06:43,960 --> 01:06:46,580
+I turned out fabulous.
+
+1194
+01:06:46,580 --> 01:06:50,072
+But some people really think
+that it's acceptable and OK,
+
+1195
+01:06:50,072 --> 01:06:51,280
+and maybe a good thing to do.
+
+1196
+01:06:51,280 --> 01:06:53,700
+Other people really
+don't think so.
+
+1197
+01:06:53,700 --> 01:06:55,937
+Maybe it's problematic.
+
+1198
+01:06:55,937 --> 01:06:58,020
+And one question that's
+been raised about spanking
+
+1199
+01:06:58,020 --> 01:07:01,500
+is, are we teaching
+kids to be aggressive?
+
+1200
+01:07:01,500 --> 01:07:04,820
+Because they're watching
+adults be aggressive to them.
+
+1201
+01:07:04,820 --> 01:07:08,780
+So this is a study
+on spanking behavior.
+
+1202
+01:07:08,780 --> 01:07:11,983
+This is a study by Lee et al.
+
+1203
+01:07:11,983 --> 01:07:13,900
+And again, it's just
+dealing with it's dealing
+
+1204
+01:07:13,900 --> 01:07:16,420
+with some self-report data OK.
+
+1205
+01:07:16,420 --> 01:07:21,810
+So they collected some data on
+from both mothers and fathers.
+
+1206
+01:07:21,810 --> 01:07:24,890
+And they were asked to
+report how frequently they
+
+1207
+01:07:24,890 --> 01:07:28,010
+spanked their child within
+the prior month of the study.
+
+1208
+01:07:28,010 --> 01:07:32,050
+And all of the children
+that these parents had
+
+1209
+01:07:32,050 --> 01:07:33,510
+were three years old.
+
+1210
+01:07:37,090 --> 01:07:39,130
+So just tell us how
+often, how many times
+
+1211
+01:07:39,130 --> 01:07:41,170
+have you spanked your kid
+within the last month?
+
+1212
+01:07:41,170 --> 01:07:43,710
+This is a longitudinal study.
+
+1213
+01:07:43,710 --> 01:07:47,130
+So they waited till those same
+families had kids that were now
+
+1214
+01:07:47,130 --> 01:07:49,610
+five years old,
+and they gave them
+
+1215
+01:07:49,610 --> 01:07:53,610
+something called the aggression
+subscale of the child behavior
+
+1216
+01:07:53,610 --> 01:07:54,710
+checklist.
+
+1217
+01:07:58,770 --> 01:08:03,490
+The child behavior checklist
+is a well developed measurement
+
+1218
+01:08:03,490 --> 01:08:06,650
+of all different kinds
+of behavior in children.
+
+1219
+01:08:06,650 --> 01:08:10,690
+So there is a specific portion
+of that checklist dealing
+
+1220
+01:08:10,690 --> 01:08:12,610
+with aggressive behavior.
+
+1221
+01:08:12,610 --> 01:08:14,870
+And typically again, because
+it's measuring children,
+
+1222
+01:08:14,870 --> 01:08:18,569
+often it's given to the parents
+of the children to fill out.
+
+1223
+01:08:18,569 --> 01:08:20,890
+Let me just read
+some of the things
+
+1224
+01:08:20,890 --> 01:08:22,609
+that the parents
+had to respond to
+
+1225
+01:08:22,609 --> 01:08:24,270
+from this aggression subscale.
+
+1226
+01:08:24,270 --> 01:08:27,210
+Again, tell us what extent
+your child does this.
+
+1227
+01:08:27,210 --> 01:08:34,050
+So to what extent does
+your child argue a lot?
+
+1228
+01:08:34,050 --> 01:08:36,729
+How cruel is your child?
+
+1229
+01:08:36,729 --> 01:08:39,770
+Does your child or how much
+do they bully other people
+
+1230
+01:08:39,770 --> 01:08:43,890
+or mean to other
+people or children?
+
+1231
+01:08:43,890 --> 01:08:46,790
+Do they destroy things
+belonging to others?
+
+1232
+01:08:46,790 --> 01:08:51,649
+Do they get in fights or how
+much do they threaten people?
+
+1233
+01:08:51,649 --> 01:08:56,090
+So the parents are now
+filling out that checklist,
+
+1234
+01:08:56,090 --> 01:08:58,870
+giving an idea of how
+aggressive the child is.
+
+1235
+01:09:01,490 --> 01:09:05,529
+And the results were
+somewhat surprising.
+
+1236
+01:09:05,529 --> 01:09:08,950
+Meaning, these are
+kids who got spanked.
+
+1237
+01:09:08,950 --> 01:09:10,430
+Really not very often.
+
+1238
+01:09:10,430 --> 01:09:16,450
+So they found that kids who got
+spanked two or more times at age
+
+1239
+01:09:16,450 --> 01:09:18,520
+three during the first
+measurement, which
+
+1240
+01:09:18,520 --> 01:09:22,520
+isn't that many, but either
+the mother or the father
+
+1241
+01:09:22,520 --> 01:09:25,640
+actually had an associated
+increased risk of aggression
+
+1242
+01:09:25,640 --> 01:09:26,740
+by age five.
+
+1243
+01:09:26,740 --> 01:09:29,200
+So again, this study is
+going to be correlational.
+
+1244
+01:09:29,200 --> 01:09:34,510
+So if I got spanked two or
+more times at time period 1,
+
+1245
+01:09:34,510 --> 01:09:36,760
+I'm much more likely to be
+measured as more aggressive
+
+1246
+01:09:36,760 --> 01:09:39,120
+at time point 2.
+
+1247
+01:09:39,120 --> 01:09:41,880
+And the greatest risk
+of being aggressive
+
+1248
+01:09:41,880 --> 01:09:46,720
+was with when both parents
+spanked more than twice
+
+1249
+01:09:46,720 --> 01:09:48,920
+in the prior month.
+
+1250
+01:09:48,920 --> 01:09:51,340
+And there are other studies
+looking at spanking too.
+
+1251
+01:09:51,340 --> 01:09:52,880
+So there is some
+concern out there
+
+1252
+01:09:52,880 --> 01:09:56,080
+that even though spanking
+has been used for a long time
+
+1253
+01:09:56,080 --> 01:09:58,400
+and some people see
+it as good discipline,
+
+1254
+01:09:58,400 --> 01:10:00,900
+maybe it's teaching the
+wrong message to children,
+
+1255
+01:10:00,900 --> 01:10:03,300
+especially if they say, hey,
+you're aggressive to me,
+
+1256
+01:10:03,300 --> 01:10:07,840
+I'll be aggressive to
+you back or other people.
+
+1257
+01:10:07,840 --> 01:10:09,500
+Any questions about that study?
+
+1258
+01:10:12,160 --> 01:10:17,660
+Let's look at this
+issue with aggression.
+
+1259
+01:10:17,660 --> 01:10:20,520
+Well, if people are aggressive
+often again, although aggression
+
+1260
+01:10:20,520 --> 01:10:22,180
+is a useful behavior.
+
+1261
+01:10:22,180 --> 01:10:24,760
+We were talking about how
+it's useful for male animals
+
+1262
+01:10:24,760 --> 01:10:30,000
+and male humans to get access to
+females or to fight other males.
+
+1263
+01:10:30,000 --> 01:10:32,300
+Often we see it as
+a negative thing,
+
+1264
+01:10:32,300 --> 01:10:35,223
+especially if we're feeling
+angry or aggressive.
+
+1265
+01:10:35,223 --> 01:10:36,640
+So let's look at
+this issue called
+
+1266
+01:10:36,640 --> 01:10:41,720
+catharsis otherwise kind
+of known as venting.
+
+1267
+01:10:41,720 --> 01:10:42,220
+OK.
+
+1268
+01:10:42,220 --> 01:10:45,200
+So one suggestion
+for if I'm feeling
+
+1269
+01:10:45,200 --> 01:10:51,900
+super aggressive and super mad,
+does venting or catharsis help?
+
+1270
+01:10:51,900 --> 01:10:54,760
+And that just means if
+you're really pissed off
+
+1271
+01:10:54,760 --> 01:10:57,060
+and you're really angry
+and you really just are,
+
+1272
+01:10:57,060 --> 01:10:59,320
+I'm just feeling aggressive.
+
+1273
+01:10:59,320 --> 01:11:03,120
+Let it all out.
+
+1274
+01:11:03,120 --> 01:11:07,440
+Punch a pillow, go out
+outside and scream.
+
+1275
+01:11:07,440 --> 01:11:10,660
+Just do something and let
+out all your feelings.
+
+1276
+01:11:10,660 --> 01:11:15,040
+So the idea behind catharsis is
+that if you let all that emotion
+
+1277
+01:11:15,040 --> 01:11:17,850
+out, it certainly can apply
+to other emotional states,
+
+1278
+01:11:17,850 --> 01:11:21,590
+but we often think of it
+with aggression and anger.
+
+1279
+01:11:21,590 --> 01:11:28,190
+Releasing all your feelings
+should supposedly provide relief
+
+1280
+01:11:28,190 --> 01:11:33,510
+from those strong emotions.
+
+1281
+01:11:33,510 --> 01:11:36,290
+So does the idea behind
+catharsis make sense?
+
+1282
+01:11:36,290 --> 01:11:39,605
+Commonly, people commonly
+say, oh, do this, do that.
+
+1283
+01:11:39,605 --> 01:11:40,730
+It'll make you feel better.
+
+1284
+01:11:40,730 --> 01:11:43,530
+So what do we know about
+whether catharsis works?
+
+1285
+01:11:43,530 --> 01:11:46,070
+We're actually going to go back
+to one of Brad Bushman study
+
+1286
+01:11:46,070 --> 01:11:50,870
+that we ended up using as some
+of our operational definition
+
+1287
+01:11:50,870 --> 01:11:52,810
+examples at the beginning
+of this semester.
+
+1288
+01:11:52,810 --> 01:11:54,790
+So this should sound
+a bit familiar.
+
+1289
+01:11:54,790 --> 01:11:57,950
+So here's one of Bushman
+studies where again, they
+
+1290
+01:11:57,950 --> 01:12:01,750
+deliberately pissed people
+off during their study.
+
+1291
+01:12:01,750 --> 01:12:03,550
+They made them real angry.
+
+1292
+01:12:03,550 --> 01:12:07,750
+Then they gave them one of
+three activity types to do.
+
+1293
+01:12:07,750 --> 01:12:12,790
+So activity type is the
+independent variable.
+
+1294
+01:12:12,790 --> 01:12:15,130
+So there was one
+particular person,
+
+1295
+01:12:15,130 --> 01:12:18,230
+like a research assistant in the
+study that just pissed them off
+
+1296
+01:12:18,230 --> 01:12:20,990
+during the earlier
+part of the experiment.
+
+1297
+01:12:20,990 --> 01:12:28,070
+So they were told, in case
+1, here's a punching bag.
+
+1298
+01:12:28,070 --> 01:12:29,570
+Go ahead and punch
+the punching bag.
+
+1299
+01:12:29,570 --> 01:12:32,230
+And while you do that, just
+think about that person
+
+1300
+01:12:32,230 --> 01:12:34,010
+who made you pissed off.
+
+1301
+01:12:34,010 --> 01:12:35,370
+So that's what rumination means.
+
+1302
+01:12:35,370 --> 01:12:39,350
+I'm going to dwell on boy,
+was that person a jerk?
+
+1303
+01:12:39,350 --> 01:12:43,450
+Second condition, punching
+bag plus distraction.
+
+1304
+01:12:43,450 --> 01:12:44,870
+Punch the punching
+bags, but think
+
+1305
+01:12:44,870 --> 01:12:46,443
+about becoming physically fit.
+
+1306
+01:12:46,443 --> 01:12:48,110
+So think about something
+else, not about
+
+1307
+01:12:48,110 --> 01:12:49,910
+the person who pissed you off.
+
+1308
+01:12:49,910 --> 01:12:51,630
+And then there was
+a control condition
+
+1309
+01:12:51,630 --> 01:12:55,170
+that didn't get a punching bag.
+
+1310
+01:12:55,170 --> 01:12:57,350
+Here's the bit we
+talked about before.
+
+1311
+01:12:57,350 --> 01:13:00,650
+So now again, they do this, and
+now they have another activity.
+
+1312
+01:13:00,650 --> 01:13:02,510
+This is the one where
+they said you're going
+
+1313
+01:13:02,510 --> 01:13:03,850
+to do a little competition.
+
+1314
+01:13:03,850 --> 01:13:04,808
+You're in this cubicle.
+
+1315
+01:13:04,808 --> 01:13:06,475
+The other person's
+in the other cubicle.
+
+1316
+01:13:06,475 --> 01:13:08,430
+The other person is
+supposedly the researcher
+
+1317
+01:13:08,430 --> 01:13:09,910
+who pissed them off.
+
+1318
+01:13:09,910 --> 01:13:14,620
+You're going to do a little
+trial by trial competition.
+
+1319
+01:13:14,620 --> 01:13:18,560
+And this was the one where they
+said, if you win a given trial,
+
+1320
+01:13:18,560 --> 01:13:22,380
+you get to punish the other
+person with a noise blast.
+
+1321
+01:13:22,380 --> 01:13:24,300
+So this is the
+dependent variable.
+
+1322
+01:13:24,300 --> 01:13:27,300
+Again, you have a little
+device in front of you.
+
+1323
+01:13:27,300 --> 01:13:29,497
+You can choose how loud
+to make the noise blast,
+
+1324
+01:13:29,497 --> 01:13:31,580
+if you want to punish the
+other person because you
+
+1325
+01:13:31,580 --> 01:13:32,780
+won the trial.
+
+1326
+01:13:32,780 --> 01:13:35,180
+Turn up how loud you want
+it and then press the button
+
+1327
+01:13:35,180 --> 01:13:37,780
+and you can hold it down
+for as long as you want.
+
+1328
+01:13:37,780 --> 01:13:40,260
+Again, everybody
+has headphones on.
+
+1329
+01:13:40,260 --> 01:13:42,470
+You can also control
+the duration.
+
+1330
+01:13:42,470 --> 01:13:44,220
+So the dependent
+variable is the intensity
+
+1331
+01:13:44,220 --> 01:13:46,860
+plus the duration
+of the noise blast
+
+1332
+01:13:46,860 --> 01:13:49,960
+that this person chose to
+give to this other person.
+
+1333
+01:13:49,960 --> 01:13:52,260
+Remember that other from
+what we talked about before,
+
+1334
+01:13:52,260 --> 01:13:53,960
+the other person
+doesn't actually exist.
+
+1335
+01:13:53,960 --> 01:13:55,280
+So they're not hurting anybody.
+
+1336
+01:14:01,860 --> 01:14:04,380
+So given these activities
+that I did before,
+
+1337
+01:14:04,380 --> 01:14:07,700
+did I get all my feelings
+out in the punching bag
+
+1338
+01:14:07,700 --> 01:14:09,620
+and think about
+ruminate on that.
+
+1339
+01:14:09,620 --> 01:14:10,120
+Oh, boy.
+
+1340
+01:14:10,120 --> 01:14:11,538
+That person really
+pissed me off.
+
+1341
+01:14:11,538 --> 01:14:13,580
+Did I punch the punching
+bag and think about just
+
+1342
+01:14:13,580 --> 01:14:14,800
+becoming physically fit?
+
+1343
+01:14:14,800 --> 01:14:16,900
+Or did I not get a punching bag?
+
+1344
+01:14:16,900 --> 01:14:20,680
+And they looked at two different
+things in the measurements.
+
+1345
+01:14:20,680 --> 01:14:22,580
+So what did they find?
+
+1346
+01:14:22,580 --> 01:14:26,020
+They found actually that
+catharsis didn't work at all.
+
+1347
+01:14:26,020 --> 01:14:28,420
+The participants in
+the rumination group
+
+1348
+01:14:28,420 --> 01:14:31,380
+who punched the punching bag
+and thought about how pissed off
+
+1349
+01:14:31,380 --> 01:14:33,860
+they were because of
+this other person,
+
+1350
+01:14:33,860 --> 01:14:37,420
+were actually more aggressive
+than the people in the other two
+
+1351
+01:14:37,420 --> 01:14:38,540
+groups.
+
+1352
+01:14:38,540 --> 01:14:40,960
+And the participants in
+the rumination group,
+
+1353
+01:14:40,960 --> 01:14:43,780
+again, when they punch the bag
+and thought about how pissed off
+
+1354
+01:14:43,780 --> 01:14:45,660
+they were at, the
+other person, also
+
+1355
+01:14:45,660 --> 01:14:49,380
+felt angrier than the people
+in the other two groups.
+
+1356
+01:14:49,380 --> 01:14:51,240
+So it actually not
+only didn't it work,
+
+1357
+01:14:51,240 --> 01:14:54,100
+but it actually made
+them worse, not better.
+
+1358
+01:14:54,100 --> 01:14:57,620
+So that's an interesting
+note to what's happening
+
+1359
+01:14:57,620 --> 01:14:59,320
+with so-called catharsis.
+
+1360
+01:14:59,320 --> 01:14:59,820
+OK.
+
+1361
+01:14:59,820 --> 01:15:00,980
+Thanks, guys.
+
+1362
+01:15:00,980 --> 01:15:02,840
+We will see you next Tuesday.
+
+1363
+01:15:02,840 --> 01:15:05,400
+We do have next class next
+Tuesday, not next Thursday,
+
+1364
+01:15:05,400 --> 01:15:07,010
+of course.

@@ -1,0 +1,9 @@
+OPEN THE UPDATED STUDY SITE
+
+1. Extract the archive.
+2. Open Updated study site/site/offline.html in a browser.
+3. Choose Final exam.
+4. Open the Exam 4 review sheet for the instructor’s scope notes,
+   the chapter checklist, lecture recording links and clip notes.
+
+The folder Study site/ contains the earlier snapshot for reference.

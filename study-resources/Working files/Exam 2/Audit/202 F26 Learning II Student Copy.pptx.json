@@ -1,0 +1,972 @@
+[
+  {
+    "slide": 1,
+    "text": [
+      "1",
+      "Learning II"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image1.jpg",
+        "sha256": "eedbad619106adc2c057142ca3b8e881ffd1224f22ec2289730c1df41197973f"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 2,
+    "text": [
+      "Lecture Overview",
+      "Operant conditioning",
+      "Basic principles",
+      "Shaping",
+      "Schedules of reinforcement",
+      "Observational/social learning",
+      "2"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image2.jpg",
+        "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 3,
+    "text": [
+      "Operant Conditioning",
+      "The consequences of behavior determine the probability that the behavior will occur again"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image3.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 4,
+    "text": [
+      "Classical vs. Operant Conditioning",
+      "Classical Conditioning",
+      "Organism is passive",
+      "Learns a connection between a stimulus and an autonomic response",
+      "Operant Conditioning",
+      "Organism is active",
+      "Must operate on the environment and produce a behavior",
+      "Behavior then results in consequences",
+      "4"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image4.jpg",
+        "sha256": "a6597bf485db978b0010fc96128620c927f03eef5a4b2797135663323504b8f5"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 5,
+    "text": [
+      "5"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image5.jpg",
+        "sha256": "606cf4e5aea642be554ce5b3d3a85238fbb69d70eaaafb794d2e47b57478ea79"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image6.png",
+        "sha256": "0dcca157a6c4a55575aaf7df7179ecd29b6176049c07811ecb74c782f4a8c325"
+      }
+    ]
+  },
+  {
+    "slide": 6,
+    "text": [
+      "Operant Conditioning",
+      "6",
+      "Important things to remember:",
+      "Reinforcement always means that the probability of behavior increases",
+      "Punishment always means that the probability of behavior decreases"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 7,
+    "text": [
+      "Operant Conditioning",
+      "7",
+      "Important things to remember:",
+      "Positive always means add",
+      "Negative always means remove"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 8,
+    "text": [
+      "8"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image5.jpg",
+        "sha256": "606cf4e5aea642be554ce5b3d3a85238fbb69d70eaaafb794d2e47b57478ea79"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image6.png",
+        "sha256": "0dcca157a6c4a55575aaf7df7179ecd29b6176049c07811ecb74c782f4a8c325"
+      }
+    ]
+  },
+  {
+    "slide": 9,
+    "text": [
+      "9",
+      "POSITIVE REINFORCEMENT",
+      "Food reward for sitting",
+      "NEGATIVE REINFORCEMENT",
+      "Removing leash pressure when dog is in correct ‘heel’ position",
+      "Shock collar for barking",
+      "POSITIVE PUNISHMENT",
+      "Turning away if dog jumps during greeting",
+      "NEGATIVE PUNISHMENT",
+      "+ R",
+      "- R",
+      "+ P",
+      "- P",
+      "SWOT Analysis",
+      "Operant Conditioning Examples: Dog Training"
+    ],
+    "relationships": [
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 10,
+    "text": [
+      "10",
+      "POSITIVE REINFORCEMENT",
+      "Trip to zoo for cleaning room without being asked",
+      "NEGATIVE REINFORCEMENT",
+      "End grounding early for good behavior",
+      "Time out area for hitting sister",
+      "POSITIVE PUNISHMENT",
+      "No dessert for being fussy at table",
+      "NEGATIVE PUNISHMENT",
+      "+ R",
+      "- R",
+      "+ P",
+      "- P",
+      "SWOT Analysis",
+      "Operant Conditioning Examples: Children"
+    ],
+    "relationships": [
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 11,
+    "text": [
+      "Operant Conditioning",
+      "11",
+      "Remember:",
+      "Negative reinforcement is NOT the same as punishment!"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 12,
+    "text": [
+      "Types of Reinforcers",
+      "Primary reinforcers",
+      "“Natural” reinforcers (e.g., food, water, warmth)",
+      "Do not need to learn that these are reinforcing"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image3.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 13,
+    "text": [
+      "Types of Reinforcers",
+      "Secondary (conditioned) reinforcers",
+      "Must learn that these are reinforcing",
+      "Learn connection with classical conditioning",
+      "Then can use for operant conditioning"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image3.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 14,
+    "text": [
+      "Secondary Reinforcers: Examples",
+      "Money, tokens",
+      "Marker words",
+      "14",
+      "YES!",
+      "GOOD!",
+      "Clicker"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image4.jpg",
+        "sha256": "a6597bf485db978b0010fc96128620c927f03eef5a4b2797135663323504b8f5"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image10.jpg",
+        "sha256": "8b09b25fda7d5e90c331f0e357567c0faae5485009409a02fae5e814ec0f9856"
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image9.jpg",
+        "sha256": "f75a60d6b09d5d3504ef47e5eab645b739c5579ddc72bb346f4162445ed56d71"
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image8.jpg",
+        "sha256": "b9cea468ae7812742376def4074af5b5ff0e0a906a9cfab645129b21c785ac55"
+      }
+    ]
+  },
+  {
+    "slide": 15,
+    "text": [
+      "15",
+      "Who Chooses What’s Reinforcing?"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image11.jpg",
+        "sha256": "407bd824ae739619bd3a07d0c3f435cf1139ee2bb343ad8491916bb0a83b73a0"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 16,
+    "text": [
+      "Using Positive Reinforcement",
+      "16",
+      "Teaching a puppy to sit"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image12.jpg",
+        "sha256": "39ac1dafc89896fdfd2c4cfee427c2f869d6bd7980b0bf0850f9f1f6e5bed5f8"
+      }
+    ]
+  },
+  {
+    "slide": 17,
+    "text": [
+      "Using Positive Reinforcement",
+      "17",
+      "Shaping:",
+      "Animal offers behavior without assistance",
+      "Successive approximations with more complex behaviors"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 18,
+    "text": [
+      "Shaping: Examples",
+      "Down",
+      "Shaping a trick",
+      "18"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image4.jpg",
+        "sha256": "a6597bf485db978b0010fc96128620c927f03eef5a4b2797135663323504b8f5"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image13.jpg",
+        "sha256": "c6ae5741603c83e8c4398d5993b9d26e3bf76938d6ffcc04fa5b3965fec3b93a"
+      }
+    ]
+  },
+  {
+    "slide": 19,
+    "text": [
+      "Shaping: More Examples",
+      "Teaching the high jump",
+      "Driving dogs",
+      "Driving dogs I",
+      "Driving dogs II",
+      "19"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image15.jpg",
+        "sha256": "72aec8db68352663829115d24d75a09ae6fa7f7c3771ffbcb9453f383c85a84e"
+      },
+      {
+        "type": "hyperlink",
+        "url": "https://www.youtube.com/watch?app=desktop&v=5uPSa--Nlt4"
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image14.jpg",
+        "sha256": "1a8e719c0f0ed263bc49513fa44e01974eaaa3107ceffba677f3be133c2f575c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image4.jpg",
+        "sha256": "a6597bf485db978b0010fc96128620c927f03eef5a4b2797135663323504b8f5"
+      },
+      {
+        "type": "hyperlink",
+        "url": "https://www.youtube.com/watch?app=desktop&v=gRN_L3nTlLQ"
+      },
+      {
+        "type": "hyperlink",
+        "url": "https://www.youtube.com/watch?v=xvQBdUqOUkU"
+      }
+    ]
+  },
+  {
+    "slide": 20,
+    "text": [
+      "20",
+      "Shaping"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image16.jpg",
+        "sha256": "ff30f229273647bfa10e539d71eadf999e52a3a4aede632588748650e1b9ec78"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 21,
+    "text": [
+      "Operant Conditioning",
+      "21",
+      "Premack Principle:",
+      "Preferred behaviors, or behaviors with a higher level of intrinsic reinforcement, can be used as reinforcements for less preferred behaviors "
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 22,
+    "text": [
+      "22",
+      "Premack Principle"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image17.jpg",
+        "sha256": "70614c33a50fc004698af2a6f04a0cafc29d5759ec3024550cd0317785b414a4"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 23,
+    "text": [
+      "23",
+      "Premack Principle"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image18.jpg",
+        "sha256": "043dda1ff76f2427b6b922bbe5cc8fa0c2e7e90e828b88ca0cfcfb9fe73b0490"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 24,
+    "text": [
+      "Schedules of Reinforcement",
+      "Continuous reinforcement: Reward after every behavior",
+      "Intermittent reinforcement: Reward after only some occurrences of behavior"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image3.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 25,
+    "text": [
+      "Schedules of Reinforcement",
+      "Establishment of behavior: Use continuous reinforcement",
+      "Maintenance of behavior: Use intermittent reinforcement",
+      "Why does intermittent reinforcement work better once a behavior is well-established?"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image3.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 26,
+    "text": [
+      "Schedules of Reinforcement",
+      "26",
+      "Intermittent reinforcement can be:",
+      "Fixed or variable",
+      "Interval or ratio"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 27,
+    "text": [
+      "Schedules of Reinforcement",
+      "27",
+      "Fixed: Reward after x many behaviors or x amount of time",
+      "Fixed ratio example: Paycheck after x widgets produced (piecework)",
+      "Fixed interval examples: Paycheck every two weeks; clock-checking in class"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 28,
+    "text": [
+      "Schedules of Reinforcement",
+      "28",
+      "Variable: Reward after variable number of behaviors or variable amount of time",
+      "Variable ratio example: Payout after random number of slot machine lever pulls",
+      "Variable interval example: Payout after a random amount of time on slot machine"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 29,
+    "text": [
+      "Schedules of Reinforcement",
+      "29",
+      "Which schedules work best for maintaining a high response rate?"
+    ],
+    "relationships": [
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 30,
+    "text": [
+      "30",
+      "Schedules of Reinforcement"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image19.png",
+        "sha256": "5ff1588cfa0a91238f72c504f01ac825720c60d7c84d6fb28dcf8cdff36df5ce"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 31,
+    "text": [
+      "Schedules of Reinforcement",
+      "31",
+      "Why might punishment be ineffective sometimes?",
+      "Examples:",
+      "Speeding tickets",
+      "Dogs jumping on people when greeting"
+    ],
+    "relationships": [
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 32,
+    "text": [
+      "32",
+      "Interaction of Classical and Operant Conditioning",
+      "Example: Dog-dog reactivity"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image20.jpg",
+        "sha256": "7ea22577c40173817b47b1df120459550bae01e42c9eb1f454465f6356a573d1"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 33,
+    "text": [
+      "Interaction of Classical and Operant Conditioning",
+      "33",
+      "Dog-dog reactivity",
+      "Operant: Use of +P (shock collar)",
+      "Classical?"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 34,
+    "text": [
+      "Interaction of Classical and Operant Conditioning",
+      "Use +R instead of +P",
+      "Teach dog an alternative behavior when it sees another dog",
+      "34"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image4.jpg",
+        "sha256": "a6597bf485db978b0010fc96128620c927f03eef5a4b2797135663323504b8f5"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image21.jpg",
+        "sha256": "5cdb6592d2d2c6586afdeb3a7b7e74f490ee401dbf5c1a22af744c4866fe373b"
+      }
+    ]
+  },
+  {
+    "slide": 35,
+    "text": [
+      "Observational/Social Learning",
+      "The ability to learn by watching others"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image3.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 36,
+    "text": [
+      "Observational/Social Learning",
+      "Benefits?",
+      "Potential dangers?"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image3.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image22.jpg",
+        "sha256": "8e60874f05b9f7bdc36a7814391d6574402b109a373d4c3bd2e02f6382891a1d"
+      }
+    ]
+  },
+  {
+    "slide": 37,
+    "text": [
+      "Observational/Social Learning",
+      "37",
+      "Bandura: Learning aggression",
+      "Bobo doll experiment"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image23.jpg",
+        "sha256": "ab425499a9ca38d6472e3787cef4840bc821b98ad7f7b940fcd24b5c17541105"
+      },
+      {
+        "type": "hyperlink",
+        "url": "https://www.youtube.com/watch?app=desktop&v=zerCK0lRjp8"
+      }
+    ]
+  },
+  {
+    "slide": 38,
+    "text": [
+      "38",
+      "Observational/Social Learning"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image24.jpg",
+        "sha256": "5fcf43a319cab374bde52da855500eec4a0c9a6488f9c192fda39ca434711e5d"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 39,
+    "text": [
+      "Observational/Social Learning",
+      "39",
+      "Dog training",
+      "\"Do as I do\""
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image7.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image25.jpg",
+        "sha256": "a93f4c4d132a0324e4be782d49187b7a02707974baeb4e3b2f5b375c6936b670"
+      },
+      {
+        "type": "hyperlink",
+        "url": "https://www.youtube.com/watch?app=desktop&v=TE52636mX50"
+      }
+    ]
+  },
+  {
+    "slide": 40,
+    "text": [
+      "Credits",
+      "Special thanks to all the people who made and released these awesome resources for free:",
+      "Presentation template by SlidesCarnival",
+      "Photographs by Unsplash",
+      "40"
+    ],
+    "relationships": [
+      {
+        "type": "hyperlink",
+        "url": "http://www.slidescarnival.com/"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Learning II Student Copy-image2.jpg",
+        "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"
+      },
+      {
+        "type": "hyperlink",
+        "url": "http://unsplash.com/"
+      }
+    ]
+  }
+]

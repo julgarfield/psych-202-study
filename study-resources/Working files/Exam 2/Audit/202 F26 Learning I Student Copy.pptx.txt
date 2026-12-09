@@ -1,0 +1,214 @@
+SLIDE 1
+1
+Learning I
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image1.jpg", "sha256": "29fcf7b13cea021ddafd2e463a0fc0de414a61c6549eedf3c441f111f9393f3c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 2
+Lecture Overview
+Basic concepts of classical conditioning
+Applications
+Counterconditioning
+2
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "notes", "text": [""]}]
+
+SLIDE 3
+Classical vs. Operant Conditioning
+Classical Conditioning
+Organism is passive
+Responses are reflexes
+Responses are elicited
+Reinforcement is unrelated to learning the association
+Operant Conditioning
+Organism is active
+Responses are voluntary
+Responses are emitted
+Reinforcement is contingent on desired response
+3
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image3.jpg", "sha256": "a6597bf485db978b0010fc96128620c927f03eef5a4b2797135663323504b8f5"}, {"type": "notes", "text": [""]}]
+
+SLIDE 4
+Classical Conditioning
+A neutral stimulus produces a response after being paired with a stimulus that naturally produces a response
+First studied by Ivan Pavlov (1849-1936)
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image4.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 5
+5
+UNCONDITIONED STIMULUS
+Something that reliably produces a naturally-occurring reaction
+UNCONDITIONED RESPONSE
+Reflexive reaction that is reliably produced by a UCS 
+Initially neutral stimulus that produces no reliable response. Paired with a UCS
+CONDITIONED STIMULUS
+Reaction that resembles a UCR but is produced by a CS 
+CONDITIONED RESPONSE
+UCS
+UCR
+CS
+CR
+SWOT Analysis
+Classical Conditioning Components
+[{"type": "notes", "text": [""]}]
+
+SLIDE 6
+6
+UNCONDITIONED STIMULUS
+FOOD
+UNCONDITIONED RESPONSE
+SALIVATION IN RESPONSE TO FOOD
+PAIR BELL WITH FOOD
+CONDITIONED STIMULUS
+SALIVATION IN RESPONSE TO BELL
+CONDITIONED RESPONSE
+UCS
+UCR
+CS
+CR
+Pavlov’s Example
+[{"type": "notes", "text": [""]}]
+
+SLIDE 7
+7
+Classical Conditioning
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image5.jpg", "sha256": "c2754e7c5eb99d46ea88bd9746ce7298d300c70fc96a68ad24b7f55f0eddd497"}, {"type": "notes", "text": [""]}]
+
+SLIDE 8
+Classical Conditioning
+8
+“Charging” a clicker
+What is the UCS?
+What is the UCR?
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image6.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}, {"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image7.jpg", "sha256": "8b09b25fda7d5e90c331f0e357567c0faae5485009409a02fae5e814ec0f9856"}]
+
+SLIDE 9
+Classical Conditioning
+9
+After charging
+What is the CS?
+What is the CR?
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image6.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}, {"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image7.jpg", "sha256": "8b09b25fda7d5e90c331f0e357567c0faae5485009409a02fae5e814ec0f9856"}]
+
+SLIDE 10
+10
+Classical Conditioning: The Office
+Dwight and Altoids
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image8.jpg", "sha256": "d7571858b4ac0435b7f39d95ff5253c279ae3debdf01aa7701ff89a579daa7ca"}, {"type": "notes", "text": [""]}, {"type": "hyperlink", "url": "https://www.youtube.com/watch?v=PBb1CH18Smg"}]
+
+SLIDE 11
+Classical Conditioning Concepts
+Acquisition: Phase when CS and UCS are presented together
+Extinction: Gradual elimination of a learned response that occurs when UCS is no longer presented
+11
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "notes", "text": [""]}]
+
+SLIDE 12
+Classical Conditioning Concepts
+Spontaneous recovery: Tendency of a learned behavior to recover from extinction after a rest period
+12
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "notes", "text": [""]}]
+
+SLIDE 13
+13
+Classical ConditioningExtinction and Spontaneous Recovery
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image9.jpg", "sha256": "49bb3ffbcea8116735035d181e2b329b7bf803c1dad4bbfadf92041186836319"}, {"type": "notes", "text": [""]}]
+
+SLIDE 14
+Classical Conditioning
+Second-order conditioning
+A stimulus that was previously neutral (e.g., a light) is paired with a conditioned stimulus (e.g., a tone that has been paired with food to produce salivation = first order) produces the same conditioned response as the conditioned stimulus
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image4.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 15
+15
+Classical Conditioning: Taste Aversion
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image10.jpg", "sha256": "53fece644e504d46350a31b12432edc46364555ffb9ba6771bb000f5efc4e8b7"}, {"type": "notes", "text": [""]}]
+
+SLIDE 16
+16
+Classical Conditioning: PTSD Triggers
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image11.jpg", "sha256": "1c4e0b066c5c895616740dd7d325f9f45c4f764424dcfa835bbff9fd6a506c26"}, {"type": "notes", "text": [""]}]
+
+SLIDE 17
+Classical Conditioning
+17
+Conditioned Emotional Response (CER)
+An emotionally charged conditioned response elicited by a previously neutral stimulus
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image6.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}]
+
+SLIDE 18
+CER: Examples
+18
+Child bitten by cat.  Seeing cats now induces fear.
+Person in car accident had been listening to song on radio. Song now induces fear.
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image6.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}]
+
+SLIDE 19
+Changing CERs
+Flooding
+Present person/animal with an overwhelming amount of the fear-inducing stimulus
+Eventually the person/animal should calm (adrenaline/fear response drops
+Person/animal learns fear is unwarranted
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image4.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 20
+20
+Changing CERs: Flooding
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image12.png", "sha256": "761a06e443222c4db09b50801ceef18813ad7370f97734efe121362a92c8155a"}, {"type": "notes", "text": [""]}]
+
+SLIDE 21
+Changing CERs
+21
+Potential problems with flooding?
+[{"type": "notes", "text": [""]}]
+
+SLIDE 22
+Changing CERs
+Counterconditioning
+Related term: Systematic desensitization
+Change CER from negative to neutral to positive
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image4.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 23
+Counterconditioning and CERs
+Stimulus
+Stimulus
+Stimulus
+Negative Emotion
+Neutral Emotion
+Positive Emotion
+23
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image3.jpg", "sha256": "a6597bf485db978b0010fc96128620c927f03eef5a4b2797135663323504b8f5"}, {"type": "notes", "text": [""]}]
+
+SLIDE 24
+24
+Counterconditioning and CERs
+Fear and reactivity in dogs to mail carriers
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image13.jpg", "sha256": "e4bc1721a0b1a309accacf9cbd159aba6d432b4e27b475fca9b1ea77ef28da67"}, {"type": "notes", "text": [""]}]
+
+SLIDE 25
+Steps of Counterconditioning
+Begin with dog in calm, relaxed state
+Work with dog below threshold
+Pair really good things (e.g., food) with low level of ‘scary’ stimulus
+25
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "notes", "text": [""]}]
+
+SLIDE 26
+Steps of Counterconditioning
+Short sessions
+Gradually increase level of stimulus (e.g., person closer, person moving toward dog) as dog remains calm
+26
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "notes", "text": [""]}]
+
+SLIDE 27
+27
+Counterconditioning
+[{"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image14.jpg", "sha256": "dc273b11cd6f94a2d99d4da71fc292af3f1d2d811ae46b558c773133f79fbeb3"}, {"type": "notes", "text": [""]}]
+
+SLIDE 28
+Credits
+Special thanks to all the people who made and released these awesome resources for free:
+Presentation template by SlidesCarnival
+Photographs by Unsplash
+28
+[{"type": "hyperlink", "url": "http://www.slidescarnival.com/"}, {"type": "notes", "text": [""]}, {"type": "image", "file": "work/course-audit/media/202 F26 Learning I Student Copy-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "hyperlink", "url": "http://unsplash.com/"}]

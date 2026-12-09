@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Psych 202</title>
+  <rect width="64" height="64" rx="15" fill="#eee8f5"/>
+  <path d="M29 13h6v29c8-1 12-6 12-13V17h6v12c0 11-7 18-18 19v4h7v4H22v-4h7v-4C18 47 11 40 11 29V17h6v12c0 7 4 12 12 13V13Z" fill="#39244f"/>
+  <path d="M47 17h6v7h-6z" fill="#7b5ba3"/>
+  <path d="M29 13h6v7h-6z" fill="#7b5ba3"/>
+</svg>

@@ -1,0 +1,217 @@
+WEBVTT
+
+1
+00:00:00.000 --> 00:00:03.000
+An image of colorful cubes with various facial expressions appears next to a sidebar displaying the University of Wisconsin Madison, Psychology 1, 0, 5, and the date December 1st, 2026. Text: Personality.
+
+2
+00:00:20.220 --> 00:00:23.220
+Text: Announcements and Reminders. Text: Lecture 1. Text: Exam 4 on Thursday, December 17th, 2:45 to 4:45 P, M, in regular classroom.
+
+3
+00:00:51.620 --> 00:00:54.620
+The lecturer speaks while standing behind a wooden podium in a classroom.
+
+4
+00:01:21.110 --> 00:01:24.110
+A slide displays announcements: Last extra credit quiz 3 this Thursday, December 3rd. Last day for extra credit research participation: Wednesday, December 9th. Don't forget that Short Essay and Quiz 11 are due on Thursday, December 3rd at regular time.
+
+5
+00:02:44.320 --> 00:02:47.320
+A Cognitive Triangle diagram appears, with arrows connecting the vertices labeled Thoughts, Feelings, and Behaviour.
+
+6
+00:03:35.840 --> 00:03:38.840
+A slide lists the four early classical approaches to personality. Text: Early Classical Approaches to Personality. Psychodynamic slash Freud. Neo Freudian. Behaviorist. Humanistic.
+
+7
+00:04:37.410 --> 00:04:40.410
+A list of three concepts is shown beside a black and white portrait of Sigmund Freud. Text: Psychodynamic Approach Freud. Id. Ego. Superego.
+
+8
+00:05:08.340 --> 00:05:11.340
+A slide features an image of a cluster of green limes on the left. Text: Id: Primitive drives, present at birth. Ego: The self that others see. Superego: Internalized rules for right and wrong, conscience. Ego attempts to balance demands of id and superego.
+
+9
+00:06:54.590 --> 00:06:57.590
+A list of the three levels of conscious awareness. Text: Unconscious: Id. Preconscious: Ego and superego. Conscious: Ideas, thoughts and feelings of which you are aware.
+
+10
+00:07:47.550 --> 00:07:50.550
+A slide shows an iceberg diagram where the tip above water is labeled Conscious, the portion just below the surface is labeled Preconscious, and the deep base is labeled Unconscious.
+
+11
+00:07:54.920 --> 00:07:57.920
+Text: Preconscious: Material just beneath the surface of awareness. Ego: Operates on the Reality Principle, mediates between Id and Superego. Superego: Internalized ideals and moral standards. Id: Basic, primal urges, Operates on the Pleasure Principle.
+
+12
+00:09:09.250 --> 00:09:12.250
+A slide with a green fern graphic on the left displays text. Text: Defense mechanisms: Protective behaviors of the ego. Manage threats to the balance of id and superego.
+
+13
+00:09:36.530 --> 00:09:39.530
+A table titled Common Defense Mechanisms appears, with columns for Mechanism, Definition, and Example. The table defines seven mechanisms: Denial, refusing to acknowledge the source of anxiety, such as ignoring medical advice. Repression, excluding the source of anxiety from awareness, like failing to remember an unpleasant event. Projection, attributing unacceptable qualities to others, such as describing others as super competitive. Reaction formation, overemphasizing the opposite of an uncomfortable thought, like making homophobic remarks. Rationalization, constructing logical excuses for shameful behavior, such as cheating on taxes. Displacement, shifting emotion from one target to another, like yelling at children. And Sublimation, channeling impulses into constructive behavior, like working as a surgeon or dentist.
+
+14
+00:13:28.970 --> 00:13:31.970
+Text: Freud: Defense Mechanisms
+
+15
+00:17:01.270 --> 00:17:04.270
+The professor stands in the lecture hall, visible in the corner of the screen.
+
+16
+00:17:49.840 --> 00:17:52.840
+A slide with a green fern leaf graphic on the left. Text: Psychosexual stages of development. How developing personality deals with sexual impulses of id.
+
+17
+00:18:38.610 --> 00:18:41.610
+A table titled Freud: Psychosexual Stages outlines the five stages of development. It is organized into two columns: Stage and Age, and Focus. The table lists the following rows: Oral, 0 to 18 months, focusing on the mouth. Anal, 18 to 36 months, focusing on bowel and bladder control. Phallic, 3 to 6 years, focusing on the genitals and Oedipus complex. Latency, 6 to puberty, focusing on dormant sexual feelings and identity. And Genital, puberty on, focusing on the maturation of sexual interests.
+
+18
+00:23:25.610 --> 00:23:28.610
+A lecture slide features a title, a list of three points, an image of green limes on the left, and a red t shirt in the center. Text: Psychodynamic Approach: Freud. Freudian slip. Verbal or memory mistake. Linked to the unconscious mind. Freudian slips happen to the best of us.
+
+19
+00:23:57.410 --> 00:24:00.410
+Text: Evaluation of Freud's Approach. Ideas no longer used. Psychosexual development: Too much emphasis on sexual issues as root of personality types and psychological problems.
+
+20
+00:25:43.160 --> 00:25:46.160
+The screen lists Freudian concepts that remain in use today. Ideas still used. Unconscious, but not as important as Freud believed. Defense mechanisms.
+
+21
+00:26:36.790 --> 00:26:39.790
+A lecture slide showing an image of a fern on the left. Text: Psychodynamic Approach: Neo Freudian. Social competence instead of sexuality as major motivation for behavior. Carl Jung: Collective unconscious, introversion and extroversion. Karen Horney: Different views from Freud on men and women.
+
+22
+00:28:54.980 --> 00:28:57.980
+A lecture slide shows an image of green limes on the left. Text: Behaviorist Approach. Learning as a major influence on personality. Example: Learn to be conscientious through operant conditioning.
+
+23
+00:30:26.320 --> 00:30:29.320
+A lecture slide listing three points about the Humanistic approach. Text: Humanistic Approach. Response to psychodynamic and learning approaches. Views behavior as basically good. De emphasize abnormal behavior. Focus instead on successes.
+
+24
+00:31:19.580 --> 00:31:22.580
+A five level pyramid diagram illustrates Maslow's Hierarchy of Needs, with levels color coded and bracketed into categories. Maslow's Hierarchy of Needs. Self Actualization needs: achieving one's full potential, including creative activities. Esteem needs: prestige, feeling of accomplishment. Belongingness and love needs: intimate relationships, friends. Psychological needs. Safety needs: security, safety. Basic needs. Physiological needs: food, water, warmth, rest.
+
+25
+00:33:15.040 --> 00:33:18.040
+Text: Contemporary Approaches. Trait theory. Trait: Personality characteristic that meets three criteria. Consistent. Stable. Varies from person to person.
+
+26
+00:33:33.550 --> 00:33:36.550
+The instructor stands at a wooden podium in a university lecture hall.
+
+27
+00:34:19.810 --> 00:34:22.810
+A university logo appears in the top right corner. Text: Psychology 1, 0, 5, December 1, 2026. University of Wisconsin Madison.
+
+28
+00:35:33.000 --> 00:35:36.000
+A network diagram shows a web of colored nodes connected by lines, with a color coded legend at the bottom. Clusters of characteristics to help explain individual differences in personality. Factor analysis.
+
+29
+00:37:12.010 --> 00:37:15.010
+Text: Early trait theory: Eysenck’s Two Factor Model. Two dimensions: Introversion or extroversion. Neuroticism or stability.
+
+30
+00:37:45.630 --> 00:37:48.630
+A slide displays Eysenck's Two Factor Model as a 2 by 2 grid. The top left quadrant for unstable introverts lists: Moody, Anxious, Rigid, Pessimistic, Unsociable, and Quiet. The bottom left quadrant for stable introverts lists: Passive, Careful, Thoughtful, Peaceful, Controlled, Reliable, and Calm. The top right quadrant for unstable extroverts lists: Touchy, Restless, Aggressive, Excitable, Impulsive, and Active. The bottom right quadrant for stable extroverts lists: Sociable, Outgoing, Talkative, Responsive, Easygoing, Lively, and Carefree.
+
+31
+00:40:50.510 --> 00:40:53.510
+The slide displays 'Current dominant model: The Big Five'. It includes a bulleted list of the five traits and, on the right, a diagram showing a central circle labeled 'Big Five Personality Traits' connected to five nodes, each representing one of the traits.
+
+32
+00:42:02.100 --> 00:42:05.100
+A table compares the five personality traits in five rows across two columns. The first column lists the trait, and the second column provides three pairs of contrasting characteristics. Text: Table 12.2 The Big Five. Openness to experience: Imaginative versus down to earth, Variety versus routine, Independent versus conforming. Conscientiousness: Organized versus disorganized, Careful versus careless, Self disciplined versus weak willed. Extraversion: Social versus retiring, Fun loving versus sober, Affectionate versus reserved. Agreeableness: Softhearted versus ruthless, Trusting versus suspicious, Helpful versus uncooperative. Neuroticism: Worried versus calm, Insecure versus secure, Self pitying versus self satisfied.
+
+33
+00:43:02.470 --> 00:43:05.470
+The video displays a split screen presentation, with the lecturer on the right and the lecture slide on the left.
+
+34
+00:47:35.510 --> 00:47:38.510
+The slide titled Biological Bases of Personality displays three points: Temperament, Genetics, and Evolutionary approaches.
+
+35
+00:48:28.640 --> 00:48:31.640
+A layout displaying text on the left and four photographs of infants on the bottom right. Recall Kagan's reactivity test. Individual differences in activity level, emotionality, sociability.
+
+36
+00:49:50.250 --> 00:49:53.250
+The Genetics section lists three bullet points. Text: Measures of heritability. Monozygotic M, Z, versus dizygotic D, Z, twins. Adoption studies.
+
+37
+00:51:09.220 --> 00:51:12.220
+Text: Heritability. Degree of variation in a personality trait in a population that is due to genetic variation between individuals in that population. Ranges between zero to one hundred percent.
+
+38
+00:54:27.060 --> 00:54:30.060
+The lecturer stands at the lectern while the definition of heritability is displayed on the slide.
+
+39
+00:55:39.370 --> 00:55:42.370
+A bar graph titled M, Z, vs D, Z, twins plots the correlation between twin pairs on the vertical axis for the Big Five personality traits on the horizontal axis: Neuroticism, Extraversion, Openness, Agreeable, and Conscientiousness. A legend indicates green bars represent Monozygotic twins and red bars represent Dizygotic twins.
+
+40
+00:57:27.470 --> 00:57:30.470
+A list of three findings under the heading Adoption studies. Twins similar in traits regardless of whether they were raised together. Adopted siblings are no more alike in personality than randomly selected persons. Personalities of adopted children largely unrelated to those of adoptive parents.
+
+41
+00:59:45.130 --> 00:59:48.130
+The slide displays two bullet points under Evolutionary approaches: View personality traits as adaptive, and Roots of personality in animal temperaments. Below, the slide features images of green limes on the left, a group of five dogs in the center, and an octopus on the right.
+
+42
+01:01:36.500 --> 01:01:39.500
+A slide titled Personality features a green background with colorful square blocks, each showing a facial expression.
+
+43
+01:01:45.850 --> 01:01:48.850
+A Top Hat attendance modal appears on screen. Text: Attendance code 6, 0, 9, 7,. Enter join code 3, 6, 4, 0, 8, 0, or text 6, 0, 9, 7, to 3, 1, 5, 6, 3, 6, 0, 9, 0, 5, to answer via S, M, S,. Attendance is being taken for Psychology 2, 0, 2, Fall 26.
+
+44
+01:01:52.350 --> 01:01:55.350
+The professor walks around near the front of the lecture hall.
+
+45
+01:02:14.350 --> 01:02:17.350
+A slide titled Personality Assessment is shown.
+
+46
+01:02:29.740 --> 01:02:32.740
+The slide lists three methodologies for assessing personality. Direct observation. Self report inventories. Projective tests.
+
+47
+01:03:21.770 --> 01:03:24.770
+Text: Direct observation. High reliability, BUT: Time consuming, expensive. Some aspects of personality can be concealed.
+
+48
+01:04:16.740 --> 01:04:19.740
+Text: Personality Inventories. Must be tested for reliability and validity. Rely on self report: problems with social desirability.
+
+49
+01:06:07.140 --> 01:06:10.140
+Personality Inventories Example: Minnesota Multiphasic Personality Inventory. A table labeled M, M, P, I, 2 Questions lists ten numbered statements, each with True and False options: 1. I like mechanics magazines. 2. I have a good appetite. 3. I wake up fresh and rested most mornings. 4. I think I would enjoy the work of a librarian. 5. I am easily awakened by noise. 6. My father is a good man or if your father is dead my father was a good man. 7. I like to read newspaper articles on crime. 8. My hands and feet are usually warm enough. 9. My daily life is full of things that keep me interested. 10. I am about as able to work as I ever was.
+
+50
+01:06:39.380 --> 01:06:42.380
+Text: Projective Tests. Standard series of ambiguous stimuli designed to elicit responses that reveal inner aspects of an individual's personality. P, s, 'project' personalities as they describe what they see.
+
+51
+01:07:28.830 --> 01:07:31.830
+Example: Rorschach Inkblot Test is displayed with a symmetrical black and white inkblot.
+
+52
+01:07:52.820 --> 01:07:55.820
+A Rorschach test grid displays ten numbered inkblot cards, each with brief descriptions of common interpretations.
+
+53
+01:08:20.260 --> 01:08:23.260
+Card 1, two bat, butterfly, moth. Card 2, two human figures. Card 3, two human figures. Card 4, animal hide, skin, rug. Card 5, bat, butterfly, moth. Card 6, animal hide, skin, rug. Card 7, two human faces or figures. Card 8, two animals and four legged animal. Card 9, human. Card 10, many animals, underwater, small creatures, worms, crabs.
+
+54
+01:09:26.040 --> 01:09:29.040
+The screen switches to the PowerPoint application editing view, showing the slide workspace.

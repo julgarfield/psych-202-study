@@ -1,0 +1,864 @@
+PSYCH 202 EXAM 4 — TEXTBOOK INTEGRATION NOTES
+Integration audit • December 1, 2026
+
+Assigned text by John T. Cacioppo, Laura A. Freberg, and Stephanie J. Cacioppo,
+Discovering Psychology: The Science of Mind (Cengage, © 2022, student edition
+ISBN 978-0-357-36323-2), assigned eTextbook via PSYCH202 (002) FA26.
+Reference addresses below use chapter, section, and printed pages.
+Scope includes §§13-10–13-11, Ch. 12 except §12-7, Ch. 16 except
+§16-5, and Chs. 14–15.
+The instructor review sheet sets exam scope. This audit proposes site changes.
+It contains original notes and should remain distinct from instructor wording,
+lecture coverage, and contemporary clinical references. Site baseline 94ec1a6.
+
+READING LOG
+[x] §13-10–13-11 and relevant portion of summary, pp. 535–546
+[x] Ch. 14, pp. 547–595
+[x] Ch. 15, pp. 596–637
+[x] Ch. 12 §§12-1–12-6, pp. 457–483 (§12-7 excluded)
+[x] Ch. 16 §§16-1–16-4 and 16-6, pp. 638–660 and 672–684 (§16-5 excluded)
+
+CHAPTER 13 • COOPERATION AND AGGRESSION
+
+13-10 • Cooperation vs. competition (pp. 535–539)
+• In final-dilemma, explain that cooperation combines effort toward a shared goal.
+  Competition concerns limited resources. Animal status signals can avert
+  further within-group injury. Dominance and submission are two sides of the
+  same interaction. Specialization depends on coordination. In-group loyalty
+  promotes internal cooperation and can worsen intergroup rivalry.
+• Kurzban & Houser's token-sharing experiment found 17% unconditional
+  contributors, 20% noncontributors, 63% conditional reciprocators. The
+  unconditional minority can induce reciprocal contributions. Treat the
+  proportions as a sample result, not universal categories or frequencies.
+• Preserve the class points matrix. Add textbook Fig. 13.17 as a separately
+  labeled original schematic, expressed in prison years: silent/silent
+  gives each 1, confess/confess gives each 10, unilateral confession gives
+  the confessor 0 and the other 20. Lower is better. Test the reasoning
+  across matrices, and make TFT's first cooperative move, retaliation,
+  and immediate willingness to resume cooperation explicit.
+• Repeated-game reputation makes partner choice possible. Generosity can
+  signal resources, and experience with the same partner can change behavior.
+  Matsumoto & Hwang found less cooperation across countries, particularly
+  when countries differed more in individualism–collectivism. Label as
+  a study result, and use in-group bias as one proposed interpretation.
+• Capuchin unequal rewards (cucumber vs grape for the same exchange)
+  illustrate inequity responses. Partner cooperativeness and unfairness
+  recruit different brain responses in separate studies. Avoid inferring a
+  single brain region for fairness. Good optional application example.
+• Add to final-altruism: distinguish lecture’s three explanations from the
+  textbook’s additional psychological altruism (deliberate helping,
+  possibly culturally learned) and costly punishment of noncooperators.
+  Revisit why group selection alone faces a free-rider problem. Kin selection
+  example: Japanese macaques preferentially defend relatives. Keep bats
+  as reciprocity. Distinguish evidence of past sharing predicting present
+  help from guaranteed repayment. Preserve lecture's personal-benefit
+  evidence. An unrelated stranger rescue is a useful psychology example.
+• Add to final-bystanders: the smoke-room comparison was about reporting
+  within six minutes, approximately 80% alone vs 40% with three naive
+  participants. Explain diffusion, ambiguity, audience embarrassment,
+  anonymity, time pressure, and risk. Clear individual designation can
+  interrupt diffusion. Keep Genovese reporting caveat and distinguish
+  experiments from what happened historically. Use below CCTV contrast.
+
+13-11 • Aggression (pp. 539–546)
+• Add to final-aggression. Intent is central. Distinguish harm as a means
+  to another goal (instrumental) and damage to relationships/social standing
+  (relational). Briefly note defensive, passive, and maternal examples
+  are separate descriptive uses in this textbook. Forms may overlap.
+  Homicide figures are historical data with different denominators. Use
+  qualitative cross-cultural variation and family/partner context.
+• Separate selective breeding, twin/adoption evidence, and gene–environment
+  interaction. The childhood-maltreatment finding contrasts outcomes across
+  variants at comparable exposure. Do not portray a deterministic gene.
+  Fig. 13.18 adds the human sibling comparison: prenatally higher androgen
+  exposure linked to more physically aggressive preschool play in both sexes.
+  Keep separate from the lecture's mouse litter positions. Adult testosterone
+  correlations and threat sensitivity, low serotonin associations with
+  impulsivity/status, and alcohol disinhibition are complementary examples.
+• Raine et al. contrasting groups of convicted murderers: lower frontal
+  activity particularly in the group without recorded severe childhood
+  adversity, compared with controls. Adversity group closer to controls.
+  This is a group association, not a predictor or complete causal account.
+  Darby lesion-network box reinforces multiple pathways and limits of small
+  retrospective case sets. Prefer the general inference to the violent case.
+• Add to final-learning-aggression: children copied both modeled actions
+  and vocalizations in Bobo work. Observing violence between caregivers can
+  matter even without being the direct target. Separate experiment, family
+  correlations, and media correlates. Retain Lee's longitudinal details.
+• In final-catharsis, preserve Bushman's contrast among rumination,
+  distraction, and control, and noise-blast measure. Aggressive expression
+  while rehearsing a grievance can amplify aggression. Diversify practice:
+  distinguish catharsis from de-escalation strategies and correlations.
+• Cross-link final-bystanders: Levine surveillance analyses of actual public
+  fights often found third-party intervention, frequently by friends, and
+  larger groups could increase intervention. Different setting, ambiguity,
+  relationships, and unit measured than lab smoke. Avoid universal group-size
+  rule. Repeated group contact and economic interdependence can favor
+  nonviolent competition. Cross-cultural comparisons caution against a
+  simple link from how children are socialized to homicide rates.
+• End boxes on online marriage and pandemic persuasion revisit earlier
+  Chapter 13 content. Observed, but keep out of required 13-10–13-11 core.
+
+CHAPTER 14 • PSYCHOLOGICAL DISORDERS (pp. 547–595)
+
+14-1–14-3 • What makes a disorder, how we diagnose, and why perspectives matter
+• Expand final-diagnosis. Clinical significance concerns a
+  pattern of difficulties in thought, emotion regulation, or behavior tied
+  to dysfunction. Distress, impairment, and harm matter alongside context.
+  Compare categorical thresholds with graded severity (Fig. 14.1). Unusual
+  alone is insufficient: an exceptional IQ is statistically uncommon,
+  whereas intellectual disability also involves adaptive functioning.
+  Ideals differ across cultures. Experiences such as hearing a voice must
+  be understood in cultural context. Avoid one-symptom self-diagnosis.
+• Define comorbidity. Yearly rates, lifetime estimates, and age-specific
+  rates answer different questions. You cannot sum overlapping diagnoses.
+  The college sample in Fig. 14.3 found similar rates to same-age nonstudents
+  overall, with a higher alcohol-use-disorder rate among college students.
+  Use to test denominators, without treating old samples as current rates.
+• DSM-5 is the textbook's reference, published by the APA. WHO's ICD-11
+  includes the broader universe of diseases. Systems aim for agreement but
+  differ, e.g. gaming disorder and dimensional ICD personality diagnosis
+  versus named DSM categories. Distinguish DSM-5 textbook date and DSM-5-TR
+  in any current-reference note. Clinical history, reported experiences,
+  observation, and impairment inform diagnosis. Tests may exclude other
+  causes. Routine standalone biomarkers do not diagnose these conditions.
+• Pinel/Pussin case illustrates humane care. Integrate developmental,
+  biological, cognitive, learning, clinical, and social/personality
+  explanations. Reciprocal relationships complicate causal claims and
+  motivate tailored treatments. Teach the diathesis–stress model as
+  vulnerability interacting with experience, with MDD and psychosis examples.
+
+14-4 • Neurodevelopmental disorders (pp. 555–561)
+• In final-asd, keep the two core domains: social communication/interaction
+  differences and restricted/repetitive patterns, interests or sensory
+  responses. Classic autism and Asperger's diagnoses are included in one spectrum. Variation in
+  language, sensory sensitivity, support needs and intellectual functioning
+  is substantial. Theory-of-mind differences are a hypothesis with variable
+  performance across people. Add sensory hyper/hyporeactivity, responses to
+  change, and stimming examples. Link the instructor's savant and ABA clips.
+  Extraordinary narrow skills are possible, neither required nor universal.
+• Causes: converging family/twin/genomic evidence, many variants, brain
+  development, and prenatal context. Higher twin concordance is evidence
+  for genetic influence and leaves room for other factors. Chapter opener's
+  protein interaction network illustrates why a single-gene story fails.
+  Narrow cortical minicolumns and detail-focused processing are proposed
+  correlates, not a diagnostic test. The book's 'broken mirror' account
+  has little support. Distinguish historical diagnosis-rate increase from
+  underlying incidence, including why school and clinical counts differ.
+• Include the strong finding that vaccines do not cause ASD, and use the
+  comparison in Fig. 14.6 as an example of testing a proposed association.
+  Avoid making specific prenatal medication or diet recommendations from
+  older observational studies. Cross-link Ch. 15 treatment.
+• Expand final-adhd and add an ASD vs ADHD comparison in Learn. Core
+  patterns are inattention and hyperactivity/impulsivity, with predominantly
+  one dimension or both possible. Age-appropriate persistence, settings and
+  meaningful impairment distinguish it from normal distractibility or
+  fidgeting. Book emphasizes strong heritability, possible environmental
+  contributors (e.g. lead and low birth weight), executive-control networks,
+  dopamine and developmental lag. Shaw cortical-thickness comparison
+  illustrates group-level timing, not an individual scan or forecast.
+  Historical regional diagnosis rates do not measure incidence. Sugar alone
+  and bad parenting are unsupported as explanations. Behavioral management
+  can still help. Cross-link Ch. 15 stimulant and coaching discussion.
+
+14-5 • Schizophrenia (pp. 561–568)
+• Expand final-psychosis and final-schizophrenia-treatment. Delusion is a belief
+  (persecution, grandiosity, control). Hallucination is a perception without
+  corresponding external input, often a voice. The person's experience is
+  genuine and imaging during voices differs from merely remembering sounds.
+  Disorganized speech can show loose associations/context selection. Abnormal
+  motor signs include catatonia. Decreased emotion expression and avolition
+  are negative symptoms. Distinguish flat affect from lack of private
+  feeling and avolition from a deliberate refusal. Psychosis is a syndrome
+  that can occur across diagnoses. Use the review sheet's historical
+  subtype questions as historical lecture vocabulary alongside symptom
+  dimensions. Ch. 14 does not teach those five as current distinct labels.
+• Family, adoption, twin data support polygenic vulnerability. Identical
+  twin concordance near 50% in the cited historical figure supports both
+  genetic and environmental influence. Enlarged ventricles, reduced frontal
+  activity, altered developmental cortical thinning, and eye-movement
+  inhibition findings are group correlates. Fig. 14.8 is a good relative
+  risk interpretation exercise. Overlap with bipolar risk genes.
+• Dopamine account: amplifying activity can produce psychosis-like
+  symptoms. Blocking activity can improve some positive symptoms. Limits
+  include nonresponse, poor negative symptom response, and evidence from
+  glutamate and excitation–inhibition circuits. Keep a multifunctional
+  account and cross-link medication effects in Ch. 15.
+• Environmental interpretations: stress can interact with vulnerability.
+  Low SES association could partly reflect hardship effects or social
+  drift. Neighborhood minority density example addresses isolation as one
+  hypothesis. Prenatal environment and heavy/high-potency cannabis use
+  are studied risk factors. The case–control cannabis example was not
+  randomized. Consider genetic overlap and distinguish first-episode
+  psychosis in the study from a confirmed lifetime schizophrenia diagnosis.
+
+14-6–14-7 • Bipolar and major depressive disorders (pp. 568–576)
+• final-mood: mania features sustained elevated/expansive or irritable
+  mood with increased energy/activity, diminished need for sleep, rapid
+  speech/ideas, distractibility, grandiosity and sometimes risky behavior
+  or hospitalization. Affective and psychotic disorders can overlap in
+  symptoms, genes and family data. Book's focus is mania and its genetic
+  contribution. Preserve review-required Bipolar I (manic episode,
+  depression can occur) vs II (hypomania and major depressive episode,
+  no full mania) as an explicit lecture/review distinction. Do not import
+  the book's sweeping line on children in place of proper developmental
+  differential diagnosis. Seafood/omega-3 ecological data and creativity
+  findings are associations with alternatives, not causes or treatments.
+• MDD: at least five co-occurring symptoms in a two-week episode with
+  depressed mood or anhedonia among them. Cover cognitive, physical,
+  affective and behavioral symptoms. Contrast recent sadness with
+  pervasive impairment. Give the textbook's age/sex patterns as historical
+  estimates with reporting, biological and social explanations.
+• Add four mutually compatible causal accounts. Learning: reduced positive
+  reinforcement and less engagement can feed each other. Classic learned
+  helplessness means generalized resignation following uncontrollability.
+  Maier & Seligman update highlights initially passive responding and
+  learning controllability. Cognitive: Beck's self/world/future triad,
+  internal–stable–global attributions for adversity, impaired problem
+  solving from rumination. Social: perceived isolation and depression
+  can occur independently. Loneliness may precede symptoms. Biological:
+  polygenic risk, serotonin implicated but not a complete cause, disrupted
+  circadian/REM patterns, effects of stress and possible developmental
+  vulnerability. Single cortisol levels are not an adequate predictor.
+• Fig. 14.13: experimentally induced rumination affected problem solving
+  especially in the depressed group compared with distraction. Fig. 14.14:
+  MDD group identified sadness at lower intensities. Findings did not
+  generalize to the other expressions. Distinguish observation and
+  manipulation. Chapter box distinguishes suicidal thoughts, attempts, and
+  deaths and emphasizes treatment access. Use person-centered language.
+
+14-8–14-10 • Anxiety, OCD-related conditions, and PTSD (pp. 576–585)
+• Expand final-anxiety into a discrimination table. Fear concerns a more
+  immediate threat. Anxiety anticipates future danger. Anxiety can be useful
+  but persist, intensify or disable. Insight is often retained. Show how
+  temperament/high reactivity, biology, cognition, learning and stress
+  may combine. Note the review sequence groups GAD, panic, phobias, OCD,
+  and PTSD. The DSM classifies OCD/PTSD in their own families.
+• Specific phobia: persistent disproportionate fear of a stimulus. Explain
+  preparedness and associative acquisition, vicarious modeling, avoidance
+  relief, and biased judgments. Map novel scenarios to CS/UCS/CR/UCR,
+  connect fear generalization and avoidance with exposure therapy.
+  Social anxiety is fear of being evaluated rather than a particular
+  animal or object. The book's taijin kyofusho example highlights a
+  culturally shaped concern about offending others.
+• Panic attack vs panic disorder: recurrent unexpected attacks with
+  continued concern or behavior change define the disorder. A single
+  attack does not. Map arousal → catastrophic interpretation → increased
+  arousal. Sodium lactate/orexin research is one proposed biological
+  clue, alongside life stress and norms about symptoms. Agoraphobia
+  concerns settings where escape or help could be difficult. It can occur
+  with or without panic disorder. Open spaces are one example.
+• GAD: roughly six months of excessive, hard-to-control worry across
+  domains and associated tension, fatigue, or concentration problems.
+  Examples include threat schemas, worry as attempted coping, fear
+  circuitry (amygdala/prefrontal regulation and inhibitory GABA), and
+  disrupted social networks or repeated stress. Compare diffuse worry
+  with acute attacks, circumscribed phobias, and intrusive obsessions.
+• OCD: obsessions are intrusive unwanted thoughts, images or urges.
+  Compulsions are repetitive behavior or mental acts. Relief strengthens
+  compulsions by negative reinforcement. Include insight variation,
+  time/impairment, frontal–striatal circuits and possible genetic and
+  cultural influences. Familiar grooming or rituals alone are insufficient.
+  BDD centers on preoccupation with perceived appearance flaws (a
+  comparative textbook topic), and hoarding is another separate related
+  diagnosis. Keep public-health/OCD box to brief context if useful.
+• PTSD: qualifying trauma followed by intrusion, avoidance, negative mood
+  or cognition, and heightened reactivity. Contrast learned cue triggers
+  and generalization with ordinary stress response. Kids may reenact
+  events in play. Fig. 14.20 compares smaller hippocampal volume as
+  vulnerability vs consequence. Both are testable, the book favors a risk
+  interpretation. GABA studies, conditioning, and supportive relationships
+  illustrate multiple levels. Secondary strain in families and social
+  support as both cause and consequence make a useful case. Trauma is
+  necessary for diagnosis. The vast majority of stress exposure does not
+  imply PTSD. Cross-link treatment and stress.
+
+14-11–14-12 • Dissociative and somatic symptom disorders (pp. 585–586)
+• In final-additional-disorders, give four contrasting examples: autobiographical memory loss
+  (dissociative amnesia), amnesia with wandering/travel (fugue,
+  a specifier), unreality of self or surroundings with reality testing
+  intact (depersonalization/derealization), and two or more identity
+  states with dissociative gaps (DID). Include the book's controversy
+  around suggestion and media influence as debated interpretations,
+  not grounds to dismiss all cases. Do not equate DID and schizophrenia.
+• Somatic symptom disorder concerns disproportionate thoughts or anxiety
+  about distressing physical symptoms. A medical explanation can be
+  present, and symptoms can be real. Do not conflate with intentional
+  fabrication. Add a brief comparison to illness anxiety or functional
+  neurologic symptoms only with source context. Textbook itself warns
+  about dismissing poorly understood medical conditions.
+
+14-13 • Personality disorders (pp. 586–595)
+• Expand final-personality-disorders. Keep broad pattern across contexts,
+  stability, impairment, and developmental context distinct from an
+  isolated trait. Book uses identity, trait and empathy/intimacy problems
+  but does not supply the review's exact five labels as an enumerated list.
+  Verify exact wording with future lecture material. Textbook/lecture uses
+  a simple age-18 rule. Preserve the exam emphasis on development and
+  annotate current diagnostic nuance rather than making a universal
+  clinical rule. ASPD has a specific minimum age.
+• ASPD examples: persistent rights violations, deceit, risk taking,
+  irresponsibility. Distinguish behavior-based diagnosis from psychopathy
+  trait construct and from mere criminal record. Prefrontal/limbic
+  correlates, responsiveness to distress cues, genetic vulnerability and
+  maltreatment are studied contributors, not predictors of any person.
+• BPD: unstable relationships, self-image and affect, rejection sensitivity,
+  fear of abandonment, impulsivity. Distinguish interpersonal fluctuations
+  from sustained bipolar episodes. The trust game (Fig. 14.21) shows
+  different response to fair offers. It illustrates possible mechanism,
+  not a test. Familial and adverse-experience evidence can coexist.
+• NPD: grandiosity, need for admiration, less empathy. Distinguish
+  grandiose (assertive/dominant) vs vulnerable (insecure/reactive)
+  research patterns, not official subtypes. Attachment, temperament, and
+  childhood environment are hypotheses rather than an established single
+  cause. Dark Triad is a personality-traits construct (narcissism,
+  Machiavellianism, psychopathy), not a clinical diagnostic grouping.
+  Self-report scales on pp. 592–593 capture traits and may disagree.
+  Use an original vignette to explain trait score vs diagnosis.
+
+CHAPTER 15 • THERAPY (pp. 596–637)
+
+15-1 • Evidence, providers and delivery (pp. 596–609)
+• Expand final-care-tools with treatment methods and outcome evaluation. Evidence-based
+  practice combines research, clinician expertise and patient values or
+  circumstances. Steps: ask an answerable question, search for evidence,
+  appraise it, apply with the individual, measure outcomes and adjust.
+  Assessment combines interviews, observation and standardized tests.
+  Rule-out, symptom response, relapse, daily functioning, quality of
+  life and adverse effects are distinct outcomes. Severity and service use
+  may covary without showing that everyone with high need gets care.
+• Psychiatry is a medical specialty with prescribing. Clinical psychologists
+  typically train through PhD or PsyD and supervised practice. Counselors
+  have specialized graduate training. Prescribing privileges for suitably
+  trained psychologists vary by jurisdiction. Explain degree/licensure
+  vs a title in an original scenario. Life coaching is not equivalent to
+  licensed mental health care. Hypnosis can be a technique within licensed
+  care, while hypnosis credentials alone do not imply clinical training.
+  Keep specific state lists and outdated service percentages out of practice.
+• Contrast historical lengthy analysis, brief solution-focused care,
+  and structured time-limited CBT as examples rather than fixed durations.
+  Individual, group, couples and family are delivery formats. Groups can
+  offer hope, models and reduced isolation. Clinician-led group therapy
+  differs from peer self-help. Family context can affect symptoms and
+  recovery, with confidentiality and participation considerations.
+  Telehealth can improve access. Study findings for online CBT apply to
+  the formats/conditions tested, not every app or mental-health service.
+  Cost, stigma, culture, language and access affect who seeks and receives
+  care. Adapt care with clients rather than treating cultural differences as
+  deficits. Gottman case illustrates linking observed arousal in conflict
+  to communication and de-escalation techniques.
+• Chapter opener: similar decreases in basal ganglia activity after
+  successful psychotherapy or medication for OCD can illustrate a shared
+  correlate and that psychological treatment can change the brain.
+  Chlorpromazine and lithium discoveries are historical landmarks.
+  Evidence is assessed through controlled outcome work, not discovery stories.
+
+15-2–15-3 • Psychotherapy modalities (pp. 609–615)
+• Add an application table to final-mood-therapy. Psychoanalysis is historical
+  insight therapy: identify unconscious conflict, use free association,
+  dreams, and examine transference (past relationship patterns applied to
+  therapist) and resistance (avoidance of threatening material in theory).
+  Distinguish classical analysis from briefer, more present-oriented
+  psychodynamic work. Discuss outcome measure quality when comparing
+  claims. Do not assume every missed appointment proves resistance.
+• Humanistic/person-centered care: Rogers' growth orientation, client
+  autonomy, real/ideal-self congruence, empathy, unconditional positive
+  regard, reflection and clarification. Contrast reflection of feeling
+  with interpreting an unconscious wish. Cross-link Personality.
+• Behavioral therapy applies learning: measure target/antecedent and
+  consequences, model new behavior, use reinforcement, or use exposure
+  and counterconditioning. A token economy exchanges earned tokens for
+  desired reinforcers. Different explanations for Little Hans's fear show
+  theory/technique distinctions. Use an original vignette. Behavioral
+  activation restores rewarding activity in depression and makes an
+  exam-friendly contrast with cognitive restructuring. Cross-link
+  learning and reinforcement concepts for existing users.
+• Beck: collect evidence for and against a dysfunctional thought, form a
+  more accurate alternative. Ellis's REBT uses more direct disputation.
+  CBT changes both thought and behavior, e.g. testing a negative
+  prediction through a planned activity. Keep Seligman's ABCDE and
+  attribution dimensions as course review material. Chapter 15 supports
+  restructuring and Ch. 14 supports explanatory style. Avoid attributing
+  the exact Seligman mnemonic to this chapter's treatment text. Keep ABC
+  behavior-analysis sequence distinct from ABCDE in cognitive work.
+• Biopsychosocial practice selects and combines tools based on patient,
+  mechanism, and evidence. Clinical collaboration and treatment fit
+  explain why the same approach need not work equally for all.
+
+15-4 • Biological treatments (pp. 615–618)
+• In final-care-tools and final-mood-medication, distinguish medication, ECT,
+  psychosurgery, deep brain stimulation, TMS, tDCS, and neurofeedback. ECT induces a controlled seizure
+  under anesthesia, often for severe depression, with memory effects as
+  an important risk. Historical frontal lobotomy damaged tissue and
+  produced lasting impairments. DBS uses implanted electrodes to change
+  activity. rTMS uses external magnetic pulses, as opposed to implanted
+  stimulation or ECT. tDCS uses electrical stimulation through surface
+  electrodes and is discussed as an area of research. Neurofeedback
+  displays brain-activity feedback to train regulation. Distinguish it
+  from stimulation and from broader biofeedback. Book cautions on the
+  evidence for EEG neurofeedback across diagnoses. No procedural detail
+  needed for any of these treatments.
+• Fig. 15.7: active vs sham stimulation in MDD. Improvement with sham
+  underscores why a before/after response alone is insufficient. Separate
+  invasive or experimental methods from established indications. Avoid
+  using old approval status or side-effect frequencies without checking.
+
+15-5 • Treatment by disorder (pp. 618–637)
+• ASD: use applied behavior analysis principles with consent, meaningful
+  goals, and generalization across everyday situations. Early behavioral
+  intervention evidence has different effects by outcome (language and
+  measured IQ gains vs less uniform social/daily-living gains).
+  Chapter box contrasts normalizing behavior with supporting functional
+  communication, agency and diverse needs. Medication may target severe
+  irritability or co-occurring symptoms, as opposed to core ASD. Distinguish
+  stated regulatory indication from off-label use. Unproven 'cure' claims
+  and potential harms are an EBP application.
+• ADHD: stimulant drugs raise dopamine/norepinephrine activity. Improved
+  executive control can lessen impulsive behavior. Response to stimulant
+  is not a diagnostic test. Distinguish short-term symptom evidence from
+  uncertain long-run outcomes and potential biases, including difficulty
+  blinding noticeable drug effects. Include nonstimulant options as a
+  category and behavioral caregiver/classroom support. Cooperation across
+  adults and settings can help maintain behavior plans.
+• Schizophrenia: first-generation antipsychotics generally block dopamine
+  receptors and are particularly useful for hallucinations/delusions.
+  Later agents differ in receptor profiles, adverse effects, and efficacy.
+  Tardive dyskinesia involves involuntary movements that can persist.
+  Metabolic and drug-specific risks matter. Avoid a blanket claim that
+  all atypicals reliably treat all negative symptoms. Psychosocial
+  rehabilitation, housing, work, social skills, family education and
+  symptom management complement medication. Fig. 15.2 distinguishes
+  a strict functional recovery measure from partial symptom relief.
+• Bipolar: lithium is the named mood stabilizer. Prevention of recurrence,
+  monitoring/toxicity, and adjunct therapy/psychoeducation are distinct.
+  Fig. 15.12 randomized lithium vs valproate comparison found a gray
+  matter change in the lithium group. Association with response does
+  not establish the complete mechanism. Include other mood stabilizers
+  and selected antipsychotics only as class context. Psychotherapy adds
+  coping, adherence, and family support. Do not imply dietary supplements
+  substitute for prescribed treatment.
+• Depression: SSRIs slow serotonin reuptake through the transporter and
+  increase availability at synapses, not proof that a serotonin deficiency
+  caused the disorder. Keep other antidepressant classes where already
+  covered by review. Side effects and patient monitoring belong in a
+  compact teaching note. CBT uses restructuring and activity/social skills.
+  It can reduce relapse even after active treatment. Exercise study
+  (Fig. 15.15): three randomized groups improved and did not show a
+  statistically significant group difference in that study. Absence
+  of significance does not establish universal equivalence. MBCT study
+  illustrates recurrence, not initial symptom response, with benefit
+  especially in participants with multiple prior episodes. Link Ch. 16
+  mindfulness without conflating it with all CBT.
+• In final-anxiety-treatment, note that some antidepressants are used
+  across anxiety disorders.
+  Benzodiazepines enhance GABA-mediated inhibition, may give rapid
+  relief, and have dependence/sedation risks. Barbiturates are mainly
+  historical in this context. Similar immediate outcomes in one social
+  anxiety trial do not settle treatment superiority. In Fig. 15.16,
+  exposure, sertraline, and combination improved outcomes during care.
+  Exposure-only group continued improving after treatment while
+  medication-containing groups lost some gains. For review question
+  about combinations, teach disorder, outcome and time-point dependency
+  and later add the lecturer's precise comparison.
+• Exposure therapy tests fear predictions and promotes new learning
+  through contact with the stimulus. Systematic desensitization pairs
+  gradual hierarchy with relaxation, historically counterconditioning.
+  Progressive muscle relaxation illustrates tension–release contrast.
+  VR is a controlled way to present graded cues, not a distinct theory
+  of therapy. The book discusses fear of spiders/heights and PTSD.
+• OCD: skill-based treatment includes exposure and response prevention.
+  Contrasting an exposure with a ritual makes negative reinforcement
+  visible. SSRIs and CBT can help. BDD CBT addresses biased beliefs and
+  compulsive appearance behaviors. No extrapolation from anecdotal cases.
+• PTSD: compare prolonged exposure (face memories/safe reminders),
+  cognitive processing (appraise beliefs/self-blame), and trauma-focused
+  CBT (integrated). Social support and family work can complement
+  individual care. Distinguish PTSD treatment from generic stress relief.
+• Dissociation: treatment evidence remains limited in the textbook.
+  Hypnotic memory retrieval and therapist prompting can create unreliable
+  recollections. Include supportive work with distress and functioning
+  without endorsing recovered-memory claims. Somatic symptom disorders:
+  collaboration with primary care and CBT can address distress and
+  behaviors while acknowledging symptoms. Do not assume all symptoms
+  are medically unexplained or imply people fabricate them.
+• Personality disorders: ASPD evidence limited. Behavioral approaches
+  target specific problems, and childhood intervention is not an ASPD
+  diagnosis. BPD: DBT skills include emotion regulation, distress
+  tolerance, mindfulness, interpersonal effectiveness. Target immediate
+  safety first, then therapy-interfering behaviors, then quality of life.
+  NPD: engagement/therapeutic alliance and limited evidence matter.
+  Medication may address comorbidity or particular symptoms rather
+  than treating the personality disorder itself. Avoid treating all
+  personality disorders as equally responsive or unresponsive.
+
+CHAPTER 16 • STRESS, COPING, AND POSITIVE PSYCHOLOGY
+
+16-1 • What is stress? (pp. 638–645)
+• final-gas and final-appraisal: distinguish stress from stressor, acute vs
+  chronic vs cascades of events, and adaptive activation vs prolonged load.
+  Cannon identifies sympathetic fight-or-flight. Selye extends this with
+  alarm, resistance, exhaustion. Resist treating GAS as three rigid
+  physiological milestones always reached. Compare alarm resource
+  mobilization, continued adjustment during resistance, and possible
+  exhaustion if severe stress persists. Textbook's swim endurance was
+  an animal operationalization, not a direct human cortisol measurement.
+• Primary appraisal evaluates relevance and threat. Later appraisal
+  considers harm already done, remaining threats and available resources.
+  Appraisal can be fast and does not require full awareness. Explain
+  what a stress-mindset questionnaire measures, including why reverse-coded
+  debilitating items differ from enhancing items. Create an original
+  item example, rather than reproducing Table 16.1. Keep lecture/TED
+  mindset studies labeled with their own designs and outcomes.
+• Stressor taxonomy: disasters, major life transitions, and everyday
+  hassles. Holmes–Rahe SRRS ranks adjustment, including positive
+  transitions. Competing interpretations stress adverse items,
+  expectations and personal context. Daily hassles can predict distress
+  beyond major event counts. Add one scenario showing multiple hassles
+  instead of one major event. Long-lasting distress and PTSD are possible
+  after trauma, with variability by exposure, support and development.
+• Support the existing cross-generation note with the 9/11 prenatal-
+  exposure studies. Treat mother/infant cortisol patterns and later child
+  reactivity/behavior as specific associations, with sample and
+  vulnerability caveats. Prenatal environment, later caregiving, and
+  epigenetic regulation are distinguishable mechanisms.
+
+16-2 • Biology and social correlates (pp. 645–650)
+• final-sam-hpa: threat assessment via thalamo-amygdala and cortical
+  routes, hypothalamic coordination, fast SAM catecholamines and slower
+  HPA cortisol on overlapping time courses. Add adrenal medulla vs
+  cortex only as a labeled detail, consistent with instructor emphasis.
+  Heart rate, breathing, mobilized energy and temporarily reduced
+  digestion explain the adaptive response. A simplified schematic
+  based on Fig. 16.4 can add negative feedback: hippocampal cortisol
+  sensing helps restrain further HPA activation. Distinguish from basal
+  circadian cortisol. The conditioned-fear rat study illustrates the
+  amygdala's role in learned threat rather than precise human diagnosis.
+• Chronic glucocorticoid exposure: animal data on neural effects, human
+  Cushing observations and HPA-feedback hypotheses point to plausible
+  mechanisms. Do not equate normal brief cortisol with neuronal injury.
+  Smaller hippocampal volume in PTSD could be vulnerability, consequence,
+  or both (the Ch. 14 discussion weighs vulnerability more strongly).
+  Epigenetics changes regulation or expression. Caregiving and early
+  adversity can shape sensitivity without changing the underlying DNA
+  sequence. Use an original example rather than predicting outcomes.
+• final-body-social: tend-and-befriend is a proposed response involving
+  caregiving and seeking affiliation, with oxytocin implicated. The book's
+  stressed women/infant video result is one group-level example. The
+  response is not exclusive to women, and individuals can show both
+  pathways. Defensive and social responses can depend on circumstances.
+• final-status-heart: Whitehall civil-service gradient links occupational
+  grade with health, and subjective rank can correlate with illness.
+  Low control, exposure to hazards, resource access and social ties are
+  candidate pathways, not interchangeable with income. Keep the lecture's
+  primate hierarchy findings and role of stability, support and conditions.
+  Avoid assuming low status always means higher cortisol.
+
+16-3 • Effects on health (pp. 650–656)
+• final-stress-health: acute stress can enhance selected immune responses
+  transiently. Chronic stress can dysregulate immune defenses and
+  inflammation. Distinguish hormone effects on lymphocytes and documented
+  susceptibility from a claim that stress causes infection without
+  exposure. Uncontrollable long-lasting disruptions in social roles were
+  associated with larger effects in a meta-analysis. Early peer/surrogate-
+  reared rhesus monkeys showed higher pro-inflammatory gene expression and
+  lower expression in some defense pathways than mother-reared monkeys.
+  The animal design/ethics and generalization are worth one textbox, not
+  a detailed claim about individual human illness. Telomere shortening is
+  a cellular aging association, with multiple possible contributors.
+• final-status-heart: the Type A label bundles characteristics. Hostility
+  is better supported than competitiveness alone as a risk marker.
+  Hostility can lead to conflict and reduced social support. In a mental
+  challenge study, vasodilation was reduced temporarily afterward.
+  Blood-pressure reactivity can predict later hypertension without
+  guaranteeing it. Contrast study contexts with the TED reappraisal
+  experiment's vascular result and preserve each model's comparison.
+• Sleep, mood, appetite and stress are reciprocally related. Cortisol
+  normally tends to rise around waking and decline during the day.
+  Unusually late activation can disrupt sleep. Fig. 16.6: participants
+  lost similar total weight under short/long sleep conditions but
+  differed in fat vs lean mass change. Ask about composition vs total,
+  not a weight-loss prescription. Whole-person models integrate
+  allostatic burden with resources, genetic vulnerability and environment.
+• Fig. 16.8: brief randomized belonging intervention reframed uncertainty
+  as common and temporary. In this Stanford sample, effects on grades
+  and well-being were clearer for Black students than White students,
+  highlighting baseline context and subgroup limits. Good application of
+  appraisal and social support, distinct from TED threat reappraisal.
+
+16-4 • Coping (pp. 656–660)
+• final-appraisal: problem-focused changes the stressor. Emotion-focused
+  manages emotional responses. Relationship-focused protects social
+  connections. One action can serve different functions. Choose
+  illustrative adaptive and unhelpful examples based on goal and actual
+  controllability. Preserve action on controllable problems alongside
+  reappraisal when a stressor itself cannot change. The book treats escape
+  and avoidance as a maladaptive attempt at problem-focused coping in
+  one taxonomy. Label the classification if tested. Perceived control
+  and locus of control are related but distinguishable.
+• final-body-social: add direct support, emotional sharing, meaningful
+  action, exercise, mindfulness/meditation and (for some people) spiritual
+  meaning. Perceived support matters. Pet adoption study of isolated
+  stockbrokers gives a measured blood-pressure response example.
+  Rehabilitation exercise study links improved fitness with lower
+  mortality particularly in a high-stress cardiac subgroup. Avoid
+  unconditional generalization. Neuroticism can interact with situation
+  and relationship (e.g. job avoidance vs confrontation in conflict).
+• final-positive: resilience is adaptive functioning despite adversity.
+  Hardiness comprises commitment, control and challenge. Hystad sample
+  linked hardiness to fewer health complaints with academic stress,
+  not higher grades. Coping resources include flexible planning,
+  cognitive/social skills, support and meaning. Frankl is a historical
+  illustration of meaning under extreme adversity, not a causal test.
+
+16-5 • Health psychology
+• Explicitly excluded by instructor. Keep behavior/health discussion
+  from 16-3 and 16-4. Omit 16-5's habit and wellness subsections from the
+  exam path even though the lecture unit is titled Stress and Health.
+
+16-6 • Positive psychology (pp. 672–684)
+• final-positive: scientific study of flourishing, including positive
+  experiences, strengths and institutions. William James and Maslow are
+  precursors. Seligman's learned optimism bridges appraisal and
+  willingness to find alternate explanations. PERMA is positive
+  emotion, engagement, relationships, meaning, accomplishment.
+• Hedonic (pleasure/low distress) good feeling vs eudaimonic (meaning
+  and self-realization) well-being. Within the three routes: pleasant
+  life (savor pleasure), good life (strengths and engagement), meaningful
+  life (serve something larger than oneself). Different routes can
+  coexist. Flow involves deep absorption, attainable challenge matched
+  to skill, clear goals and feedback, and altered time awareness.
+  Too much or too little difficulty changes the experience. Use one
+  original example per route. Pleasure can habituate. Stable trends
+  or heritable variation do not make change impossible.
+• Positive relationships matter. Marriage findings mix selection,
+  relationship quality and bidirectionality. Basic needs and income
+  security matter without an invariant cutoff above which income is
+  irrelevant. Experiences, generosity, satisfaction and meaning can
+  diverge. Parenthood studies measure different outcomes (relationship
+  satisfaction, everyday affect, or meaning) and depend on context
+  and social supports. Historical international rankings are based on
+  more than GDP. Use dimensions rather than the old country ranking.
+• Optimism concerns expected future outcomes. Hope emphasizes drive
+  and alternative routes to a goal. Describe resilience vs a return
+  after disruption vs posttraumatic growth. Fig. 16.26 adds stable
+  functioning, gradual recovery, delayed difficulty, and chronic
+  distress as possible trajectories. Happiness and grief can coexist.
+  Gratitude, character strengths, and meaningful roles can support
+  well-being. Culture affects expression and interpretation. Positive
+  institutions provide purpose, fairness, reciprocity, safety and
+  respect. Job (income), career (advancement) and calling (purpose)
+  are ways of seeing work. Present positive psychology as evidence-
+  based and contextual, without implying attitude cures illness.
+
+CHAPTER 12 • PERSONALITY (pp. 457–483)
+
+12-1–12-2 • Foundations and historical approaches (pp. 457–467)
+• Define personality as typical patterns of thinking, feeling and acting.
+  Use an original example of the Forer/Barnum effect: flattering,
+  adaptable feedback can feel highly individualized even when everyone
+  received it. Individual fit alone is weak evidence of a valid measure.
+• Chapter opener uses serotonin-transporter variation, threat sensitivity,
+  ecological threat and cultural tightness/looseness. Teach as a
+  correlation and competing hypotheses (drift, environmental selection,
+  coevolution), not a country-to-individual inference or a single allele
+  explanation of personality. No allele frequencies needed for core.
+• final-freud: preserve id (immediate satisfaction), ego (reality and
+  mediation), superego (internalized norms) and the awareness continuum.
+  The structures and levels of awareness are different models, not
+  interchangeable triplets. Id is unconscious in the model. Ego and
+  superego can operate both within and outside awareness. Fig. 12.4
+  supports drawing an original diagram if the current slide figure
+  needs a clarifying overlay. Label these as Freudian theory.
+• final-defenses-stages: defenses are theorized to reduce anxiety
+  associated with conflict. Explain sublimation as redirection to a
+  socially constructive outlet, and use existing lecture examples and
+  stages (oral, anal, phallic, latency, genital). Slips were interpreted
+  historically as clues to unconscious wishes. Speech-production
+  explanations are alternatives. Retain the modern study of unconscious
+  processes and defenses as influences while noting that this does not
+  validate libido, psychosexual stages, or Freudian mechanisms.
+  Testability, gender bias and uncertain treatment claims are distinct
+  critiques. Cross-link therapeutic history from Ch. 15.
+• final-approaches: neo-Freudians placed more emphasis on social
+  development. Adler: feelings of inferiority, compensation and
+  overcompensation. Routine birth-order personality predictions have
+  weak support. Jung: personal and collective unconscious, extroversion
+  and introversion. Horney: culture, social power and gendered experiences,
+  rather than Freud's proposed reasons for inferiority. Explain these
+  as different theorists rather than one unified model.
+• Skinner: repeated contingencies yield apparent traits (response
+  tendencies), but moving environments can change the contingencies.
+  Maslow: self-actualization, studying high functioning and peak
+  experiences. These are features of high functioning rather than a trait inventory. Rogers: actual vs ideal self,
+  congruence, conditional vs unconditional regard and growth. Connect
+  the theory to empathy/reflection in Ch. 15 without pulling in the
+  entirely separate §12-7 reading.
+
+12-3–12-4 • Traits and situations (pp. 467–473)
+• final-traits: Allport/Odbert collected trait terms and Allport described
+  central characteristics. Cattell distilled clusters into 16 factors.
+  Big Five grouped into fewer broad continuous dimensions. Explain
+  correlations and factor analysis as finding covarying item patterns,
+  not causes. Eysenck's lecture dimensions should stay in the site.
+  Textbook mainly references his arousal work in the biology section.
+• OCEAN: openness (curiosity and novelty), conscientiousness (organization
+  and persistence), extraversion/surgency (assertiveness, activation,
+  social approach), agreeableness (cooperation, trust and concern) and
+  neuroticism (negative-affect sensitivity, inversely related to emotional
+  stability). Reward trade-offs can depend on context. Fig. 12.8 is a
+  continuous distribution, with many ambiverts in the illustrative
+  class. Build questions where two people can differ on multiple
+  dimensions. The textbook reports conscientiousness predicted work
+  outcomes across job types. A correlation is not a hiring decision.
+• Fig. 12.6 illustrates factor clusters. In the BFI-10 activity,
+  opposite-worded items are reverse-scored. Clarify that
+  scores are dimensions, not categorical labels or diagnoses. Use
+  original example items and avoid importing a copyrighted instrument.
+• final-assessment covers locus and reciprocal determinism already.
+  Add the missing social-cognitive comparison within that lesson or
+  give it its own short section if needed for legibility. Lewin:
+  behavior depends on person and environment. Typical behavior may be
+  predicted by trait, while a strong situation changes expression.
+  Stable traits and situational shifts can both be true. People select
+  and help shape environments.
+• Rotter: locus of control is an expectation about what determines
+  outcomes. Internal can support action but can also encourage blame if
+  constraints are ignored. External can be realistic amid structural
+  barriers. Bandura's reciprocal determinism: person/cognition, behavior
+  and environment influence one another. Self-efficacy is task-specific
+  confidence in executing an action, distinct from expected outcome and
+  from generalized locus. Mischel's if–then behavioral signatures:
+  stable pattern across specific situation-behavior pairs, even if
+  global average is the same. Original paired scenarios would test the
+  distinction better than asking for researcher-name matching.
+
+12-5 • Biological bases (pp. 473–478)
+• final-biology: temperament is early mood, activity and emotional
+  responsiveness. Reactivity means timing/intensity of response.
+  Effortful control regulates attention and inhibits action. Reactivity
+  can relate to later introversion/neuroticism and effortful control to
+  conscientiousness. Fig. 12.9 separates selection of similar playmates
+  from observed convergence in positive affect/effortful control over
+  time. Negative affect followed a different pattern. Use as an example
+  of bidirectionality and evidence limits.
+• Bouchard identical twins reared apart and together had similar
+  patterns of resemblance across traits, supporting genetic influence.
+  Add a graph-reading question about MZ similarity. Distinguish
+  concordance from estimated heritability. Roughly one-half heritable
+  variation in Big Five in cited studies does not partition an
+  individual's traits into genes versus environment. Discuss shared
+  and nonshared experiences separately and the potential for change.
+  GWAS finds multiple small-effect associations. No predictive
+  screening from a trait-linked locus. Fig. 12.10 is comparative
+  correlation evidence, not diagnostic prediction.
+• Personality neuroscience: historical Eysenck arousal proposals,
+  dopamine/reward links, and tentative neurochemical correlates are
+  hypotheses. Large structural imaging studies discussed in this
+  edition did not reliably find Big Five structural signatures.
+  Gray reinforcement sensitivity: BAS is reward/approach, FFFS
+  is defensive response to threat and BIS concerns inhibition under
+  threat/conflict. The text also discusses learned vs unlearned aversive
+  signals in these systems. Keep this supplemental to Eysenck/OCEAN.
+• Comparative studies report repeatable individual differences in
+  animals. Octopus boldness and fox tameness/domestication examples
+  help illustrate stable variation and correlated changes. Environments
+  reward different trait levels. Evolutionary utility is a testable
+  hypothesis and does not make every trait adaptive everywhere.
+
+12-6 • Personality assessment (pp. 478–483)
+• final-assessment: observation samples actual behavior but costs time
+  and can be biased. Interview prompts explanation but permits selective
+  presentation. Standardized inventories streamline fixed responses
+  and norms. Compare reliability (repeat/test–retest or interrater
+  consistency) and validity (evidence for an interpretation or use).
+  Social desirability and limited self-knowledge can bias reports.
+  Observation and multiple methods may produce complementary evidence.
+• MMPI is a standardized clinical inventory with true–false items and
+  reference profiles. NEO/BFI measure trait dimensions. A high score
+  may prompt evaluation, rather than establish diagnosis. Fig. 12.12's
+  algorithm matched the chosen questionnaire reference better than
+  acquaintances in the cited sample. Agreement with self-report is
+  the study criterion, not proof of reading a person's true character.
+  Privacy and appropriate consent matter.
+• MBTI: Jung-inspired types and popular use. Dichotomizing a midpoint
+  can flip the type even when underlying scores are similar. Separate
+  type stability from scale-score correlation and predictions about
+  later job outcomes. An intuitive match is not validity. Use this
+  example to test what evidence a claim would need.
+• Rorschach uses ambiguous inkblots with scored interpretations. TAT
+  is the additional lecture example. Report that reliability and validity
+  depend on scoring and purpose. Avoid claiming that ambiguity yields a
+  verified reading of unconscious conflicts. Add testing ethics: scope,
+  training, privacy, applicable norms and confounds (language,
+  education and group heterogeneity). High-stakes decisions deserve
+  evidence validated for that use.
+
+12-7 • The self
+• Explicitly excluded. The real/ideal-self comparison from Rogers in
+  12-2 and abbreviated social-cognitive examples in 12-4 remain in scope.
+  Do not add the standalone self material to the exam study path.
+
+INSTRUCTOR TEXT PROMPT CROSS-CHECK
+
+All 18 prompts explicitly labeled Text have an assigned-reading anchor
+and an existing site target. Treat these prompts as examples of scope.
+
+• Ch. 13 (2). Aggression forms and testosterone beyond fetal-position
+  effects → 13-11 → final-aggression.
+• Ch. 16 (8). Cross-generation effects, gender/SES, epigenetics, immunity,
+  and mood/sleep/weight → 16-1–16-3 → final-stress-health, final-status-heart,
+  final-body-social. Resilience → 16-4/16-6 → final-positive. Happiness
+  studies and flow → 16-6 → final-positive.
+• Ch. 12 (1). Locus of control and reciprocal determinism → 12-4 →
+  final-assessment.
+• Chs. 14–15 (7). Body dysmorphic, dissociative examples and somatic
+  symptom disorder → 14-9/14-11/14-12 → final-additional-disorders.
+  EBP and therapy professions → 15-1 → final-care-tools. Deep brain
+  stimulation and neurofeedback → 15-4 → final-care-tools.
+
+SITE INTEGRATION HANDOFF
+
+1. Update sources before changing scope. The baseline lists clinical
+   content as provisional. Textbook verification now supports many details
+   in Chs. 14–15. Update the coverage wording only once that content is
+   actually incorporated. Lecture-specific material and assigned clips
+   still need their own evidence. Keep the review sheet as the scope
+   authority and each prompt's existing direct study link.
+2. Add the biggest missing textbook concepts first: the second dilemma
+   matrix and CCTV/helping contrast. In Stress, add HPA feedback,
+   hardiness and PERMA. In Personality, add if–then patterns, Eysenck
+   and Gray’s models, and psychometrics. In Disorders and Treatment,
+   expand ASD/ADHD evidence, anxiety and trauma classification, and
+   therapy mechanisms and outcomes. Integrate into
+   current lessons and practice before adding new top-level sections.
+3. Preserve important dual descriptions explicitly. The lecture points
+   matrix and textbook sentence matrix have the same incentive structure.
+   Lecture altruism taxonomy and textbook psychological altruism differ.
+   Old schizophrenia subtypes answer the instructor prompt. Textbook
+   presents spectrum and symptom domains. The book uses an age-18
+   generalization for personality disorders. Keep the course framing
+   distinct from clinical exceptions and the ASPD-specific age threshold.
+   Combine textbook treatment comparisons with lecturer wording once
+   available. Avoid universal best-treatment claims.
+4. Course-review details to check in the future lecture/captions rather
+   than treating them as direct textbook coverage: savant video,
+   persistent depression/dysthymia, hypomania, Bipolar I vs II,
+   cyclothymia, SAD, exact ABCDE terms, the lecturer's five personality
+   disorder descriptors and older schizophrenia subtype terminology.
+   Maintain current linked notes to study these in the interim. The
+   eight Disorders/Treatment videos in the instructor sheet were outside
+   this textbook-only pass.
+5. High-value original practice: ask the learner to identify the model,
+   comparison group, result, and limits in a new scenario. Give special
+   attention to reverse causation and confounding, correlation vs
+   randomization, treatment response vs relapse, and dimensional scores
+   vs categories. Candidate visual explanations are a second dilemma
+   matrix, a stress-pathway feedback diagram, a coping goal comparison,
+   an original person–behavior–environment triangle, a treatment-outcome
+   time-course and therapy/medication mechanism comparisons. Use
+   source anchors and purpose-built diagrams rather than textbook
+   scans or test items.
+6. Use the 97 existing prompts as a final acceptance checklist. Preserve
+   exam, lesson, question and checklist IDs where progress depends on
+   them. Verify the site and offline edition separately once edits are
+   made. Keep this source audit local and separate from the site changes.

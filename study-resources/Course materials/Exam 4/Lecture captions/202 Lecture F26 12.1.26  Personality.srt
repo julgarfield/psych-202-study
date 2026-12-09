@@ -1,0 +1,6509 @@
+1
+00:00:00,000 --> 00:00:03,100
+INSTRUCTOR: --got at least
+some rest, some relaxation.
+
+2
+00:00:03,100 --> 00:00:06,040
+We are going to dig
+back into things today.
+
+3
+00:00:06,040 --> 00:00:08,320
+So we're going to be
+talking about personality
+
+4
+00:00:08,320 --> 00:00:11,815
+for today's lecture Again,
+before we get into things,
+
+5
+00:00:11,815 --> 00:00:13,940
+let's go ahead and just
+look at some announcements.
+
+6
+00:00:13,940 --> 00:00:15,220
+You'll get tired of
+these announcements.
+
+7
+00:00:15,220 --> 00:00:17,840
+But I just want to make sure
+everybody's clear on what to do
+
+8
+00:00:17,840 --> 00:00:21,120
+and where to go for
+these last few things.
+
+9
+00:00:21,120 --> 00:00:23,900
+So again, our last exam is
+during the finals period.
+
+10
+00:00:23,900 --> 00:00:26,180
+Again, I do not choose
+that finals period.
+
+11
+00:00:26,180 --> 00:00:28,360
+It's chosen for us.
+
+12
+00:00:28,360 --> 00:00:32,340
+So we're on Thursday
+the 17th of December,
+
+13
+00:00:32,340 --> 00:00:37,160
+2:45 to 4:45 in here in
+the regular classroom.
+
+14
+00:00:37,160 --> 00:00:39,980
+Again, it's not a
+cumulative exam.
+
+15
+00:00:39,980 --> 00:00:40,780
+It's not a final.
+
+16
+00:00:40,780 --> 00:00:44,060
+It's just a regular 56-item
+multiple choice test,
+
+17
+00:00:44,060 --> 00:00:45,480
+just like you've taken before.
+
+18
+00:00:45,480 --> 00:00:49,120
+Only covers the
+information from exam
+
+19
+00:00:49,120 --> 00:00:51,920
+three, past exam three onward.
+
+20
+00:00:51,920 --> 00:00:53,640
+Again, the exam
+four review sheet
+
+21
+00:00:53,640 --> 00:00:57,473
+is up so you can take a look
+at what's covered there.
+
+22
+00:00:57,473 --> 00:00:59,890
+Again, the main difference is
+that you have two full hours
+
+23
+00:00:59,890 --> 00:01:01,430
+to take it if you want to.
+
+24
+00:01:01,430 --> 00:01:04,209
+It shouldn't take you that long,
+but you have that full time
+
+25
+00:01:04,209 --> 00:01:06,010
+to use if you want to.
+
+26
+00:01:06,010 --> 00:01:08,370
+I'm just making this
+announcement for the fact
+
+27
+00:01:08,370 --> 00:01:09,370
+that I'm recording this.
+
+28
+00:01:09,370 --> 00:01:12,730
+And again, my other class in
+the afternoon, some people
+
+29
+00:01:12,730 --> 00:01:14,030
+will watch the recording.
+
+30
+00:01:14,030 --> 00:01:17,470
+Remember that if you're in the
+other lecture in my 4:00 class,
+
+31
+00:01:17,470 --> 00:01:20,190
+your exam is at
+a different time.
+
+32
+00:01:20,190 --> 00:01:21,110
+Not this one.
+
+33
+00:01:24,690 --> 00:01:28,870
+Again, last chance for
+taking the extra credit quiz.
+
+34
+00:01:28,870 --> 00:01:30,850
+That's this coming Thursday.
+
+35
+00:01:30,850 --> 00:01:34,470
+Again, 5:00 to 6:00 PM, drop
+in time next door in 107.
+
+36
+00:01:34,470 --> 00:01:38,370
+Look at the extra credit
+info sheet for details.
+
+37
+00:01:38,370 --> 00:01:40,730
+Last day for extra credit
+research participation--
+
+38
+00:01:40,730 --> 00:01:44,103
+next Wednesday,
+last day of classes.
+
+39
+00:01:44,103 --> 00:01:45,770
+And again, just don't
+forget that you've
+
+40
+00:01:45,770 --> 00:01:48,730
+got a short-hand
+essay and quiz due
+
+41
+00:01:48,730 --> 00:01:52,130
+this coming Thursday,
+that's number 11.
+
+42
+00:01:52,130 --> 00:01:57,010
+And then the final one will
+get posted this Thursday.
+
+43
+00:01:57,010 --> 00:01:59,440
+Questions about anything
+before we get started?
+
+44
+00:02:04,260 --> 00:02:07,340
+OK, so let's see what we want
+to take a look at in terms
+
+45
+00:02:07,340 --> 00:02:08,699
+of personality.
+
+46
+00:02:08,699 --> 00:02:11,120
+We will start with some
+theoretical approaches.
+
+47
+00:02:11,120 --> 00:02:13,540
+We're going to look at some
+earlier classical theories
+
+48
+00:02:13,540 --> 00:02:14,825
+on personality.
+
+49
+00:02:14,825 --> 00:02:16,700
+And then we'll look at
+some more modern ones,
+
+50
+00:02:16,700 --> 00:02:20,180
+some modern approaches.
+
+51
+00:02:20,180 --> 00:02:23,440
+We're going to look at
+biological bases of personality.
+
+52
+00:02:23,440 --> 00:02:27,980
+How much of biology has
+a genetic predisposition,
+
+53
+00:02:27,980 --> 00:02:29,883
+for instance?
+
+54
+00:02:29,883 --> 00:02:31,300
+And then we'll
+finish this section
+
+55
+00:02:31,300 --> 00:02:34,600
+by looking at how
+personality is assessed.
+
+56
+00:02:38,860 --> 00:02:42,320
+So what are we talking about
+in terms of personality?
+
+57
+00:02:42,320 --> 00:02:44,740
+Again, this definition
+is very broad.
+
+58
+00:02:44,740 --> 00:02:46,700
+But we can say
+that personality is
+
+59
+00:02:46,700 --> 00:02:49,920
+characteristic patterns of
+thinking, feeling, and behaving.
+
+60
+00:02:55,020 --> 00:02:56,600
+Two ways we can look at that.
+
+61
+00:02:56,600 --> 00:03:00,060
+We can look at
+universal patterns.
+
+62
+00:03:00,060 --> 00:03:02,180
+What types of personality
+characteristics
+
+63
+00:03:02,180 --> 00:03:04,438
+does everybody share?
+
+64
+00:03:04,438 --> 00:03:05,980
+And then we're also
+really interested
+
+65
+00:03:05,980 --> 00:03:08,780
+in individual differences,
+how individuals
+
+66
+00:03:08,780 --> 00:03:12,080
+are different from one person to
+another in terms of personality.
+
+67
+00:03:16,540 --> 00:03:19,800
+So in terms of that first
+issue, universal patterns,
+
+68
+00:03:19,800 --> 00:03:22,360
+when we look at these next
+theoretical approaches,
+
+69
+00:03:22,360 --> 00:03:24,340
+the so-called
+classic approaches,
+
+70
+00:03:24,340 --> 00:03:26,460
+that's really what
+they're focused on.
+
+71
+00:03:26,460 --> 00:03:29,200
+Most of the classical
+approaches we're focused on,
+
+72
+00:03:29,200 --> 00:03:31,480
+let's look at some
+universals here.
+
+73
+00:03:31,480 --> 00:03:37,820
+What kind of characteristics
+would everyone have in common?
+
+74
+00:03:37,820 --> 00:03:41,900
+So we're going to look at four
+different classic approaches.
+
+75
+00:03:41,900 --> 00:03:44,580
+The psychodynamic
+approach is basically
+
+76
+00:03:44,580 --> 00:03:52,180
+what Sigmund Freud came up
+with, a neo-Freudian approach,
+
+77
+00:03:52,180 --> 00:03:57,130
+a behaviorist approach, and
+then a humanistic approach.
+
+78
+00:04:05,890 --> 00:04:08,670
+So we wouldn't be a
+true psychology class
+
+79
+00:04:08,670 --> 00:04:12,630
+if we didn't at least take a
+look at some ideas from Sigmund
+
+80
+00:04:12,630 --> 00:04:13,710
+Freud.
+
+81
+00:04:13,710 --> 00:04:16,070
+Sigmund Freud was Austrian.
+
+82
+00:04:16,070 --> 00:04:24,310
+He was born in later 1800s and
+was active in the early 1900s.
+
+83
+00:04:24,310 --> 00:04:26,990
+And he gave us a lot of
+early ideas about what
+
+84
+00:04:26,990 --> 00:04:29,030
+was happening with personality.
+
+85
+00:04:29,030 --> 00:04:32,090
+So let's look at some of
+his major concepts here.
+
+86
+00:04:32,090 --> 00:04:34,590
+And then we'll talk about
+what concepts have we
+
+87
+00:04:34,590 --> 00:04:37,410
+kind of thrown away and what
+concepts do we still keep.
+
+88
+00:04:40,910 --> 00:04:42,470
+So Freud's idea
+was that you have
+
+89
+00:04:42,470 --> 00:04:47,710
+three parts to your
+self, something
+
+90
+00:04:47,710 --> 00:04:52,050
+called the id, the
+ego, and the superego.
+
+91
+00:05:01,020 --> 00:05:02,260
+So what are those things?
+
+92
+00:05:02,260 --> 00:05:08,340
+So the id is all of
+your primitive drives.
+
+93
+00:05:15,920 --> 00:05:20,360
+And he would say those are
+just-- you're born with those,
+
+94
+00:05:20,360 --> 00:05:22,920
+so things like your
+drive for hunger or sex
+
+95
+00:05:22,920 --> 00:05:26,580
+or lots of other things.
+
+96
+00:05:30,600 --> 00:05:36,240
+The ego, he said, is your
+sense of self, the self
+
+97
+00:05:36,240 --> 00:05:38,260
+that you show to others.
+
+98
+00:05:41,360 --> 00:05:45,860
+And then the superego is
+kind of your moral compass.
+
+99
+00:05:45,860 --> 00:05:48,440
+It's your internalized
+rules for right and wrong.
+
+100
+00:05:48,440 --> 00:05:50,300
+We can think of it
+as your conscience.
+
+101
+00:05:55,170 --> 00:05:57,340
+Freud thought that
+your ego is kind of
+
+102
+00:05:57,340 --> 00:05:59,090
+in the middle of those
+two things, your id
+
+103
+00:05:59,090 --> 00:06:02,730
+and your superego, that
+your ego, your self,
+
+104
+00:06:02,730 --> 00:06:05,810
+is trying to balance
+the demands of the id
+
+105
+00:06:05,810 --> 00:06:08,850
+on one hand and the
+superego on the other hand.
+
+106
+00:06:08,850 --> 00:06:13,330
+So I kind of always liken it
+to the kind of classic cartoon
+
+107
+00:06:13,330 --> 00:06:15,250
+image of the devil
+is on one shoulder
+
+108
+00:06:15,250 --> 00:06:16,990
+and the angel is
+on the other one,
+
+109
+00:06:16,990 --> 00:06:21,190
+kind of like the ids, the devil
+and the superego is your angel,
+
+110
+00:06:21,190 --> 00:06:23,050
+and your self is in
+the middle trying
+
+111
+00:06:23,050 --> 00:06:27,730
+to balance those forces,
+your kind of basic drives
+
+112
+00:06:27,730 --> 00:06:32,290
+versus your sense of morality.
+
+113
+00:06:32,290 --> 00:06:36,250
+Does that make sense so far in
+terms of what his ideas were?
+
+114
+00:06:36,250 --> 00:06:39,170
+So paired with that,
+he kind of thought
+
+115
+00:06:39,170 --> 00:06:42,690
+that these different
+kind of actions going on
+
+116
+00:06:42,690 --> 00:06:46,570
+inside your head
+are more or less
+
+117
+00:06:46,570 --> 00:06:48,990
+accessible to your
+consciousness.
+
+118
+00:06:48,990 --> 00:06:53,410
+So he proposed three levels
+of conscious awareness
+
+119
+00:06:53,410 --> 00:06:54,950
+of these things.
+
+120
+00:06:54,950 --> 00:06:56,150
+So he thought we would.
+
+121
+00:06:56,150 --> 00:07:00,190
+We had the unconscious, the
+preconscious, and the conscious.
+
+122
+00:07:05,450 --> 00:07:08,650
+So I think starting
+at the bottom
+
+123
+00:07:08,650 --> 00:07:12,430
+there, again, conscious, as
+you probably would imagine,
+
+124
+00:07:12,430 --> 00:07:14,530
+is all your ideas and
+thoughts and feelings
+
+125
+00:07:14,530 --> 00:07:18,490
+that you are actively aware of.
+
+126
+00:07:18,490 --> 00:07:20,382
+You're consciously
+aware of them.
+
+127
+00:07:20,382 --> 00:07:22,090
+And then the unconscious
+and preconscious
+
+128
+00:07:22,090 --> 00:07:24,410
+are kind of buried
+below the surface
+
+129
+00:07:24,410 --> 00:07:26,410
+of your active awareness.
+
+130
+00:07:26,410 --> 00:07:29,850
+So he suggested that the
+id lies in something called
+
+131
+00:07:29,850 --> 00:07:32,730
+the unconscious, whereas
+the ego and the superego
+
+132
+00:07:32,730 --> 00:07:34,550
+lie in the preconscious.
+
+133
+00:07:39,190 --> 00:07:40,970
+So one way to
+characterize that is
+
+134
+00:07:40,970 --> 00:07:43,650
+using one of these
+iceberg models
+
+135
+00:07:43,650 --> 00:07:45,910
+that people have used
+for various things.
+
+136
+00:07:45,910 --> 00:07:48,970
+But let's take a look at that.
+
+137
+00:07:48,970 --> 00:07:51,800
+So on the very bottom
+of the iceberg,
+
+138
+00:07:51,800 --> 00:07:56,180
+buried most deeply is your id.
+
+139
+00:07:56,180 --> 00:07:58,020
+So it's working,
+it's active, but you
+
+140
+00:07:58,020 --> 00:08:00,740
+don't have basically don't
+have conscious access
+
+141
+00:08:00,740 --> 00:08:02,240
+to what's going on with it.
+
+142
+00:08:05,700 --> 00:08:09,700
+So that would be
+your unconscious
+
+143
+00:08:09,700 --> 00:08:13,200
+The preconscious is the strip of
+the iceberg that's underwater,
+
+144
+00:08:13,200 --> 00:08:15,340
+but it's closer to the surface.
+
+145
+00:08:15,340 --> 00:08:17,900
+So again, Freud proposed that
+your ego and your superego
+
+146
+00:08:17,900 --> 00:08:19,080
+are in there somewhere.
+
+147
+00:08:23,700 --> 00:08:26,960
+So it says, again, if you can
+read this, if I can read this,
+
+148
+00:08:26,960 --> 00:08:30,560
+it says preconscious is material
+that can be easily recalled.
+
+149
+00:08:30,560 --> 00:08:32,600
+So it's under your
+surface of consciousness,
+
+150
+00:08:32,600 --> 00:08:34,980
+but you can call it
+up if you need to.
+
+151
+00:08:34,980 --> 00:08:36,900
+And then your
+conscious is the part
+
+152
+00:08:36,900 --> 00:08:40,940
+of the iceberg that's above
+water that you're aware of.
+
+153
+00:08:40,940 --> 00:08:44,620
+So again, the takeaway message
+is he's kind of thought
+
+154
+00:08:44,620 --> 00:08:46,740
+that these various
+processes happening
+
+155
+00:08:46,740 --> 00:08:51,790
+have varying levels of
+conscious access, some not very
+
+156
+00:08:51,790 --> 00:08:53,370
+much access consciously.
+
+157
+00:08:57,230 --> 00:09:00,910
+Here's another set of
+things that Freud came up
+
+158
+00:09:00,910 --> 00:09:07,090
+with that seemed to talk about
+how we think about the self.
+
+159
+00:09:07,090 --> 00:09:09,830
+Those are defense mechanisms.
+
+160
+00:09:09,830 --> 00:09:12,390
+So he said these are
+protective measures
+
+161
+00:09:12,390 --> 00:09:15,150
+of behaviors of your ego.
+
+162
+00:09:15,150 --> 00:09:18,190
+I have to protect
+my sense of self,
+
+163
+00:09:18,190 --> 00:09:20,730
+so I'm going to manage
+threats to myself.
+
+164
+00:09:20,730 --> 00:09:24,270
+And again, these are also kind
+of doing that balancing of id
+
+165
+00:09:24,270 --> 00:09:25,330
+and superego.
+
+166
+00:09:28,710 --> 00:09:31,610
+So there's, let's see, I
+think seven of them here.
+
+167
+00:09:31,610 --> 00:09:33,350
+And we're going to
+look at all of them
+
+168
+00:09:33,350 --> 00:09:35,370
+just to see how they work.
+
+169
+00:09:39,550 --> 00:09:42,170
+So on the left, you can
+see they're all listed.
+
+170
+00:09:42,170 --> 00:09:46,790
+We've got denial, repression,
+projection, reaction formation,
+
+171
+00:09:46,790 --> 00:09:50,980
+rationalization,
+displacement, and sublimation.
+
+172
+00:09:54,920 --> 00:09:58,455
+Kind of spoiling the exciting
+surprise is the reason we're
+
+173
+00:09:58,455 --> 00:10:00,080
+going to go through
+these in more depth
+
+174
+00:10:00,080 --> 00:10:01,955
+is this is one of the
+things that we actually
+
+175
+00:10:01,955 --> 00:10:03,480
+have kept from Freud.
+
+176
+00:10:03,480 --> 00:10:06,200
+They seem to actually
+be pretty reasonably
+
+177
+00:10:06,200 --> 00:10:07,783
+explaining real behavior.
+
+178
+00:10:07,783 --> 00:10:09,200
+Some of the other
+stuff that we're
+
+179
+00:10:09,200 --> 00:10:11,117
+going to talk about with
+Freud has been really
+
+180
+00:10:11,117 --> 00:10:14,480
+tossed out as not really
+workable or not really
+
+181
+00:10:14,480 --> 00:10:16,160
+what happens.
+
+182
+00:10:16,160 --> 00:10:18,860
+But I do want to go through
+these in a little more depth.
+
+183
+00:10:18,860 --> 00:10:21,920
+So again, this graphic
+kind of gives us
+
+184
+00:10:21,920 --> 00:10:23,180
+lots of good information here.
+
+185
+00:10:23,180 --> 00:10:25,980
+So let's start with denial.
+
+186
+00:10:25,980 --> 00:10:29,180
+So again, common behaviors
+that most people engage in.
+
+187
+00:10:29,180 --> 00:10:31,160
+And Freud is thinking
+that these are ways
+
+188
+00:10:31,160 --> 00:10:34,060
+to protect your sense of self.
+
+189
+00:10:34,060 --> 00:10:36,320
+So it says denial is
+refusing to acknowledge
+
+190
+00:10:36,320 --> 00:10:40,280
+the source of some
+sort of anxiety
+
+191
+00:10:40,280 --> 00:10:42,200
+I'll typically use the
+example in the slide
+
+192
+00:10:42,200 --> 00:10:43,820
+because I think
+those are good ones.
+
+193
+00:10:43,820 --> 00:10:48,550
+It says ill person
+ignores medical advice.
+
+194
+00:10:48,550 --> 00:10:53,130
+So if they're using the
+defense mechanism of denial,
+
+195
+00:10:53,130 --> 00:10:54,710
+it might work like this.
+
+196
+00:10:54,710 --> 00:10:56,590
+Let's say someone has
+gone to the doctor.
+
+197
+00:10:56,590 --> 00:11:01,010
+They've gotten a diagnosis
+that's kind of scary.
+
+198
+00:11:01,010 --> 00:11:02,830
+It's real.
+
+199
+00:11:02,830 --> 00:11:03,710
+It's there.
+
+200
+00:11:03,710 --> 00:11:05,170
+They know it's there.
+
+201
+00:11:05,170 --> 00:11:09,250
+I was just diagnosed with
+this chronic illness.
+
+202
+00:11:09,250 --> 00:11:11,090
+Pretty serious.
+
+203
+00:11:11,090 --> 00:11:13,613
+But they're going to, again,
+they're going to repress--
+
+204
+00:11:13,613 --> 00:11:15,030
+this is different
+than repression,
+
+205
+00:11:15,030 --> 00:11:16,405
+so I won't use
+that word, they're
+
+206
+00:11:16,405 --> 00:11:18,930
+going to basically deny existed.
+
+207
+00:11:18,930 --> 00:11:22,130
+I heard it, I'm going
+to pretend I didn't.
+
+208
+00:11:22,130 --> 00:11:23,970
+I'm just going to
+push it aside and I'm
+
+209
+00:11:23,970 --> 00:11:25,030
+going to go live my life.
+
+210
+00:11:25,030 --> 00:11:27,270
+Let's say someone gets
+diagnosed with diabetes.
+
+211
+00:11:27,270 --> 00:11:30,010
+They often need to, again,
+do a lot of lifestyle changes
+
+212
+00:11:30,010 --> 00:11:31,670
+to manage their condition.
+
+213
+00:11:31,670 --> 00:11:35,618
+Maybe this person, again, heard
+the diagnosis from their doctor.
+
+214
+00:11:35,618 --> 00:11:37,910
+They know they heard it, but
+they're kind of just like,
+
+215
+00:11:37,910 --> 00:11:39,250
+I'm just going to
+pretend that didn't exist
+
+216
+00:11:39,250 --> 00:11:41,850
+and I'm going to go ahead and
+just proceed as I normally
+
+217
+00:11:41,850 --> 00:11:43,322
+would, and I won't
+change my diet,
+
+218
+00:11:43,322 --> 00:11:45,030
+and I'm not going to
+change my lifestyle,
+
+219
+00:11:45,030 --> 00:11:47,350
+and I'm not going to
+take my doctor's advice.
+
+220
+00:11:50,130 --> 00:11:51,450
+Make sense?
+
+221
+00:11:51,450 --> 00:11:55,150
+So repression is
+kind of similar,
+
+222
+00:11:55,150 --> 00:11:58,370
+so let's talk about how that's
+not exactly the same thing,
+
+223
+00:11:58,370 --> 00:11:58,870
+though.
+
+224
+00:11:58,870 --> 00:12:03,490
+It says excluding a source
+of anxiety from awareness.
+
+225
+00:12:03,490 --> 00:12:07,450
+And it says person fails to
+remember an unpleasant event.
+
+226
+00:12:07,450 --> 00:12:11,170
+So unlike denial, when you
+say I acknowledge I talked
+
+227
+00:12:11,170 --> 00:12:12,850
+to the doctor, I acknowledge--
+
+228
+00:12:12,850 --> 00:12:16,730
+I know that he told me, I
+have type 2 diabetes now,
+
+229
+00:12:16,730 --> 00:12:20,650
+but I'm choosing
+to push that aside.
+
+230
+00:12:20,650 --> 00:12:23,890
+Repression would be
+this source of anxiety
+
+231
+00:12:23,890 --> 00:12:28,410
+is so hard to deal with that
+you push it below consciousness
+
+232
+00:12:28,410 --> 00:12:31,370
+and now you don't even
+know what happened.
+
+233
+00:12:31,370 --> 00:12:34,170
+I had some traumatic
+event in my life.
+
+234
+00:12:34,170 --> 00:12:35,190
+It was so awful.
+
+235
+00:12:35,190 --> 00:12:36,150
+It was so scary.
+
+236
+00:12:36,150 --> 00:12:40,330
+I pushed it down so far that now
+I don't even know it happened
+
+237
+00:12:40,330 --> 00:12:41,810
+and I can't remember it.
+
+238
+00:12:41,810 --> 00:12:45,176
+And again, we know that
+people can do that,
+
+239
+00:12:45,176 --> 00:12:47,900
+that they can lose memory
+of real traumatic events
+
+240
+00:12:47,900 --> 00:12:49,640
+as a protective measure.
+
+241
+00:12:49,640 --> 00:12:54,620
+It's too painful to even
+realize that something happened.
+
+242
+00:12:54,620 --> 00:12:58,780
+So now you aren't even aware
+that this thing happened.
+
+243
+00:12:58,780 --> 00:13:00,320
+Does that difference make sense?
+
+244
+00:13:03,260 --> 00:13:06,940
+Projection is attributing
+an unacceptable quality
+
+245
+00:13:06,940 --> 00:13:09,000
+of your own self
+to someone else.
+
+246
+00:13:09,000 --> 00:13:12,540
+This is very common that most
+of us do this at some point.
+
+247
+00:13:12,540 --> 00:13:16,100
+Politicians are very
+fond of projection.
+
+248
+00:13:16,100 --> 00:13:20,180
+So it says competitive
+person describes someone
+
+249
+00:13:20,180 --> 00:13:21,620
+as super competitive.
+
+250
+00:13:21,620 --> 00:13:25,580
+So someone, again,
+who is maybe they're
+
+251
+00:13:25,580 --> 00:13:27,700
+a highly competitive person
+and they don't really
+
+252
+00:13:27,700 --> 00:13:29,040
+like that in themselves.
+
+253
+00:13:29,040 --> 00:13:30,720
+They're going to
+accuse other people.
+
+254
+00:13:30,720 --> 00:13:33,060
+Oh Jim, it's so competitive
+when we play golf,
+
+255
+00:13:33,060 --> 00:13:38,020
+or Bob is so competitive
+when we do fantasy football
+
+256
+00:13:38,020 --> 00:13:42,100
+or whatever you're
+doing, when we bike race.
+
+257
+00:13:42,100 --> 00:13:44,770
+So they're going to be
+accusing other people of having
+
+258
+00:13:44,770 --> 00:13:47,270
+this negative trait that they
+themselves have, and they just
+
+259
+00:13:47,270 --> 00:13:50,970
+don't like it, so they
+project it onto other people.
+
+260
+00:13:55,270 --> 00:13:57,890
+I'm a person who
+lies all the time,
+
+261
+00:13:57,890 --> 00:13:59,390
+and so I'm going
+to accuse everybody
+
+262
+00:13:59,390 --> 00:14:01,010
+else of lying all the time.
+
+263
+00:14:04,670 --> 00:14:06,750
+So that's projection.
+
+264
+00:14:06,750 --> 00:14:07,797
+Reaction formation.
+
+265
+00:14:07,797 --> 00:14:09,630
+It says warding off an
+uncomfortable thought
+
+266
+00:14:09,630 --> 00:14:13,550
+by overemphasizing the opposite.
+
+267
+00:14:13,550 --> 00:14:19,330
+We know that this example in the
+text has happened quite often,
+
+268
+00:14:19,330 --> 00:14:20,670
+so I'll use it.
+
+269
+00:14:20,670 --> 00:14:25,390
+Person with an unacknowledged
+homosexual desire
+
+270
+00:14:25,390 --> 00:14:28,250
+makes homophobic remarks.
+
+271
+00:14:28,250 --> 00:14:30,550
+So again, maybe
+this person is not
+
+272
+00:14:30,550 --> 00:14:34,210
+comfortable with their
+sexual orientation.
+
+273
+00:14:34,210 --> 00:14:38,230
+Maybe they are realizing they're
+gay, but they can't accept it.
+
+274
+00:14:38,230 --> 00:14:39,910
+So reaction formation
+would be to,
+
+275
+00:14:39,910 --> 00:14:42,920
+again, go, ah, I think I'm gay.
+
+276
+00:14:42,920 --> 00:14:44,420
+Maybe I'm not
+comfortable with that.
+
+277
+00:14:44,420 --> 00:14:46,280
+I don't want people
+to know I'm gay.
+
+278
+00:14:46,280 --> 00:14:49,460
+So I'm going to protect myself
+by doing exactly the opposite.
+
+279
+00:14:49,460 --> 00:14:51,840
+So now I'm going to
+appear super homophobic
+
+280
+00:14:51,840 --> 00:14:55,800
+and make homophobic remarks
+or engage in homophobic acts
+
+281
+00:14:55,800 --> 00:14:57,900
+to cover myself for that.
+
+282
+00:15:03,520 --> 00:15:05,880
+Rationalization, I think,
+again, makes kind of sense
+
+283
+00:15:05,880 --> 00:15:10,360
+from its name, it says
+concocting a seemingly logical
+
+284
+00:15:10,360 --> 00:15:12,120
+reason or excuse
+for a behavior that
+
+285
+00:15:12,120 --> 00:15:15,200
+might otherwise be shameful.
+
+286
+00:15:15,200 --> 00:15:20,080
+Person cheats on taxes
+because everybody does it.
+
+287
+00:15:20,080 --> 00:15:22,158
+Again, I've cheated
+many times on my taxes.
+
+288
+00:15:22,158 --> 00:15:23,700
+Maybe I don't like
+that about myself,
+
+289
+00:15:23,700 --> 00:15:26,280
+but I'm just going to say, oh,
+it's fine because everybody
+
+290
+00:15:26,280 --> 00:15:27,340
+cheats on their taxes.
+
+291
+00:15:27,340 --> 00:15:29,640
+It's not a big deal.
+
+292
+00:15:29,640 --> 00:15:35,040
+So it would be rationalizing
+that action or rationalization.
+
+293
+00:15:35,040 --> 00:15:39,760
+Displacement is shifting
+the attention of emotion
+
+294
+00:15:39,760 --> 00:15:41,880
+from one object to another.
+
+295
+00:15:41,880 --> 00:15:43,880
+And it says person
+yells at children
+
+296
+00:15:43,880 --> 00:15:45,840
+after a hard day of work.
+
+297
+00:15:45,840 --> 00:15:48,175
+Displacement is--
+you could displace
+
+298
+00:15:48,175 --> 00:15:49,300
+lots of different emotions.
+
+299
+00:15:49,300 --> 00:15:51,160
+But I think the
+common example is what
+
+300
+00:15:51,160 --> 00:15:53,020
+we call displaced aggression.
+
+301
+00:15:55,600 --> 00:15:58,902
+In fact, if you remember
+those Brad Bushman studies
+
+302
+00:15:58,902 --> 00:16:00,860
+that we've talked about
+several times in class,
+
+303
+00:16:00,860 --> 00:16:03,140
+where again, they piss
+the participants off
+
+304
+00:16:03,140 --> 00:16:04,640
+in the experiment
+and then they want
+
+305
+00:16:04,640 --> 00:16:06,280
+to measure aggressive
+behavior, that's
+
+306
+00:16:06,280 --> 00:16:07,697
+essentially what
+they're measuring
+
+307
+00:16:07,697 --> 00:16:11,160
+is displaced aggression often.
+
+308
+00:16:11,160 --> 00:16:15,120
+So again, maybe let's
+take a similar example
+
+309
+00:16:15,120 --> 00:16:16,880
+to what's on the slide.
+
+310
+00:16:16,880 --> 00:16:19,680
+Someone has a really
+rough day at work.
+
+311
+00:16:19,680 --> 00:16:21,360
+Everything goes wrong.
+
+312
+00:16:21,360 --> 00:16:23,880
+They're just getting more
+and more frustrated all day.
+
+313
+00:16:23,880 --> 00:16:25,360
+They come home.
+
+314
+00:16:25,360 --> 00:16:27,200
+And let's say their
+roommate has made
+
+315
+00:16:27,200 --> 00:16:29,880
+some totally minor
+infraction, like they
+
+316
+00:16:29,880 --> 00:16:32,400
+left a dish in the sink.
+
+317
+00:16:32,400 --> 00:16:35,500
+And the person comes home and
+blows up at their roommate.
+
+318
+00:16:35,500 --> 00:16:37,760
+So they get really, really
+mad at their roommate.
+
+319
+00:16:37,760 --> 00:16:39,810
+Has nothing to do
+with their roommate,
+
+320
+00:16:39,810 --> 00:16:41,990
+but they just kind of
+bottled up all this energy,
+
+321
+00:16:41,990 --> 00:16:45,170
+and they displaced
+their aggressive intent
+
+322
+00:16:45,170 --> 00:16:48,110
+onto this other innocent person.
+
+323
+00:16:52,250 --> 00:16:56,490
+Then finally,
+sublimation is channeling
+
+324
+00:16:56,490 --> 00:16:59,850
+a socially unacceptable
+impulse into constructive, even
+
+325
+00:16:59,850 --> 00:17:01,510
+admirable behavior.
+
+326
+00:17:01,510 --> 00:17:04,349
+This is kind of an extreme
+example on the slide,
+
+327
+00:17:04,349 --> 00:17:07,910
+but it says a sadist becomes
+a surgeon or a dentist.
+
+328
+00:17:07,910 --> 00:17:10,569
+So somebody has,
+again, maybe they
+
+329
+00:17:10,569 --> 00:17:12,890
+have traits that they
+don't find acceptable
+
+330
+00:17:12,890 --> 00:17:14,109
+or socially unacceptable.
+
+331
+00:17:14,109 --> 00:17:16,730
+And they're going to channel
+that into something positive
+
+332
+00:17:16,730 --> 00:17:17,270
+instead.
+
+333
+00:17:17,270 --> 00:17:18,869
+So that's called sublimation.
+
+334
+00:17:21,690 --> 00:17:25,210
+So I'd be familiar with
+being able to recognize
+
+335
+00:17:25,210 --> 00:17:27,150
+those different
+defense mechanisms.
+
+336
+00:17:27,150 --> 00:17:29,450
+Because again, we know that
+they do-- they actually are
+
+337
+00:17:29,450 --> 00:17:33,130
+used by humans all the time.
+
+338
+00:17:33,130 --> 00:17:34,510
+Any questions about those?
+
+339
+00:17:37,330 --> 00:17:42,860
+Here is basically the other big
+piece of why Freud is so famous.
+
+340
+00:17:42,860 --> 00:17:45,400
+It was his theory
+of development.
+
+341
+00:17:45,400 --> 00:17:48,360
+He called it the psychosexual
+stages of development,
+
+342
+00:17:48,360 --> 00:17:51,103
+another stage theory.
+
+343
+00:17:51,103 --> 00:17:53,020
+So we've looked at a
+number of stage theories.
+
+344
+00:17:53,020 --> 00:17:56,940
+We started with Piaget thinking
+about cognitive development
+
+345
+00:17:56,940 --> 00:17:58,100
+in children.
+
+346
+00:17:58,100 --> 00:18:02,220
+We've looked at Kohlberg with
+his moral stages of development.
+
+347
+00:18:02,220 --> 00:18:06,980
+Erik Erikson with his
+identity development.
+
+348
+00:18:06,980 --> 00:18:09,200
+So now we're looking at Freud.
+
+349
+00:18:09,200 --> 00:18:12,180
+And again, Freud had some
+interesting ideas here.
+
+350
+00:18:12,180 --> 00:18:17,380
+He thought how you developed
+through childhood into adulthood
+
+351
+00:18:17,380 --> 00:18:20,220
+and how your personality
+developed really
+
+352
+00:18:20,220 --> 00:18:22,440
+was all about sexual impulses.
+
+353
+00:18:22,440 --> 00:18:27,140
+So his theories were heavily
+based on sexual issues.
+
+354
+00:18:27,140 --> 00:18:30,740
+And it gets a little
+weird at times.
+
+355
+00:18:30,740 --> 00:18:33,060
+So I'm not going to have
+you remember or know
+
+356
+00:18:33,060 --> 00:18:33,840
+all these stages.
+
+357
+00:18:33,840 --> 00:18:39,350
+I just want to give you a sense
+of where he was coming from.
+
+358
+00:18:39,350 --> 00:18:43,850
+So notice, again, he's got
+various stages at various ages.
+
+359
+00:18:48,550 --> 00:18:51,390
+Freud's whole idea was based
+on what he called the pleasure
+
+360
+00:18:51,390 --> 00:18:52,750
+principle.
+
+361
+00:18:52,750 --> 00:18:59,830
+And he said at each stage--
+remember how, if we take Piaget,
+
+362
+00:18:59,830 --> 00:19:03,310
+he said, well, there's going to
+be a cognitive milestone at each
+
+363
+00:19:03,310 --> 00:19:06,550
+that gets you from
+one stage to another.
+
+364
+00:19:06,550 --> 00:19:09,110
+You could say
+Erikson said-- there
+
+365
+00:19:09,110 --> 00:19:11,030
+was that so-called
+crisis at each stage
+
+366
+00:19:11,030 --> 00:19:13,470
+that you have to navigate.
+
+367
+00:19:13,470 --> 00:19:16,990
+I think this idea is most
+similar to Erikson's idea is
+
+368
+00:19:16,990 --> 00:19:20,530
+that it's kind somewhat of
+a quote, unquote, "crisis."
+
+369
+00:19:20,530 --> 00:19:25,250
+But Freud said that each
+of these five stages,
+
+370
+00:19:25,250 --> 00:19:28,390
+you have a fixed-- the
+center of your pleasure
+
+371
+00:19:28,390 --> 00:19:34,190
+revolves around one
+certain body part or issue.
+
+372
+00:19:34,190 --> 00:19:38,530
+And so he said, for instance,
+again, at the oral stage,
+
+373
+00:19:38,530 --> 00:19:41,710
+it's when you're 0 to 18
+months, so you're a baby,
+
+374
+00:19:41,710 --> 00:19:45,590
+all your pleasure
+comes from your mouth.
+
+375
+00:19:45,590 --> 00:19:47,330
+You're certainly
+nursing at that stage,
+
+376
+00:19:47,330 --> 00:19:49,230
+but you're exploring the
+world through your mouth a lot
+
+377
+00:19:49,230 --> 00:19:50,610
+because you're very little.
+
+378
+00:19:54,430 --> 00:19:57,730
+His second stage he called the
+anal stage because he said,
+
+379
+00:19:57,730 --> 00:19:59,810
+well, all your pleasure,
+according to him,
+
+380
+00:19:59,810 --> 00:20:05,110
+comes through your bowels,
+like having bowel movements.
+
+381
+00:20:05,110 --> 00:20:09,290
+Then it moves into, once you're
+starting to get a little older,
+
+382
+00:20:09,290 --> 00:20:10,770
+that's the phallic stage.
+
+383
+00:20:10,770 --> 00:20:14,510
+You're starting to discover
+pleasure in your genitals
+
+384
+00:20:14,510 --> 00:20:15,510
+and so forth.
+
+385
+00:20:15,510 --> 00:20:20,550
+So it's all very kind of based
+on pleasure and sexual types
+
+386
+00:20:20,550 --> 00:20:22,995
+of things.
+
+387
+00:20:22,995 --> 00:20:24,370
+Let me just give
+you one example.
+
+388
+00:20:24,370 --> 00:20:26,450
+Again, if you haven't
+heard of these before,
+
+389
+00:20:26,450 --> 00:20:28,510
+they can seem pretty
+strange or even if you
+
+390
+00:20:28,510 --> 00:20:30,070
+have heard of them before.
+
+391
+00:20:30,070 --> 00:20:33,170
+So, for instance, at the
+anal stage of development,
+
+392
+00:20:33,170 --> 00:20:35,760
+he said, again, when
+you're a toddler, that's
+
+393
+00:20:35,760 --> 00:20:37,560
+when kids are potty training.
+
+394
+00:20:37,560 --> 00:20:39,960
+So according to
+Freud, he thought
+
+395
+00:20:39,960 --> 00:20:45,860
+your pleasure is focused on
+bowel and bladder elimination.
+
+396
+00:20:45,860 --> 00:20:49,280
+And that you're learning
+how to control your bladder.
+
+397
+00:20:49,280 --> 00:20:51,480
+So, like Erikson, he
+kind of had this idea
+
+398
+00:20:51,480 --> 00:20:54,160
+of if you got through
+that stage one way,
+
+399
+00:20:54,160 --> 00:20:56,703
+you'd turn into
+one type of person.
+
+400
+00:20:56,703 --> 00:20:58,620
+And if you got through
+that stage another way,
+
+401
+00:20:58,620 --> 00:21:00,953
+you'd turn into another type
+of person, kind of focusing
+
+402
+00:21:00,953 --> 00:21:02,200
+on your personality.
+
+403
+00:21:02,200 --> 00:21:06,520
+So he said, if you were
+a kid who was very neat
+
+404
+00:21:06,520 --> 00:21:11,120
+and you wanted to withhold
+your bowel movements because it
+
+405
+00:21:11,120 --> 00:21:15,340
+was too messy, that's where the
+term anal retentive comes from.
+
+406
+00:21:15,340 --> 00:21:19,040
+He said, if you didn't
+want to make a mess
+
+407
+00:21:19,040 --> 00:21:22,420
+and you might have retained
+some of your bowel movements,
+
+408
+00:21:22,420 --> 00:21:25,140
+that you'd become an anal
+retentive personality,
+
+409
+00:21:25,140 --> 00:21:30,320
+you'd all be all bottled
+up and introverted
+
+410
+00:21:30,320 --> 00:21:32,770
+and things like that,
+and that that would
+
+411
+00:21:32,770 --> 00:21:34,730
+influence your personality.
+
+412
+00:21:34,730 --> 00:21:37,850
+On the other hand, he said, if
+you were a kid who just didn't
+
+413
+00:21:37,850 --> 00:21:39,650
+care about elimination
+and you just
+
+414
+00:21:39,650 --> 00:21:42,690
+peed and pooped
+all over the place,
+
+415
+00:21:42,690 --> 00:21:48,050
+he claimed that you would become
+an anal expulsive personality,
+
+416
+00:21:48,050 --> 00:21:54,530
+and that you were very
+demonstrative and messy
+
+417
+00:21:54,530 --> 00:21:56,290
+and things like that.
+
+418
+00:21:56,290 --> 00:21:59,290
+So how you got through
+potty training kind of
+
+419
+00:21:59,290 --> 00:22:02,150
+sent your personality
+in different ways,
+
+420
+00:22:02,150 --> 00:22:05,610
+which is interesting at best.
+
+421
+00:22:05,610 --> 00:22:10,130
+During the age of--
+he claim again--
+
+422
+00:22:10,130 --> 00:22:12,710
+is 3 to 6 years, the
+phallic stage, again,
+
+423
+00:22:12,710 --> 00:22:16,810
+he's saying that kids are kind
+of discovering their genitals
+
+424
+00:22:16,810 --> 00:22:18,305
+and things like that.
+
+425
+00:22:18,305 --> 00:22:19,930
+Again, he was very
+famous for something
+
+426
+00:22:19,930 --> 00:22:21,510
+called the Oedipus complex.
+
+427
+00:22:21,510 --> 00:22:25,290
+He thought that the crisis
+at this stage for boys, he
+
+428
+00:22:25,290 --> 00:22:26,710
+was very male-centric.
+
+429
+00:22:26,710 --> 00:22:28,930
+He was mostly focused on boys.
+
+430
+00:22:28,930 --> 00:22:33,000
+He said, well, boys are sexually
+attracted to their own mothers,
+
+431
+00:22:33,000 --> 00:22:34,892
+and they realize
+that's a problem.
+
+432
+00:22:34,892 --> 00:22:37,100
+And they want to kill their
+fathers because they want
+
+433
+00:22:37,100 --> 00:22:39,177
+to get access to their mothers.
+
+434
+00:22:39,177 --> 00:22:41,260
+He had something called
+the Electra complex, which
+
+435
+00:22:41,260 --> 00:22:44,600
+he focused a little less on, but
+it was the opposite with girls.
+
+436
+00:22:44,600 --> 00:22:46,723
+The girls are in love
+with their fathers,
+
+437
+00:22:46,723 --> 00:22:48,140
+so they want to
+kill their mothers
+
+438
+00:22:48,140 --> 00:22:50,420
+because they're competition.
+
+439
+00:22:50,420 --> 00:22:54,180
+All sorts of very odd things.
+
+440
+00:22:54,180 --> 00:22:56,060
+So don't worry about
+any of these steps.
+
+441
+00:22:56,060 --> 00:22:57,560
+Don't worry about
+any of the crises.
+
+442
+00:22:57,560 --> 00:23:00,060
+Just get the idea
+that he focused
+
+443
+00:23:00,060 --> 00:23:01,720
+on these so-called
+pleasure principles,
+
+444
+00:23:01,720 --> 00:23:04,620
+and how you got through
+that stage was somehow
+
+445
+00:23:04,620 --> 00:23:08,460
+going to supposedly influence
+your personality in one
+
+446
+00:23:08,460 --> 00:23:11,580
+way or the other.
+
+447
+00:23:11,580 --> 00:23:14,680
+You might also
+have heard, again,
+
+448
+00:23:14,680 --> 00:23:16,400
+this kind of famous
+issue from Freud,
+
+449
+00:23:16,400 --> 00:23:18,980
+something called
+a Freudian slip.
+
+450
+00:23:18,980 --> 00:23:22,060
+He said that was one of the
+ways in which your unconscious
+
+451
+00:23:22,060 --> 00:23:24,260
+or subconscious would
+come to-- the preconscious
+
+452
+00:23:24,260 --> 00:23:26,060
+would come to the surface.
+
+453
+00:23:26,060 --> 00:23:28,620
+So he said, well, that would
+be like a verbal mistake
+
+454
+00:23:28,620 --> 00:23:32,190
+or a memory mistake linked
+to the unconscious mind.
+
+455
+00:23:32,190 --> 00:23:34,350
+So this t-shirt
+says, Freudian slips
+
+456
+00:23:34,350 --> 00:23:36,430
+happen to the breast of us.
+
+457
+00:23:36,430 --> 00:23:38,230
+Ha, ha.
+
+458
+00:23:38,230 --> 00:23:40,110
+So they're often,
+again, Freudian slips
+
+459
+00:23:40,110 --> 00:23:41,690
+are often sexual in nature.
+
+460
+00:23:41,690 --> 00:23:43,190
+And so he said,
+well, that's showing
+
+461
+00:23:43,190 --> 00:23:48,190
+the action of your unconscious
+coming to the surface.
+
+462
+00:23:48,190 --> 00:23:52,270
+So by and large, again, what do
+people think about Freud now?
+
+463
+00:23:52,270 --> 00:23:56,590
+We pretty much tossed out the
+whole psychosexual development
+
+464
+00:23:56,590 --> 00:23:57,870
+idea.
+
+465
+00:23:57,870 --> 00:24:02,230
+He really was way too
+focused on sexual issues
+
+466
+00:24:02,230 --> 00:24:05,430
+as kind of forming
+or determining
+
+467
+00:24:05,430 --> 00:24:10,310
+personality types and also
+psychological problems.
+
+468
+00:24:10,310 --> 00:24:13,910
+Again, he was a therapist when
+he was active in the early
+
+469
+00:24:13,910 --> 00:24:15,270
+1900s.
+
+470
+00:24:15,270 --> 00:24:19,710
+And a lot of clients
+that he saw were women.
+
+471
+00:24:19,710 --> 00:24:22,230
+And these were a lot of
+women, which at the time
+
+472
+00:24:22,230 --> 00:24:25,550
+were diagnosed with
+something called hysteria.
+
+473
+00:24:25,550 --> 00:24:29,310
+And now we would probably
+classify it or diagnose
+
+474
+00:24:29,310 --> 00:24:32,150
+those folks as having some
+form of depression or anxiety
+
+475
+00:24:32,150 --> 00:24:34,230
+or a number of other
+things, but they're all
+
+476
+00:24:34,230 --> 00:24:36,950
+lumped in calling hysteria.
+
+477
+00:24:36,950 --> 00:24:41,110
+And again, Freud would
+sit them down on the sofa
+
+478
+00:24:41,110 --> 00:24:43,110
+and have them tell their story.
+
+479
+00:24:43,110 --> 00:24:45,510
+According to his
+idea, he thought
+
+480
+00:24:45,510 --> 00:24:50,690
+the vast majority
+of problems in life,
+
+481
+00:24:50,690 --> 00:24:53,390
+especially for these women,
+were because they were sexually
+
+482
+00:24:53,390 --> 00:24:57,750
+abused as children and that
+repressed it and they sometimes
+
+483
+00:24:57,750 --> 00:24:59,050
+can't remember that.
+
+484
+00:25:02,830 --> 00:25:07,790
+And even if a woman said he
+said, oh, you're an adult now
+
+485
+00:25:07,790 --> 00:25:09,910
+and you're depressed and
+you have these issues,
+
+486
+00:25:09,910 --> 00:25:11,790
+I think the reason
+that happened was
+
+487
+00:25:11,790 --> 00:25:14,070
+because your parents
+abused you as a child
+
+488
+00:25:14,070 --> 00:25:15,610
+and you can't remember it.
+
+489
+00:25:15,610 --> 00:25:17,690
+And if the woman
+protested and said,
+
+490
+00:25:17,690 --> 00:25:19,410
+well, no, that didn't happen.
+
+491
+00:25:19,410 --> 00:25:20,810
+I had a great childhood.
+
+492
+00:25:20,810 --> 00:25:23,910
+I have issues now, but it
+wasn't because of my parents.
+
+493
+00:25:23,910 --> 00:25:27,150
+He would probably just
+continue just to say, ah,
+
+494
+00:25:27,150 --> 00:25:29,560
+but you're repressing it
+so you don't remember.
+
+495
+00:25:29,560 --> 00:25:31,280
+So I'm right.
+
+496
+00:25:31,280 --> 00:25:35,240
+So he was just way too
+focused on sexual issues kind
+
+497
+00:25:35,240 --> 00:25:38,120
+of as the root of all
+personality issues
+
+498
+00:25:38,120 --> 00:25:41,380
+and psychological
+problems as an adult,
+
+499
+00:25:41,380 --> 00:25:42,820
+which we don't think anymore.
+
+500
+00:25:47,175 --> 00:25:50,560
+We do hold on to this
+idea of the unconscious.
+
+501
+00:25:50,560 --> 00:25:53,060
+We don't think it's as important
+as Freud thought it was.
+
+502
+00:25:53,060 --> 00:25:56,880
+But we do have this sense of
+there are things in your brain
+
+503
+00:25:56,880 --> 00:26:01,680
+that are not easily accessible
+to your conscious mind.
+
+504
+00:26:01,680 --> 00:26:05,080
+And then again, we do think
+that defense mechanisms seem
+
+505
+00:26:05,080 --> 00:26:08,600
+to be pretty accurate because
+they are demonstrated often
+
+506
+00:26:08,600 --> 00:26:09,860
+by lots of people.
+
+507
+00:26:15,013 --> 00:26:17,180
+Let's move on to some of
+the other classic theories.
+
+508
+00:26:17,180 --> 00:26:19,560
+And again, you want
+to look at this
+
+509
+00:26:19,560 --> 00:26:22,320
+in terms of a historical
+progression of what
+
+510
+00:26:22,320 --> 00:26:24,000
+was happening in psychology.
+
+511
+00:26:24,000 --> 00:26:28,250
+So Freud was one of the
+earlier ideas about personality
+
+512
+00:26:28,250 --> 00:26:30,130
+and development.
+
+513
+00:26:30,130 --> 00:26:33,090
+The one that followed him,
+the movement that followed him
+
+514
+00:26:33,090 --> 00:26:36,010
+was the neo-Freudian approach,
+meaning the new Freudian
+
+515
+00:26:36,010 --> 00:26:37,450
+approach.
+
+516
+00:26:37,450 --> 00:26:41,450
+So they took some of his ideas,
+but they rebelled against some
+
+517
+00:26:41,450 --> 00:26:43,410
+of them, so they changed it up.
+
+518
+00:26:43,410 --> 00:26:46,050
+So the main idea of
+the neo-Freudians
+
+519
+00:26:46,050 --> 00:26:48,930
+who came after Freud said,
+well, we're not so focused
+
+520
+00:26:48,930 --> 00:26:51,610
+on sexuality like he was.
+
+521
+00:26:51,610 --> 00:26:54,250
+We think social
+competence, achieving
+
+522
+00:26:54,250 --> 00:26:56,330
+social competence
+is the major driver
+
+523
+00:26:56,330 --> 00:26:59,770
+of people's motivation for
+behavior and their developing
+
+524
+00:26:59,770 --> 00:27:02,250
+personalities.
+
+525
+00:27:02,250 --> 00:27:05,130
+So these were people
+like Carl Jung.
+
+526
+00:27:05,130 --> 00:27:07,010
+Again, he was
+famous for coming up
+
+527
+00:27:07,010 --> 00:27:10,250
+with this idea of the so-called
+collective unconscious
+
+528
+00:27:10,250 --> 00:27:11,870
+as kind of like a species.
+
+529
+00:27:11,870 --> 00:27:16,730
+He suggested it was like a kind
+of built-in species-wide trait
+
+530
+00:27:16,730 --> 00:27:21,290
+that we have that we
+share unconscious thought.
+
+531
+00:27:21,290 --> 00:27:24,490
+He actually was the
+person who kind of started
+
+532
+00:27:24,490 --> 00:27:27,180
+the ideas of the personality
+traits of introversion
+
+533
+00:27:27,180 --> 00:27:31,260
+and extroversion that we're
+going to look at later.
+
+534
+00:27:31,260 --> 00:27:34,820
+Another neo-Freudian
+is named Karen Horney.
+
+535
+00:27:34,820 --> 00:27:39,580
+And she was one of the first
+kind of feminist theorists
+
+536
+00:27:39,580 --> 00:27:41,540
+on this issue.
+
+537
+00:27:41,540 --> 00:27:43,940
+And she really
+reacted to the fact
+
+538
+00:27:43,940 --> 00:27:50,100
+that Freud's issues
+were so male-centric.
+
+539
+00:27:50,100 --> 00:27:53,360
+And so she put in a
+lot of different ideas.
+
+540
+00:27:53,360 --> 00:28:03,420
+So she took Freud's idea that,
+again, women were going through
+
+541
+00:28:03,420 --> 00:28:04,640
+was really different.
+
+542
+00:28:04,640 --> 00:28:08,860
+So one another one of
+Freud's interesting ideas
+
+543
+00:28:08,860 --> 00:28:12,100
+is that he thought that
+basically all women had
+
+544
+00:28:12,100 --> 00:28:14,820
+something called
+penis envy, which
+
+545
+00:28:14,820 --> 00:28:17,360
+is women don't have
+penises and they know it,
+
+546
+00:28:17,360 --> 00:28:19,820
+and they're kind of pissed
+off that they don't have any,
+
+547
+00:28:19,820 --> 00:28:21,460
+they don't have one.
+
+548
+00:28:21,460 --> 00:28:26,500
+And so that kind of causes all
+sorts of problems in their life.
+
+549
+00:28:26,500 --> 00:28:29,780
+Karen Horney said,
+I don't think so.
+
+550
+00:28:29,780 --> 00:28:33,140
+I don't think that's what's
+driving our whole existence.
+
+551
+00:28:33,140 --> 00:28:37,020
+She suggests that maybe men
+have uterus envy because they
+
+552
+00:28:37,020 --> 00:28:38,160
+can't have children.
+
+553
+00:28:38,160 --> 00:28:40,260
+Women are the only ones
+who can bear children.
+
+554
+00:28:40,260 --> 00:28:43,020
+So she had kind of a lot
+of early feminist ideas
+
+555
+00:28:43,020 --> 00:28:45,540
+on the topic and
+really kind of tried
+
+556
+00:28:45,540 --> 00:28:48,420
+to shift the focus
+away from let's maybe
+
+557
+00:28:48,420 --> 00:28:51,640
+focus on the entire species
+rather than just on men.
+
+558
+00:28:56,100 --> 00:28:58,060
+Here's the behaviorist
+approach coming up.
+
+559
+00:28:58,060 --> 00:29:00,300
+Again, we've talked about
+behaviorists before.
+
+560
+00:29:00,300 --> 00:29:02,300
+Just as a reminder, we
+talked about behaviorists
+
+561
+00:29:02,300 --> 00:29:10,780
+when we talked about things
+like language development,
+
+562
+00:29:10,780 --> 00:29:12,460
+development in general.
+
+563
+00:29:12,460 --> 00:29:14,220
+And as I've said
+before, again, anytime
+
+564
+00:29:14,220 --> 00:29:17,100
+you see the terms
+behaviorist approach,
+
+565
+00:29:17,100 --> 00:29:19,820
+you can guarantee that that
+means they see everything
+
+566
+00:29:19,820 --> 00:29:21,220
+in terms of learning.
+
+567
+00:29:21,220 --> 00:29:26,510
+So, on that note, we can say
+the behaviorist approach--
+
+568
+00:29:26,510 --> 00:29:28,990
+again, behaviorists were
+kind of really active
+
+569
+00:29:28,990 --> 00:29:31,430
+at the time of the
+neo-Freudians and passed
+
+570
+00:29:31,430 --> 00:29:35,030
+that kind of mid-20th century.
+
+571
+00:29:35,030 --> 00:29:36,990
+They were saying
+learning should probably
+
+572
+00:29:36,990 --> 00:29:39,870
+be the major influence on how
+your personality develops.
+
+573
+00:29:39,870 --> 00:29:41,610
+So for instance,
+they'd say, well,
+
+574
+00:29:41,610 --> 00:29:44,510
+you could maybe learn how to
+be conscientious as a child
+
+575
+00:29:44,510 --> 00:29:46,010
+through operant conditioning.
+
+576
+00:29:46,010 --> 00:29:50,110
+You do something kind to someone
+else, you help someone else,
+
+577
+00:29:50,110 --> 00:29:51,690
+you get rewarded for that.
+
+578
+00:29:51,690 --> 00:29:54,810
+The likelihood that you would
+be kind again should go up.
+
+579
+00:29:59,220 --> 00:30:02,790
+So as before, they
+put all of things
+
+580
+00:30:02,790 --> 00:30:06,710
+like personality development
+into a learning framework.
+
+581
+00:30:06,710 --> 00:30:09,170
+And then we also want to touch
+on the humanist approach,
+
+582
+00:30:09,170 --> 00:30:10,890
+the other classical theory.
+
+583
+00:30:10,890 --> 00:30:14,670
+And that was really a
+response to the behaviorists.
+
+584
+00:30:14,670 --> 00:30:16,350
+So the behaviorists
+are kind of taking
+
+585
+00:30:16,350 --> 00:30:17,990
+the Freudians and
+the neo-Freudians
+
+586
+00:30:17,990 --> 00:30:20,970
+and saying, well, maybe
+that's a little too out there.
+
+587
+00:30:20,970 --> 00:30:24,360
+We're going to just go on
+the strict learning theory
+
+588
+00:30:24,360 --> 00:30:26,880
+and make things more objective.
+
+589
+00:30:26,880 --> 00:30:29,380
+But the humanists kind of
+rebelled against that and said,
+
+590
+00:30:29,380 --> 00:30:33,120
+well, we're going to
+actually think of something
+
+591
+00:30:33,120 --> 00:30:36,622
+very different, both from the
+psychodynamic or Freudian point
+
+592
+00:30:36,622 --> 00:30:38,080
+of view, and we're
+going to come up
+
+593
+00:30:38,080 --> 00:30:40,920
+with something different
+than the learning approach.
+
+594
+00:30:40,920 --> 00:30:45,000
+They kind of saw a lot of what
+occurred before them in terms
+
+595
+00:30:45,000 --> 00:30:46,980
+of these theories
+as very negative,
+
+596
+00:30:46,980 --> 00:30:49,220
+focusing a lot on what's
+wrong with humans,
+
+597
+00:30:49,220 --> 00:30:54,120
+on abnormal behavior, on
+humans being bad people.
+
+598
+00:30:54,120 --> 00:30:56,400
+So the humanists
+really wanted to
+
+599
+00:30:56,400 --> 00:30:58,420
+de-emphasize abnormal behavior.
+
+600
+00:30:58,420 --> 00:31:01,640
+Let's focus again on all the
+good things that humans can do.
+
+601
+00:31:01,640 --> 00:31:04,860
+So certainly, this is one of the
+roots of positive psychology.
+
+602
+00:31:04,860 --> 00:31:07,143
+It's something we
+talked about last week.
+
+603
+00:31:07,143 --> 00:31:09,560
+So they're going to focus
+mostly on human successes rather
+
+604
+00:31:09,560 --> 00:31:13,080
+than failures and all
+the bad things we do.
+
+605
+00:31:13,080 --> 00:31:15,920
+Let's just look at one
+humanistic approach, again, one
+
+606
+00:31:15,920 --> 00:31:17,400
+of the more famous
+ones, and this
+
+607
+00:31:17,400 --> 00:31:20,040
+is coming from Abraham Maslow.
+
+608
+00:31:20,040 --> 00:31:23,530
+He came up with this thing
+called the hierarchy of needs
+
+609
+00:31:23,530 --> 00:31:27,650
+in this little pyramid scheme.
+
+610
+00:31:27,650 --> 00:31:30,130
+Again, you don't need
+to know all the-- here,
+
+611
+00:31:30,130 --> 00:31:31,710
+we got yet another
+set of stages.
+
+612
+00:31:31,710 --> 00:31:33,310
+We don't need to
+know all of them.
+
+613
+00:31:33,310 --> 00:31:35,510
+Let me just focus on,
+again, the approach.
+
+614
+00:31:35,510 --> 00:31:39,290
+And then let's just look
+at one of these pieces.
+
+615
+00:31:39,290 --> 00:31:41,810
+So Maslow's idea is
+that humans are striving
+
+616
+00:31:41,810 --> 00:31:43,470
+to meet all their needs.
+
+617
+00:31:43,470 --> 00:31:46,310
+At the bottom, you can see
+they're all kind of basic needs.
+
+618
+00:31:46,310 --> 00:31:48,810
+Well, I first need to meet
+my physiological needs
+
+619
+00:31:48,810 --> 00:31:50,110
+and my safety needs.
+
+620
+00:31:50,110 --> 00:31:52,513
+So that would tie into
+something like Erikson,
+
+621
+00:31:52,513 --> 00:31:53,930
+what Erikson talked
+about in terms
+
+622
+00:31:53,930 --> 00:31:56,850
+of babies learning to
+trust their caregivers,
+
+623
+00:31:56,850 --> 00:31:59,352
+getting well cared for.
+
+624
+00:31:59,352 --> 00:32:00,810
+Says, well, then
+you're going to be
+
+625
+00:32:00,810 --> 00:32:03,290
+moving on to things like
+belongingness and needs
+
+626
+00:32:03,290 --> 00:32:06,770
+for love and esteem.
+
+627
+00:32:06,770 --> 00:32:09,730
+But the main thing you want
+to remember from Maslow
+
+628
+00:32:09,730 --> 00:32:15,690
+is that his idea was that humans
+are all striving for something
+
+629
+00:32:15,690 --> 00:32:18,110
+called self-actualization.
+
+630
+00:32:18,110 --> 00:32:21,780
+That's in that little top
+of the pyramid in purple.
+
+631
+00:32:21,780 --> 00:32:26,560
+And it says working towards
+achieving one's full potential,
+
+632
+00:32:26,560 --> 00:32:29,140
+including creative activities.
+
+633
+00:32:29,140 --> 00:32:32,060
+So that once you've
+met your basic needs
+
+634
+00:32:32,060 --> 00:32:34,980
+and your psychological
+needs, Maslow
+
+635
+00:32:34,980 --> 00:32:37,900
+saw that people were striving
+for self-actualization,
+
+636
+00:32:37,900 --> 00:32:40,260
+kind of being the best
+person they can be.
+
+637
+00:32:40,260 --> 00:32:43,220
+And that's really what he's
+most known for, and focusing
+
+638
+00:32:43,220 --> 00:32:46,500
+a lot on the pluses
+rather than minuses.
+
+639
+00:32:46,500 --> 00:32:50,270
+So any questions about
+these earlier ideas?
+
+640
+00:32:50,270 --> 00:32:52,520
+Again, they were really
+focused on lots of universals,
+
+641
+00:32:52,520 --> 00:32:54,560
+just thinking about
+humans in general.
+
+642
+00:32:57,860 --> 00:33:01,480
+So let's switch over to where
+are we now with personality.
+
+643
+00:33:01,480 --> 00:33:04,600
+Because a lot of these, again,
+a lot of these, not all of them,
+
+644
+00:33:04,600 --> 00:33:06,980
+but a lot of these ideas
+have been kind of revised
+
+645
+00:33:06,980 --> 00:33:08,820
+or thrown out.
+
+646
+00:33:08,820 --> 00:33:12,180
+This is a really common
+approach for modern thoughts
+
+647
+00:33:12,180 --> 00:33:13,520
+on personality.
+
+648
+00:33:13,520 --> 00:33:15,500
+And that's trait theory.
+
+649
+00:33:15,500 --> 00:33:18,740
+So now notice that we're
+really switching over a lot
+
+650
+00:33:18,740 --> 00:33:21,560
+to individual differences
+rather than thinking about,
+
+651
+00:33:21,560 --> 00:33:24,620
+yeah, universal
+patterns are important,
+
+652
+00:33:24,620 --> 00:33:27,500
+but a lot of the
+personality research
+
+653
+00:33:27,500 --> 00:33:31,220
+now is looking at how people
+are different in terms
+
+654
+00:33:31,220 --> 00:33:34,260
+of personality characteristics.
+
+655
+00:33:34,260 --> 00:33:38,760
+So trait theory relies
+on this idea of a trait.
+
+656
+00:33:38,760 --> 00:33:40,340
+It's a personality
+characteristic
+
+657
+00:33:40,340 --> 00:33:44,180
+that it would meet three
+different criteria.
+
+658
+00:33:44,180 --> 00:33:45,900
+And those criteria
+are that the trait
+
+659
+00:33:45,900 --> 00:33:50,560
+is consistent, stable, and
+varies from person to person.
+
+660
+00:33:55,580 --> 00:33:59,660
+The first two are
+similar, meaning
+
+661
+00:33:59,660 --> 00:34:02,620
+the concept of consistent,
+stable, or similar concepts.
+
+662
+00:34:02,620 --> 00:34:05,880
+Consistent refers to
+that person's traits,
+
+663
+00:34:05,880 --> 00:34:07,780
+their personality
+characteristics,
+
+664
+00:34:07,780 --> 00:34:10,380
+are stable-- or
+sorry, I won't try
+
+665
+00:34:10,380 --> 00:34:12,179
+to use a second term
+to be confusing.
+
+666
+00:34:12,179 --> 00:34:16,550
+Consistency means my
+personality characteristics
+
+667
+00:34:16,550 --> 00:34:20,730
+are similar in all different
+kinds of situations.
+
+668
+00:34:20,730 --> 00:34:22,110
+So I'm consistent.
+
+669
+00:34:22,110 --> 00:34:25,350
+If I'm extroverted, if I'm
+really outgoing in situation A,
+
+670
+00:34:25,350 --> 00:34:28,389
+I'm really outgoing in
+situation B and situation C
+
+671
+00:34:28,389 --> 00:34:31,830
+and situation D. So that
+means kind of stability
+
+672
+00:34:31,830 --> 00:34:34,050
+across situations.
+
+673
+00:34:36,830 --> 00:34:40,250
+Stable refers to consistency.
+
+674
+00:34:40,250 --> 00:34:43,370
+Again, sorry to mix the terms
+but they are very similar.
+
+675
+00:34:43,370 --> 00:34:47,710
+Stability refers to
+being the same over time.
+
+676
+00:34:47,710 --> 00:34:50,592
+So if you measure me today
+and I'm highly extroverted,
+
+677
+00:34:50,592 --> 00:34:52,050
+and then you measure
+me in a month,
+
+678
+00:34:52,050 --> 00:34:54,217
+I'll still be highly
+extroverted, and you measure me
+
+679
+00:34:54,217 --> 00:34:56,989
+next year, I'll still
+be highly extroverted.
+
+680
+00:34:56,989 --> 00:35:01,630
+So that's what stability refers
+to, a time consistency issue.
+
+681
+00:35:01,630 --> 00:35:04,390
+And then the third
+issue just, again,
+
+682
+00:35:04,390 --> 00:35:06,390
+deals with individual
+differences.
+
+683
+00:35:06,390 --> 00:35:09,490
+You can think of personality
+characteristics on a continuum.
+
+684
+00:35:09,490 --> 00:35:11,090
+Everybody falls at
+a different spot.
+
+685
+00:35:11,090 --> 00:35:13,132
+So everybody's going to
+be a little bit different
+
+686
+00:35:13,132 --> 00:35:15,800
+in their level of extroversion
+or conscientiousness
+
+687
+00:35:15,800 --> 00:35:17,100
+or whatever we're measuring.
+
+688
+00:35:22,360 --> 00:35:27,280
+Trait theory also relies on a
+particular statistical procedure
+
+689
+00:35:27,280 --> 00:35:28,833
+called factor analysis.
+
+690
+00:35:28,833 --> 00:35:31,500
+You don't need to know anything
+about the statistical procedure.
+
+691
+00:35:31,500 --> 00:35:33,200
+It's a little bit complicated.
+
+692
+00:35:33,200 --> 00:35:36,680
+But let me just give
+you the basic idea.
+
+693
+00:35:36,680 --> 00:35:38,920
+So researchers with
+personality have
+
+694
+00:35:38,920 --> 00:35:42,660
+looked at individual
+traits, this characteristic,
+
+695
+00:35:42,660 --> 00:35:44,520
+this characteristic,
+this characteristic.
+
+696
+00:35:44,520 --> 00:35:49,600
+But what they want to see is,
+if we look at individual very
+
+697
+00:35:49,600 --> 00:35:53,320
+specific personality
+characteristics,
+
+698
+00:35:53,320 --> 00:35:57,800
+do those come in
+categories or clusters?
+
+699
+00:35:57,800 --> 00:36:01,320
+So we could say, well, maybe
+some individual characteristics
+
+700
+00:36:01,320 --> 00:36:02,300
+are related.
+
+701
+00:36:05,000 --> 00:36:07,000
+So in this kind
+of schematic here,
+
+702
+00:36:07,000 --> 00:36:11,640
+it's like, well, maybe all the
+personality characteristics
+
+703
+00:36:11,640 --> 00:36:14,630
+tagged in blue are all
+similar to one another,
+
+704
+00:36:14,630 --> 00:36:18,850
+and they all belong
+to a larger category.
+
+705
+00:36:18,850 --> 00:36:24,090
+Everything in yellow, everything
+related, belongs to a category.
+
+706
+00:36:24,090 --> 00:36:26,770
+So the statistical procedure
+called factor analysis kind
+
+707
+00:36:26,770 --> 00:36:28,630
+of tries to identify
+those clusters.
+
+708
+00:36:28,630 --> 00:36:30,230
+Do these traits go together?
+
+709
+00:36:30,230 --> 00:36:31,490
+Do these traits go together?
+
+710
+00:36:31,490 --> 00:36:35,250
+So they can find some
+larger categorical structure
+
+711
+00:36:35,250 --> 00:36:37,307
+to our personality traits.
+
+712
+00:36:37,307 --> 00:36:38,890
+And that's really
+all you need to know
+
+713
+00:36:38,890 --> 00:36:41,590
+about the statistical issues.
+
+714
+00:36:41,590 --> 00:36:43,910
+Does that idea
+make sense, though?
+
+715
+00:36:47,230 --> 00:36:50,350
+So let's look at one
+earlier trait theory.
+
+716
+00:36:50,350 --> 00:36:53,010
+This is one of the first
+ones that was developed.
+
+717
+00:36:53,010 --> 00:36:56,650
+And there's actually two
+Eysencks, not just one,
+
+718
+00:36:56,650 --> 00:37:00,650
+but this is called
+Eysenck's two factor model,
+
+719
+00:37:00,650 --> 00:37:02,930
+because they came up with
+two different dimensions
+
+720
+00:37:02,930 --> 00:37:04,310
+of personality.
+
+721
+00:37:04,310 --> 00:37:06,850
+And again, you're going to
+think about each dimension being
+
+722
+00:37:06,850 --> 00:37:08,610
+on a continuum and
+that each person would
+
+723
+00:37:08,610 --> 00:37:13,030
+measure or be measured at a
+certain spot on the continuum.
+
+724
+00:37:13,030 --> 00:37:16,805
+So in Eysenck's
+early theory here,
+
+725
+00:37:16,805 --> 00:37:18,930
+they measured people on
+their level of introversion
+
+726
+00:37:18,930 --> 00:37:26,330
+or extroversion, so how outgoing
+or not outgoing you are.
+
+727
+00:37:26,330 --> 00:37:29,670
+And then the other dimension
+is neuroticism or stability,
+
+728
+00:37:29,670 --> 00:37:32,770
+how kind of stable or unstable
+your personality characteristics
+
+729
+00:37:32,770 --> 00:37:33,270
+are.
+
+730
+00:37:37,090 --> 00:37:38,610
+So they came up
+with-- we've kind of
+
+731
+00:37:38,610 --> 00:37:42,490
+used to seeing these different
+diagrams before with the 2
+
+732
+00:37:42,490 --> 00:37:44,310
+by 2 system, 2 by 2 matrix.
+
+733
+00:37:44,310 --> 00:37:45,630
+Here's another one of them.
+
+734
+00:37:48,730 --> 00:37:50,730
+So if you look at
+the horizontal line,
+
+735
+00:37:50,730 --> 00:37:53,130
+that's the
+introversion-extroversion
+
+736
+00:37:53,130 --> 00:37:54,190
+dimension.
+
+737
+00:37:54,190 --> 00:37:57,410
+So towards the right, more
+extroverted personality;
+
+738
+00:37:57,410 --> 00:38:02,050
+towards the left, more
+introverted personality.
+
+739
+00:38:02,050 --> 00:38:06,310
+And then the stability issue
+is on the vertical axis.
+
+740
+00:38:06,310 --> 00:38:10,290
+It says unstable emotions on
+the top and stable emotions
+
+741
+00:38:10,290 --> 00:38:11,820
+on the bottom.
+
+742
+00:38:11,820 --> 00:38:15,138
+One tricky thing with
+describing emotions,
+
+743
+00:38:15,138 --> 00:38:16,680
+I think we've talked
+about it before,
+
+744
+00:38:16,680 --> 00:38:20,660
+is that we can often
+think of quote, unquote,
+
+745
+00:38:20,660 --> 00:38:26,100
+"negative emotions," like
+angry or sad or moody or other
+
+746
+00:38:26,100 --> 00:38:27,080
+personality traits.
+
+747
+00:38:27,080 --> 00:38:30,798
+We can think of certain traits
+and emotional states as bad.
+
+748
+00:38:30,798 --> 00:38:32,340
+Like, oh, it's bad
+to be introverted,
+
+749
+00:38:32,340 --> 00:38:35,300
+or it's bad to be moody, or
+it's bad to be sad or something
+
+750
+00:38:35,300 --> 00:38:35,800
+like that.
+
+751
+00:38:35,800 --> 00:38:38,140
+And it's all good to be
+happy and extroverted
+
+752
+00:38:38,140 --> 00:38:39,320
+and things like that.
+
+753
+00:38:39,320 --> 00:38:40,400
+It really isn't.
+
+754
+00:38:40,400 --> 00:38:43,540
+So we have to let go of
+that, saying none of these
+
+755
+00:38:43,540 --> 00:38:46,660
+are bad things to be,
+they just are But I
+
+756
+00:38:46,660 --> 00:38:50,260
+think our language
+sometimes gets us stuck.
+
+757
+00:38:50,260 --> 00:38:53,960
+Again, the Eysencks talked
+about unstable emotions,
+
+758
+00:38:53,960 --> 00:38:55,820
+so we can think of
+negative emotions
+
+759
+00:38:55,820 --> 00:38:58,700
+as kind of being in a negative
+emotional state, but not
+
+760
+00:38:58,700 --> 00:39:00,380
+necessarily bad things.
+
+761
+00:39:00,380 --> 00:39:02,940
+And again, there's
+not anything wrong
+
+762
+00:39:02,940 --> 00:39:05,960
+with being introverted
+or extroverted,
+
+763
+00:39:05,960 --> 00:39:07,380
+it's just different.
+
+764
+00:39:07,380 --> 00:39:09,700
+But on these two
+dimensions, again, you
+
+765
+00:39:09,700 --> 00:39:13,030
+can see that there is different
+clusters of personality types
+
+766
+00:39:13,030 --> 00:39:14,670
+they're suggesting.
+
+767
+00:39:14,670 --> 00:39:16,850
+They each have a name on
+the outside of the circle.
+
+768
+00:39:16,850 --> 00:39:18,390
+You don't need to
+remember those,
+
+769
+00:39:18,390 --> 00:39:20,590
+but just to get a feel for it.
+
+770
+00:39:20,590 --> 00:39:27,110
+Again, for instance, if look at
+the blue portion of the graph,
+
+771
+00:39:27,110 --> 00:39:31,350
+our introverted personalities
+with unstable emotions--
+
+772
+00:39:31,350 --> 00:39:36,110
+moody, anxious, rigid,
+pessimistic, unsociable, quiet.
+
+773
+00:39:36,110 --> 00:39:39,870
+Whereas on the right, the
+green, is unstable emotions
+
+774
+00:39:39,870 --> 00:39:41,530
+with an extroverted
+personality--
+
+775
+00:39:41,530 --> 00:39:47,172
+touchy, restless, aggressive,
+excitable, impulsive, active.
+
+776
+00:39:47,172 --> 00:39:48,630
+Then if you go on
+the bottom, those
+
+777
+00:39:48,630 --> 00:39:51,730
+are people with more
+stable emotional states,
+
+778
+00:39:51,730 --> 00:39:55,190
+introverted on the
+kind of dark red--
+
+779
+00:39:55,190 --> 00:39:58,570
+passive, thoughtful, peaceful,
+controlled, reliable, calm.
+
+780
+00:39:58,570 --> 00:40:01,550
+Whereas the extroverted
+stable are things
+
+781
+00:40:01,550 --> 00:40:04,810
+like sociable, talkative,
+responsive, easygoing, lively,
+
+782
+00:40:04,810 --> 00:40:06,290
+carefree.
+
+783
+00:40:06,290 --> 00:40:08,370
+So nothing's right or
+wrong or good or bad,
+
+784
+00:40:08,370 --> 00:40:13,240
+it's just describing different
+clusters of personality traits
+
+785
+00:40:13,240 --> 00:40:14,280
+here.
+
+786
+00:40:14,280 --> 00:40:16,160
+And I think the main
+thing to think about
+
+787
+00:40:16,160 --> 00:40:19,180
+is the two dimensions they're
+measuring people on here.
+
+788
+00:40:22,320 --> 00:40:24,880
+Does that layout make sense?
+
+789
+00:40:24,880 --> 00:40:27,360
+Again, we've kind of
+looked at some of those 2
+
+790
+00:40:27,360 --> 00:40:29,480
+by 2 layouts before.
+
+791
+00:40:29,480 --> 00:40:33,213
+So moving from what
+the Eysencks thought,
+
+792
+00:40:33,213 --> 00:40:34,880
+the next thing we're
+going to talk about
+
+793
+00:40:34,880 --> 00:40:38,040
+is really the most
+contemporary or current model
+
+794
+00:40:38,040 --> 00:40:41,180
+that we use for thinking
+about personality traits.
+
+795
+00:40:41,180 --> 00:40:42,920
+It's a trait theory,
+so really focusing
+
+796
+00:40:42,920 --> 00:40:45,120
+on individual
+differences, thinking
+
+797
+00:40:45,120 --> 00:40:49,640
+about clusters of traits that go
+together using factor analysis,
+
+798
+00:40:49,640 --> 00:40:50,720
+for instance.
+
+799
+00:40:50,720 --> 00:40:54,360
+So the dominant model right now
+is something called the Big Five
+
+800
+00:40:54,360 --> 00:40:56,120
+model.
+
+801
+00:40:56,120 --> 00:40:58,940
+And taking kind of Eysenck's
+idea, it's the same idea.
+
+802
+00:40:58,940 --> 00:41:02,480
+But rather than two
+dimensions, it uses five.
+
+803
+00:41:02,480 --> 00:41:06,280
+And we would need a
+five-dimensional diagram
+
+804
+00:41:06,280 --> 00:41:10,373
+to lay it all out like this.
+
+805
+00:41:10,373 --> 00:41:11,790
+Because that would
+be complicated,
+
+806
+00:41:11,790 --> 00:41:13,790
+we're just going to
+look at it as a list.
+
+807
+00:41:13,790 --> 00:41:16,770
+So here are the
+five trait clusters
+
+808
+00:41:16,770 --> 00:41:18,890
+that have been identified
+for the Big Five.
+
+809
+00:41:18,890 --> 00:41:21,507
+And again, this is based
+on empirical research.
+
+810
+00:41:21,507 --> 00:41:23,090
+This isn't just
+someone thinking it up
+
+811
+00:41:23,090 --> 00:41:25,370
+like, oh, I think
+that people do this.
+
+812
+00:41:25,370 --> 00:41:28,050
+They've done lots and
+lots of measurement
+
+813
+00:41:28,050 --> 00:41:29,850
+of people and
+statistical analysis
+
+814
+00:41:29,850 --> 00:41:31,370
+to come up with these things.
+
+815
+00:41:31,370 --> 00:41:37,730
+So the Big Five trait clusters
+are openness, conscientiousness,
+
+816
+00:41:37,730 --> 00:41:45,130
+extraversion, agreeableness,
+and neuroticism.
+
+817
+00:41:45,130 --> 00:41:48,050
+So we can say we can
+take any given person
+
+818
+00:41:48,050 --> 00:41:53,010
+and measure them on a continuum
+on these five general categories
+
+819
+00:41:53,010 --> 00:41:55,810
+of personality.
+
+820
+00:41:55,810 --> 00:41:59,690
+So we do have some descriptions
+of what each of these trait
+
+821
+00:41:59,690 --> 00:42:02,710
+clusters look like next.
+
+822
+00:42:02,710 --> 00:42:07,530
+So let's take the first
+one, openness to experience.
+
+823
+00:42:07,530 --> 00:42:10,290
+So again, everybody's
+going to be different.
+
+824
+00:42:10,290 --> 00:42:12,930
+It's not just that there's
+one extreme or the other.
+
+825
+00:42:12,930 --> 00:42:16,090
+So this really literally
+means if you're
+
+826
+00:42:16,090 --> 00:42:20,450
+a very open person who's high
+on openness to experience,
+
+827
+00:42:20,450 --> 00:42:23,490
+you'd be that person who
+just is ready for anything.
+
+828
+00:42:23,490 --> 00:42:26,890
+If someone said
+to you, hey, let's
+
+829
+00:42:26,890 --> 00:42:29,450
+go on a weekend, just a spur
+of the moment weekend trip
+
+830
+00:42:29,450 --> 00:42:31,930
+on Friday afternoon and say,
+let's just jump in the car
+
+831
+00:42:31,930 --> 00:42:34,990
+and go to Chicago for fun,
+you would be all for that.
+
+832
+00:42:34,990 --> 00:42:37,730
+You'd be like, yeah, cool.
+
+833
+00:42:37,730 --> 00:42:39,670
+You're just really ready
+for new experiences.
+
+834
+00:42:39,670 --> 00:42:43,090
+You're not worried about new
+experiences or new things.
+
+835
+00:42:43,090 --> 00:42:44,830
+You like a lot of variety.
+
+836
+00:42:48,290 --> 00:42:51,190
+Someone who is very low scoring
+on openness to experience,
+
+837
+00:42:51,190 --> 00:42:52,010
+again, it doesn't
+mean that they're
+
+838
+00:42:52,010 --> 00:42:54,470
+a bad person or anything, they
+would just be the opposite.
+
+839
+00:42:54,470 --> 00:42:57,530
+They would just be, I
+really like routine.
+
+840
+00:42:57,530 --> 00:43:00,990
+I love going on trips, but you
+need to tell me ahead of time,
+
+841
+00:43:00,990 --> 00:43:02,470
+I need to plan it all out.
+
+842
+00:43:07,460 --> 00:43:10,280
+I'm just very down
+to Earth person.
+
+843
+00:43:10,280 --> 00:43:12,980
+I want everything kind
+of just a certain way.
+
+844
+00:43:12,980 --> 00:43:14,640
+And I don't like
+a lot of variety.
+
+845
+00:43:14,640 --> 00:43:17,120
+And I don't want to do things
+on the spur of the moment.
+
+846
+00:43:17,120 --> 00:43:18,680
+And I'm not up for
+anything I need.
+
+847
+00:43:18,680 --> 00:43:21,600
+I like doing things,
+but I need to plan.
+
+848
+00:43:21,600 --> 00:43:26,220
+So someone would be measuring on
+lower on openness to experience.
+
+849
+00:43:26,220 --> 00:43:29,685
+So you can see these
+word contrasts here
+
+850
+00:43:29,685 --> 00:43:31,060
+on the list that
+I think give you
+
+851
+00:43:31,060 --> 00:43:32,720
+a flavor for what's happening.
+
+852
+00:43:32,720 --> 00:43:36,060
+So it says you could think of
+the contrast in imaginative
+
+853
+00:43:36,060 --> 00:43:39,700
+versus down to Earth, variety
+versus routine, independent
+
+854
+00:43:39,700 --> 00:43:41,040
+versus conforming.
+
+855
+00:43:44,620 --> 00:43:47,580
+Second measurement
+is conscientiousness.
+
+856
+00:43:51,860 --> 00:43:54,300
+So being conscientious
+in this sense
+
+857
+00:43:54,300 --> 00:43:56,880
+is just thinking about,
+again, being very planned.
+
+858
+00:43:56,880 --> 00:44:01,780
+So again, let's read
+the word contrast first.
+
+859
+00:44:01,780 --> 00:44:04,150
+It says organized versus
+disorganized, careful
+
+860
+00:44:04,150 --> 00:44:07,470
+versus careless, self-discipline
+versus weak-willed.
+
+861
+00:44:07,470 --> 00:44:09,270
+Someone who is high
+on conscientiousness
+
+862
+00:44:09,270 --> 00:44:11,930
+might, again, like, I've
+got everything mapped out.
+
+863
+00:44:11,930 --> 00:44:13,750
+We've got the Thanksgiving menu.
+
+864
+00:44:13,750 --> 00:44:17,230
+We've got everything planned,
+when the oven is turning on.
+
+865
+00:44:17,230 --> 00:44:19,490
+I've got it all sketched out.
+
+866
+00:44:19,490 --> 00:44:22,930
+I'm very careful
+with my planning.
+
+867
+00:44:25,590 --> 00:44:27,910
+Someone who is scoring
+low on conscientiousness
+
+868
+00:44:27,910 --> 00:44:30,160
+would be to someone who's
+just like, again, might just
+
+869
+00:44:30,160 --> 00:44:32,990
+go like, ah, we'll eat
+Thanksgiving dinner
+
+870
+00:44:32,990 --> 00:44:34,512
+and we'll just wing it.
+
+871
+00:44:34,512 --> 00:44:35,970
+I don't have anything
+written down.
+
+872
+00:44:35,970 --> 00:44:37,170
+I don't know what
+ingredients we need.
+
+873
+00:44:37,170 --> 00:44:38,290
+We'll figure it out later.
+
+874
+00:44:41,070 --> 00:44:43,630
+Careful versus careless,
+again, sometimes those kind
+
+875
+00:44:43,630 --> 00:44:45,830
+of negative connotations
+can creep into some
+
+876
+00:44:45,830 --> 00:44:47,050
+of these word descriptions.
+
+877
+00:44:47,050 --> 00:44:50,390
+But someone who just is
+super organized and plans
+
+878
+00:44:50,390 --> 00:44:52,430
+versus someone who
+just kind of wings
+
+879
+00:44:52,430 --> 00:44:56,590
+it and is rather disorganized,
+I think, captures that one.
+
+880
+00:44:56,590 --> 00:44:59,710
+So extroversion, again,
+this is carrying over
+
+881
+00:44:59,710 --> 00:45:02,720
+from Eysenck, the
+Eysenck's model,
+
+882
+00:45:02,720 --> 00:45:06,760
+how kind of socially
+outgoing you are.
+
+883
+00:45:06,760 --> 00:45:08,920
+So social versus
+retiring, fun-loving
+
+884
+00:45:08,920 --> 00:45:11,300
+versus sober, affectionate
+versus reserved.
+
+885
+00:45:11,300 --> 00:45:13,933
+Are you the person who's talking
+to everybody at the party
+
+886
+00:45:13,933 --> 00:45:15,100
+even if you don't know them?
+
+887
+00:45:15,100 --> 00:45:17,340
+Or you're the person who's
+really worried about that?
+
+888
+00:45:17,340 --> 00:45:18,423
+I don't know anybody here.
+
+889
+00:45:18,423 --> 00:45:20,440
+And that's really scary.
+
+890
+00:45:20,440 --> 00:45:21,900
+I really like being social.
+
+891
+00:45:21,900 --> 00:45:23,780
+Someone who doesn't
+like being very social.
+
+892
+00:45:23,780 --> 00:45:25,080
+I like staying at home.
+
+893
+00:45:25,080 --> 00:45:29,320
+Again, neither one is
+wrong, it's just different.
+
+894
+00:45:29,320 --> 00:45:32,900
+So how introverted or
+extroverted are you?
+
+895
+00:45:32,900 --> 00:45:34,480
+Agreeableness.
+
+896
+00:45:34,480 --> 00:45:36,840
+The word contrasts here
+are soft-hearted versus
+
+897
+00:45:36,840 --> 00:45:39,560
+ruthless, trusting versus
+suspicious, helpful
+
+898
+00:45:39,560 --> 00:45:41,500
+versus uncooperative.
+
+899
+00:45:41,500 --> 00:45:43,680
+So someone who's
+high on agreeableness
+
+900
+00:45:43,680 --> 00:45:45,840
+might be, for
+instance, someone who
+
+901
+00:45:45,840 --> 00:45:49,020
+says, if you ask for
+them for some breaks,
+
+902
+00:45:49,020 --> 00:45:52,840
+let's say it's a very
+highly agreeable boss.
+
+903
+00:45:52,840 --> 00:45:55,240
+Whenever you ask for
+a day off, they're
+
+904
+00:45:55,240 --> 00:45:59,500
+barely really kind to you
+and take any excuse you have.
+
+905
+00:45:59,500 --> 00:46:01,745
+Oh, I'll give you the
+benefit of the doubt.
+
+906
+00:46:01,745 --> 00:46:02,620
+Yes, you can do this.
+
+907
+00:46:02,620 --> 00:46:05,080
+Yes, you can do that.
+
+908
+00:46:05,080 --> 00:46:08,480
+I'll trust that you're
+telling me the truth.
+
+909
+00:46:08,480 --> 00:46:10,080
+I'm very helpful for you.
+
+910
+00:46:10,080 --> 00:46:13,780
+I will agree to
+all your requests.
+
+911
+00:46:13,780 --> 00:46:16,500
+And then someone who's
+low on agreeableness,
+
+912
+00:46:16,500 --> 00:46:19,160
+again, ruthless, suspicious,
+uncooperative, might just say,
+
+913
+00:46:19,160 --> 00:46:23,915
+you need a doctor's note
+to call in from work today,
+
+914
+00:46:23,915 --> 00:46:26,040
+or I don't necessarily
+trust that you're telling me
+
+915
+00:46:26,040 --> 00:46:31,440
+the right thing, or I have
+to give prior documentation
+
+916
+00:46:31,440 --> 00:46:34,760
+to have you take a
+day off, so someone
+
+917
+00:46:34,760 --> 00:46:37,560
+who is much less kind of
+just open and trusting
+
+918
+00:46:37,560 --> 00:46:39,680
+with your information.
+
+919
+00:46:39,680 --> 00:46:41,660
+And then finally, neuroticism.
+
+920
+00:46:41,660 --> 00:46:46,120
+That's, again, another category
+dimension that is carried over
+
+921
+00:46:46,120 --> 00:46:47,720
+from the Eysenck model.
+
+922
+00:46:47,720 --> 00:46:51,080
+Worried versus calm, insecure
+versus secure, self-pitying
+
+923
+00:46:51,080 --> 00:46:52,960
+versus self-satisfied.
+
+924
+00:46:52,960 --> 00:46:55,920
+So that's again, more
+on the unstable or more
+
+925
+00:46:55,920 --> 00:47:00,150
+of anxious type of emotional
+states on one side,
+
+926
+00:47:00,150 --> 00:47:02,730
+that would be high
+neuroticism, versus someone
+
+927
+00:47:02,730 --> 00:47:05,670
+who is very even-keeled
+and calm and secure,
+
+928
+00:47:05,670 --> 00:47:09,490
+that would be low
+on neuroticism.
+
+929
+00:47:09,490 --> 00:47:13,470
+So just thinking about measuring
+people on two dimensions
+
+930
+00:47:13,470 --> 00:47:17,830
+and then finding their spot, are
+you high or low on introversion,
+
+931
+00:47:17,830 --> 00:47:20,090
+are you high and low on
+stability of emotions,
+
+932
+00:47:20,090 --> 00:47:22,490
+and then plopping you
+somewhere on this diagram.
+
+933
+00:47:22,490 --> 00:47:26,330
+Now we're measuring people on
+their continuum on all five
+
+934
+00:47:26,330 --> 00:47:27,350
+of these things.
+
+935
+00:47:31,250 --> 00:47:35,510
+Any questions about those
+ideas in terms of trait theory?
+
+936
+00:47:39,450 --> 00:47:41,090
+The next thing we
+want to look at
+
+937
+00:47:41,090 --> 00:47:44,550
+is how much of our personality
+is actually based in biology,
+
+938
+00:47:44,550 --> 00:47:48,370
+again, things like what
+are genetic predispositions
+
+939
+00:47:48,370 --> 00:47:49,810
+for personality?
+
+940
+00:47:49,810 --> 00:47:52,230
+Is our personality really
+formed by our environment?
+
+941
+00:47:52,230 --> 00:47:54,330
+Or do we come into
+the world with some
+
+942
+00:47:54,330 --> 00:47:57,330
+of our personality already set?
+
+943
+00:47:57,330 --> 00:48:00,620
+So let's look at three
+different areas that
+
+944
+00:48:00,620 --> 00:48:03,703
+have been studied for
+biological bases of personality.
+
+945
+00:48:03,703 --> 00:48:05,120
+So we want to look
+at temperament.
+
+946
+00:48:05,120 --> 00:48:07,745
+And this is actually going to be
+a recap of stuff we've already
+
+947
+00:48:07,745 --> 00:48:08,820
+talked about there.
+
+948
+00:48:08,820 --> 00:48:11,020
+We'll look at
+genetic information.
+
+949
+00:48:11,020 --> 00:48:13,680
+And then we'll look at some
+evolutionary approaches.
+
+950
+00:48:18,220 --> 00:48:21,740
+So here, we just need to
+think back for our first issue
+
+951
+00:48:21,740 --> 00:48:27,220
+temperament, think back to our
+studies of that Jerome Kagan did
+
+952
+00:48:27,220 --> 00:48:29,590
+with reactivity.
+
+953
+00:48:29,590 --> 00:48:31,340
+So remember the babies
+that were presented
+
+954
+00:48:31,340 --> 00:48:37,500
+with the colorful mobiles
+and the announcements
+
+955
+00:48:37,500 --> 00:48:41,540
+coming over the PA
+system and so forth.
+
+956
+00:48:41,540 --> 00:48:45,500
+So just remember that Kagan
+found that about, again,
+
+957
+00:48:45,500 --> 00:48:48,840
+20% of the babies they
+tested were highly reactive,
+
+958
+00:48:48,840 --> 00:48:50,980
+20% were low reactive,
+and then everybody else
+
+959
+00:48:50,980 --> 00:48:53,340
+fell in the middle.
+
+960
+00:48:53,340 --> 00:48:55,460
+But he was identifying,
+again, these kids
+
+961
+00:48:55,460 --> 00:48:59,810
+were very young, just
+a few months old,
+
+962
+00:48:59,810 --> 00:49:01,910
+when they were first tested.
+
+963
+00:49:01,910 --> 00:49:04,470
+And he found, again, lots
+of individual differences
+
+964
+00:49:04,470 --> 00:49:07,290
+in how active they were,
+how emotional they were,
+
+965
+00:49:07,290 --> 00:49:09,870
+how social they were, again,
+how just generally reactive
+
+966
+00:49:09,870 --> 00:49:12,470
+they were to these stimuli.
+
+967
+00:49:12,470 --> 00:49:16,970
+So this already tells us,
+again, they're not 0 days old,
+
+968
+00:49:16,970 --> 00:49:19,890
+but they have had very
+little time on this planet.
+
+969
+00:49:19,890 --> 00:49:23,550
+So the fact that you can
+categorize these kids into very
+
+970
+00:49:23,550 --> 00:49:28,895
+consistent categories and they
+show very consistent patterns
+
+971
+00:49:28,895 --> 00:49:30,270
+already tells us
+that there's got
+
+972
+00:49:30,270 --> 00:49:32,990
+to be some biological
+basis, that there's
+
+973
+00:49:32,990 --> 00:49:35,530
+some hardwired basis
+to these differences,
+
+974
+00:49:35,530 --> 00:49:39,130
+because the kids show those
+things so early in life.
+
+975
+00:49:42,210 --> 00:49:45,110
+That makes sense?
+
+976
+00:49:45,110 --> 00:49:51,750
+Let's take a look at some
+genetic measurements or studies.
+
+977
+00:49:51,750 --> 00:49:55,310
+So we want to touch on a
+concept that we haven't talked
+
+978
+00:49:55,310 --> 00:49:57,080
+about specifically
+before, and that's
+
+979
+00:49:57,080 --> 00:49:58,660
+this concept of heritability.
+
+980
+00:49:58,660 --> 00:50:01,720
+So we'll get to that
+in just a second A lot
+
+981
+00:50:01,720 --> 00:50:04,200
+of the studies on genetics
+of personality deal
+
+982
+00:50:04,200 --> 00:50:05,940
+with twin studies.
+
+983
+00:50:05,940 --> 00:50:08,620
+We've mentioned those
+before in another context.
+
+984
+00:50:08,620 --> 00:50:10,880
+But we're once again
+going to go back to that.
+
+985
+00:50:10,880 --> 00:50:15,380
+And we're going to look at both
+monozygotic and dizygotic twins.
+
+986
+00:50:15,380 --> 00:50:18,280
+So just to make sure you're
+understanding those terms,
+
+987
+00:50:18,280 --> 00:50:24,020
+monozygotic or MZ twin
+is an identical twin.
+
+988
+00:50:24,020 --> 00:50:28,040
+They come from the same egg.
+
+989
+00:50:28,040 --> 00:50:30,480
+Monozygote.
+
+990
+00:50:30,480 --> 00:50:33,120
+So monozygotic twins
+are identical twins.
+
+991
+00:50:33,120 --> 00:50:36,000
+Dizygotic twins
+are fraternal twins
+
+992
+00:50:36,000 --> 00:50:40,460
+because they came originally
+from two separate eggs
+
+993
+00:50:40,460 --> 00:50:42,040
+So there's lots of
+studies comparing
+
+994
+00:50:42,040 --> 00:50:44,240
+identical and fraternal twins.
+
+995
+00:50:44,240 --> 00:50:46,760
+And then there's also
+mixed in with that studies
+
+996
+00:50:46,760 --> 00:50:48,900
+of children who are adopted.
+
+997
+00:50:48,900 --> 00:50:52,680
+So those latter two pieces will
+give us a lot of information
+
+998
+00:50:52,680 --> 00:50:56,280
+about genetic predispositions
+with personality.
+
+999
+00:50:56,280 --> 00:51:00,720
+So let's start, though, with
+this term called heritability.
+
+1000
+00:51:00,720 --> 00:51:03,220
+It helps us measure
+genetic influence.
+
+1001
+00:51:03,220 --> 00:51:05,720
+But it's a little bit of a
+complicated concept, I think,
+
+1002
+00:51:05,720 --> 00:51:09,220
+in some ways, so let's look at
+what it's really talking about.
+
+1003
+00:51:12,495 --> 00:51:14,740
+So here, the
+definition's important.
+
+1004
+00:51:14,740 --> 00:51:18,360
+It says it's heritability
+is the degree of variation
+
+1005
+00:51:18,360 --> 00:51:22,400
+in a personality trait
+in a population that
+
+1006
+00:51:22,400 --> 00:51:25,360
+is due to genetic variation
+between individuals
+
+1007
+00:51:25,360 --> 00:51:26,740
+in that population.
+
+1008
+00:51:30,960 --> 00:51:33,520
+So degree of variation
+in a personality
+
+1009
+00:51:33,520 --> 00:51:40,800
+trait in a population that's
+due to genetic variation
+
+1010
+00:51:40,800 --> 00:51:45,520
+between individuals
+in that population.
+
+1011
+00:51:45,520 --> 00:51:48,110
+And here it says
+personality trait.
+
+1012
+00:51:48,110 --> 00:51:50,360
+You can use heritability to
+measure anything, not just
+
+1013
+00:51:50,360 --> 00:51:51,460
+personality.
+
+1014
+00:51:51,460 --> 00:51:53,530
+We'll run into
+heritability again when
+
+1015
+00:51:53,530 --> 00:51:59,130
+we finish off our sections
+later this week and next week,
+
+1016
+00:51:59,130 --> 00:52:02,410
+looking at
+psychological disorders.
+
+1017
+00:52:02,410 --> 00:52:06,950
+So it's not just for
+personality itself,
+
+1018
+00:52:06,950 --> 00:52:09,290
+but that's obviously what
+we're talking about now.
+
+1019
+00:52:09,290 --> 00:52:11,570
+This measurement, this
+heritability number
+
+1020
+00:52:11,570 --> 00:52:14,490
+is going to be a
+number from 0 to 100.
+
+1021
+00:52:14,490 --> 00:52:17,890
+But people often get
+confused about this, meaning,
+
+1022
+00:52:17,890 --> 00:52:25,650
+let's imagine we have a
+heritability number of 60%.
+
+1023
+00:52:25,650 --> 00:52:27,410
+Often, people will
+get confused and they
+
+1024
+00:52:27,410 --> 00:52:31,730
+think if heritability is 60%,
+does that mean 60% of this trait
+
+1025
+00:52:31,730 --> 00:52:35,370
+is genetic and 40% of
+it is environmental?
+
+1026
+00:52:35,370 --> 00:52:36,870
+No, that's not what it means.
+
+1027
+00:52:36,870 --> 00:52:38,550
+That's not how you
+read heritability.
+
+1028
+00:52:38,550 --> 00:52:40,970
+It's more complicated than that.
+
+1029
+00:52:40,970 --> 00:52:42,990
+Here's what heritability
+really means.
+
+1030
+00:52:42,990 --> 00:52:45,910
+Again, we're going to
+measure a personality trait.
+
+1031
+00:52:45,910 --> 00:52:48,370
+Let's say we give
+the entire class
+
+1032
+00:52:48,370 --> 00:52:52,210
+a questionnaire on extraversion,
+how extroverted or introverted
+
+1033
+00:52:52,210 --> 00:52:53,300
+are you.
+
+1034
+00:52:53,300 --> 00:52:55,560
+And everybody gets
+a different number.
+
+1035
+00:52:55,560 --> 00:52:57,060
+I'm just going to
+make something up.
+
+1036
+00:52:57,060 --> 00:52:59,420
+Let's say that the scale
+on the extroversion scale
+
+1037
+00:52:59,420 --> 00:53:01,555
+goes from 1 to 100.
+
+1038
+00:53:01,555 --> 00:53:03,920
+1 means you're
+incredibly introverted,
+
+1039
+00:53:03,920 --> 00:53:05,720
+100 means you're
+incredibly extroverted,
+
+1040
+00:53:05,720 --> 00:53:07,780
+and then every
+number in between.
+
+1041
+00:53:07,780 --> 00:53:10,660
+So all of us would get a
+number after we got measured.
+
+1042
+00:53:10,660 --> 00:53:14,660
+And now what the
+question would be,
+
+1043
+00:53:14,660 --> 00:53:16,920
+let's say, I'm just going
+to make something up,
+
+1044
+00:53:16,920 --> 00:53:21,880
+let's say [? Saidiqa ?] gets a
+65 and I get a 30 on that scale.
+
+1045
+00:53:21,880 --> 00:53:25,940
+And we want to know why is
+[? Saidiqa ?] scoring a 65
+
+1046
+00:53:25,940 --> 00:53:27,940
+and why is Becky scoring a 30.
+
+1047
+00:53:27,940 --> 00:53:32,360
+The reason is it's saying,
+well, our difference,
+
+1048
+00:53:32,360 --> 00:53:35,100
+the reason why we get different
+scores in extroversion
+
+1049
+00:53:35,100 --> 00:53:37,180
+has to be something
+about differences
+
+1050
+00:53:37,180 --> 00:53:39,740
+in our genetic profile.
+
+1051
+00:53:39,740 --> 00:53:42,548
+Her genetics are different
+than my genetics.
+
+1052
+00:53:42,548 --> 00:53:44,340
+And something about
+that genetic difference
+
+1053
+00:53:44,340 --> 00:53:47,600
+is driving the fact that she's
+more extroverted than I am.
+
+1054
+00:53:50,500 --> 00:53:51,910
+Does that make sense?
+
+1055
+00:53:51,910 --> 00:53:54,605
+So again, it's not
+just-- again, if you
+
+1056
+00:53:54,605 --> 00:53:56,230
+get a heritability
+measure of 60%, that
+
+1057
+00:53:56,230 --> 00:53:59,130
+doesn't mean it's 60% genetic
+and 40% environmental.
+
+1058
+00:53:59,130 --> 00:54:01,070
+It's not that simple.
+
+1059
+00:54:01,070 --> 00:54:06,850
+It just means 60%, if it
+would be a 60% measure,
+
+1060
+00:54:06,850 --> 00:54:09,550
+60% of the variability
+in why people
+
+1061
+00:54:09,550 --> 00:54:12,350
+are introverted
+or extroverted is
+
+1062
+00:54:12,350 --> 00:54:15,630
+due to variability in
+their genetic background.
+
+1063
+00:54:15,630 --> 00:54:18,310
+That's really what it means.
+
+1064
+00:54:18,310 --> 00:54:19,710
+Does that help?
+
+1065
+00:54:19,710 --> 00:54:22,030
+So a tricky thing
+with heritability
+
+1066
+00:54:22,030 --> 00:54:25,370
+is that variation is
+essential to the measurement.
+
+1067
+00:54:25,370 --> 00:54:27,130
+So let me give you an example.
+
+1068
+00:54:27,130 --> 00:54:29,670
+Let's say you wanted
+to measure heritability
+
+1069
+00:54:29,670 --> 00:54:33,150
+of your natural hair color,
+which is highly heritable.
+
+1070
+00:54:33,150 --> 00:54:36,950
+And you go to, let's say,
+a rural village in China
+
+1071
+00:54:36,950 --> 00:54:37,890
+to measure that.
+
+1072
+00:54:37,890 --> 00:54:41,090
+And that you go to this village
+and let's say it's made up,
+
+1073
+00:54:41,090 --> 00:54:44,625
+there are not very many
+non-Chinese people living there.
+
+1074
+00:54:44,625 --> 00:54:45,750
+It's very rural, let's say.
+
+1075
+00:54:45,750 --> 00:54:49,390
+It's mostly ethnic
+Chinese folks who've
+
+1076
+00:54:49,390 --> 00:54:51,762
+lived there for generations.
+
+1077
+00:54:51,762 --> 00:54:53,470
+And let's say you look
+around the village
+
+1078
+00:54:53,470 --> 00:54:56,890
+and everybody has black
+hair in that village.
+
+1079
+00:54:56,890 --> 00:55:00,270
+And you've got some
+genetic testing to do
+
+1080
+00:55:00,270 --> 00:55:02,628
+and you want to get a
+heritability measure.
+
+1081
+00:55:02,628 --> 00:55:04,670
+You're going to find you're
+going to get probably
+
+1082
+00:55:04,670 --> 00:55:06,590
+a heritability measure of 0.
+
+1083
+00:55:06,590 --> 00:55:09,430
+Does that mean their
+hair color is not
+
+1084
+00:55:09,430 --> 00:55:11,248
+heritable or
+inheritable or genetic?
+
+1085
+00:55:11,248 --> 00:55:12,790
+That doesn't mean
+that, it just means
+
+1086
+00:55:12,790 --> 00:55:15,790
+there's no variation,
+meaning if you don't have
+
+1087
+00:55:15,790 --> 00:55:17,250
+any variability
+in the population,
+
+1088
+00:55:17,250 --> 00:55:20,530
+you can't measure
+variability in genetics.
+
+1089
+00:55:20,530 --> 00:55:23,190
+So that's a hiccup with
+the heritability measure.
+
+1090
+00:55:23,190 --> 00:55:27,140
+You have to have variation
+to be able to measure it.
+
+1091
+00:55:27,140 --> 00:55:29,390
+But that's kind of a little
+bit of an insight into how
+
+1092
+00:55:29,390 --> 00:55:32,430
+to think about that term.
+
+1093
+00:55:32,430 --> 00:55:35,510
+Let's look at some data
+coming from twin studies.
+
+1094
+00:55:35,510 --> 00:55:38,670
+Again, we'll encounter them
+again in the latter two lectures
+
+1095
+00:55:38,670 --> 00:55:39,670
+as well.
+
+1096
+00:55:39,670 --> 00:55:46,130
+So here is some data looking
+at the Big Five traits,
+
+1097
+00:55:46,130 --> 00:55:48,600
+so that's what you're
+seeing on the x-axis--
+
+1098
+00:55:48,600 --> 00:55:50,820
+neuroticism,
+extraversion, openness,
+
+1099
+00:55:50,820 --> 00:55:52,820
+agreeableness, and
+conscientiousness.
+
+1100
+00:55:57,040 --> 00:56:01,320
+The y-axis says correlation
+between twin pairs.
+
+1101
+00:56:01,320 --> 00:56:03,660
+So let's say we've
+got batches of twins,
+
+1102
+00:56:03,660 --> 00:56:07,012
+we've got identical twins,
+monozygotic twins, MZ twins.
+
+1103
+00:56:07,012 --> 00:56:08,720
+And we've got a batch
+of fraternal twins,
+
+1104
+00:56:08,720 --> 00:56:10,920
+dizygotic twins.
+
+1105
+00:56:10,920 --> 00:56:15,880
+And we want to say,
+if twin A gets,
+
+1106
+00:56:15,880 --> 00:56:17,520
+let's say, again,
+an extroversion
+
+1107
+00:56:17,520 --> 00:56:21,320
+score of x, how linked to--
+
+1108
+00:56:21,320 --> 00:56:23,720
+what's the likelihood
+that their twin is
+
+1109
+00:56:23,720 --> 00:56:25,360
+going to have a similar score?
+
+1110
+00:56:25,360 --> 00:56:29,400
+So that's what correlation
+between twin pairs means.
+
+1111
+00:56:29,400 --> 00:56:31,820
+If I'm a certain way on my
+personality characteristic,
+
+1112
+00:56:31,820 --> 00:56:36,880
+what's the likelihood my twin
+is measuring out the same way?
+
+1113
+00:56:36,880 --> 00:56:37,660
+Got that?
+
+1114
+00:56:37,660 --> 00:56:42,560
+If you assume or think, or
+hypothesize, I should say,
+
+1115
+00:56:42,560 --> 00:56:45,440
+if you hypothesize that
+personality traits have
+
+1116
+00:56:45,440 --> 00:56:49,130
+a genetic component, you would
+expect that monozygotic twins
+
+1117
+00:56:49,130 --> 00:56:52,090
+would have higher correlations
+than dizygotic twins
+
+1118
+00:56:52,090 --> 00:56:55,670
+because they're 100% related
+to one another genetically,
+
+1119
+00:56:55,670 --> 00:56:59,310
+whereas dizygotic twins are only
+related to on average by half,
+
+1120
+00:56:59,310 --> 00:57:02,410
+just like a regular
+sibling pair would be.
+
+1121
+00:57:02,410 --> 00:57:03,990
+And that's what this shows.
+
+1122
+00:57:03,990 --> 00:57:07,290
+So you can see all monozygotic
+twin pairs in green
+
+1123
+00:57:07,290 --> 00:57:10,470
+are all measuring out higher
+than the dizygotic twins.
+
+1124
+00:57:10,470 --> 00:57:13,010
+That's just saying
+there's across the board
+
+1125
+00:57:13,010 --> 00:57:15,930
+genetic influence here,
+because the twins that
+
+1126
+00:57:15,930 --> 00:57:19,110
+are more closely related
+have higher correlations.
+
+1127
+00:57:21,505 --> 00:57:23,130
+So that tells us
+something that there's
+
+1128
+00:57:23,130 --> 00:57:25,210
+a pretty strong genetic
+component to all five
+
+1129
+00:57:25,210 --> 00:57:27,470
+of those trait categories.
+
+1130
+00:57:31,665 --> 00:57:33,810
+And then, again,
+these studies are
+
+1131
+00:57:33,810 --> 00:57:35,890
+kind of a mix and match
+of looking at adoption
+
+1132
+00:57:35,890 --> 00:57:38,770
+studies and also twin studies.
+
+1133
+00:57:38,770 --> 00:57:41,010
+I had brought this
+issue up before when we
+
+1134
+00:57:41,010 --> 00:57:42,230
+were talking about attitudes.
+
+1135
+00:57:42,230 --> 00:57:44,250
+You might remember
+that I said that if you
+
+1136
+00:57:44,250 --> 00:57:46,445
+have twins that were separated.
+
+1137
+00:57:46,445 --> 00:57:47,820
+Again, they were
+adopted at birth
+
+1138
+00:57:47,820 --> 00:57:50,140
+and they went to separate homes.
+
+1139
+00:57:50,140 --> 00:57:52,480
+And then you reconnected
+them later in life.
+
+1140
+00:57:52,480 --> 00:57:55,320
+We find out that they were
+very, very similar on attitudes,
+
+1141
+00:57:55,320 --> 00:57:58,460
+even if they have never
+even known each other.
+
+1142
+00:57:58,460 --> 00:58:02,660
+That also tends to happen
+with personality traits.
+
+1143
+00:58:02,660 --> 00:58:06,260
+So the first bullet point,
+the research result says,
+
+1144
+00:58:06,260 --> 00:58:09,000
+twins are very similar
+in personality traits,
+
+1145
+00:58:09,000 --> 00:58:11,820
+regardless of whether they
+were raised together or not.
+
+1146
+00:58:11,820 --> 00:58:13,880
+So if you take twins
+raised together,
+
+1147
+00:58:13,880 --> 00:58:17,220
+we were born into our biological
+family, we grew up together,
+
+1148
+00:58:17,220 --> 00:58:21,240
+they tend to be very similar
+in personality traits.
+
+1149
+00:58:21,240 --> 00:58:23,760
+But there the question is,
+well, why are they similar?
+
+1150
+00:58:23,760 --> 00:58:25,740
+Because they're similar
+genetically and they
+
+1151
+00:58:25,740 --> 00:58:27,280
+grew up in the same environment.
+
+1152
+00:58:27,280 --> 00:58:29,780
+So which one of those two
+is driving the system?
+
+1153
+00:58:29,780 --> 00:58:34,380
+The fact that twins raised
+apart are equally as similar
+
+1154
+00:58:34,380 --> 00:58:36,200
+to each other in
+personality traits
+
+1155
+00:58:36,200 --> 00:58:39,817
+says it's a high
+genetic influence.
+
+1156
+00:58:39,817 --> 00:58:41,400
+I don't even have
+to live with my twin
+
+1157
+00:58:41,400 --> 00:58:45,580
+and we come out measuring
+out pretty much the same.
+
+1158
+00:58:45,580 --> 00:58:51,500
+If you look at adopted
+siblings from any family,
+
+1159
+00:58:51,500 --> 00:58:54,940
+they tend to be no more alike
+with each other in personality
+
+1160
+00:58:54,940 --> 00:58:58,100
+traits than to randomly
+selected people.
+
+1161
+00:58:58,100 --> 00:59:01,260
+So that tells us that the
+influence of family environment
+
+1162
+00:59:01,260 --> 00:59:04,260
+is a pretty small influence.
+
+1163
+00:59:04,260 --> 00:59:05,800
+We grew up together.
+
+1164
+00:59:05,800 --> 00:59:06,920
+We were adopted siblings.
+
+1165
+00:59:06,920 --> 00:59:09,120
+We have no genetic
+relationship to another.
+
+1166
+00:59:09,120 --> 00:59:11,100
+We tend to turn out
+really different,
+
+1167
+00:59:11,100 --> 00:59:14,540
+even if we grew up
+in the same family.
+
+1168
+00:59:14,540 --> 00:59:18,140
+And then finally, the
+personalities of adopted kids
+
+1169
+00:59:18,140 --> 00:59:21,680
+are really largely unrelated
+to their adoptive parents.
+
+1170
+00:59:21,680 --> 00:59:24,120
+Again, they're not genetically
+related to their parents,
+
+1171
+00:59:24,120 --> 00:59:26,377
+but they certainly have the
+same family environment.
+
+1172
+00:59:26,377 --> 00:59:28,960
+Family environment doesn't seem
+to really have much influence.
+
+1173
+00:59:28,960 --> 00:59:30,980
+It's just their
+genetic traits that
+
+1174
+00:59:30,980 --> 00:59:35,580
+matter in terms of driving
+their personalities.
+
+1175
+00:59:35,580 --> 00:59:37,780
+So the takeaway from
+all that is, again, we
+
+1176
+00:59:37,780 --> 00:59:41,500
+know that there's a pretty
+strong personality--
+
+1177
+00:59:41,500 --> 00:59:46,810
+pretty strong genetic biological
+influence on personality traits.
+
+1178
+00:59:46,810 --> 00:59:49,470
+One more piece of information
+on the biological bases
+
+1179
+00:59:49,470 --> 00:59:52,950
+is thinking about an
+evolutionary approach.
+
+1180
+00:59:52,950 --> 00:59:55,390
+Just as a little
+bit of a side note,
+
+1181
+00:59:55,390 --> 00:59:57,950
+people who study
+evolutionary psychology,
+
+1182
+00:59:57,950 --> 01:00:01,710
+kind of thinking of psychology
+and evolutionary set of terms,
+
+1183
+01:00:01,710 --> 01:00:04,330
+view personality traits as
+potentially adaptive, again,
+
+1184
+01:00:04,330 --> 01:00:04,890
+beneficial.
+
+1185
+01:00:04,890 --> 01:00:07,870
+Well, maybe it's beneficial
+for social groups
+
+1186
+01:00:07,870 --> 01:00:10,570
+to have different personalities,
+personality types,
+
+1187
+01:00:10,570 --> 01:00:13,550
+everybody else fills
+different roles and so forth.
+
+1188
+01:00:13,550 --> 01:00:17,410
+So they often look at adaptive
+nature of personality traits.
+
+1189
+01:00:17,410 --> 01:00:21,950
+Yet another piece
+of data that we
+
+1190
+01:00:21,950 --> 01:00:25,990
+can say that we have strong
+biological roots for personality
+
+1191
+01:00:25,990 --> 01:00:27,990
+traits is people
+have really started
+
+1192
+01:00:27,990 --> 01:00:31,970
+looking for whether animals
+have personality traits.
+
+1193
+01:00:31,970 --> 01:00:35,103
+Again, we've touched
+on this concept before.
+
+1194
+01:00:35,103 --> 01:00:36,770
+Again, where does
+personality come from?
+
+1195
+01:00:36,770 --> 01:00:39,390
+Is it human specific or
+do other animals show it?
+
+1196
+01:00:39,390 --> 01:00:42,880
+More and more studies have shown
+that lots of different animal
+
+1197
+01:00:42,880 --> 01:00:46,020
+species seem to have
+personality-like traits.
+
+1198
+01:00:46,020 --> 01:00:50,520
+And they really fit those
+definitions of consistent,
+
+1199
+01:00:50,520 --> 01:00:53,960
+stable, vary from animal
+to animal, that they're
+
+1200
+01:00:53,960 --> 01:00:57,760
+consistently measurable traits.
+
+1201
+01:00:57,760 --> 01:01:02,500
+We tend to talk about animal
+traits as temperament traits,
+
+1202
+01:01:02,500 --> 01:01:06,240
+not as personality, just to
+differentiate them from people.
+
+1203
+01:01:06,240 --> 01:01:08,745
+But studies of dogs,
+anybody who owns
+
+1204
+01:01:08,745 --> 01:01:10,120
+dogs or has been
+around dogs, you
+
+1205
+01:01:10,120 --> 01:01:12,300
+can probably already
+say just anecdotally how
+
+1206
+01:01:12,300 --> 01:01:14,920
+they all seem to have
+different personalities.
+
+1207
+01:01:14,920 --> 01:01:18,000
+So they have been doing a lot
+of temperament testing in dogs.
+
+1208
+01:01:18,000 --> 01:01:20,580
+They've done things,
+even tested octopus,
+
+1209
+01:01:20,580 --> 01:01:24,080
+and they found different
+temperament traits in octopus.
+
+1210
+01:01:24,080 --> 01:01:26,340
+So that's kind of a
+big area of research
+
+1211
+01:01:26,340 --> 01:01:30,800
+now, finding that animals have
+very similar characteristics
+
+1212
+01:01:30,800 --> 01:01:33,640
+in terms of just having
+different types of traits
+
+1213
+01:01:33,640 --> 01:01:36,500
+that you can consistently
+measure over time.
+
+1214
+01:01:39,160 --> 01:01:41,130
+Let's throw in our
+Top Hat check-in.
+
+1215
+01:02:20,250 --> 01:02:24,370
+The last section of information
+we want to touch on today
+
+1216
+01:02:24,370 --> 01:02:31,370
+is how do researchers measure
+or assess personality.
+
+1217
+01:02:31,370 --> 01:02:34,370
+We want to look at three
+different methodologies here.
+
+1218
+01:02:34,370 --> 01:02:37,530
+We want to look at
+direct observation,
+
+1219
+01:02:37,530 --> 01:02:41,760
+self-report inventories,
+and then projective tests.
+
+1220
+01:02:50,940 --> 01:02:53,320
+So the first one,
+as the name implies,
+
+1221
+01:02:53,320 --> 01:02:56,540
+would be a researcher
+literally directly observing
+
+1222
+01:02:56,540 --> 01:03:03,300
+the behavior of a
+participant, and coming up
+
+1223
+01:03:03,300 --> 01:03:05,560
+with different
+personality measurements.
+
+1224
+01:03:05,560 --> 01:03:08,000
+Turns out that
+those are highly--
+
+1225
+01:03:08,000 --> 01:03:10,380
+if you think about that
+statistic statistical measure
+
+1226
+01:03:10,380 --> 01:03:14,940
+of reliability we talked about.
+
+1227
+01:03:14,940 --> 01:03:16,920
+So back to the beginning
+of the semester,
+
+1228
+01:03:16,920 --> 01:03:18,837
+you don't need to remember
+this concept again,
+
+1229
+01:03:18,837 --> 01:03:20,960
+but we had talked about
+test retest reliability,
+
+1230
+01:03:20,960 --> 01:03:22,480
+for instance.
+
+1231
+01:03:22,480 --> 01:03:25,420
+If you measure someone
+on a personality trait
+
+1232
+01:03:25,420 --> 01:03:28,300
+today and then remeasure
+them a month later,
+
+1233
+01:03:28,300 --> 01:03:31,000
+that those two measurements
+would be highly correlated,
+
+1234
+01:03:31,000 --> 01:03:32,940
+positively correlated,
+for instance.
+
+1235
+01:03:32,940 --> 01:03:36,940
+So this tends to be a
+highly reliable measurement.
+
+1236
+01:03:36,940 --> 01:03:39,560
+But it's really
+time-consuming and expensive.
+
+1237
+01:03:39,560 --> 01:03:41,340
+Again, that would
+require research
+
+1238
+01:03:41,340 --> 01:03:45,560
+to be kind of in person and
+watching someone in real time.
+
+1239
+01:03:45,560 --> 01:03:47,980
+So I don't think
+it's very common.
+
+1240
+01:03:47,980 --> 01:03:51,200
+And certainly, some aspects of
+personality might be concealed.
+
+1241
+01:03:51,200 --> 01:03:53,620
+Think about that social
+desirability factor
+
+1242
+01:03:53,620 --> 01:03:55,140
+that we've talked about before.
+
+1243
+01:03:55,140 --> 01:03:57,860
+Maybe someone isn't going to
+be-- if someone is directly
+
+1244
+01:03:57,860 --> 01:04:01,900
+observing them, I'm not
+going to really reveal
+
+1245
+01:04:01,900 --> 01:04:03,740
+some aspects of my
+personality, especially
+
+1246
+01:04:03,740 --> 01:04:05,740
+if I'm not comfortable
+with those.
+
+1247
+01:04:05,740 --> 01:04:07,940
+And that can be a problem.
+
+1248
+01:04:07,940 --> 01:04:11,940
+I would say probably the
+most common way to measure
+
+1249
+01:04:11,940 --> 01:04:14,180
+personality is by an
+inventory, so that
+
+1250
+01:04:14,180 --> 01:04:18,620
+would be a self-report
+type of questionnaire.
+
+1251
+01:04:18,620 --> 01:04:22,060
+Just like anything else, again,
+no self-report questionnaire
+
+1252
+01:04:22,060 --> 01:04:24,580
+in psychology is just
+thrown out there.
+
+1253
+01:04:24,580 --> 01:04:26,940
+Researchers don't just go,
+OK, let's ask these questions
+
+1254
+01:04:26,940 --> 01:04:28,700
+and then just
+throw it out there.
+
+1255
+01:04:28,700 --> 01:04:31,980
+They have to make sure
+that their measurements are
+
+1256
+01:04:31,980 --> 01:04:33,440
+reliable and valid.
+
+1257
+01:04:37,510 --> 01:04:40,990
+So again, for instance,
+are my measurements
+
+1258
+01:04:40,990 --> 01:04:43,190
+consistent over
+time, reliability.
+
+1259
+01:04:43,190 --> 01:04:46,432
+Validity, am I measuring
+what I think I'm measuring?
+
+1260
+01:04:46,432 --> 01:04:48,390
+Just coming back to some
+of those earlier ideas
+
+1261
+01:04:48,390 --> 01:04:50,710
+we talked about early
+in the semester.
+
+1262
+01:04:50,710 --> 01:04:53,930
+So just know that, again, these
+inventories are heavily tested.
+
+1263
+01:04:53,930 --> 01:04:56,550
+It's a whole sub-area
+of psychology
+
+1264
+01:04:56,550 --> 01:04:59,030
+to do things like reliability
+and validity testing
+
+1265
+01:04:59,030 --> 01:05:00,630
+for inventories.
+
+1266
+01:05:00,630 --> 01:05:03,982
+Even though someone
+isn't directly
+
+1267
+01:05:03,982 --> 01:05:06,190
+watching you, in these cases,
+you're just filling out
+
+1268
+01:05:06,190 --> 01:05:08,790
+a questionnaire,
+you still can have
+
+1269
+01:05:08,790 --> 01:05:11,190
+problems with social
+desirability effects
+
+1270
+01:05:11,190 --> 01:05:13,570
+with personality inventories.
+
+1271
+01:05:13,570 --> 01:05:16,910
+Again, if you're filling out
+information on your personality
+
+1272
+01:05:16,910 --> 01:05:19,570
+traits and you're not
+comfortable with some traits,
+
+1273
+01:05:19,570 --> 01:05:22,670
+maybe you're going to
+lie on the inventory
+
+1274
+01:05:22,670 --> 01:05:24,430
+because you don't want to--
+
+1275
+01:05:24,430 --> 01:05:26,610
+I feel like if I
+seem introverted,
+
+1276
+01:05:26,610 --> 01:05:28,310
+that's a bad thing
+in my head, so I want
+
+1277
+01:05:28,310 --> 01:05:30,990
+to appear more extroverted, I
+want to appear more agreeable
+
+1278
+01:05:30,990 --> 01:05:32,070
+or whatever.
+
+1279
+01:05:32,070 --> 01:05:36,540
+People can hide, some still
+hide some of those traits.
+
+1280
+01:05:36,540 --> 01:05:37,220
+Here's one.
+
+1281
+01:05:37,220 --> 01:05:39,660
+There's tons and tons of
+different assessments out there.
+
+1282
+01:05:39,660 --> 01:05:41,320
+Let's just look at one of them.
+
+1283
+01:05:41,320 --> 01:05:42,500
+And this one is interesting.
+
+1284
+01:05:42,500 --> 01:05:44,745
+It's been around
+for a long time.
+
+1285
+01:05:44,745 --> 01:05:46,120
+And the neat thing
+about this one
+
+1286
+01:05:46,120 --> 01:05:50,040
+is it probably is really
+helpful with avoiding
+
+1287
+01:05:50,040 --> 01:05:52,440
+social desirability
+because you can't even
+
+1288
+01:05:52,440 --> 01:05:55,480
+figure out why they're
+asking you these questions.
+
+1289
+01:05:55,480 --> 01:06:00,760
+It's a heavily validated
+reliability checked test.
+
+1290
+01:06:00,760 --> 01:06:04,120
+But this is the MMPI,
+the Minnesota Multiphasic
+
+1291
+01:06:04,120 --> 01:06:05,380
+Personality Inventory.
+
+1292
+01:06:05,380 --> 01:06:08,640
+It's gone through
+many revisions.
+
+1293
+01:06:08,640 --> 01:06:10,620
+But you can see, if you
+can read the questions,
+
+1294
+01:06:10,620 --> 01:06:12,520
+they're really weird.
+
+1295
+01:06:12,520 --> 01:06:15,240
+And these are all
+true-false in this section.
+
+1296
+01:06:15,240 --> 01:06:17,840
+I like mechanics magazines.
+
+1297
+01:06:17,840 --> 01:06:19,600
+I have a good appetite.
+
+1298
+01:06:19,600 --> 01:06:22,440
+I wake up fresh and
+rested most mornings.
+
+1299
+01:06:22,440 --> 01:06:26,240
+I think I'd enjoy the
+work of a librarian.
+
+1300
+01:06:26,240 --> 01:06:29,480
+So those probably really help
+with the social desirability
+
+1301
+01:06:29,480 --> 01:06:32,720
+issue because, even though
+they again heavily tested
+
+1302
+01:06:32,720 --> 01:06:35,777
+and validated this
+questionnaire, on the surface,
+
+1303
+01:06:35,777 --> 01:06:37,610
+you probably wouldn't
+even know that they're
+
+1304
+01:06:37,610 --> 01:06:41,090
+measuring your personality.
+
+1305
+01:06:41,090 --> 01:06:43,530
+So that's one of many, many
+examples of a personality
+
+1306
+01:06:43,530 --> 01:06:45,650
+inventory.
+
+1307
+01:06:45,650 --> 01:06:48,930
+The third category of
+assessment is something
+
+1308
+01:06:48,930 --> 01:06:50,430
+called a projective test.
+
+1309
+01:06:50,430 --> 01:06:54,410
+And there's lots of
+different types of them.
+
+1310
+01:06:54,410 --> 01:06:59,490
+They tend to be a series of
+ambiguous stimuli determined
+
+1311
+01:06:59,490 --> 01:07:01,890
+to get responses
+out of people that
+
+1312
+01:07:01,890 --> 01:07:06,690
+supposedly reveal the inner
+workings of their personality.
+
+1313
+01:07:06,690 --> 01:07:10,170
+And they're called
+projective tests
+
+1314
+01:07:10,170 --> 01:07:13,955
+because, as people describe what
+they're seeing on the stimulus,
+
+1315
+01:07:13,955 --> 01:07:15,330
+they're supposed
+to be projecting
+
+1316
+01:07:15,330 --> 01:07:17,070
+their personality onto that.
+
+1317
+01:07:19,850 --> 01:07:21,830
+So one of the more
+famous, again, there's
+
+1318
+01:07:21,830 --> 01:07:22,830
+lots of different types.
+
+1319
+01:07:22,830 --> 01:07:24,570
+This isn't the only one,
+but one of the more famous
+
+1320
+01:07:24,570 --> 01:07:27,130
+projective tests that you
+might have run across already
+
+1321
+01:07:27,130 --> 01:07:28,830
+is the Rorschach test.
+
+1322
+01:07:31,930 --> 01:07:35,250
+So these are different
+inkblot patterns.
+
+1323
+01:07:35,250 --> 01:07:36,310
+And they're standardized.
+
+1324
+01:07:36,310 --> 01:07:38,070
+They don't just make
+them on the spot.
+
+1325
+01:07:38,070 --> 01:07:41,250
+They have a standard set of
+cards that they show people.
+
+1326
+01:07:41,250 --> 01:07:44,850
+And the idea here is that
+you're supposed to describe
+
+1327
+01:07:44,850 --> 01:07:46,770
+what you see in the inkblot.
+
+1328
+01:07:46,770 --> 01:07:49,010
+And you can say
+anything you want.
+
+1329
+01:07:49,010 --> 01:07:53,125
+So again, they have this whole
+set of standardized cards.
+
+1330
+01:07:53,125 --> 01:07:53,750
+There they are.
+
+1331
+01:07:56,690 --> 01:08:02,250
+And apparently, there's
+a whole scoring book.
+
+1332
+01:08:02,250 --> 01:08:06,750
+One of my friends in graduate
+school for, I don't know why,
+
+1333
+01:08:06,750 --> 01:08:09,150
+but part of her
+research she was doing,
+
+1334
+01:08:09,150 --> 01:08:11,830
+she had to do some Rorschach
+testing of her participants.
+
+1335
+01:08:11,830 --> 01:08:15,290
+And I remember her telling me
+that the scoring procedure was
+
+1336
+01:08:15,290 --> 01:08:16,270
+very intricate.
+
+1337
+01:08:16,270 --> 01:08:19,290
+She had to learn this huge
+scoring booklet of how
+
+1338
+01:08:19,290 --> 01:08:20,590
+to score all these things.
+
+1339
+01:08:20,590 --> 01:08:23,307
+So they look for themes
+in people's statements.
+
+1340
+01:08:23,307 --> 01:08:25,390
+If they say, oh, it looks
+like two people dancing,
+
+1341
+01:08:25,390 --> 01:08:29,330
+or is it flowers, or is it
+sexually oriented, or is
+
+1342
+01:08:29,330 --> 01:08:31,649
+it this or that, that supposedly
+gives you some insight
+
+1343
+01:08:31,649 --> 01:08:33,580
+onto their personality.
+
+1344
+01:08:33,580 --> 01:08:35,779
+And again, they have
+these strict criteria
+
+1345
+01:08:35,779 --> 01:08:37,220
+for how to score them.
+
+1346
+01:08:37,220 --> 01:08:40,700
+As you can imagine,
+the downside of this
+
+1347
+01:08:40,700 --> 01:08:43,460
+is that they are
+very subjective.
+
+1348
+01:08:43,460 --> 01:08:45,220
+And I think they've--
+
+1349
+01:08:45,220 --> 01:08:47,705
+I should find out, I
+don't know exactly,
+
+1350
+01:08:47,705 --> 01:08:49,580
+I don't think they're
+used as heavily as they
+
+1351
+01:08:49,580 --> 01:08:52,123
+used to be because they
+are very subjective.
+
+1352
+01:08:52,123 --> 01:08:53,540
+Some people think
+that they aren't
+
+1353
+01:08:53,540 --> 01:08:55,067
+good measures of personality.
+
+1354
+01:08:55,067 --> 01:08:57,359
+So I think they're used much
+less than they used to be.
+
+1355
+01:08:57,359 --> 01:09:03,060
+I would say that it's primarily
+personality inventories that
+
+1356
+01:09:03,060 --> 01:09:06,580
+are used commonly now.
+
+1357
+01:09:06,580 --> 01:09:11,220
+Any questions about those?
+
+1358
+01:09:11,220 --> 01:09:15,100
+So more good news-- we're done.
+
+1359
+01:09:15,100 --> 01:09:17,040
+We actually finished
+up that section.
+
+1360
+01:09:17,040 --> 01:09:19,640
+So our last two lectures
+are Thursday, next Tuesday.
+
+1361
+01:09:19,640 --> 01:09:21,580
+And we'll talk about
+psychological disorders
+
+1362
+01:09:21,580 --> 01:09:22,540
+and treatment.
+
+1363
+01:09:22,540 --> 01:09:24,729
+Thanks, guys.

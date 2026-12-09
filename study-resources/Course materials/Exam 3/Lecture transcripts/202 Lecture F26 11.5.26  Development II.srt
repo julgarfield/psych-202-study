@@ -1,0 +1,7025 @@
+1
+00:00:00,000 --> 00:00:02,280
+INSTRUCTOR: So we'll be
+finishing up our Development I
+
+2
+00:00:02,280 --> 00:00:04,238
+section to start out with
+today, and then we'll
+
+3
+00:00:04,238 --> 00:00:07,440
+dig into the
+Development II section.
+
+4
+00:00:07,440 --> 00:00:09,600
+Our announcements and
+reminders for today,
+
+5
+00:00:09,600 --> 00:00:12,900
+again, I once again have
+Exam 2 error reports with me,
+
+6
+00:00:12,900 --> 00:00:15,200
+so if you would like
+to, feel free, again,
+
+7
+00:00:15,200 --> 00:00:17,760
+to take a look at
+your exam after class.
+
+8
+00:00:17,760 --> 00:00:20,600
+You can continue to do
+that again next week.
+
+9
+00:00:20,600 --> 00:00:23,993
+I won't bring them back to class
+next week, but again, we'll be--
+
+10
+00:00:23,993 --> 00:00:26,160
+[? Sadiq ?] and I will be
+available at office hours,
+
+11
+00:00:26,160 --> 00:00:28,080
+and so forth.
+
+12
+00:00:28,080 --> 00:00:30,420
+The Exam 3 review
+sheet is posted now.
+
+13
+00:00:30,420 --> 00:00:34,280
+Again, these exams come
+up too quickly now.
+
+14
+00:00:34,280 --> 00:00:37,700
+The next exam is on the 17th,
+so we do have, thank goodness,
+
+15
+00:00:37,700 --> 00:00:39,960
+a little bit of time
+before that one hits.
+
+16
+00:00:39,960 --> 00:00:42,320
+And then just a
+reminder that, again,
+
+17
+00:00:42,320 --> 00:00:46,800
+the second extra credit quiz
+is tonight from 5:00 to 6:00.
+
+18
+00:00:46,800 --> 00:00:48,380
+Again, next door in Room 107.
+
+19
+00:00:48,380 --> 00:00:50,440
+Again, it's just
+a drop-in session.
+
+20
+00:00:50,440 --> 00:00:52,998
+See the extra credit info
+doc for all the details,
+
+21
+00:00:52,998 --> 00:00:54,540
+again, if you want
+to do that, again,
+
+22
+00:00:54,540 --> 00:00:57,240
+what reading you need to do
+ahead of time and so forth.
+
+23
+00:00:57,240 --> 00:00:59,960
+So that's available as well.
+
+24
+00:00:59,960 --> 00:01:02,220
+Questions about anything
+before we got started?
+
+25
+00:01:06,880 --> 00:01:08,200
+All right.
+
+26
+00:01:08,200 --> 00:01:12,040
+So we have been looking at
+different aspects of development
+
+27
+00:01:12,040 --> 00:01:13,820
+during infancy and childhood.
+
+28
+00:01:13,820 --> 00:01:16,280
+We've already covered a
+bunch of issues surrounding
+
+29
+00:01:16,280 --> 00:01:17,380
+cognitive development.
+
+30
+00:01:17,380 --> 00:01:18,797
+Now we're in the
+middle of looking
+
+31
+00:01:18,797 --> 00:01:21,660
+at some aspects of social
+and emotional development.
+
+32
+00:01:26,200 --> 00:01:29,440
+OK, so we were
+finishing last time
+
+33
+00:01:29,440 --> 00:01:34,120
+with looking at Mary Ainsworth's
+work on the strange situation
+
+34
+00:01:34,120 --> 00:01:36,560
+task, looking at
+attachment styles
+
+35
+00:01:36,560 --> 00:01:39,920
+in babies, how they form
+different types of attachment
+
+36
+00:01:39,920 --> 00:01:42,400
+to their caregivers.
+
+37
+00:01:42,400 --> 00:01:46,680
+OK, let's look at another
+aspect of attachment,
+
+38
+00:01:46,680 --> 00:01:48,952
+and that's the work
+that Harry Harlow did.
+
+39
+00:01:48,952 --> 00:01:50,660
+If you're not familiar
+with Harry Harlow,
+
+40
+00:01:50,660 --> 00:01:53,280
+he's pretty famous because
+he worked here at UW.
+
+41
+00:01:53,280 --> 00:01:56,320
+If you just go down Charter
+Street towards Regent,
+
+42
+00:01:56,320 --> 00:01:58,400
+right on the left
+or the right hand
+
+43
+00:01:58,400 --> 00:02:02,000
+corner before you hit Regent
+Street is our Primate Center
+
+44
+00:02:02,000 --> 00:02:03,240
+and our Primate Lab.
+
+45
+00:02:03,240 --> 00:02:05,220
+And it's actually
+named after Harry.
+
+46
+00:02:05,220 --> 00:02:07,520
+That's where he did his work.
+
+47
+00:02:07,520 --> 00:02:12,920
+So Harry Harlow was really
+active in the 1960s and '70s.
+
+48
+00:02:12,920 --> 00:02:15,960
+Before he did his
+research, the ideas--
+
+49
+00:02:15,960 --> 00:02:18,140
+this would probably
+be like 1930s,
+
+50
+00:02:18,140 --> 00:02:21,720
+'40s, '50s, that type of time.
+
+51
+00:02:21,720 --> 00:02:27,040
+People thought that, what's the
+most important thing driving
+
+52
+00:02:27,040 --> 00:02:30,620
+formation of attachment between
+an infant and a caregiver?
+
+53
+00:02:30,620 --> 00:02:33,740
+And again, this was
+a long time ago,
+
+54
+00:02:33,740 --> 00:02:37,420
+so it was much heavily,
+heavily biased towards mothers.
+
+55
+00:02:37,420 --> 00:02:39,720
+I don't really think they
+were thinking about fathers
+
+56
+00:02:39,720 --> 00:02:41,440
+at all or other caregivers.
+
+57
+00:02:41,440 --> 00:02:44,840
+So what's going to bond
+a baby to its mother?
+
+58
+00:02:44,840 --> 00:02:47,840
+And the idea was that it
+was food, meaning obviously,
+
+59
+00:02:47,840 --> 00:02:51,520
+mom's the only one who
+can breastfeed a child.
+
+60
+00:02:51,520 --> 00:02:56,160
+So that having that essential
+food source from mom
+
+61
+00:02:56,160 --> 00:02:58,920
+is what they thought
+was most important.
+
+62
+00:02:58,920 --> 00:03:03,040
+It was Harry Harlow's work
+that showed that that really
+
+63
+00:03:03,040 --> 00:03:04,640
+wasn't the case.
+
+64
+00:03:04,640 --> 00:03:08,800
+So this is the so-called
+famous wire monkey study.
+
+65
+00:03:08,800 --> 00:03:10,920
+And again, all this work
+was done here at UW.
+
+66
+00:03:10,920 --> 00:03:14,120
+Let's take a look at
+what he was doing.
+
+67
+00:03:14,120 --> 00:03:15,740
+Video shows some of
+his original work,
+
+68
+00:03:15,740 --> 00:03:20,080
+so we'll get to see some fun
+old devices like an old movie
+
+69
+00:03:20,080 --> 00:03:25,720
+projector and
+serious-looking guys
+
+70
+00:03:25,720 --> 00:03:27,420
+in lab coats and funny glasses.
+
+71
+00:03:27,420 --> 00:03:30,160
+So let's go ahead
+and take a look
+
+72
+00:03:30,160 --> 00:03:32,500
+at this video on the
+Harlow studies again,
+
+73
+00:03:32,500 --> 00:03:34,300
+then we can recap
+it a little bit.
+
+74
+00:03:46,560 --> 00:03:48,040
+[VIDEO PLAYBACK]
+
+75
+00:03:48,040 --> 00:03:50,800
+- Harlow experimented with
+various kinds of models
+
+76
+00:03:50,800 --> 00:03:53,820
+to discover what babies
+require of their mothers.
+
+77
+00:03:53,820 --> 00:03:57,158
+[MONKEYS SQUEALING]
+
+78
+00:03:58,110 --> 00:04:01,310
+In this case, the baby is faced
+with a choice between a wire
+
+79
+00:04:01,310 --> 00:04:08,590
+one equipped with a
+bottle full of milk,
+
+80
+00:04:08,590 --> 00:04:11,450
+and a soft cuddlesome
+mother with no nipple.
+
+81
+00:04:18,630 --> 00:04:21,350
+He made a film record of
+his choice experiments
+
+82
+00:04:21,350 --> 00:04:24,310
+and regularly showed the
+results to his students.
+
+83
+00:04:24,310 --> 00:04:26,910
+Until 1960,
+psychologists believed
+
+84
+00:04:26,910 --> 00:04:31,150
+that food was the all-important
+reward in shaping habits.
+
+85
+00:04:31,150 --> 00:04:33,150
+If that were so,
+the young monkey
+
+86
+00:04:33,150 --> 00:04:35,350
+should prefer the
+wire mother with milk
+
+87
+00:04:35,350 --> 00:04:37,090
+and run to it for security.
+
+88
+00:04:40,790 --> 00:04:46,230
+Harlow's demonstrations
+undermined this view.
+
+89
+00:04:46,230 --> 00:04:48,210
+When Harlow's
+monkeys were anxious,
+
+90
+00:04:48,210 --> 00:04:50,370
+they always ran instead
+to the cloth model,
+
+91
+00:04:50,370 --> 00:04:52,230
+which carried no milk.
+
+92
+00:04:52,230 --> 00:04:56,050
+Contact comfort was sometimes
+more important than food.
+
+93
+00:05:05,270 --> 00:05:07,830
+Harlow went on to show the
+importance of the mother
+
+94
+00:05:07,830 --> 00:05:11,430
+as a base from which the
+baby explores the world.
+
+95
+00:05:11,430 --> 00:05:17,494
+Without her reassuring presence,
+everything is frightening.
+
+96
+00:05:17,494 --> 00:05:21,990
+Reunited with the surrogate, the
+baby's self-confidence returns.
+
+97
+00:05:21,990 --> 00:05:24,450
+Now it can learn about
+its surroundings.
+
+98
+00:05:37,830 --> 00:05:41,350
+On Cayo Santiago, it is
+possible to witness the role
+
+99
+00:05:41,350 --> 00:05:44,970
+that real mothers play in
+educating their infants.
+
+100
+00:05:48,670 --> 00:05:51,390
+The babies cling instinctively
+to their mothers,
+
+101
+00:05:51,390 --> 00:05:53,670
+and regularly return
+to them for reassurance
+
+102
+00:05:53,670 --> 00:05:54,970
+when they become alarmed.
+
+103
+00:06:05,030 --> 00:06:07,390
+Playing is a form of learning.
+
+104
+00:06:07,390 --> 00:06:10,350
+This teaches the infant how to
+strike up relationships and fend
+
+105
+00:06:10,350 --> 00:06:12,121
+for itself.
+
+106
+00:06:12,121 --> 00:06:15,070
+[MONKEY SCREECHING]
+
+107
+00:06:15,070 --> 00:06:18,690
+But when the romping become too
+boisterous, it's back to Mother.
+
+108
+00:06:21,910 --> 00:06:25,630
+She's warm and soft and provides
+the added bonus of milk,
+
+109
+00:06:25,630 --> 00:06:28,870
+unlike Harlow's cloth models.
+
+110
+00:06:28,870 --> 00:06:30,370
+[END PLAYBACK]
+
+111
+00:06:30,370 --> 00:06:31,870
+INSTRUCTOR: OK, so
+there's a glimpse
+
+112
+00:06:31,870 --> 00:06:33,930
+at some of Harlow's work.
+
+113
+00:06:40,030 --> 00:06:42,390
+So what are some
+takeaway messages
+
+114
+00:06:42,390 --> 00:06:44,230
+from what we're seeing here?
+
+115
+00:06:44,230 --> 00:06:46,290
+So again, he really
+showed that, again,
+
+116
+00:06:46,290 --> 00:06:51,190
+this early idea that,
+again, it's food.
+
+117
+00:06:51,190 --> 00:06:53,550
+It's getting breast
+milk and so forth that's
+
+118
+00:06:53,550 --> 00:06:56,290
+important for babies
+attachment to their mother.
+
+119
+00:06:56,290 --> 00:06:59,790
+And again, because the
+rhesus monkeys in this case
+
+120
+00:06:59,790 --> 00:07:01,770
+are preferring
+comfort over food,
+
+121
+00:07:01,770 --> 00:07:04,150
+he really showed that
+that wasn't really
+
+122
+00:07:04,150 --> 00:07:08,510
+the correct thing that was
+really driving their attachment.
+
+123
+00:07:08,510 --> 00:07:11,190
+OK.
+
+124
+00:07:11,190 --> 00:07:13,590
+I think another important
+concept from this video
+
+125
+00:07:13,590 --> 00:07:16,930
+is this idea about why
+attachment is important.
+
+126
+00:07:16,930 --> 00:07:19,670
+Why is it important to attach,
+have a strong attachment
+
+127
+00:07:19,670 --> 00:07:20,870
+to a caregiver?
+
+128
+00:07:20,870 --> 00:07:26,750
+And so they're talking about
+an idea of a secure base,
+
+129
+00:07:26,750 --> 00:07:28,550
+so that your primary
+caregiver gives you
+
+130
+00:07:28,550 --> 00:07:35,950
+a secure base when you're a baby
+to safely explore the world.
+
+131
+00:07:35,950 --> 00:07:39,590
+So in the lab setting, you saw
+that little baby rhesus monkey
+
+132
+00:07:39,590 --> 00:07:42,970
+get plopped in that room
+with all the stuff in it,
+
+133
+00:07:42,970 --> 00:07:47,150
+and it was terrified because
+it was all by itself.
+
+134
+00:07:47,150 --> 00:07:50,830
+But then they put in their
+cloth surrogate monkey,
+
+135
+00:07:50,830 --> 00:07:53,010
+and then it jumped on the
+cloth surrogate monkey.
+
+136
+00:07:53,010 --> 00:07:54,635
+And then it felt
+comfortable, like, OK,
+
+137
+00:07:54,635 --> 00:07:58,090
+I can cling to my quote unquote
+"caregiver," in this case,
+
+138
+00:07:58,090 --> 00:08:01,190
+my mom, and now I
+can start exploring.
+
+139
+00:08:01,190 --> 00:08:03,070
+It gives that
+monkey a secure base
+
+140
+00:08:03,070 --> 00:08:06,110
+from which to start
+exploring things.
+
+141
+00:08:06,110 --> 00:08:08,270
+Then they showed you
+what was happening
+
+142
+00:08:08,270 --> 00:08:10,990
+with semi-wild monkeys.
+
+143
+00:08:10,990 --> 00:08:15,410
+So that second piece of the clip
+is also with rhesus monkeys.
+
+144
+00:08:15,410 --> 00:08:18,010
+Rhesus monkeys are not
+native to Cayo Santiago.
+
+145
+00:08:18,010 --> 00:08:21,255
+Cayo Santiago was an island
+off the Coast of Puerto Rico,
+
+146
+00:08:21,255 --> 00:08:23,130
+and it's actually been
+used since, I believe,
+
+147
+00:08:23,130 --> 00:08:27,110
+the 1920s as a research station.
+
+148
+00:08:27,110 --> 00:08:29,730
+So they moved rhesus monkeys
+from their native habitat.
+
+149
+00:08:29,730 --> 00:08:32,830
+Rhesus monkeys are actually
+native to South Asia, India,
+
+150
+00:08:32,830 --> 00:08:34,309
+for instance.
+
+151
+00:08:34,309 --> 00:08:37,070
+They moved a bunch of
+monkeys to this island
+
+152
+00:08:37,070 --> 00:08:39,070
+off the Coast of Puerto
+Rico, and they've
+
+153
+00:08:39,070 --> 00:08:40,690
+been studying them ever since.
+
+154
+00:08:40,690 --> 00:08:43,390
+They do all sorts of research,
+a lot of behavioral research.
+
+155
+00:08:43,390 --> 00:08:47,130
+Because they're not native to
+that island, and it's an island,
+
+156
+00:08:47,130 --> 00:08:48,990
+they're provisioned with food.
+
+157
+00:08:48,990 --> 00:08:52,610
+And there's veterinarians on
+staff and stuff like that.
+
+158
+00:08:52,610 --> 00:08:54,870
+But otherwise, those
+monkeys otherwise
+
+159
+00:08:54,870 --> 00:08:59,285
+get to live in a
+wild environment.
+
+160
+00:08:59,285 --> 00:09:00,910
+And so what you saw
+in the wild monkeys
+
+161
+00:09:00,910 --> 00:09:03,510
+was, again, that
+little baby, again,
+
+162
+00:09:03,510 --> 00:09:05,250
+had his mom as a secure base.
+
+163
+00:09:05,250 --> 00:09:08,230
+He went off to go visit
+some of the older kids.
+
+164
+00:09:08,230 --> 00:09:14,150
+And then when some of the
+older adolescent monkeys
+
+165
+00:09:14,150 --> 00:09:17,730
+were getting too rough with
+him, he ran back to mom.
+
+166
+00:09:17,730 --> 00:09:21,270
+OK, I need a secure base
+again, so then I can maybe
+
+167
+00:09:21,270 --> 00:09:23,870
+go explore from there.
+
+168
+00:09:23,870 --> 00:09:25,530
+Any questions about that?
+
+169
+00:09:28,510 --> 00:09:31,345
+OK.
+
+170
+00:09:31,345 --> 00:09:36,430
+This is just one example
+of an attachment disorder.
+
+171
+00:09:36,430 --> 00:09:38,670
+So what goes wrong
+when attachment
+
+172
+00:09:38,670 --> 00:09:41,470
+doesn't happen properly?
+
+173
+00:09:41,470 --> 00:09:44,750
+So this is a disorder called
+reactive attachment disorder.
+
+174
+00:09:44,750 --> 00:09:47,130
+It can happen in lots
+of different situations,
+
+175
+00:09:47,130 --> 00:09:48,710
+but it ended up
+happening quite a bit
+
+176
+00:09:48,710 --> 00:09:50,870
+in this particular situation.
+
+177
+00:09:50,870 --> 00:09:54,750
+I think probably in
+the 1990s and 2000s,
+
+178
+00:09:54,750 --> 00:09:58,150
+it was somewhat common for
+people like in the United States
+
+179
+00:09:58,150 --> 00:10:04,110
+to be adopting babies from
+Eastern Europe and Russia.
+
+180
+00:10:04,110 --> 00:10:07,750
+And in some cases, these kids
+were coming from orphanages,
+
+181
+00:10:07,750 --> 00:10:09,830
+so these are often coming
+from very poor areas
+
+182
+00:10:09,830 --> 00:10:11,750
+of these countries.
+
+183
+00:10:11,750 --> 00:10:16,390
+They had large orphanages
+where, again, kids
+
+184
+00:10:16,390 --> 00:10:19,990
+were basically living there.
+
+185
+00:10:19,990 --> 00:10:22,590
+Again, babies were living
+there with no parents.
+
+186
+00:10:22,590 --> 00:10:26,150
+I don't think that it was
+the intent of anybody running
+
+187
+00:10:26,150 --> 00:10:28,395
+the orphanage to
+mistreat the children,
+
+188
+00:10:28,395 --> 00:10:30,270
+but I think the main
+problem at the orphanage
+
+189
+00:10:30,270 --> 00:10:32,050
+was they just had too many kids.
+
+190
+00:10:32,050 --> 00:10:34,250
+They had not enough
+staff, too many children,
+
+191
+00:10:34,250 --> 00:10:37,750
+and now they have all these
+babies with no parents.
+
+192
+00:10:37,750 --> 00:10:42,727
+And so the babies often
+got neglected, not
+
+193
+00:10:42,727 --> 00:10:45,060
+on purpose, but just because
+there weren't enough people
+
+194
+00:10:45,060 --> 00:10:45,960
+to go around.
+
+195
+00:10:45,960 --> 00:10:49,080
+So they often spent long times
+just alone in their crib,
+
+196
+00:10:49,080 --> 00:10:50,340
+for instance.
+
+197
+00:10:50,340 --> 00:10:53,840
+So those kids were often offered
+for adoption around the world.
+
+198
+00:10:53,840 --> 00:10:56,260
+A lot of American parents
+adopted those kids.
+
+199
+00:10:56,260 --> 00:10:58,840
+And it's not saying that all
+those children had problems,
+
+200
+00:10:58,840 --> 00:11:03,580
+but it came up every so
+often that those kids would
+
+201
+00:11:03,580 --> 00:11:05,900
+have a reactive
+attachment disorder, which
+
+202
+00:11:05,900 --> 00:11:09,900
+meant that they never had a
+primary caregiver to bond with.
+
+203
+00:11:09,900 --> 00:11:12,960
+Yes, they were cared for by
+the workers of the orphanage,
+
+204
+00:11:12,960 --> 00:11:17,020
+but that's not like having a
+24/7 mother or father or other
+
+205
+00:11:17,020 --> 00:11:19,020
+full-time caregiver.
+
+206
+00:11:19,020 --> 00:11:21,020
+So they saw that
+these kids just hadn't
+
+207
+00:11:21,020 --> 00:11:24,220
+bonded to anybody in
+particular, such that when
+
+208
+00:11:24,220 --> 00:11:27,480
+the parents, the adoptive
+parents, brought the baby home,
+
+209
+00:11:27,480 --> 00:11:31,060
+they noticed that kid
+was super avoidant,
+
+210
+00:11:31,060 --> 00:11:33,060
+really were showing
+extreme versions
+
+211
+00:11:33,060 --> 00:11:34,560
+of that avoidant
+attachment style
+
+212
+00:11:34,560 --> 00:11:37,980
+I just-- they would push
+the caregivers away.
+
+213
+00:11:37,980 --> 00:11:39,840
+The parents might be
+very loving parents,
+
+214
+00:11:39,840 --> 00:11:41,560
+and they would do everything
+they could to say, well,
+
+215
+00:11:41,560 --> 00:11:43,057
+we want to bond with this baby.
+
+216
+00:11:43,057 --> 00:11:44,140
+We want to love this baby.
+
+217
+00:11:44,140 --> 00:11:47,180
+And the baby would just resist.
+
+218
+00:11:47,180 --> 00:11:50,400
+So that's symptomatic of
+reactive attachment disorder.
+
+219
+00:11:50,400 --> 00:11:51,980
+You can think of
+it, again, as they
+
+220
+00:11:51,980 --> 00:11:57,980
+miss this critical time for
+attachment and it didn't happen.
+
+221
+00:11:57,980 --> 00:11:59,880
+So now they're
+not able to do it.
+
+222
+00:12:02,790 --> 00:12:04,940
+So again, it's happening
+about that same time
+
+223
+00:12:04,940 --> 00:12:06,732
+that we know that
+there's a critical period
+
+224
+00:12:06,732 --> 00:12:10,900
+for socialization and
+language development.
+
+225
+00:12:10,900 --> 00:12:14,180
+The good news is that they have
+found a lot of good treatments
+
+226
+00:12:14,180 --> 00:12:17,420
+for these children, meaning
+they have developed some very
+
+227
+00:12:17,420 --> 00:12:21,700
+intensive treatments so that,
+if they realize that a child has
+
+228
+00:12:21,700 --> 00:12:26,300
+reactive attachment disorder,
+they can go in and aggressively
+
+229
+00:12:26,300 --> 00:12:28,020
+do some behavioral therapy.
+
+230
+00:12:28,020 --> 00:12:29,820
+And a lot of kids can
+get much, much better
+
+231
+00:12:29,820 --> 00:12:31,980
+and then have a really
+good relationship
+
+232
+00:12:31,980 --> 00:12:33,840
+with their adoptive parents.
+
+233
+00:12:33,840 --> 00:12:35,992
+But certainly that,
+again, I think
+
+234
+00:12:35,992 --> 00:12:37,700
+that if you were an
+adoptive parent, that
+
+235
+00:12:37,700 --> 00:12:40,047
+would be very scary
+and frightening to have
+
+236
+00:12:40,047 --> 00:12:42,380
+that situation, especially
+when you're just trying to do
+
+237
+00:12:42,380 --> 00:12:44,260
+the best for your new child.
+
+238
+00:12:44,260 --> 00:12:47,700
+OK, so this once again
+gives us an illustration
+
+239
+00:12:47,700 --> 00:12:50,380
+of the nature-nurture
+situation, which
+
+240
+00:12:50,380 --> 00:12:53,680
+is, can good parenting--
+for instance,
+
+241
+00:12:53,680 --> 00:12:55,900
+for these children,
+these adopted children,
+
+242
+00:12:55,900 --> 00:12:57,900
+can later good
+parenting help them
+
+243
+00:12:57,900 --> 00:13:00,200
+develop a healthy
+social interaction?
+
+244
+00:13:00,200 --> 00:13:01,460
+Absolutely.
+
+245
+00:13:01,460 --> 00:13:03,640
+But just like with
+language development,
+
+246
+00:13:03,640 --> 00:13:06,102
+if they miss that critical
+period for attachment,
+
+247
+00:13:06,102 --> 00:13:08,060
+they're probably never
+going to be the same kid
+
+248
+00:13:08,060 --> 00:13:10,580
+as they would have
+been if they had
+
+249
+00:13:10,580 --> 00:13:13,940
+gotten proper bonding
+with a caregiver when
+
+250
+00:13:13,940 --> 00:13:15,360
+they were younger.
+
+251
+00:13:18,140 --> 00:13:21,720
+So there's an example
+of attachment disorder.
+
+252
+00:13:24,738 --> 00:13:26,780
+The last thing we want to
+look at in this section
+
+253
+00:13:26,780 --> 00:13:29,478
+is attachment is going to
+interact with another really
+
+254
+00:13:29,478 --> 00:13:31,020
+important factor
+here, meaning what's
+
+255
+00:13:31,020 --> 00:13:32,620
+going on with the parents.
+
+256
+00:13:32,620 --> 00:13:36,580
+So we've been looking at it from
+the perspective of the baby.
+
+257
+00:13:36,580 --> 00:13:38,400
+What am I looking for?
+
+258
+00:13:38,400 --> 00:13:41,280
+So for instance, like what
+do I need from my caregiver?
+
+259
+00:13:41,280 --> 00:13:42,980
+How do I attach to my caregiver?
+
+260
+00:13:42,980 --> 00:13:45,300
+But attachment
+patterns are also going
+
+261
+00:13:45,300 --> 00:13:48,540
+to be very interactive
+with how the parent is
+
+262
+00:13:48,540 --> 00:13:49,940
+doing their parenting.
+
+263
+00:13:49,940 --> 00:13:52,620
+What kind of caregiving
+are they doing?
+
+264
+00:13:52,620 --> 00:13:56,220
+And that's really will influence
+the child's development.
+
+265
+00:13:56,220 --> 00:13:59,540
+OK, so psychologists
+who study parenting
+
+266
+00:13:59,540 --> 00:14:05,220
+have identified four
+types of parenting styles
+
+267
+00:14:05,220 --> 00:14:06,865
+that parents seem to exhibit.
+
+268
+00:14:06,865 --> 00:14:08,740
+And again, this could
+be a mother or a father
+
+269
+00:14:08,740 --> 00:14:11,100
+or another type of caregiver.
+
+270
+00:14:11,100 --> 00:14:16,620
+So they measure parenting styles
+on two different dimensions.
+
+271
+00:14:16,620 --> 00:14:19,000
+We're going to look at
+behavioral regulation,
+
+272
+00:14:19,000 --> 00:14:21,280
+and then we're also going
+to look at parental support.
+
+273
+00:14:25,780 --> 00:14:29,740
+So once again, we've got one
+of these 2 by 2 matrices.
+
+274
+00:14:29,740 --> 00:14:35,560
+So let's just look
+at the vertical axis.
+
+275
+00:14:35,560 --> 00:14:41,000
+That's the behavioral regulation
+access, that first dimension.
+
+276
+00:14:41,000 --> 00:14:44,100
+It also, on this diagram, if
+you look at the vertical line,
+
+277
+00:14:44,100 --> 00:14:46,780
+it says behavioral control.
+
+278
+00:14:46,780 --> 00:14:48,340
+Same idea.
+
+279
+00:14:48,340 --> 00:14:51,820
+So highs at the top,
+lows at the bottom.
+
+280
+00:14:51,820 --> 00:14:55,180
+Basically behavioral regulation
+or behavioral control
+
+281
+00:14:55,180 --> 00:15:00,220
+is really looking at
+how much do parents
+
+282
+00:15:00,220 --> 00:15:03,800
+put rules and regulations
+onto the children.
+
+283
+00:15:03,800 --> 00:15:06,500
+So a high behavioral
+regulation parent
+
+284
+00:15:06,500 --> 00:15:08,920
+would be one of those
+who's very strict.
+
+285
+00:15:08,920 --> 00:15:12,380
+You have to come home
+directly home from school.
+
+286
+00:15:12,380 --> 00:15:14,563
+And if you want to
+go visit a friend,
+
+287
+00:15:14,563 --> 00:15:15,980
+you have to tell
+me ahead of time,
+
+288
+00:15:15,980 --> 00:15:17,480
+and you have to schedule it in.
+
+289
+00:15:17,480 --> 00:15:19,400
+And we're eating
+at 5:30 on the dot.
+
+290
+00:15:19,400 --> 00:15:20,540
+You have to be there.
+
+291
+00:15:20,540 --> 00:15:22,760
+And no candy today.
+
+292
+00:15:22,760 --> 00:15:27,140
+And they might be very, very
+rigid with their regulations
+
+293
+00:15:27,140 --> 00:15:29,820
+and have lots of rules
+for their children.
+
+294
+00:15:29,820 --> 00:15:34,260
+Then at the low end, it would
+be a very open parent who might
+
+295
+00:15:34,260 --> 00:15:36,320
+just say, do whatever you want.
+
+296
+00:15:36,320 --> 00:15:38,840
+[LAUGHS] No rules,
+no regulations.
+
+297
+00:15:38,840 --> 00:15:41,580
+You're free, go free ranging.
+
+298
+00:15:41,580 --> 00:15:43,118
+You can do what you like.
+
+299
+00:15:43,118 --> 00:15:45,160
+And then of course, again,
+everything in between.
+
+300
+00:15:45,160 --> 00:15:46,720
+So it's not just two extremes.
+
+301
+00:15:46,720 --> 00:15:48,700
+We would measure
+parents on where
+
+302
+00:15:48,700 --> 00:15:50,860
+they fall on that continuum.
+
+303
+00:15:50,860 --> 00:15:52,500
+Does that make sense?
+
+304
+00:15:52,500 --> 00:15:53,000
+OK.
+
+305
+00:15:53,000 --> 00:15:55,380
+On the horizontal
+axis, now, that
+
+306
+00:15:55,380 --> 00:16:01,100
+is the other dimension,
+parental support.
+
+307
+00:16:01,100 --> 00:16:05,140
+It's very close in idea to
+that idea of emotional warmth
+
+308
+00:16:05,140 --> 00:16:07,100
+or emotional coldness.
+
+309
+00:16:07,100 --> 00:16:11,340
+So it says low on the
+left, high on the right
+
+310
+00:16:11,340 --> 00:16:15,260
+So a parent who is high
+on parental support
+
+311
+00:16:15,260 --> 00:16:18,780
+would be a very, very
+emotionally warm parent,
+
+312
+00:16:18,780 --> 00:16:21,980
+a very supportive parent.
+
+313
+00:16:21,980 --> 00:16:25,200
+I support you in your choices,
+I support you in what you do.
+
+314
+00:16:25,200 --> 00:16:25,900
+I back you.
+
+315
+00:16:25,900 --> 00:16:29,660
+I've got your back.
+
+316
+00:16:29,660 --> 00:16:33,200
+A low parental support parent
+would be not doing those things.
+
+317
+00:16:33,200 --> 00:16:34,520
+I don't support your choices.
+
+318
+00:16:34,520 --> 00:16:35,740
+I don't want you to do this.
+
+319
+00:16:35,740 --> 00:16:39,780
+I disagree with you.
+
+320
+00:16:39,780 --> 00:16:41,840
+So that's the other dimension.
+
+321
+00:16:41,840 --> 00:16:43,860
+So putting those two
+together, then we
+
+322
+00:16:43,860 --> 00:16:46,580
+get these four different
+parenting styles, so
+
+323
+00:16:46,580 --> 00:16:48,060
+let's start with
+the upper left one
+
+324
+00:16:48,060 --> 00:16:51,580
+the authoritarian
+parenting style.
+
+325
+00:16:51,580 --> 00:16:56,140
+So we can see that that's high
+on behavioral regulation, lots
+
+326
+00:16:56,140 --> 00:17:00,860
+of rules and regulations,
+but low on parental support.
+
+327
+00:17:00,860 --> 00:17:03,320
+I'm not very warm
+towards my child.
+
+328
+00:17:03,320 --> 00:17:05,180
+So I think the
+word cloud helps us
+
+329
+00:17:05,180 --> 00:17:08,520
+understand what an authoritarian
+parent would be like.
+
+330
+00:17:08,520 --> 00:17:11,099
+And I think the word
+itself might remind you
+
+331
+00:17:11,099 --> 00:17:13,140
+like an authoritarian leader.
+
+332
+00:17:13,140 --> 00:17:14,780
+OK, so look at the word cloud.
+
+333
+00:17:14,780 --> 00:17:17,099
+Punishment, autocratic,
+obedience, rigid,
+
+334
+00:17:17,099 --> 00:17:21,200
+because I said so,
+structure, I'm the boss.
+
+335
+00:17:21,200 --> 00:17:23,460
+So again, very rigid.
+
+336
+00:17:23,460 --> 00:17:25,812
+The rules are the rules,
+and you have to obey me.
+
+337
+00:17:25,812 --> 00:17:26,520
+You're the child.
+
+338
+00:17:26,520 --> 00:17:27,079
+I'm the parent.
+
+339
+00:17:27,079 --> 00:17:27,720
+I'm in charge.
+
+340
+00:17:27,720 --> 00:17:28,860
+You're not.
+
+341
+00:17:28,860 --> 00:17:32,200
+And I'm not going to express
+a lot of warmth towards you.
+
+342
+00:17:32,200 --> 00:17:34,850
+Again, everybody's going to
+have a continuum in terms
+
+343
+00:17:34,850 --> 00:17:39,610
+of how high or low they
+are on those things.
+
+344
+00:17:39,610 --> 00:17:44,010
+So does that first
+style make sense?
+
+345
+00:17:44,010 --> 00:17:45,310
+OK, let's go around.
+
+346
+00:17:45,310 --> 00:17:46,610
+We're going to go-- what?
+
+347
+00:17:46,610 --> 00:17:48,090
+Counterclockwise.
+
+348
+00:17:48,090 --> 00:17:51,510
+So let's look at the
+bottom left next.
+
+349
+00:17:51,510 --> 00:17:53,410
+Uninvolved OK.
+
+350
+00:17:53,410 --> 00:17:55,650
+So now here's a
+parent who is again
+
+351
+00:17:55,650 --> 00:17:57,970
+I think the names of
+the styles give you
+
+352
+00:17:57,970 --> 00:18:00,090
+a good idea of what's going on.
+
+353
+00:18:00,090 --> 00:18:01,730
+Low behavioral regulation.
+
+354
+00:18:01,730 --> 00:18:04,890
+I don't put a lot of
+rules and regulations
+
+355
+00:18:04,890 --> 00:18:06,110
+and structure on my child.
+
+356
+00:18:06,110 --> 00:18:07,790
+I let them do
+whatever they want,
+
+357
+00:18:07,790 --> 00:18:11,130
+but I also don't give them
+a lot of support either.
+
+358
+00:18:11,130 --> 00:18:14,270
+So you can see it says distance,
+uninterested, neglectful,
+
+359
+00:18:14,270 --> 00:18:15,810
+absent, passive.
+
+360
+00:18:15,810 --> 00:18:16,670
+Go do what you want.
+
+361
+00:18:16,670 --> 00:18:17,170
+Go ahead.
+
+362
+00:18:17,170 --> 00:18:17,933
+Go play outside.
+
+363
+00:18:17,933 --> 00:18:18,850
+I'm just going to go--
+
+364
+00:18:18,850 --> 00:18:19,910
+I'm going to go to work.
+
+365
+00:18:19,910 --> 00:18:20,630
+See you later.
+
+366
+00:18:20,630 --> 00:18:23,170
+See you in eight hours.
+
+367
+00:18:23,170 --> 00:18:26,250
+They're just not really involved
+in their children's lives,
+
+368
+00:18:26,250 --> 00:18:27,770
+even though the kids can--
+
+369
+00:18:27,770 --> 00:18:31,170
+free to do what they want to.
+
+370
+00:18:31,170 --> 00:18:35,230
+If we go to the bottom
+right, the permissive style.
+
+371
+00:18:35,230 --> 00:18:38,130
+Now that's a parent
+who is very also
+
+372
+00:18:38,130 --> 00:18:39,690
+low on behavioral
+regulation, not
+
+373
+00:18:39,690 --> 00:18:43,690
+a lot of rules and structure,
+but they're very emotionally
+
+374
+00:18:43,690 --> 00:18:45,930
+warm and supportive.
+
+375
+00:18:45,930 --> 00:18:50,030
+You can choose to do what you
+want, but again, I'm with you.
+
+376
+00:18:50,030 --> 00:18:51,150
+I'm here for you.
+
+377
+00:18:51,150 --> 00:18:52,230
+I support you.
+
+378
+00:18:55,730 --> 00:18:57,650
+I'm here to back you up.
+
+379
+00:18:57,650 --> 00:19:00,090
+So the word cloud
+here says things
+
+380
+00:19:00,090 --> 00:19:04,530
+like you're the boss, no
+guidelines, non-directive.
+
+381
+00:19:04,530 --> 00:19:06,110
+Maybe they're overinvolved.
+
+382
+00:19:06,110 --> 00:19:08,870
+I think they're just like, I
+really care about my child,
+
+383
+00:19:08,870 --> 00:19:11,570
+but I'm just very
+open-ended with them.
+
+384
+00:19:11,570 --> 00:19:12,330
+Indulgent.
+
+385
+00:19:12,330 --> 00:19:17,090
+I think that's a good word here.
+
+386
+00:19:17,090 --> 00:19:19,850
+Again, the parent who just
+gives their kid everything,
+
+387
+00:19:19,850 --> 00:19:22,690
+just like you ask
+for it, you get it.
+
+388
+00:19:22,690 --> 00:19:24,450
+And then finally
+on the upper right
+
+389
+00:19:24,450 --> 00:19:27,830
+is the authoritative
+parenting style.
+
+390
+00:19:27,830 --> 00:19:29,930
+So now that is high on
+behavioral regulation.
+
+391
+00:19:29,930 --> 00:19:31,517
+I'm going to give you structure.
+
+392
+00:19:31,517 --> 00:19:33,350
+I'm going to give you
+rules and regulations,
+
+393
+00:19:33,350 --> 00:19:37,030
+but I'm also going to be very
+highly supportive of you.
+
+394
+00:19:37,030 --> 00:19:39,830
+I'm going to be very emotionally
+warm and back you up.
+
+395
+00:19:39,830 --> 00:19:41,650
+So now you can see
+the word cloud says
+
+396
+00:19:41,650 --> 00:19:45,130
+things like enabling,
+supportive, flexible,
+
+397
+00:19:45,130 --> 00:19:50,170
+democratic, standards,
+guidelines, self regulations.
+
+398
+00:19:50,170 --> 00:19:52,370
+So I'm going to
+give you rules, kid.
+
+399
+00:19:52,370 --> 00:19:53,870
+You're going to
+have some structure.
+
+400
+00:19:53,870 --> 00:19:57,290
+But again, I'm here for you,
+and I'm here to support you.
+
+401
+00:19:57,290 --> 00:20:00,490
+That would be the
+authoritative style.
+
+402
+00:20:00,490 --> 00:20:03,330
+And research on
+parenting styles says
+
+403
+00:20:03,330 --> 00:20:06,810
+one of the most effective
+parenting styles
+
+404
+00:20:06,810 --> 00:20:09,070
+is this last one
+we're talking about.
+
+405
+00:20:09,070 --> 00:20:12,250
+Again, for the most part,
+again, kids need some structure.
+
+406
+00:20:12,250 --> 00:20:13,350
+They need some guidelines.
+
+407
+00:20:13,350 --> 00:20:13,933
+They're young.
+
+408
+00:20:13,933 --> 00:20:15,690
+They don't know what
+they're doing yet.
+
+409
+00:20:15,690 --> 00:20:17,883
+So giving structure
+isn't good or bad.
+
+410
+00:20:17,883 --> 00:20:20,050
+But here, it's like, well,
+let's give some structure
+
+411
+00:20:20,050 --> 00:20:22,050
+but also be very, very
+supportive of them
+
+412
+00:20:22,050 --> 00:20:25,890
+while they're going through
+their early life and later life.
+
+413
+00:20:25,890 --> 00:20:29,970
+And that's an
+authoritative style.
+
+414
+00:20:29,970 --> 00:20:33,830
+So any questions about these
+different parenting styles?
+
+415
+00:20:37,050 --> 00:20:40,250
+OK, so now we're going to switch
+over into our second development
+
+416
+00:20:40,250 --> 00:20:41,490
+section.
+
+417
+00:20:41,490 --> 00:20:43,590
+Let me just get
+over there quickly.
+
+418
+00:20:52,370 --> 00:20:54,370
+We actually are
+going to continue
+
+419
+00:20:54,370 --> 00:20:57,450
+to look at some other aspects of
+social and emotional development
+
+420
+00:20:57,450 --> 00:20:58,750
+during infancy and childhood.
+
+421
+00:20:58,750 --> 00:21:02,410
+So again, there's lots and lots
+of research on younger children.
+
+422
+00:21:02,410 --> 00:21:05,170
+So let's look at some other
+aspects of social and emotional
+
+423
+00:21:05,170 --> 00:21:07,490
+development in younger kids.
+
+424
+00:21:07,490 --> 00:21:10,810
+We're going to look at some
+examples of gender role
+
+425
+00:21:10,810 --> 00:21:13,090
+development.
+
+426
+00:21:13,090 --> 00:21:14,970
+We're going to look at
+another stage theory,
+
+427
+00:21:14,970 --> 00:21:17,830
+looking at how kids develop
+a sense of morality.
+
+428
+00:21:22,610 --> 00:21:25,110
+And then during the second
+part of this section,
+
+429
+00:21:25,110 --> 00:21:29,190
+we will touch on some of the
+other points in the lifespan.
+
+430
+00:21:29,190 --> 00:21:31,930
+So we'll look a little bit about
+what we know about development
+
+431
+00:21:31,930 --> 00:21:35,850
+during adolescence,
+adulthood, and then aging
+
+432
+00:21:35,850 --> 00:21:37,430
+and late adulthood issues.
+
+433
+00:21:44,490 --> 00:21:46,858
+So again, just to remind
+us where we're at.
+
+434
+00:21:46,858 --> 00:21:48,650
+So we're still going
+to talk about-- if you
+
+435
+00:21:48,650 --> 00:21:50,110
+look at the top
+of the next slide,
+
+436
+00:21:50,110 --> 00:21:52,630
+we're still talking about social
+and emotional development.
+
+437
+00:21:52,630 --> 00:21:54,880
+Now we want to look at the
+issues surrounding-- again,
+
+438
+00:21:54,880 --> 00:21:56,890
+we're still talking
+about younger kids here.
+
+439
+00:21:56,890 --> 00:22:01,450
+We want to look at, how do kids
+understand or develop in terms
+
+440
+00:22:01,450 --> 00:22:03,930
+of delay of gratification?
+
+441
+00:22:03,930 --> 00:22:07,210
+So that is really talking
+about your ability
+
+442
+00:22:07,210 --> 00:22:11,330
+to control your impulses.
+
+443
+00:22:11,330 --> 00:22:14,270
+Again, can I resist getting
+something in the moment?
+
+444
+00:22:14,270 --> 00:22:20,970
+Can I wait for to
+get a reward later?
+
+445
+00:22:20,970 --> 00:22:23,570
+Do I have to have
+everything right now?
+
+446
+00:22:23,570 --> 00:22:28,070
+So we know that kids don't have
+that ability from the get-go.
+
+447
+00:22:28,070 --> 00:22:29,390
+They need to develop that.
+
+448
+00:22:29,390 --> 00:22:31,970
+Certainly, you can argue that
+many adults don't necessarily
+
+449
+00:22:31,970 --> 00:22:37,490
+have a great set of impulse
+control techniques either.
+
+450
+00:22:37,490 --> 00:22:40,490
+But a researcher named
+Walter Mischel developed
+
+451
+00:22:40,490 --> 00:22:42,910
+a really neat test, really
+neat and elegant, meaning
+
+452
+00:22:42,910 --> 00:22:45,450
+it's a very simple
+test of, let's look
+
+453
+00:22:45,450 --> 00:22:49,010
+at what kinds of
+abilities young kids have
+
+454
+00:22:49,010 --> 00:22:50,770
+in terms of impulse control.
+
+455
+00:22:50,770 --> 00:22:54,670
+And that's something that's been
+dubbed the Marshmallow Test.
+
+456
+00:22:54,670 --> 00:22:57,570
+Just out of curiosity, has
+anybody heard of that before?
+
+457
+00:22:57,570 --> 00:22:58,150
+Yeah, OK.
+
+458
+00:22:58,150 --> 00:22:59,530
+Some of you guys have.
+
+459
+00:22:59,530 --> 00:23:02,390
+OK, so here's the basic idea.
+
+460
+00:23:02,390 --> 00:23:04,530
+You're going to see a
+younger child that-- kids
+
+461
+00:23:04,530 --> 00:23:05,950
+are going to range in age.
+
+462
+00:23:05,950 --> 00:23:09,202
+I think there's some real little
+kids at the end, like maybe two,
+
+463
+00:23:09,202 --> 00:23:11,410
+but I think there's probably
+kids four, five, and six
+
+464
+00:23:11,410 --> 00:23:12,250
+as well.
+
+465
+00:23:12,250 --> 00:23:14,930
+So the little kid is going to
+get seated at a table in the lab
+
+466
+00:23:14,930 --> 00:23:15,950
+room, the lab.
+
+467
+00:23:15,950 --> 00:23:17,610
+The researcher is
+going to come in
+
+468
+00:23:17,610 --> 00:23:19,830
+and basically say, OK,
+kid, here's the deal.
+
+469
+00:23:19,830 --> 00:23:23,010
+[LAUGHS] She's going to plop
+a plate in front of the kid
+
+470
+00:23:23,010 --> 00:23:25,690
+with a marshmallow on it, and
+said, OK, here's a marshmallow.
+
+471
+00:23:25,690 --> 00:23:27,950
+You just need to decide
+what you want to do.
+
+472
+00:23:27,950 --> 00:23:30,510
+You can have this marshmallow
+right now if you want to.
+
+473
+00:23:30,510 --> 00:23:32,010
+You can eat it.
+
+474
+00:23:32,010 --> 00:23:34,330
+I actually have to
+leave for a second.
+
+475
+00:23:34,330 --> 00:23:37,530
+If you can wait till
+I get back, I'll
+
+476
+00:23:37,530 --> 00:23:41,090
+bring you a second marshmallow,
+and then you can have two.
+
+477
+00:23:41,090 --> 00:23:45,250
+So the kid's
+decision is basically
+
+478
+00:23:45,250 --> 00:23:48,490
+eat the single marshmallow
+now, or if I can put that off
+
+479
+00:23:48,490 --> 00:23:50,990
+for a little bit, then I'll get
+two marshmallows in the end.
+
+480
+00:23:50,990 --> 00:23:53,410
+I can get paid bigger.
+
+481
+00:23:53,410 --> 00:23:54,630
+Does that make sense?
+
+482
+00:23:54,630 --> 00:23:55,250
+OK.
+
+483
+00:23:55,250 --> 00:23:58,030
+So let's take a look
+at how this test works.
+
+484
+00:23:58,030 --> 00:24:01,370
+And again, you're going to
+see kids a variety of ages
+
+485
+00:24:01,370 --> 00:24:03,996
+doing this test.
+
+486
+00:24:03,996 --> 00:24:06,461
+[VIDEO PLAYBACK]
+
+487
+00:24:23,223 --> 00:24:26,674
+[UPBEAT MUSIC]
+
+488
+00:24:28,646 --> 00:24:32,097
+[SILLY MUSIC]
+
+489
+00:24:32,097 --> 00:24:34,720
+- OK, sit in that chair.
+
+490
+00:24:34,720 --> 00:24:36,000
+All right, here's the deal.
+
+491
+00:24:36,000 --> 00:24:37,960
+Marshmallow for you.
+
+492
+00:24:37,960 --> 00:24:39,840
+You can either wait,
+and I'll give you
+
+493
+00:24:39,840 --> 00:24:43,240
+another one if you wait,
+or you can eat it now.
+
+494
+00:24:43,240 --> 00:24:45,680
+When I come back, I'll
+give you another one
+
+495
+00:24:45,680 --> 00:24:46,680
+so then you'll have two.
+
+496
+00:24:46,680 --> 00:24:49,222
+But stay in here and stay in
+the chair until I come back, OK?
+
+497
+00:24:49,222 --> 00:24:50,220
+All right.
+
+498
+00:25:08,030 --> 00:25:10,280
+I'm going to go do something,
+and then I'll come back.
+
+499
+00:25:10,280 --> 00:25:13,480
+- It smells yummy.
+
+500
+00:25:13,480 --> 00:25:15,580
+- Oh, it smells really good.
+
+501
+00:25:37,992 --> 00:25:41,478
+[CLICKING TONGUE]
+
+502
+00:25:54,128 --> 00:25:55,420
+- All right, so it's up to you.
+
+503
+00:25:55,420 --> 00:25:57,500
+You can have it now,
+or you can wait.
+
+504
+00:25:57,500 --> 00:25:58,000
+OK?
+
+505
+00:26:03,240 --> 00:26:04,120
+I'll be back.
+
+506
+00:26:04,120 --> 00:26:06,720
+Stay in the chair, OK?
+
+507
+00:26:06,720 --> 00:26:07,300
+OK.
+
+508
+00:26:48,554 --> 00:26:52,033
+[LAUGHS]
+
+509
+00:26:54,560 --> 00:26:55,980
+All right, so I'm
+going to leave,
+
+510
+00:26:55,980 --> 00:26:57,147
+and then I'll come back, OK?
+
+511
+00:26:57,147 --> 00:26:59,480
+So you can either eat it
+right now, or you can wait.
+
+512
+00:26:59,480 --> 00:27:01,160
+Either way, OK?
+
+513
+00:27:01,160 --> 00:27:01,660
+OK.
+
+514
+00:27:01,660 --> 00:27:05,118
+[LAUGHTER]
+
+515
+00:27:14,000 --> 00:27:16,072
+How'd you do?
+
+516
+00:27:16,072 --> 00:27:17,800
+Did you do good?
+
+517
+00:27:17,800 --> 00:27:19,120
+You did?
+
+518
+00:27:19,120 --> 00:27:20,720
+You wouldn't eat it, didn't you?
+
+519
+00:27:20,720 --> 00:27:21,240
+Yeah.
+
+520
+00:27:21,240 --> 00:27:22,880
+So I told you I'd
+give you another one.
+
+521
+00:27:22,880 --> 00:27:25,360
+OK, now you can have both.
+
+522
+00:27:25,360 --> 00:27:27,968
+You can eat them.
+
+523
+00:27:27,968 --> 00:27:31,440
+[LAUGHS]
+
+524
+00:27:37,392 --> 00:27:38,520
+[END PLAYBACK]
+
+525
+00:27:38,520 --> 00:27:40,020
+INSTRUCTOR: That's
+always a fun one.
+
+526
+00:27:40,020 --> 00:27:42,580
+OK, so there's the
+marshmallow test.
+
+527
+00:27:49,920 --> 00:27:52,060
+I've watched this more
+times than I can count.
+
+528
+00:27:52,060 --> 00:27:54,920
+And that little kid, the little
+red-haired girl at the very end,
+
+529
+00:27:54,920 --> 00:27:56,260
+still kills me every time.
+
+530
+00:27:56,260 --> 00:27:57,860
+She didn't even wait
+till she stopped talking.
+
+531
+00:27:57,860 --> 00:27:59,193
+She was like, I'm just going in.
+
+532
+00:27:59,193 --> 00:28:01,800
+[LAUGHS] OK, she's
+just super young.
+
+533
+00:28:01,800 --> 00:28:05,620
+So what have they noticed
+about impulse control?
+
+534
+00:28:05,620 --> 00:28:08,020
+Lots and lots of individual
+differences across children.
+
+535
+00:28:08,020 --> 00:28:10,263
+Some kids can really
+wait a long time.
+
+536
+00:28:10,263 --> 00:28:11,680
+Some kids can't
+because it's going
+
+537
+00:28:11,680 --> 00:28:15,040
+to vary a little bit by
+age as well, as you saw.
+
+538
+00:28:15,040 --> 00:28:17,200
+What I find interesting
+is these kids
+
+539
+00:28:17,200 --> 00:28:20,860
+are really trying, other
+than the two little girls.
+
+540
+00:28:20,860 --> 00:28:23,240
+I just think they just
+can't handle it yet.
+
+541
+00:28:23,240 --> 00:28:25,120
+What did you notice
+about behavior
+
+542
+00:28:25,120 --> 00:28:27,780
+of what the kids were doing
+to resist the marshmallow?
+
+543
+00:28:30,440 --> 00:28:32,740
+Any feedback there?
+
+544
+00:28:32,740 --> 00:28:34,320
+Yeah.
+
+545
+00:28:34,320 --> 00:28:36,560
+STUDENT: One of the kids
+wasn't even looking at it.
+
+546
+00:28:36,560 --> 00:28:38,680
+He was honestly--
+
+547
+00:28:38,680 --> 00:28:40,900
+INSTRUCTOR: Yeah, I think
+one kid actually did this.
+
+548
+00:28:43,860 --> 00:28:45,600
+I don't see anything.
+
+549
+00:28:45,600 --> 00:28:48,520
+In animal behavior, we
+actually: call that a look away.
+
+550
+00:28:48,520 --> 00:28:51,980
+And it can be a
+distraction technique,
+
+551
+00:28:51,980 --> 00:28:53,520
+but it also can
+be like something
+
+552
+00:28:53,520 --> 00:28:55,103
+is kind of bothering
+me, and I'm going
+
+553
+00:28:55,103 --> 00:28:56,420
+to pretend it doesn't exist.
+
+554
+00:28:56,420 --> 00:29:00,200
+[LAUGHS] I had a dog
+once who was actually
+
+555
+00:29:00,200 --> 00:29:04,120
+starting to have
+lessons herding sheep
+
+556
+00:29:04,120 --> 00:29:06,200
+because I have a herding breed.
+
+557
+00:29:06,200 --> 00:29:07,480
+I own herding breeds.
+
+558
+00:29:07,480 --> 00:29:11,140
+And we let him go.
+
+559
+00:29:11,140 --> 00:29:14,212
+There was a sheep in a
+pen, and we let him--
+
+560
+00:29:14,212 --> 00:29:15,420
+we put him in with the sheep.
+
+561
+00:29:15,420 --> 00:29:17,640
+He was on a leash because
+he'd never done it before.
+
+562
+00:29:17,640 --> 00:29:21,360
+And what we noticed was he
+went to the far end of the pen,
+
+563
+00:29:21,360 --> 00:29:24,508
+and he was like sniffing the
+ground, and he was turned away.
+
+564
+00:29:24,508 --> 00:29:26,300
+And I realized he was
+doing the same thing.
+
+565
+00:29:26,300 --> 00:29:27,920
+He was like, these
+are scary, and I'm
+
+566
+00:29:27,920 --> 00:29:29,780
+going to pretend that
+there's nothing here.
+
+567
+00:29:29,780 --> 00:29:32,128
+[LAUGHS] They don't exist.
+
+568
+00:29:32,128 --> 00:29:33,420
+And then he got the hang of it.
+
+569
+00:29:33,420 --> 00:29:37,260
+But that is a good distraction
+technique for some of the kids.
+
+570
+00:29:37,260 --> 00:29:40,420
+What else were the kids doing?
+
+571
+00:29:40,420 --> 00:29:40,920
+Yeah.
+
+572
+00:29:40,920 --> 00:29:41,826
+STUDENT: Tiny nips.
+
+573
+00:29:41,826 --> 00:29:42,790
+INSTRUCTOR: Yeah.
+
+574
+00:29:42,790 --> 00:29:45,540
+So, like, maybe I'll just
+taste it, and then leave it.
+
+575
+00:29:45,540 --> 00:29:48,960
+OK, what else?
+
+576
+00:29:48,960 --> 00:29:49,780
+Yeah, in the back.
+
+577
+00:29:49,780 --> 00:29:51,600
+STUDENT: Lots of dancing.
+
+578
+00:29:51,600 --> 00:29:53,980
+INSTRUCTOR: Yeah, just
+lots of movement, right?
+
+579
+00:29:53,980 --> 00:29:57,180
+Maybe I can-- like
+the pair of twin boys.
+
+580
+00:29:57,180 --> 00:30:01,680
+Let's just move in our chairs
+and keep ourselves busy.
+
+581
+00:30:01,680 --> 00:30:04,920
+They were hitting their
+faces or hitting their heads.
+
+582
+00:30:04,920 --> 00:30:06,860
+So I think, again, they're
+trying really hard,
+
+583
+00:30:06,860 --> 00:30:08,240
+but they're just trying
+to distract themselves
+
+584
+00:30:08,240 --> 00:30:10,400
+because they really want
+to eat that marshmallow.
+
+585
+00:30:10,400 --> 00:30:14,440
+One interesting thing
+that Mischel's lab found
+
+586
+00:30:14,440 --> 00:30:17,672
+was that they did some studies
+that were longitudinal.
+
+587
+00:30:17,672 --> 00:30:19,380
+So they tested kids
+when they were young,
+
+588
+00:30:19,380 --> 00:30:20,660
+like four, five, six.
+
+589
+00:30:20,660 --> 00:30:23,280
+And then they followed
+them as they got older.
+
+590
+00:30:23,280 --> 00:30:26,280
+And they found out that how the
+kids handled the marshmallow
+
+591
+00:30:26,280 --> 00:30:29,880
+test as younger children ended
+up being quite predictive of how
+
+592
+00:30:29,880 --> 00:30:33,000
+they handled impulse
+control as an adult.
+
+593
+00:30:33,000 --> 00:30:36,400
+So your impulse
+control earlier in age
+
+594
+00:30:36,400 --> 00:30:39,360
+seems to correlate with
+your adult behavior.
+
+595
+00:30:39,360 --> 00:30:44,920
+So that's learning all
+about impulse control.
+
+596
+00:30:44,920 --> 00:30:48,400
+Let's look at another aspect
+of social and emotional
+
+597
+00:30:48,400 --> 00:30:48,980
+development.
+
+598
+00:30:48,980 --> 00:30:50,840
+That's gender role development.
+
+599
+00:30:50,840 --> 00:30:54,400
+How do kids start learning
+what gender role they're
+
+600
+00:30:54,400 --> 00:30:56,300
+going to play in society?
+
+601
+00:30:59,750 --> 00:31:01,500
+Again, we can look at
+all aspects of that.
+
+602
+00:31:01,500 --> 00:31:03,625
+Again, we could spend a
+whole semester just talking
+
+603
+00:31:03,625 --> 00:31:05,960
+about that aspect of
+development, really.
+
+604
+00:31:05,960 --> 00:31:10,400
+But we're going to look at how
+gender stereotyping and toy play
+
+605
+00:31:10,400 --> 00:31:14,350
+play into kids' ideas of where
+they fit in the world in terms
+
+606
+00:31:14,350 --> 00:31:15,610
+of their gender roles.
+
+607
+00:31:18,190 --> 00:31:21,070
+OK.
+
+608
+00:31:21,070 --> 00:31:23,750
+With toy play, this is a
+really interesting question
+
+609
+00:31:23,750 --> 00:31:25,750
+because, in the
+surface of it, you
+
+610
+00:31:25,750 --> 00:31:30,050
+might think about what toys
+kids choose to play with.
+
+611
+00:31:30,050 --> 00:31:32,490
+Well, maybe that's a real
+just an environmental factor--
+
+612
+00:31:32,490 --> 00:31:36,190
+what toys are available, what
+their parents give them, what's
+
+613
+00:31:36,190 --> 00:31:38,190
+being advertised at the store.
+
+614
+00:31:38,190 --> 00:31:41,230
+But we actually know that there
+is actually some pretty strong
+
+615
+00:31:41,230 --> 00:31:46,710
+biological factors involved with
+gender roles in terms of toy
+
+616
+00:31:46,710 --> 00:31:50,690
+preferences for really
+young kids, meaning,
+
+617
+00:31:50,690 --> 00:31:53,270
+even when you look at kids
+who are really little,
+
+618
+00:31:53,270 --> 00:31:57,790
+12 to 18-month-old kids, they're
+already showing some sex-typed
+
+619
+00:31:57,790 --> 00:31:59,750
+toy preferences.
+
+620
+00:31:59,750 --> 00:32:02,830
+And by sex type, we're talking
+about what you think about
+
+621
+00:32:02,830 --> 00:32:05,290
+as stereotypical quote
+unquote "girl toys,"
+
+622
+00:32:05,290 --> 00:32:08,390
+which would be things like
+dollhouses and dolls and plush
+
+623
+00:32:08,390 --> 00:32:13,030
+toys and things like
+maybe play kitchens,
+
+624
+00:32:13,030 --> 00:32:20,630
+and stereotypical quote unquote
+"boy toys," trucks, blocks,
+
+625
+00:32:20,630 --> 00:32:26,130
+things that manipulate spatial
+awareness, things like that.
+
+626
+00:32:26,130 --> 00:32:30,270
+So kids are already showing
+a pretty strong gender bias
+
+627
+00:32:30,270 --> 00:32:32,170
+preference for what
+they want to play with.
+
+628
+00:32:32,170 --> 00:32:33,170
+And again, you'd
+still say, well,
+
+629
+00:32:33,170 --> 00:32:35,030
+maybe that's the
+influence of their parents
+
+630
+00:32:35,030 --> 00:32:38,370
+or what was advertised
+at Target or whatever,
+
+631
+00:32:38,370 --> 00:32:40,610
+but let's continue
+to look at that.
+
+632
+00:32:40,610 --> 00:32:44,950
+But the next piece
+of information
+
+633
+00:32:44,950 --> 00:32:46,210
+is really interesting.
+
+634
+00:32:46,210 --> 00:32:49,870
+So what they did was they
+took young vervet monkeys.
+
+635
+00:32:49,870 --> 00:32:52,710
+They were a species of monkey
+that lives in East Africa.
+
+636
+00:32:52,710 --> 00:32:54,710
+And they gave these
+vervet monkeys
+
+637
+00:32:54,710 --> 00:32:57,590
+choices of those
+different kinds of toys.
+
+638
+00:32:57,590 --> 00:33:01,550
+And the male and the
+female vervet monkey kids
+
+639
+00:33:01,550 --> 00:33:04,950
+showed a sex type
+toy preference.
+
+640
+00:33:04,950 --> 00:33:07,950
+Vervet monkeys in the wild--
+again, these are wild monkeys.
+
+641
+00:33:07,950 --> 00:33:09,530
+They don't have toys.
+
+642
+00:33:09,530 --> 00:33:12,310
+[LAUGHS] How do they know
+what's advertised at Target
+
+643
+00:33:12,310 --> 00:33:14,607
+or what their parents
+grew up with or something?
+
+644
+00:33:14,607 --> 00:33:16,190
+They have none of
+that, and they still
+
+645
+00:33:16,190 --> 00:33:19,930
+show this bias towards the
+toys they chose to play with.
+
+646
+00:33:19,930 --> 00:33:22,150
+So that's really interesting.
+
+647
+00:33:22,150 --> 00:33:24,790
+We know across the board,
+across all different kinds
+
+648
+00:33:24,790 --> 00:33:29,750
+of species, humans, monkeys,
+dogs, all different kinds
+
+649
+00:33:29,750 --> 00:33:32,318
+of social animals that
+rough and tumble play--
+
+650
+00:33:32,318 --> 00:33:34,110
+and that's the kind of
+play where you might
+
+651
+00:33:34,110 --> 00:33:35,848
+get on the ground and wrestle.
+
+652
+00:33:35,848 --> 00:33:38,390
+Maybe you're wrestling with dad
+or wrestling with your sister
+
+653
+00:33:38,390 --> 00:33:39,990
+or something like that.
+
+654
+00:33:39,990 --> 00:33:45,390
+Rough and tumble play occurs in
+many children, boys and girls,
+
+655
+00:33:45,390 --> 00:33:49,730
+but it's much more prevalent
+in boys than in girls.
+
+656
+00:33:49,730 --> 00:33:51,590
+So there's a sex
+difference there.
+
+657
+00:33:51,590 --> 00:33:53,730
+And again, it occurs in
+tons of different species.
+
+658
+00:33:53,730 --> 00:33:55,350
+So it's always the same pattern.
+
+659
+00:33:55,350 --> 00:34:00,630
+Male youngsters do it much more
+often than female youngsters.
+
+660
+00:34:00,630 --> 00:34:03,830
+So all of that tells
+us that there maybe
+
+661
+00:34:03,830 --> 00:34:06,070
+is some biological
+component, some
+
+662
+00:34:06,070 --> 00:34:10,730
+hardwired component to some of
+these sex-biased preferences.
+
+663
+00:34:14,250 --> 00:34:17,750
+This isn't from a study, but
+I can tell you anecdotally
+
+664
+00:34:17,750 --> 00:34:18,892
+that I witnessed this.
+
+665
+00:34:18,892 --> 00:34:21,350
+My senior year of college, I
+was taking a child development
+
+666
+00:34:21,350 --> 00:34:21,889
+class.
+
+667
+00:34:21,889 --> 00:34:23,010
+Super interesting.
+
+668
+00:34:23,010 --> 00:34:24,949
+One thing that our
+class got to do
+
+669
+00:34:24,949 --> 00:34:29,130
+was we got to work with
+a local daycare center.
+
+670
+00:34:29,130 --> 00:34:30,008
+And we were doing--
+
+671
+00:34:30,008 --> 00:34:32,050
+I don't remember exactly
+what the assignment was,
+
+672
+00:34:32,050 --> 00:34:34,270
+but we had to do an
+observational study.
+
+673
+00:34:34,270 --> 00:34:36,070
+So I think we had to
+go down every week
+
+674
+00:34:36,070 --> 00:34:41,030
+and have a research question,
+and we'd watch the children.
+
+675
+00:34:41,030 --> 00:34:44,949
+And what I distinctly
+remember is seeing this group
+
+676
+00:34:44,949 --> 00:34:46,570
+of girls come in every day.
+
+677
+00:34:46,570 --> 00:34:52,110
+So these girls were
+probably like three,
+
+678
+00:34:52,110 --> 00:34:53,468
+and they were a little clique.
+
+679
+00:34:53,468 --> 00:34:55,010
+There was like three
+or four of them.
+
+680
+00:34:55,010 --> 00:34:59,230
+And this didn't deal with toys,
+but it dealt with sex typing.
+
+681
+00:34:59,230 --> 00:35:01,750
+So they were really
+young girls, and they
+
+682
+00:35:01,750 --> 00:35:02,890
+were only three years old.
+
+683
+00:35:02,890 --> 00:35:04,530
+They would come in
+and they would say,
+
+684
+00:35:04,530 --> 00:35:05,863
+oh, there's my friend and stuff.
+
+685
+00:35:05,863 --> 00:35:09,090
+But I remember one day, they
+had this argument or converse--
+
+686
+00:35:09,090 --> 00:35:11,465
+interesting conversation is--
+
+687
+00:35:11,465 --> 00:35:13,590
+I think every one of the
+girls in that little group
+
+688
+00:35:13,590 --> 00:35:17,110
+except for one was--
+often wore dresses.
+
+689
+00:35:17,110 --> 00:35:18,830
+And one day, one
+of their friends
+
+690
+00:35:18,830 --> 00:35:21,870
+came in not wearing a dress.
+
+691
+00:35:21,870 --> 00:35:22,730
+I'm old.
+
+692
+00:35:22,730 --> 00:35:23,710
+Not that old.
+
+693
+00:35:23,710 --> 00:35:26,950
+This is the late 1980s,
+so wearing a dress
+
+694
+00:35:26,950 --> 00:35:28,530
+wasn't necessarily the norm.
+
+695
+00:35:28,530 --> 00:35:31,570
+But they would all tend to
+be dolled up in dresses.
+
+696
+00:35:31,570 --> 00:35:34,370
+The one kid, the one girl
+came in not wearing a dress,
+
+697
+00:35:34,370 --> 00:35:38,590
+and the other girls
+berated her all day.
+
+698
+00:35:38,590 --> 00:35:40,010
+Well, that's not a girl.
+
+699
+00:35:40,010 --> 00:35:41,290
+You should be wearing a dress.
+
+700
+00:35:41,290 --> 00:35:42,850
+And they just made
+her feel terrible.
+
+701
+00:35:42,850 --> 00:35:43,933
+I was like, what the heck?
+
+702
+00:35:43,933 --> 00:35:45,590
+You're three.
+
+703
+00:35:45,590 --> 00:35:48,770
+So they had already picked up
+these really strong sex biases,
+
+704
+00:35:48,770 --> 00:35:51,670
+even at that age.
+
+705
+00:35:51,670 --> 00:35:54,070
+OK, let's look at
+a study that looks
+
+706
+00:35:54,070 --> 00:35:57,450
+at another biological basis,
+and that goes back to toy play.
+
+707
+00:35:57,450 --> 00:36:02,310
+And it looks at a genetic
+disorder called CAH.
+
+708
+00:36:02,310 --> 00:36:04,930
+So again, as it's
+been true before,
+
+709
+00:36:04,930 --> 00:36:08,090
+you don't need to remember
+what CAH stands for.
+
+710
+00:36:08,090 --> 00:36:12,610
+But it's a disorder known as
+congenital adrenal hyperplasia.
+
+711
+00:36:16,750 --> 00:36:19,310
+Essentially, what's
+happening with CAH
+
+712
+00:36:19,310 --> 00:36:26,430
+is that children have too
+much testosterone circulating.
+
+713
+00:36:26,430 --> 00:36:28,470
+So again, you can
+have this disorder
+
+714
+00:36:28,470 --> 00:36:30,870
+if you're a boy or a girl.
+
+715
+00:36:30,870 --> 00:36:33,895
+So what they did was they looked
+at kids who have this disorder,
+
+716
+00:36:33,895 --> 00:36:35,270
+and they're going
+to compare them
+
+717
+00:36:35,270 --> 00:36:37,350
+to kids without the disorder.
+
+718
+00:36:37,350 --> 00:36:40,990
+And they're going to
+look at their toy play.
+
+719
+00:36:40,990 --> 00:36:43,430
+So let's walk through this.
+
+720
+00:36:43,430 --> 00:36:46,710
+So let's look at the top graph.
+
+721
+00:36:46,710 --> 00:36:48,990
+So we've got four conditions.
+
+722
+00:36:48,990 --> 00:36:52,425
+The blue bar is girls
+who have that disorder,
+
+723
+00:36:52,425 --> 00:36:54,550
+so they're going to have
+high levels of circulating
+
+724
+00:36:54,550 --> 00:36:55,710
+testosterone.
+
+725
+00:36:55,710 --> 00:37:01,190
+Just FYI, again, females, female
+humans, female mammals, you
+
+726
+00:37:01,190 --> 00:37:02,408
+have some testosterone.
+
+727
+00:37:02,408 --> 00:37:03,450
+It's just not super high.
+
+728
+00:37:03,450 --> 00:37:06,600
+It's not as high as what
+a male child would have.
+
+729
+00:37:06,600 --> 00:37:08,120
+So you have natural
+testosterone,
+
+730
+00:37:08,120 --> 00:37:10,740
+but these girls are going to
+have extra high testosterone
+
+731
+00:37:10,740 --> 00:37:12,680
+because of their disorder.
+
+732
+00:37:12,680 --> 00:37:14,380
+So that's girls
+with this disorder.
+
+733
+00:37:14,380 --> 00:37:17,000
+And blue, the next bar,
+it says healthy girls.
+
+734
+00:37:17,000 --> 00:37:19,880
+But that's just girls
+without the disorder.
+
+735
+00:37:19,880 --> 00:37:23,480
+The next bar, the green one,
+is boys with the CAH disorder,
+
+736
+00:37:23,480 --> 00:37:26,160
+and then the purple
+bar is healthy boys,
+
+737
+00:37:26,160 --> 00:37:28,120
+boys without the disorder.
+
+738
+00:37:28,120 --> 00:37:29,960
+So the top graph, if
+you look at the top,
+
+739
+00:37:29,960 --> 00:37:32,100
+it says play with girls' toys.
+
+740
+00:37:32,100 --> 00:37:36,020
+So they gave them stereotypical
+girl toys to play with,
+
+741
+00:37:36,020 --> 00:37:38,060
+and then the y-axis
+is measuring what
+
+742
+00:37:38,060 --> 00:37:41,180
+percentage of time during
+the little lab study
+
+743
+00:37:41,180 --> 00:37:44,500
+did they play with
+those girly toys.
+
+744
+00:37:44,500 --> 00:37:47,420
+Stereotypical girl toys.
+
+745
+00:37:47,420 --> 00:37:50,820
+OK, so one thing that jumps out
+right away, I think you can see
+
+746
+00:37:50,820 --> 00:37:54,180
+is what's happening
+with the girls.
+
+747
+00:37:54,180 --> 00:37:56,740
+Healthy girls, meaning
+girls who don't have CAH
+
+748
+00:37:56,740 --> 00:38:00,680
+played a lot with the
+stereotypical girl toys.
+
+749
+00:38:00,680 --> 00:38:02,660
+That's the orange bar.
+
+750
+00:38:02,660 --> 00:38:05,460
+If you were a girl,
+though, and you have CAH,
+
+751
+00:38:05,460 --> 00:38:08,900
+that dropped your amount of time
+playing with the girls' toys
+
+752
+00:38:08,900 --> 00:38:09,400
+by a lot.
+
+753
+00:38:09,400 --> 00:38:12,577
+I mean, the blue
+bar is much lower.
+
+754
+00:38:12,577 --> 00:38:14,660
+And you can say, well,
+really, the only difference
+
+755
+00:38:14,660 --> 00:38:17,620
+between those girls is
+whether or not they have--
+
+756
+00:38:17,620 --> 00:38:19,620
+what levels of
+testosterone they have.
+
+757
+00:38:19,620 --> 00:38:22,860
+So this is showing
+this, just by--
+
+758
+00:38:22,860 --> 00:38:25,020
+it's likely that because
+of the high levels
+
+759
+00:38:25,020 --> 00:38:28,020
+of circulating
+testosterone is actually
+
+760
+00:38:28,020 --> 00:38:31,380
+leading to those girls
+in the blue group--
+
+761
+00:38:31,380 --> 00:38:35,140
+I have CAH-- not to be as
+interested in stereotypical girl
+
+762
+00:38:35,140 --> 00:38:37,680
+toys, which is
+pretty interesting.
+
+763
+00:38:37,680 --> 00:38:40,903
+If you compare what's
+the boys doing is, one,
+
+764
+00:38:40,903 --> 00:38:43,320
+you'll notice for the green
+and the purple bar on the top,
+
+765
+00:38:43,320 --> 00:38:44,505
+they're very low.
+
+766
+00:38:44,505 --> 00:38:46,380
+Boys in general weren't
+interested in playing
+
+767
+00:38:46,380 --> 00:38:47,660
+with the girl toys.
+
+768
+00:38:47,660 --> 00:38:50,180
+And there's no
+difference between boys
+
+769
+00:38:50,180 --> 00:38:52,480
+with CAH and without.
+
+770
+00:38:52,480 --> 00:38:56,180
+We've got high levels of
+testosterone no matter what--
+
+771
+00:38:56,180 --> 00:38:58,020
+I mean, compared to the girls.
+
+772
+00:38:58,020 --> 00:39:03,180
+And we're boys, we're just not
+super interested in those toys.
+
+773
+00:39:03,180 --> 00:39:05,000
+So does the top
+graph make sense?
+
+774
+00:39:05,000 --> 00:39:05,500
+OK.
+
+775
+00:39:05,500 --> 00:39:11,260
+So now the bottom graph
+shows when they gave the kids
+
+776
+00:39:11,260 --> 00:39:13,460
+stereotypical boy toys.
+
+777
+00:39:13,460 --> 00:39:15,900
+Otherwise, the graph
+is set up the same.
+
+778
+00:39:15,900 --> 00:39:18,580
+Now what's happening,
+if we look at the girls,
+
+779
+00:39:18,580 --> 00:39:20,220
+now we get the reverse effect.
+
+780
+00:39:20,220 --> 00:39:25,820
+So if you provide stereotypical
+boy toys, the girls with CAH
+
+781
+00:39:25,820 --> 00:39:27,760
+played with those toys a lot.
+
+782
+00:39:27,760 --> 00:39:29,780
+I have high levels
+of testosterone.
+
+783
+00:39:29,780 --> 00:39:32,700
+The healthy girls
+without CAH don't.
+
+784
+00:39:32,700 --> 00:39:35,020
+So again, their
+level of testosterone
+
+785
+00:39:35,020 --> 00:39:37,820
+is seeming to
+drive their choice.
+
+786
+00:39:37,820 --> 00:39:39,220
+A biological factor.
+
+787
+00:39:39,220 --> 00:39:43,180
+Now, again, if you
+look at the boys,
+
+788
+00:39:43,180 --> 00:39:46,060
+the green and purple bars
+are, again, very similar.
+
+789
+00:39:46,060 --> 00:39:48,380
+It's certainly true
+that a boy with CAH
+
+790
+00:39:48,380 --> 00:39:50,700
+has only has higher
+levels of testosterone
+
+791
+00:39:50,700 --> 00:39:53,500
+than a boy without CAH,
+but otherwise, again, we
+
+792
+00:39:53,500 --> 00:39:55,700
+already have a lot of
+testosterone in our system
+
+793
+00:39:55,700 --> 00:39:57,900
+because we're males.
+
+794
+00:39:57,900 --> 00:40:01,920
+So we are going to prefer
+playing with boy toys.
+
+795
+00:40:01,920 --> 00:40:03,920
+So the basic gender
+difference is coming out.
+
+796
+00:40:03,920 --> 00:40:06,295
+But then there's also this
+interesting difference, again,
+
+797
+00:40:06,295 --> 00:40:08,660
+for the girls, that the
+hormonal differences are also
+
+798
+00:40:08,660 --> 00:40:13,203
+causing vast changes in how much
+time they're interested in toys,
+
+799
+00:40:13,203 --> 00:40:14,620
+which you may not
+think that would
+
+800
+00:40:14,620 --> 00:40:18,220
+be related to biology at all.
+
+801
+00:40:18,220 --> 00:40:20,080
+Any questions about
+those results?
+
+802
+00:40:22,900 --> 00:40:25,620
+All right.
+
+803
+00:40:25,620 --> 00:40:31,940
+So what are some social factors
+playing into gender roles?
+
+804
+00:40:31,940 --> 00:40:35,100
+So does that mean that,
+again, your hormone level
+
+805
+00:40:35,100 --> 00:40:38,500
+or your assigned sex at birth--
+
+806
+00:40:38,500 --> 00:40:41,100
+is that completely driving
+my gender role completely?
+
+807
+00:40:41,100 --> 00:40:41,760
+Well, no.
+
+808
+00:40:41,760 --> 00:40:43,540
+They're certainly,
+again, getting back
+
+809
+00:40:43,540 --> 00:40:46,220
+to our nature-nurture
+issue, it's
+
+810
+00:40:46,220 --> 00:40:48,900
+always a mixture of some sort.
+
+811
+00:40:48,900 --> 00:40:51,700
+So are there lots of
+environmental influences
+
+812
+00:40:51,700 --> 00:40:53,720
+in your gender role development?
+
+813
+00:40:53,720 --> 00:40:54,380
+Sure.
+
+814
+00:40:54,380 --> 00:40:59,360
+Let's look at how environmental
+influences influence toy choice
+
+815
+00:40:59,360 --> 00:41:00,340
+and toy play.
+
+816
+00:41:00,340 --> 00:41:04,100
+In this case, our environmental
+influence is parents.
+
+817
+00:41:04,100 --> 00:41:06,920
+So this clip is also, I
+think, really fascinating.
+
+818
+00:41:06,920 --> 00:41:10,400
+So they're going to give these--
+aren't parents of these kids.
+
+819
+00:41:10,400 --> 00:41:13,460
+So they're going
+to show you adults
+
+820
+00:41:13,460 --> 00:41:17,020
+who are going to get to interact
+with kids with some toys.
+
+821
+00:41:17,020 --> 00:41:18,960
+The adults are not
+related to the kids.
+
+822
+00:41:18,960 --> 00:41:20,080
+They're strangers.
+
+823
+00:41:20,080 --> 00:41:23,000
+What they're going to do is
+they're going to take-- again,
+
+824
+00:41:23,000 --> 00:41:24,205
+they're young.
+
+825
+00:41:24,205 --> 00:41:26,080
+It looks like they're
+maybe about a year old.
+
+826
+00:41:26,080 --> 00:41:27,500
+They're babies.
+
+827
+00:41:27,500 --> 00:41:30,300
+And they're going to take boys
+and dress them up as girls,
+
+828
+00:41:30,300 --> 00:41:31,517
+and give them a girl name.
+
+829
+00:41:31,517 --> 00:41:34,100
+And they're going to take the
+girls and dress them up as boys,
+
+830
+00:41:34,100 --> 00:41:35,165
+and give them a boy name.
+
+831
+00:41:35,165 --> 00:41:36,540
+And the strangers,
+the adults who
+
+832
+00:41:36,540 --> 00:41:38,500
+are interacting with
+them don't know them,
+
+833
+00:41:38,500 --> 00:41:39,875
+so they're going
+to think they're
+
+834
+00:41:39,875 --> 00:41:42,440
+basically the opposite sex.
+
+835
+00:41:42,440 --> 00:41:44,940
+And then they're going to look
+at what types of interactions
+
+836
+00:41:44,940 --> 00:41:47,260
+do the adults have
+with the kids,
+
+837
+00:41:47,260 --> 00:41:52,056
+given what they think
+the kid's gender is.
+
+838
+00:41:52,056 --> 00:41:55,220
+[VIDEO PLAYBACK]
+
+839
+00:41:55,220 --> 00:41:57,360
+- We are here in the
+greatest city on Earth.
+
+840
+00:41:57,360 --> 00:41:59,280
+Get out there and walk around.
+
+841
+00:41:59,280 --> 00:42:00,240
+Don't wait.
+
+842
+00:42:00,240 --> 00:42:03,710
+[UPBEAT MUSIC]
+
+843
+00:42:38,360 --> 00:42:40,380
+[BABBLES]
+
+844
+00:42:40,380 --> 00:42:42,640
+- Look at this.
+
+845
+00:42:42,640 --> 00:42:43,140
+Look at it.
+
+846
+00:42:43,140 --> 00:42:44,440
+Would you like a dolly?
+
+847
+00:42:44,440 --> 00:42:45,720
+It's a girl dolly.
+
+848
+00:42:45,720 --> 00:42:46,980
+That's a good girl.
+
+849
+00:42:46,980 --> 00:42:50,060
+You're a good little
+girl, aren't you, Sophie?
+
+850
+00:42:50,060 --> 00:42:51,660
+Look, what does this say?
+
+851
+00:42:51,660 --> 00:42:53,540
+Sweet dreams.
+
+852
+00:42:53,540 --> 00:42:57,640
+Sweet dreams.
+
+853
+00:42:57,640 --> 00:42:59,940
+[JINGLING]
+
+854
+00:42:59,940 --> 00:43:02,760
+Ooh, look at this, Sophie.
+
+855
+00:43:02,760 --> 00:43:06,141
+[RATTLING]
+
+856
+00:43:10,460 --> 00:43:10,960
+Meow, meow.
+
+857
+00:43:10,960 --> 00:43:14,380
+Purr, purr.
+
+858
+00:43:14,380 --> 00:43:16,920
+I think she liked that
+pink dolly the best.
+
+859
+00:43:16,920 --> 00:43:19,960
+- If I were to tell you,
+actually that Sophie is Edward--
+
+860
+00:43:19,960 --> 00:43:21,060
+- Ah.
+
+861
+00:43:21,060 --> 00:43:22,240
+- Does that change anything?
+
+862
+00:43:22,240 --> 00:43:24,580
+- I maybe thought, oh,
+this is a little girl,
+
+863
+00:43:24,580 --> 00:43:27,120
+so I have to give her
+little girl things.
+
+864
+00:43:27,120 --> 00:43:28,660
+- Sala.
+
+865
+00:43:28,660 --> 00:43:30,180
+Sala.
+
+866
+00:43:30,180 --> 00:43:32,180
+Hello.
+
+867
+00:43:32,180 --> 00:43:33,460
+Hello.
+
+868
+00:43:33,460 --> 00:43:35,060
+Come on.
+
+869
+00:43:35,060 --> 00:43:36,080
+- What's this one?
+
+870
+00:43:36,080 --> 00:43:36,860
+[GASPS]
+
+871
+00:43:36,860 --> 00:43:38,260
+What's that one do?
+
+872
+00:43:38,260 --> 00:43:40,100
+Is that a robot.
+
+873
+00:43:40,100 --> 00:43:41,160
+What about this?
+
+874
+00:43:41,160 --> 00:43:41,660
+[GASPS]
+
+875
+00:43:41,660 --> 00:43:43,100
+You like that one.
+
+876
+00:43:43,100 --> 00:43:46,660
+What does this one do?
+
+877
+00:43:46,660 --> 00:43:48,246
+Oliver.
+
+878
+00:43:48,246 --> 00:43:48,980
+Oliver.
+
+879
+00:43:48,980 --> 00:43:52,600
+- You've gone for, you could
+say, boy toys for this boy.
+
+880
+00:43:52,600 --> 00:43:53,100
+- Possibly.
+
+881
+00:43:53,100 --> 00:43:54,250
+In my subconscious.
+
+882
+00:43:54,250 --> 00:43:57,710
+But for me, I was just going
+for what was around me,
+
+883
+00:43:57,710 --> 00:44:00,730
+but in fact, my subconscious
+was automatically
+
+884
+00:44:00,730 --> 00:44:02,130
+playing a trick on me.
+
+885
+00:44:02,130 --> 00:44:04,330
+- If I tell you that
+he is actually a girl--
+
+886
+00:44:04,330 --> 00:44:05,090
+- Really?
+
+887
+00:44:05,090 --> 00:44:06,650
+- Yes.
+
+888
+00:44:06,650 --> 00:44:07,850
+- Oh wow.
+
+889
+00:44:07,850 --> 00:44:09,650
+That's really interesting.
+
+890
+00:44:09,650 --> 00:44:12,150
+I suppose it's because
+of the stereotype.
+
+891
+00:44:12,150 --> 00:44:15,090
+- And then that changed your
+behavior towards the child.
+
+892
+00:44:15,090 --> 00:44:15,590
+- It did.
+
+893
+00:44:15,590 --> 00:44:18,250
+- And your behavior
+was quite directive.
+
+894
+00:44:18,250 --> 00:44:19,830
+- 1, 2, 3.
+
+895
+00:44:19,830 --> 00:44:21,810
+Ah.
+
+896
+00:44:21,810 --> 00:44:23,710
+Beep, beep, beep, beep, beep.
+
+897
+00:44:27,650 --> 00:44:29,030
+Can I see my robot?
+
+898
+00:44:29,030 --> 00:44:31,010
+[CLACKING]
+
+899
+00:44:31,010 --> 00:44:35,370
+- She's picked out the
+robot, car, puzzle game.
+
+900
+00:44:35,370 --> 00:44:38,450
+I think she's been much more
+physical in handling the child
+
+901
+00:44:38,450 --> 00:44:40,670
+than the other ones
+have been with girls.
+
+902
+00:44:40,670 --> 00:44:43,810
+[WHIMSICAL MUSIC]
+
+903
+00:44:47,150 --> 00:44:50,490
+- That really
+astounded me because I
+
+904
+00:44:50,490 --> 00:44:53,790
+thought that I was somebody
+that had a really open mind.
+
+905
+00:44:53,790 --> 00:44:55,250
+- Surprise.
+
+906
+00:44:55,250 --> 00:44:58,090
+So I automatically went
+for the pink fluffy toy
+
+907
+00:44:58,090 --> 00:45:01,570
+because they said it was a
+girl, so I was stereotyping.
+
+908
+00:45:01,570 --> 00:45:04,410
+- I've always thought I was
+rather more open-minded than
+
+909
+00:45:04,410 --> 00:45:04,910
+that.
+
+910
+00:45:04,910 --> 00:45:07,470
+And I would think, these
+are children's toys,
+
+911
+00:45:07,470 --> 00:45:08,590
+whatever the gender.
+
+912
+00:45:08,590 --> 00:45:11,590
+- It will make me think
+next time I'm with a child,
+
+913
+00:45:11,590 --> 00:45:14,890
+so like my niece and my nephew,
+to make sure that I am actually
+
+914
+00:45:14,890 --> 00:45:18,890
+being fair and equal
+with all of them,
+
+915
+00:45:18,890 --> 00:45:21,050
+and just giving each
+child an opportunity
+
+916
+00:45:21,050 --> 00:45:22,550
+to just be whoever they are.
+
+917
+00:45:22,550 --> 00:45:23,385
+[END PLAYBACK]
+
+918
+00:45:23,385 --> 00:45:24,010
+INSTRUCTOR: OK.
+
+919
+00:45:24,010 --> 00:45:27,410
+So there's a potential
+pretty strong influence
+
+920
+00:45:27,410 --> 00:45:31,930
+of adult choices and
+how adults are directing
+
+921
+00:45:31,930 --> 00:45:34,730
+kids towards certain
+toys that might really
+
+922
+00:45:34,730 --> 00:45:38,850
+impact kids' toy play choice.
+
+923
+00:45:38,850 --> 00:45:42,130
+And it's interesting,
+again, if you look at--
+
+924
+00:45:42,130 --> 00:45:45,150
+I see when they interviewed
+these adults later,
+
+925
+00:45:45,150 --> 00:45:47,810
+again, they realized
+once they were told,
+
+926
+00:45:47,810 --> 00:45:51,493
+this kid was actually a boy when
+we dressed him up as a girl.
+
+927
+00:45:51,493 --> 00:45:53,910
+They're like, oh yeah, I really
+played in the stereotypes.
+
+928
+00:45:53,910 --> 00:45:56,270
+They were aware of
+the stereotypes.
+
+929
+00:45:56,270 --> 00:45:58,330
+They often-- again, the
+folks at the end said,
+
+930
+00:45:58,330 --> 00:46:00,310
+I thought I was a pretty
+open-minded person,
+
+931
+00:46:00,310 --> 00:46:01,750
+but they still fell into it.
+
+932
+00:46:01,750 --> 00:46:03,290
+They still fell
+into those biases
+
+933
+00:46:03,290 --> 00:46:06,770
+because those biases are
+really, really strong.
+
+934
+00:46:06,770 --> 00:46:08,370
+There has been for
+quite a long time
+
+935
+00:46:08,370 --> 00:46:12,330
+real pushback from marketers
+of toys, where it really
+
+936
+00:46:12,330 --> 00:46:17,010
+used to be that stores selling
+toys would divide them up into,
+
+937
+00:46:17,010 --> 00:46:19,790
+here's the girl section,
+and here's the boys section.
+
+938
+00:46:19,790 --> 00:46:24,290
+And some people started
+pushing back, like why?
+
+939
+00:46:24,290 --> 00:46:26,135
+Why can't any child
+play with any toy?
+
+940
+00:46:26,135 --> 00:46:27,510
+Why do we have to
+divide them up?
+
+941
+00:46:27,510 --> 00:46:29,290
+So let's just call them toys.
+
+942
+00:46:29,290 --> 00:46:32,700
+But I think that bias
+still exists out there.
+
+943
+00:46:32,700 --> 00:46:34,950
+Any questions about what you
+were seeing in the video?
+
+944
+00:46:39,030 --> 00:46:39,530
+OK.
+
+945
+00:46:39,530 --> 00:46:42,230
+One question is, well,
+why do we have this bias?
+
+946
+00:46:42,230 --> 00:46:48,010
+Why is there such a strong
+gender stereotype in humans?
+
+947
+00:46:48,010 --> 00:46:49,890
+A woman named Sandra Bem--
+
+948
+00:46:49,890 --> 00:46:51,930
+it's famous because she
+did all sorts of studies
+
+949
+00:46:51,930 --> 00:46:53,970
+on social learning,
+so she came up
+
+950
+00:46:53,970 --> 00:46:56,530
+with a theory called
+social learning theory.
+
+951
+00:46:56,530 --> 00:46:59,010
+One suggestion she
+had was that, if you
+
+952
+00:46:59,010 --> 00:47:01,930
+look at how this--
+a gender bias is
+
+953
+00:47:01,930 --> 00:47:06,090
+one of many, many examples
+of how our human brain likes
+
+954
+00:47:06,090 --> 00:47:07,550
+to categorize things.
+
+955
+00:47:07,550 --> 00:47:09,250
+So think back to
+when we were talking
+
+956
+00:47:09,250 --> 00:47:12,890
+about top-down and
+bottom-up processing
+
+957
+00:47:12,890 --> 00:47:15,630
+several weeks ago, when
+we were talking about,
+
+958
+00:47:15,630 --> 00:47:18,970
+for instance, those allusions.
+
+959
+00:47:18,970 --> 00:47:23,730
+And we said, your brain has this
+concept in mind of something
+
+960
+00:47:23,730 --> 00:47:25,570
+should be x way or y way.
+
+961
+00:47:25,570 --> 00:47:27,350
+It's that same idea.
+
+962
+00:47:27,350 --> 00:47:30,010
+Our brain likes to make
+sense of the world.
+
+963
+00:47:30,010 --> 00:47:33,930
+So she suggested that we have
+this category of, well, we
+
+964
+00:47:33,930 --> 00:47:39,990
+can categorize people in a very
+basic sense of, as men or women,
+
+965
+00:47:39,990 --> 00:47:43,130
+boys or girls, male or female.
+
+966
+00:47:43,130 --> 00:47:45,130
+And maybe that,
+again, early on is
+
+967
+00:47:45,130 --> 00:47:48,990
+a helpful categorization system
+to make sense of the world
+
+968
+00:47:48,990 --> 00:47:50,270
+when you're a young child.
+
+969
+00:47:50,270 --> 00:47:52,370
+I can start making
+sense of who's who.
+
+970
+00:47:52,370 --> 00:47:54,070
+Does it cause problems?
+
+971
+00:47:54,070 --> 00:47:54,930
+Absolutely.
+
+972
+00:47:54,930 --> 00:47:59,010
+But maybe it stems from
+just an initial need
+
+973
+00:47:59,010 --> 00:48:00,950
+for our brains to categorize.
+
+974
+00:48:05,690 --> 00:48:07,410
+Now let's switch over
+to what's happening
+
+975
+00:48:07,410 --> 00:48:10,510
+with kids' conception
+of moral development,
+
+976
+00:48:10,510 --> 00:48:12,690
+when and how do
+they maybe develop
+
+977
+00:48:12,690 --> 00:48:16,090
+a sense of morality and ethics.
+
+978
+00:48:16,090 --> 00:48:18,900
+So the person who is really
+most famous for looking
+
+979
+00:48:18,900 --> 00:48:21,150
+at moral development is a
+guy named Lawrence Kohlberg.
+
+980
+00:48:21,150 --> 00:48:23,507
+He was actually a
+student of Piaget's.
+
+981
+00:48:23,507 --> 00:48:25,090
+So you'll notice a
+lot of similarities
+
+982
+00:48:25,090 --> 00:48:27,610
+between his model
+and Piaget's, meaning
+
+983
+00:48:27,610 --> 00:48:29,830
+we're going to look at
+another stage theory.
+
+984
+00:48:33,290 --> 00:48:37,262
+So Kohlberg is going
+to test children,
+
+985
+00:48:37,262 --> 00:48:38,970
+and he's going to test
+them using what he
+
+986
+00:48:38,970 --> 00:48:41,650
+referred to as moral dilemmas.
+
+987
+00:48:41,650 --> 00:48:45,110
+You can also do this
+testing on adults.
+
+988
+00:48:45,110 --> 00:48:47,270
+So let me give you an
+example of a moral dilemma
+
+989
+00:48:47,270 --> 00:48:49,570
+test an adult-- one
+of the famous ones
+
+990
+00:48:49,570 --> 00:48:52,710
+is they'll give you
+a little scenario.
+
+991
+00:48:52,710 --> 00:48:57,670
+It says, Peter has
+a severely ill wife,
+
+992
+00:48:57,670 --> 00:49:00,410
+or his wife has cancer.
+
+993
+00:49:00,410 --> 00:49:03,247
+And he goes to the pharmacy
+to pick up her cancer drugs,
+
+994
+00:49:03,247 --> 00:49:05,330
+and he finds out that he
+doesn't have enough money
+
+995
+00:49:05,330 --> 00:49:07,050
+to pay for them.
+
+996
+00:49:07,050 --> 00:49:10,850
+So there's a dilemma
+set up, like I need
+
+997
+00:49:10,850 --> 00:49:12,150
+to get these drugs for my wife.
+
+998
+00:49:12,150 --> 00:49:14,970
+She's really sick, but
+I can't pay the money.
+
+999
+00:49:14,970 --> 00:49:17,330
+And so the question
+will be, what
+
+1000
+00:49:17,330 --> 00:49:19,110
+does Peter-- what
+should Peter do?
+
+1001
+00:49:19,110 --> 00:49:20,750
+And you have a
+couple of options.
+
+1002
+00:49:20,750 --> 00:49:22,970
+So one option in that
+scenario is Peter
+
+1003
+00:49:22,970 --> 00:49:25,095
+should just go home
+empty-handed because he doesn't
+
+1004
+00:49:25,095 --> 00:49:26,470
+have the money
+and it wouldn't be
+
+1005
+00:49:26,470 --> 00:49:27,870
+legal to take the
+drugs otherwise
+
+1006
+00:49:27,870 --> 00:49:31,450
+or to obtain the
+drugs otherwise.
+
+1007
+00:49:31,450 --> 00:49:34,090
+And the other option is
+Peter should steal the drugs
+
+1008
+00:49:34,090 --> 00:49:37,330
+because his wife needs them,
+and that's much more important
+
+1009
+00:49:37,330 --> 00:49:39,530
+than him breaking the law.
+
+1010
+00:49:39,530 --> 00:49:43,730
+So that kind of situation,
+you read a scenario, a dilemma
+
+1011
+00:49:43,730 --> 00:49:46,890
+scenario, and then you got
+to pick a couple of options.
+
+1012
+00:49:46,890 --> 00:49:49,410
+The important thing with all
+of the dilemmas, the adult ones
+
+1013
+00:49:49,410 --> 00:49:53,610
+or the kid ones
+isn't necessarily--
+
+1014
+00:49:53,610 --> 00:49:56,290
+yeah, they'll pay attention
+to which option they pick.
+
+1015
+00:49:56,290 --> 00:49:58,610
+But it's your reasoning
+process they're
+
+1016
+00:49:58,610 --> 00:50:03,610
+looking at, not necessarily, do
+you pick option A or option B?
+
+1017
+00:50:03,610 --> 00:50:07,435
+So that type of setting is going
+to be adapted to younger kids.
+
+1018
+00:50:07,435 --> 00:50:08,810
+Give them a dilemma,
+and then see
+
+1019
+00:50:08,810 --> 00:50:11,850
+what their option--
+what option they pick.
+
+1020
+00:50:11,850 --> 00:50:14,230
+So let's see how that
+works in children.
+
+1021
+00:50:23,586 --> 00:50:27,530
+[VIDEO PLAYBACK]
+
+1022
+00:50:27,530 --> 00:50:29,850
+- In the real world,
+one set of rules
+
+1023
+00:50:29,850 --> 00:50:33,490
+often comes into
+conflict with another.
+
+1024
+00:50:33,490 --> 00:50:37,410
+As adults, we have to choose
+which is more important.
+
+1025
+00:50:37,410 --> 00:50:40,730
+When can children do this?
+
+1026
+00:50:40,730 --> 00:50:42,810
+When can children
+take responsibility
+
+1027
+00:50:42,810 --> 00:50:46,520
+for their own decisions?
+
+1028
+00:50:46,520 --> 00:50:51,440
+Psychologists have designed a
+simple experiment to find out.
+
+1029
+00:50:51,440 --> 00:50:55,160
+Joey is going straight to his
+best friend's birthday party.
+
+1030
+00:50:55,160 --> 00:50:57,220
+His mother tells him
+to go straight there,
+
+1031
+00:50:57,220 --> 00:51:00,920
+talking to no one on the way.
+
+1032
+00:51:00,920 --> 00:51:03,400
+But on the way, he sees
+a boy who has fallen down
+
+1033
+00:51:03,400 --> 00:51:04,340
+and needs help.
+
+1034
+00:51:06,960 --> 00:51:09,240
+What should Joey do?
+
+1035
+00:51:09,240 --> 00:51:12,440
+Go straight to the party
+like his mother told him,
+
+1036
+00:51:12,440 --> 00:51:15,440
+or stop and help the other boy?
+
+1037
+00:51:15,440 --> 00:51:20,040
+- Just go to the
+party because you're
+
+1038
+00:51:20,040 --> 00:51:27,240
+going to be late for the
+ice cream and the games.
+
+1039
+00:51:27,240 --> 00:51:33,000
+- For girls, the story is the
+same, but Joey has become Zoe.
+
+1040
+00:51:33,000 --> 00:51:35,920
+Children are more likely to
+empathize with other children
+
+1041
+00:51:35,920 --> 00:51:38,080
+of the same gender.
+
+1042
+00:51:38,080 --> 00:51:43,960
+But whether it's boys or girls,
+the answers are the same.
+
+1043
+00:51:43,960 --> 00:51:49,680
+- Straight to the party
+because her mommy told her to.
+
+1044
+00:51:49,680 --> 00:51:52,880
+- I'll go straight to the party.
+
+1045
+00:51:52,880 --> 00:51:55,600
+- I'd do what my
+mother tells me to do
+
+1046
+00:51:55,600 --> 00:51:59,720
+and not what the
+girl tells me to do.
+
+1047
+00:51:59,720 --> 00:52:03,920
+- These children
+are quite clear.
+
+1048
+00:52:03,920 --> 00:52:07,080
+Mother's law is unbreakable.
+
+1049
+00:52:07,080 --> 00:52:09,420
+When faced with
+new circumstances,
+
+1050
+00:52:09,420 --> 00:52:12,140
+they'll still do what
+they're originally told.
+
+1051
+00:52:15,160 --> 00:52:20,440
+But as they get older,
+their responses change.
+
+1052
+00:52:20,440 --> 00:52:23,600
+Their attitudes about
+rules become more flexible,
+
+1053
+00:52:23,600 --> 00:52:26,000
+and they bring their own
+sense of right and wrong
+
+1054
+00:52:26,000 --> 00:52:29,760
+into the equation.
+
+1055
+00:52:29,760 --> 00:52:33,760
+- She should stop and
+help the little girl.
+
+1056
+00:52:33,760 --> 00:52:35,080
+- He's got a scratched knee.
+
+1057
+00:52:35,080 --> 00:52:39,560
+And I'll get his parents
+and they could help him.
+
+1058
+00:52:39,560 --> 00:52:41,720
+Then I'll go on my way.
+
+1059
+00:52:41,720 --> 00:52:43,640
+- I just wouldn't feel
+very good afterwards
+
+1060
+00:52:43,640 --> 00:52:47,440
+if I just left her there
+and just go on and have fun
+
+1061
+00:52:47,440 --> 00:52:53,380
+at the party because it
+would make me feel guilty.
+
+1062
+00:52:56,440 --> 00:53:00,480
+- These 8 and 9-year-olds
+have taken a cognitive leap.
+
+1063
+00:53:00,480 --> 00:53:02,760
+- I'd help the
+little girl first.
+
+1064
+00:53:02,760 --> 00:53:06,000
+- They are capable of
+independent thought,
+
+1065
+00:53:06,000 --> 00:53:09,740
+able to apply rules differently
+in different situations.
+
+1066
+00:53:12,280 --> 00:53:15,520
+They are starting to
+make their own decisions.
+
+1067
+00:53:15,520 --> 00:53:16,320
+[END PLAYBACK]
+
+1068
+00:53:16,320 --> 00:53:19,440
+INSTRUCTOR: OK, so that's the
+moral dilemma or moral reasoning
+
+1069
+00:53:19,440 --> 00:53:20,220
+test.
+
+1070
+00:53:25,920 --> 00:53:29,540
+So again, remember that Kohlberg
+was a student of Piaget's,
+
+1071
+00:53:29,540 --> 00:53:33,920
+so his brain was already
+prescribed to think about things
+
+1072
+00:53:33,920 --> 00:53:35,560
+in terms of stages.
+
+1073
+00:53:35,560 --> 00:53:38,960
+So just like Piaget, he
+suggested several stages
+
+1074
+00:53:38,960 --> 00:53:40,480
+that kids are going
+to pass through
+
+1075
+00:53:40,480 --> 00:53:43,320
+in terms of them developing
+their moral sense.
+
+1076
+00:53:43,320 --> 00:53:45,160
+So here are Kohlberg's
+three stages,
+
+1077
+00:53:45,160 --> 00:53:48,960
+the pre-conventional stage,
+the conventional stage,
+
+1078
+00:53:48,960 --> 00:53:51,260
+and the postconventional stage.
+
+1079
+00:53:56,040 --> 00:53:58,680
+So the next slide is
+going to detail bunches
+
+1080
+00:53:58,680 --> 00:54:00,420
+of things about each stage.
+
+1081
+00:54:00,420 --> 00:54:02,880
+What you're going to notice
+about the next slide coming up
+
+1082
+00:54:02,880 --> 00:54:04,520
+is that each of
+these three stages
+
+1083
+00:54:04,520 --> 00:54:08,520
+is going to have two substages.
+
+1084
+00:54:08,520 --> 00:54:11,720
+I am not going to worry about
+you knowing or remembering
+
+1085
+00:54:11,720 --> 00:54:13,500
+the difference
+between the substages.
+
+1086
+00:54:13,500 --> 00:54:16,040
+So there's going to be
+descriptions for each substage.
+
+1087
+00:54:16,040 --> 00:54:18,620
+Don't worry about
+it's like 1A or 1B,
+
+1088
+00:54:18,620 --> 00:54:20,580
+just take that collectively,
+and saying, oh,
+
+1089
+00:54:20,580 --> 00:54:22,840
+as long as I can remember
+both of those apply
+
+1090
+00:54:22,840 --> 00:54:25,040
+to pre-conventional, I'm good.
+
+1091
+00:54:25,040 --> 00:54:25,940
+Does that make sense?
+
+1092
+00:54:25,940 --> 00:54:26,440
+OK.
+
+1093
+00:54:26,440 --> 00:54:28,800
+But the descriptions on
+this next slide, I think
+
+1094
+00:54:28,800 --> 00:54:31,120
+are helpful to
+understand what kids were
+
+1095
+00:54:31,120 --> 00:54:33,640
+thinking about at each stage.
+
+1096
+00:54:33,640 --> 00:54:39,600
+So the purple bar on the
+top is the preconventional,
+
+1097
+00:54:39,600 --> 00:54:41,560
+conventional is the
+blue in the middle,
+
+1098
+00:54:41,560 --> 00:54:44,800
+and then the postconventional
+is the green in the bottom.
+
+1099
+00:54:44,800 --> 00:54:50,840
+So again, don't worry about the
+divisions, the two subdivisions
+
+1100
+00:54:50,840 --> 00:54:53,140
+within each of
+those three stages.
+
+1101
+00:54:53,140 --> 00:54:57,740
+Again, you get a generic
+age range in each one,
+
+1102
+00:54:57,740 --> 00:55:02,000
+so let's start with the
+pre-conventional stage, the two
+
+1103
+00:55:02,000 --> 00:55:05,260
+purple boxes.
+
+1104
+00:55:05,260 --> 00:55:07,300
+Again, we'll think of
+those as just a pair.
+
+1105
+00:55:07,300 --> 00:55:09,340
+Notice, again, we're
+thinking about infancy,
+
+1106
+00:55:09,340 --> 00:55:11,920
+then up through
+somewhere in preschool.
+
+1107
+00:55:11,920 --> 00:55:18,280
+So stage I, preconventional I,
+says obedience and punishment.
+
+1108
+00:55:18,280 --> 00:55:21,368
+It says, well, at this stage--
+again, really little kids.
+
+1109
+00:55:21,368 --> 00:55:23,160
+There would be no
+difference in their heads
+
+1110
+00:55:23,160 --> 00:55:25,798
+between doing the right thing
+and avoiding punishment.
+
+1111
+00:55:25,798 --> 00:55:28,340
+So it's just basically saying
+when you're a real young child,
+
+1112
+00:55:28,340 --> 00:55:31,140
+your motivations are
+all just geared towards,
+
+1113
+00:55:31,140 --> 00:55:33,500
+according to Kohlberg,
+not getting in trouble.
+
+1114
+00:55:33,500 --> 00:55:36,920
+[LAUGHS] I'm just
+going to do the thing
+
+1115
+00:55:36,920 --> 00:55:39,320
+that gets me not in trouble.
+
+1116
+00:55:39,320 --> 00:55:40,540
+And that might be it.
+
+1117
+00:55:40,540 --> 00:55:42,360
+Again, you're just
+really little.
+
+1118
+00:55:42,360 --> 00:55:47,560
+And now notice that it
+says in the preschool age,
+
+1119
+00:55:47,560 --> 00:55:51,100
+your interest is shifting to
+rewards rather than punishment.
+
+1120
+00:55:51,100 --> 00:55:52,600
+So rather than
+just thinking, what
+
+1121
+00:55:52,600 --> 00:55:55,400
+can I do that will avoid
+me getting in trouble,
+
+1122
+00:55:55,400 --> 00:55:57,760
+now you're saying, what
+can I do that will give me
+
+1123
+00:55:57,760 --> 00:55:59,180
+the best benefit?
+
+1124
+00:56:02,200 --> 00:56:03,500
+How can I gain a reward?
+
+1125
+00:56:03,500 --> 00:56:08,000
+How can I make this
+situation work for me?
+
+1126
+00:56:08,000 --> 00:56:09,880
+That should link
+into something else
+
+1127
+00:56:09,880 --> 00:56:12,020
+we've talked about with
+cognitive development.
+
+1128
+00:56:12,020 --> 00:56:13,960
+Can anybody just
+think of something
+
+1129
+00:56:13,960 --> 00:56:18,120
+that Piaget was talking
+about that makes
+
+1130
+00:56:18,120 --> 00:56:19,740
+that second bit make sense?
+
+1131
+00:56:19,740 --> 00:56:23,960
+I'm going to do things
+that work for me?
+
+1132
+00:56:23,960 --> 00:56:26,040
+Any thoughts on
+what we've talked
+
+1133
+00:56:26,040 --> 00:56:28,720
+about last time that links in?
+
+1134
+00:56:28,720 --> 00:56:29,220
+Yeah.
+
+1135
+00:56:29,220 --> 00:56:29,800
+STUDENT: Egocentric.
+
+1136
+00:56:29,800 --> 00:56:30,758
+INSTRUCTOR: Absolutely.
+
+1137
+00:56:30,758 --> 00:56:33,220
+So you'd say, well kids are
+egocentric at that time.
+
+1138
+00:56:33,220 --> 00:56:34,560
+That should make sense.
+
+1139
+00:56:34,560 --> 00:56:35,727
+It's just it's all about me.
+
+1140
+00:56:35,727 --> 00:56:37,352
+I don't really think
+about other people
+
+1141
+00:56:37,352 --> 00:56:39,140
+because I can't get
+into their heads yet.
+
+1142
+00:56:39,140 --> 00:56:42,480
+So those ideas are related.
+
+1143
+00:56:42,480 --> 00:56:45,440
+OK, so that's a
+pre-conventional stage.
+
+1144
+00:56:45,440 --> 00:56:48,692
+Now again, Kohlberg doesn't
+put age numbers on here.
+
+1145
+00:56:48,692 --> 00:56:50,900
+And again, you don't need
+to worry about age numbers.
+
+1146
+00:56:50,900 --> 00:56:52,960
+But he said generically,
+school age kids
+
+1147
+00:56:52,960 --> 00:56:55,120
+are now shifting their focus.
+
+1148
+00:56:55,120 --> 00:56:59,000
+The first piece says it's
+"the good boy/good girl level.
+
+1149
+00:56:59,000 --> 00:57:01,600
+Effort is made to secure
+approval and maintain friendly
+
+1150
+00:57:01,600 --> 00:57:03,080
+relations with others."
+
+1151
+00:57:03,080 --> 00:57:08,400
+OK, so think of this piece
+of it as, I'm a child,
+
+1152
+00:57:08,400 --> 00:57:11,617
+and I would think of, what
+should I do if I'm a good kid?
+
+1153
+00:57:11,617 --> 00:57:12,700
+What would a good girl do?
+
+1154
+00:57:12,700 --> 00:57:13,775
+What would a good boy do?
+
+1155
+00:57:13,775 --> 00:57:14,900
+What would a good child do?
+
+1156
+00:57:14,900 --> 00:57:16,720
+I'll do that thing.
+
+1157
+00:57:16,720 --> 00:57:19,200
+So it's like, what are
+the standards for what
+
+1158
+00:57:19,200 --> 00:57:21,440
+a good kid is?
+
+1159
+00:57:21,440 --> 00:57:23,960
+And then the other
+piece of it says,
+
+1160
+00:57:23,960 --> 00:57:26,140
+"Orientation towards
+fixed rules."
+
+1161
+00:57:26,140 --> 00:57:28,480
+I think this is
+what you were seeing
+
+1162
+00:57:28,480 --> 00:57:32,800
+in the first batch of younger
+kids on the videotape.
+
+1163
+00:57:32,800 --> 00:57:35,730
+"The purpose of morality is
+maintaining the social order.
+
+1164
+00:57:35,730 --> 00:57:39,870
+Interpersonal accord is expanded
+to include the entire society."
+
+1165
+00:57:39,870 --> 00:57:43,990
+I think the important
+words to focus on
+
+1166
+00:57:43,990 --> 00:57:47,030
+in this bottom of the
+blue box is fixed rules.
+
+1167
+00:57:47,030 --> 00:57:49,030
+So in the videotape they
+were looking at, again,
+
+1168
+00:57:49,030 --> 00:57:51,450
+with those younger kids,
+they were saying, well,
+
+1169
+00:57:51,450 --> 00:57:52,330
+what should you do?
+
+1170
+00:57:52,330 --> 00:57:54,990
+Again, you're walking to this
+party and then this kid who's
+
+1171
+00:57:54,990 --> 00:57:56,450
+fallen down and hurt his knee.
+
+1172
+00:57:56,450 --> 00:57:58,330
+And they're like, I
+need to go to the party.
+
+1173
+00:57:58,330 --> 00:57:59,710
+Mom said so.
+
+1174
+00:57:59,710 --> 00:58:03,930
+So it's like, again, they
+understand that there are rules,
+
+1175
+00:58:03,930 --> 00:58:06,670
+but rules are rules, and
+you don't break them.
+
+1176
+00:58:06,670 --> 00:58:10,270
+Mom said so.
+
+1177
+00:58:10,270 --> 00:58:13,250
+They're not thinking yet to,
+oh, maybe this is an exception.
+
+1178
+00:58:13,250 --> 00:58:14,690
+Maybe this kid needs help.
+
+1179
+00:58:14,690 --> 00:58:16,070
+They're not there yet.
+
+1180
+00:58:16,070 --> 00:58:19,930
+And again, it's not necessarily
+that they can't appreciate that.
+
+1181
+00:58:19,930 --> 00:58:23,350
+It's just their brain has not
+developed to that point yet.
+
+1182
+00:58:23,350 --> 00:58:25,290
+So I follow the rules.
+
+1183
+00:58:25,290 --> 00:58:29,350
+Rules and regulations are
+what-- do what the law says.
+
+1184
+00:58:29,350 --> 00:58:31,510
+Do what Mom says.
+
+1185
+00:58:31,510 --> 00:58:33,030
+Does that make sense?
+
+1186
+00:58:33,030 --> 00:58:33,590
+OK.
+
+1187
+00:58:33,590 --> 00:58:37,350
+So really what we're seeing,
+even though again, the age
+
+1188
+00:58:37,350 --> 00:58:40,210
+range is listed in
+the green section,
+
+1189
+00:58:40,210 --> 00:58:43,470
+the postconventional
+section are older
+
+1190
+00:58:43,470 --> 00:58:46,110
+than what we saw in the
+second batch of kids,
+
+1191
+00:58:46,110 --> 00:58:47,550
+I think those
+second batch of kids
+
+1192
+00:58:47,550 --> 00:58:49,610
+are starting to move
+into this stage,
+
+1193
+00:58:49,610 --> 00:58:51,550
+even though they
+are only 8 and 9.
+
+1194
+00:58:51,550 --> 00:58:56,070
+So again, don't worry about
+age ranges specifically.
+
+1195
+00:58:56,070 --> 00:59:01,550
+But the postconventional,
+the third stage, says--
+
+1196
+00:59:01,550 --> 00:59:02,730
+again, look at the left.
+
+1197
+00:59:02,730 --> 00:59:05,830
+It says social contract,
+universal principles.
+
+1198
+00:59:05,830 --> 00:59:08,790
+And then on the right, it says
+"Mutual benefit, reciprocity.
+
+1199
+00:59:08,790 --> 00:59:12,490
+Morally right and legally
+right are not always the same."
+
+1200
+00:59:12,490 --> 00:59:15,030
+So that's where those kids in
+the second half of the video
+
+1201
+00:59:15,030 --> 00:59:16,010
+are getting to.
+
+1202
+00:59:16,010 --> 00:59:18,970
+They're starting to
+move into, hm, well,
+
+1203
+00:59:18,970 --> 00:59:20,530
+I know mom said to
+go to the party,
+
+1204
+00:59:20,530 --> 00:59:23,550
+but this kid might need help.
+
+1205
+00:59:23,550 --> 00:59:27,630
+Maybe I should tell an adult
+that he needs help or ask him
+
+1206
+00:59:27,630 --> 00:59:30,590
+if he needs help
+because maybe, again,
+
+1207
+00:59:30,590 --> 00:59:32,510
+that's the morally
+right thing to do.
+
+1208
+00:59:32,510 --> 00:59:36,390
+And even though mom said rules
+are rules, it makes sense for me
+
+1209
+00:59:36,390 --> 00:59:39,750
+to break them for
+the greater good.
+
+1210
+00:59:39,750 --> 00:59:43,990
+So their idea of what's correct
+to do, what's morally correct
+
+1211
+00:59:43,990 --> 00:59:47,190
+is changing.
+
+1212
+00:59:47,190 --> 00:59:50,030
+Does that make sense?
+
+1213
+00:59:50,030 --> 00:59:51,980
+OK.
+
+1214
+00:59:51,980 --> 00:59:55,110
+And then the bottom part of the
+green says "Morality is based
+
+1215
+00:59:55,110 --> 00:59:57,490
+on principles that
+transcend mutual benefit."
+
+1216
+00:59:57,490 --> 01:00:01,770
+So it's like, when I
+move into adulthood,
+
+1217
+01:00:01,770 --> 01:00:04,310
+maybe I'm, again,
+understanding that--
+
+1218
+01:00:04,310 --> 01:00:07,070
+again, I think the
+main thing to focus on
+
+1219
+01:00:07,070 --> 01:00:10,190
+in the postconventional
+stage is that statement,
+
+1220
+01:00:10,190 --> 01:00:12,730
+morally right and legally
+right aren't always the same.
+
+1221
+01:00:12,730 --> 01:00:13,530
+Sometimes they are.
+
+1222
+01:00:13,530 --> 01:00:14,810
+Sometimes they are not.
+
+1223
+01:00:14,810 --> 01:00:18,870
+And so that as adults, we
+can decide, well, yes, here's
+
+1224
+01:00:18,870 --> 01:00:21,770
+what's the legal or the
+rule or the guideline,
+
+1225
+01:00:21,770 --> 01:00:23,950
+but here's the
+ethically correct thing
+
+1226
+01:00:23,950 --> 01:00:25,570
+to do that might not match up.
+
+1227
+01:00:28,430 --> 01:00:30,150
+Any questions just
+about the flow
+
+1228
+01:00:30,150 --> 01:00:35,110
+of decisions that kids are
+making through these stages?
+
+1229
+01:00:35,110 --> 01:00:38,330
+OK, let's go ahead and check in
+on Top Hat before we go forward.
+
+1230
+01:01:16,430 --> 01:01:21,730
+When we were talking about
+Piaget's theory on Tuesday,
+
+1231
+01:01:21,730 --> 01:01:24,210
+we said, well, some people
+had some criticisms of it.
+
+1232
+01:01:24,210 --> 01:01:26,250
+Again, they didn't just
+throw the theory out.
+
+1233
+01:01:26,250 --> 01:01:29,190
+We know much of what Piaget
+thought seems to be accurate.
+
+1234
+01:01:29,190 --> 01:01:35,870
+People still use those kind of
+cognitive milestone tests today.
+
+1235
+01:01:35,870 --> 01:01:38,630
+So here are some criticisms
+of Kohlberg's theory
+
+1236
+01:01:38,630 --> 01:01:39,990
+that have come up.
+
+1237
+01:01:39,990 --> 01:01:42,630
+One thing, again, is
+that every researcher
+
+1238
+01:01:42,630 --> 01:01:44,670
+is going to have some bias.
+
+1239
+01:01:44,670 --> 01:01:49,150
+So some critics have
+said, well, Kohlberg
+
+1240
+01:01:49,150 --> 01:01:53,070
+said that some particular
+types of moral values
+
+1241
+01:01:53,070 --> 01:01:55,410
+are more important in
+his head to others,
+
+1242
+01:01:55,410 --> 01:01:58,630
+so-- that he emphasizes
+justice to the exclusion
+
+1243
+01:01:58,630 --> 01:02:00,610
+of other values like caring.
+
+1244
+01:02:00,610 --> 01:02:02,790
+Don't worry about
+remembering which values
+
+1245
+01:02:02,790 --> 01:02:04,130
+he cared about, more or less.
+
+1246
+01:02:04,130 --> 01:02:06,150
+I think the point here
+is that researchers
+
+1247
+01:02:06,150 --> 01:02:11,230
+said he had some biases in terms
+of what moral qualities would be
+
+1248
+01:02:11,230 --> 01:02:13,670
+more or less important,
+and other people
+
+1249
+01:02:13,670 --> 01:02:16,830
+might have different ideas.
+
+1250
+01:02:16,830 --> 01:02:19,090
+A big criticism of his
+early studies-- and again,
+
+1251
+01:02:19,090 --> 01:02:22,810
+these were happening in the
+mid-20th century, in the 1960s.
+
+1252
+01:02:22,810 --> 01:02:29,270
+And so the original studies only
+used males, only used male kids.
+
+1253
+01:02:29,270 --> 01:02:34,330
+So that is a big gap in terms of
+well, what are girls thinking?
+
+1254
+01:02:34,330 --> 01:02:38,110
+Again, girls are tested now,
+but maybe we missed something
+
+1255
+01:02:38,110 --> 01:02:42,110
+originally when he was
+forming these ideas if he only
+
+1256
+01:02:42,110 --> 01:02:44,853
+used male participants.
+
+1257
+01:02:44,853 --> 01:02:46,270
+Some people argue--
+again, I don't
+
+1258
+01:02:46,270 --> 01:02:48,450
+think this throws
+Kohlberg's ideas out,
+
+1259
+01:02:48,450 --> 01:02:50,670
+but some researcher argues
+that some people never
+
+1260
+01:02:50,670 --> 01:02:53,790
+reach the post-conventional
+stage as adults.
+
+1261
+01:02:53,790 --> 01:02:56,890
+So it's like that green
+level might be optional.
+
+1262
+01:02:56,890 --> 01:03:01,310
+Some people might stick
+to the law's the law.
+
+1263
+01:03:01,310 --> 01:03:03,730
+Maybe somebody who's very
+rigidly law and order,
+
+1264
+01:03:03,730 --> 01:03:05,990
+maybe they stay at
+conventional and never go
+
+1265
+01:03:05,990 --> 01:03:09,310
+into that green
+post-conventional stage.
+
+1266
+01:03:09,310 --> 01:03:13,230
+So some people suggest that.
+
+1267
+01:03:13,230 --> 01:03:17,050
+Any questions about Kohlberg's
+theory or moral development?
+
+1268
+01:03:20,690 --> 01:03:21,190
+OK.
+
+1269
+01:03:21,190 --> 01:03:24,190
+Let's look at what's happening--
+a little bit-- again,
+
+1270
+01:03:24,190 --> 01:03:25,798
+we're going to take
+a smaller snapshot
+
+1271
+01:03:25,798 --> 01:03:27,590
+at the rest of the
+lifespan, but let's look
+
+1272
+01:03:27,590 --> 01:03:29,173
+at a few issues that
+have been studied
+
+1273
+01:03:29,173 --> 01:03:32,430
+with people older than kids.
+
+1274
+01:03:32,430 --> 01:03:36,350
+So what's happening during
+adolescence or teenagerhood?
+
+1275
+01:03:36,350 --> 01:03:39,430
+We know your brain is
+changing very, very rapidly.
+
+1276
+01:03:39,430 --> 01:03:41,290
+Lots of development
+is happening,
+
+1277
+01:03:41,290 --> 01:03:43,205
+so you're gaining a
+lot of white matter.
+
+1278
+01:03:43,205 --> 01:03:44,830
+So often again, when
+people are looking
+
+1279
+01:03:44,830 --> 01:03:48,230
+at pictures of
+the brain, they'll
+
+1280
+01:03:48,230 --> 01:03:50,570
+talk about white
+matter and gray matter.
+
+1281
+01:03:50,570 --> 01:03:55,310
+White matter is basically
+neurons that are myelinated.
+
+1282
+01:03:55,310 --> 01:03:57,270
+So you're seeing a
+lot of white matter
+
+1283
+01:03:57,270 --> 01:03:59,050
+growth in adolescents' brains.
+
+1284
+01:03:59,050 --> 01:04:03,190
+That just means there's lots
+of myelination going on.
+
+1285
+01:04:03,190 --> 01:04:07,750
+By the time you're a teenager,
+a lot of your limbic system
+
+1286
+01:04:07,750 --> 01:04:09,910
+is fully developed, so
+things like your amygdala
+
+1287
+01:04:09,910 --> 01:04:11,670
+is now fully developed.
+
+1288
+01:04:11,670 --> 01:04:14,533
+But your frontal cortex
+is still developing.
+
+1289
+01:04:14,533 --> 01:04:16,950
+We don't really think that
+your brain finishes development
+
+1290
+01:04:16,950 --> 01:04:19,210
+or maturity until
+your early 20s.
+
+1291
+01:04:22,310 --> 01:04:24,420
+So teenagers are
+definitely still
+
+1292
+01:04:24,420 --> 01:04:28,700
+in a developmental
+stage for their brains.
+
+1293
+01:04:28,700 --> 01:04:32,780
+And often, that lets us make
+sense of sometimes the choices
+
+1294
+01:04:32,780 --> 01:04:34,500
+they're making.
+
+1295
+01:04:34,500 --> 01:04:38,620
+Some of you still might
+be late teenagers,
+
+1296
+01:04:38,620 --> 01:04:41,540
+or you were very
+recently a teenager.
+
+1297
+01:04:41,540 --> 01:04:44,120
+And we can probably all think
+back to being teenagers,
+
+1298
+01:04:44,120 --> 01:04:46,740
+where, again, sometimes
+life is confusing.
+
+1299
+01:04:46,740 --> 01:04:49,060
+It's very, very common for--
+
+1300
+01:04:49,060 --> 01:04:51,860
+I mean, adults do this
+too, but it's certainly
+
+1301
+01:04:51,860 --> 01:04:53,760
+very common for adolescents.
+
+1302
+01:04:53,760 --> 01:04:56,780
+Again, they are much more likely
+to do these types of things.
+
+1303
+01:04:56,780 --> 01:04:59,380
+They are much more
+likely to act on impulse
+
+1304
+01:04:59,380 --> 01:05:03,940
+than is a more
+mature adult. They
+
+1305
+01:05:03,940 --> 01:05:06,860
+are more likely to
+misread or misinterpret
+
+1306
+01:05:06,860 --> 01:05:11,100
+social cues and emotions.
+
+1307
+01:05:11,100 --> 01:05:16,460
+They are more likely to get into
+accidents of all sorts of types,
+
+1308
+01:05:16,460 --> 01:05:20,140
+more likely to get in
+fights, more likely to engage
+
+1309
+01:05:20,140 --> 01:05:22,880
+in dangerous or risky behavior.
+
+1310
+01:05:29,520 --> 01:05:32,180
+So let's look a little more
+deeply at the risky behavior
+
+1311
+01:05:32,180 --> 01:05:32,760
+aspect.
+
+1312
+01:05:32,760 --> 01:05:35,620
+Again, it's not uncommon
+for an adolescent
+
+1313
+01:05:35,620 --> 01:05:39,220
+to be engaged in behavior
+that we would probably
+
+1314
+01:05:39,220 --> 01:05:42,320
+deem maybe not smart or a
+little dangerous or risky.
+
+1315
+01:05:45,230 --> 01:05:48,180
+So let's say we've
+got a kid who's
+
+1316
+01:05:48,180 --> 01:05:49,940
+gotten his driver's
+license, and he's just
+
+1317
+01:05:49,940 --> 01:05:51,640
+doing a lot of dumb
+stuff in the car,
+
+1318
+01:05:51,640 --> 01:05:55,580
+like playing chicken on
+the road, driving too fast,
+
+1319
+01:05:55,580 --> 01:05:59,437
+driving recklessly,
+just doing dumb stuff
+
+1320
+01:05:59,437 --> 01:06:01,020
+in the car that's
+probably going to be
+
+1321
+01:06:01,020 --> 01:06:03,740
+not a great idea
+because it could
+
+1322
+01:06:03,740 --> 01:06:07,740
+get him killed or in a bad
+accident or harm somebody else.
+
+1323
+01:06:07,740 --> 01:06:10,580
+What's going on in his
+head if he's doing that?
+
+1324
+01:06:10,580 --> 01:06:13,340
+There doesn't seem
+to be any problem
+
+1325
+01:06:13,340 --> 01:06:15,940
+with the teenager
+in terms of him
+
+1326
+01:06:15,940 --> 01:06:19,280
+or her judging what
+is risky behavior.
+
+1327
+01:06:19,280 --> 01:06:23,220
+So if we've got a kid who's just
+doing a lot of reckless driving,
+
+1328
+01:06:23,220 --> 01:06:26,920
+and you ask him, do you
+see a problem with this?
+
+1329
+01:06:26,920 --> 01:06:28,840
+Do you think that your
+behavior is risky?
+
+1330
+01:06:28,840 --> 01:06:30,900
+Do you think that
+going 100 miles an hour
+
+1331
+01:06:30,900 --> 01:06:33,760
+on a 45 mile an hour
+road is a bad idea?
+
+1332
+01:06:33,760 --> 01:06:35,640
+And he's like, well,
+yeah, that's risky.
+
+1333
+01:06:35,640 --> 01:06:36,620
+That's dangerous.
+
+1334
+01:06:36,620 --> 01:06:39,480
+So they will recognize
+their behavior is risky,
+
+1335
+01:06:39,480 --> 01:06:41,480
+that it has some danger to it.
+
+1336
+01:06:41,480 --> 01:06:45,500
+They don't have any
+problem judging that.
+
+1337
+01:06:45,500 --> 01:06:48,275
+Where things are
+mismatching is they
+
+1338
+01:06:48,275 --> 01:06:49,900
+are more likely to
+believe that they're
+
+1339
+01:06:49,900 --> 01:06:53,800
+immune from the consequences
+of any risky behavior.
+
+1340
+01:06:53,800 --> 01:06:57,880
+So they can say
+behavior X is dangerous.
+
+1341
+01:06:57,880 --> 01:06:58,520
+It's risky.
+
+1342
+01:06:58,520 --> 01:07:02,740
+It has problems with it--
+
+1343
+01:07:02,740 --> 01:07:06,460
+driving recklessly or some other
+behavior that might be risky.
+
+1344
+01:07:06,460 --> 01:07:09,860
+I know that they might say,
+other people who do it,
+
+1345
+01:07:09,860 --> 01:07:11,640
+maybe that's dangerous for them.
+
+1346
+01:07:11,640 --> 01:07:12,520
+Not a problem for me.
+
+1347
+01:07:12,520 --> 01:07:14,380
+I can handle it.
+
+1348
+01:07:14,380 --> 01:07:17,660
+So they think that even though
+they judge the behavior itself
+
+1349
+01:07:17,660 --> 01:07:20,020
+as risky, they don't see a
+problem with them doing it
+
+1350
+01:07:20,020 --> 01:07:21,895
+because they don't think
+anything bad's going
+
+1351
+01:07:21,895 --> 01:07:23,435
+to happen to them.
+
+1352
+01:07:23,435 --> 01:07:25,060
+And again, we can
+link that to the fact
+
+1353
+01:07:25,060 --> 01:07:31,203
+that it's partially due to a
+lot of their brain development,
+
+1354
+01:07:31,203 --> 01:07:33,620
+things like, again, what's
+happening in your frontal lobe.
+
+1355
+01:07:33,620 --> 01:07:37,340
+A lot of higher order
+reasoning and self-control not
+
+1356
+01:07:37,340 --> 01:07:38,560
+fully developed yet.
+
+1357
+01:07:41,740 --> 01:07:47,620
+If you look at how adolescents
+interpret emotional signals,
+
+1358
+01:07:47,620 --> 01:07:49,940
+we know that adults
+in lab studies
+
+1359
+01:07:49,940 --> 01:07:51,540
+are actually better
+at identifying
+
+1360
+01:07:51,540 --> 01:07:52,880
+those expressed emotions.
+
+1361
+01:07:52,880 --> 01:07:55,580
+So again, if you're asking
+people to do one of those tasks
+
+1362
+01:07:55,580 --> 01:07:58,060
+where they have to look
+at a face and judge what
+
+1363
+01:07:58,060 --> 01:08:00,020
+emotional state the
+person is showing,
+
+1364
+01:08:00,020 --> 01:08:04,540
+adults are better at that
+task than teenagers are.
+
+1365
+01:08:04,540 --> 01:08:07,820
+And when they looked at
+brain scans of people
+
+1366
+01:08:07,820 --> 01:08:11,140
+when they were doing that
+kind of task, what they found
+
+1367
+01:08:11,140 --> 01:08:17,340
+was that when you looked at
+how the adults' amygdalas
+
+1368
+01:08:17,340 --> 01:08:19,840
+and the teenagers'
+amygdalas are functioning,
+
+1369
+01:08:19,840 --> 01:08:21,640
+they didn't really
+see any differences.
+
+1370
+01:08:21,640 --> 01:08:23,880
+And again, why are they
+looking at the amygdala?
+
+1371
+01:08:23,880 --> 01:08:26,120
+Because it would be
+an emotion-based task.
+
+1372
+01:08:26,120 --> 01:08:29,420
+And we know, again, a lot of
+emotional control and issues
+
+1373
+01:08:29,420 --> 01:08:31,580
+are handled in
+your limbic system.
+
+1374
+01:08:31,580 --> 01:08:34,180
+So what's going on in
+the adults' amygdala
+
+1375
+01:08:34,180 --> 01:08:36,319
+versus the teenagers' amygdala?
+
+1376
+01:08:36,319 --> 01:08:39,660
+Same amount of activity both
+places, which would also
+
+1377
+01:08:39,660 --> 01:08:42,460
+make sense because we said a few
+minutes ago that your amygdala
+
+1378
+01:08:42,460 --> 01:08:45,120
+is pretty much fully developed
+already when you're a teenager.
+
+1379
+01:08:45,120 --> 01:08:48,240
+So that's functioning the
+same as it was an adult.
+
+1380
+01:08:48,240 --> 01:08:51,580
+Where the difference lies is
+they saw a lot of difference
+
+1381
+01:08:51,580 --> 01:08:53,979
+in the activity level
+of the frontal lobes.
+
+1382
+01:08:53,979 --> 01:08:57,220
+The adults had much more
+activity in their frontal lobes
+
+1383
+01:08:57,220 --> 01:09:00,982
+during this emotion-based
+task than the teenagers did.
+
+1384
+01:09:00,982 --> 01:09:02,399
+So that also
+suggests that, again,
+
+1385
+01:09:02,399 --> 01:09:05,500
+that their higher reasoning
+and complex self-control
+
+1386
+01:09:05,500 --> 01:09:07,420
+issues that are handled
+by your frontal lobe
+
+1387
+01:09:07,420 --> 01:09:09,899
+aren't working quite as
+well in the teenagers
+
+1388
+01:09:09,899 --> 01:09:14,217
+just because they're
+not fully developed yet.
+
+1389
+01:09:14,217 --> 01:09:16,300
+And that, again, is also
+going to affect something
+
+1390
+01:09:16,300 --> 01:09:19,960
+like their judgment
+of emotional cues.
+
+1391
+01:09:22,620 --> 01:09:25,680
+So any questions
+about those ideas?
+
+1392
+01:09:28,700 --> 01:09:30,380
+OK.
+
+1393
+01:09:30,380 --> 01:09:35,100
+Let's now look at-- we're going
+to actually jump a little bit.
+
+1394
+01:09:35,100 --> 01:09:36,779
+In terms of the
+next theory, we're
+
+1395
+01:09:36,779 --> 01:09:39,760
+going to look at-- actually
+covers the entire lifespan,
+
+1396
+01:09:39,760 --> 01:09:43,260
+so it's going to cover infants
+and kids and adolescents
+
+1397
+01:09:43,260 --> 01:09:45,140
+and adults and older people.
+
+1398
+01:09:45,140 --> 01:09:47,520
+But we want to look at
+one more stage theory.
+
+1399
+01:09:47,520 --> 01:09:50,660
+And that's the stage theory
+that Erik Erikson came up with.
+
+1400
+01:09:50,660 --> 01:09:54,320
+And he called it the stages
+of psychosocial development.
+
+1401
+01:09:59,140 --> 01:10:01,718
+So just like Kohlberg,
+just like Piaget,
+
+1402
+01:10:01,718 --> 01:10:03,260
+he's going to have
+this idea that you
+
+1403
+01:10:03,260 --> 01:10:05,520
+move through different
+stages across your lifespan.
+
+1404
+01:10:05,520 --> 01:10:07,812
+But again, his theory is
+going to cover your whole life
+
+1405
+01:10:07,812 --> 01:10:11,120
+from infancy to death,
+through death, or up to death.
+
+1406
+01:10:14,300 --> 01:10:16,300
+Here's the basic idea.
+
+1407
+01:10:16,300 --> 01:10:21,180
+So Erikson talked about that at
+each stage of your development,
+
+1408
+01:10:21,180 --> 01:10:23,940
+talking about-- it's
+you learning who you are
+
+1409
+01:10:23,940 --> 01:10:28,250
+as a person,
+identity development,
+
+1410
+01:10:28,250 --> 01:10:31,300
+that you would be experiencing
+what he called a quote unquote
+
+1411
+01:10:31,300 --> 01:10:33,080
+"crisis."
+
+1412
+01:10:33,080 --> 01:10:37,220
+It may not be a red
+light emergency.
+
+1413
+01:10:37,220 --> 01:10:40,460
+Erikson's idea of a crisis is
+that it's some kind of thing
+
+1414
+01:10:40,460 --> 01:10:43,900
+that you've got to deal
+with at a particular age,
+
+1415
+01:10:43,900 --> 01:10:46,740
+and how you get
+through that thing,
+
+1416
+01:10:46,740 --> 01:10:49,700
+that experience at
+that age, is going
+
+1417
+01:10:49,700 --> 01:10:52,380
+to drive your-- things like your
+personality and your identity
+
+1418
+01:10:52,380 --> 01:10:53,200
+development.
+
+1419
+01:10:53,200 --> 01:10:55,440
+This thing typically
+happens at this age.
+
+1420
+01:10:55,440 --> 01:10:58,640
+If I go this way, I'm going to
+turn into this kind of person.
+
+1421
+01:10:58,640 --> 01:11:01,140
+If I go that way,
+I'm going to go turn
+
+1422
+01:11:01,140 --> 01:11:04,040
+into this other kind of person.
+
+1423
+01:11:04,040 --> 01:11:05,760
+Does that concept make sense?
+
+1424
+01:11:05,760 --> 01:11:06,260
+OK.
+
+1425
+01:11:06,260 --> 01:11:08,380
+So you're going to
+see the next slide has
+
+1426
+01:11:08,380 --> 01:11:09,520
+all of Erikson's stages.
+
+1427
+01:11:09,520 --> 01:11:10,937
+You're going to
+see, gosh, there's
+
+1428
+01:11:10,937 --> 01:11:13,730
+just way too much on the
+slide, meaning Erikson
+
+1429
+01:11:13,730 --> 01:11:17,330
+had eight different stages.
+
+1430
+01:11:17,330 --> 01:11:19,570
+Ugh, too much.
+
+1431
+01:11:19,570 --> 01:11:21,070
+Just like the other
+stage theories,
+
+1432
+01:11:21,070 --> 01:11:23,510
+again, he's got approximate
+ages listed on the left.
+
+1433
+01:11:23,510 --> 01:11:25,330
+And then what he
+lists on the right
+
+1434
+01:11:25,330 --> 01:11:28,210
+is the so-called
+psychosocial crisis
+
+1435
+01:11:28,210 --> 01:11:31,490
+that you're supposedly
+dealing with at that age.
+
+1436
+01:11:31,490 --> 01:11:34,143
+So to make this
+more doable, we're
+
+1437
+01:11:34,143 --> 01:11:35,810
+not going to go through
+this whole thing
+
+1438
+01:11:35,810 --> 01:11:37,143
+because that would take forever.
+
+1439
+01:11:37,143 --> 01:11:39,150
+We're just going to look
+at two example stages
+
+1440
+01:11:39,150 --> 01:11:40,692
+so you can get the
+idea of how he was
+
+1441
+01:11:40,692 --> 01:11:42,690
+thinking about these things.
+
+1442
+01:11:42,690 --> 01:11:49,630
+So the first one I want to give
+you as an example is stage II.
+
+1443
+01:11:52,490 --> 01:11:53,870
+Actually let me just see--
+
+1444
+01:11:58,290 --> 01:12:00,870
+I'm deciding if I want to
+do stage II or stage I here.
+
+1445
+01:12:05,690 --> 01:12:08,910
+Actually let's just do the first
+stage as our first example.
+
+1446
+01:12:08,910 --> 01:12:12,490
+So that's the very
+top bar in the purple.
+
+1447
+01:12:12,490 --> 01:12:14,530
+It says, well, this is
+what's happening when
+
+1448
+01:12:14,530 --> 01:12:17,380
+between when you're an infant or
+when you're about 18 months old.
+
+1449
+01:12:17,380 --> 01:12:19,630
+And it says, what's the
+crisis that you have to go to?
+
+1450
+01:12:19,630 --> 01:12:24,270
+It says trust versus mistrust.
+
+1451
+01:12:24,270 --> 01:12:27,050
+So let me just read you his
+description of what he thinks
+
+1452
+01:12:27,050 --> 01:12:28,110
+is happening here.
+
+1453
+01:12:28,110 --> 01:12:29,530
+"At this stage,
+infants must learn
+
+1454
+01:12:29,530 --> 01:12:33,650
+how to trust others,
+particularly those who are there
+
+1455
+01:12:33,650 --> 01:12:34,575
+for their basic needs.
+
+1456
+01:12:34,575 --> 01:12:36,450
+They should feel that
+they're being cared for
+
+1457
+01:12:36,450 --> 01:12:39,553
+and all their needs are met.
+
+1458
+01:12:39,553 --> 01:12:40,970
+Small babies are
+new to this world
+
+1459
+01:12:40,970 --> 01:12:42,950
+and may view the outside
+world as threatening.
+
+1460
+01:12:42,950 --> 01:12:45,117
+Depending how they're treated
+by people around them,
+
+1461
+01:12:45,117 --> 01:12:47,450
+this sense of threat can
+be replaced by trust."
+
+1462
+01:12:47,450 --> 01:12:50,550
+So this is, again, tying
+into-- you're forming again,
+
+1463
+01:12:50,550 --> 01:12:52,990
+that really important
+attachment to your caregiver,
+
+1464
+01:12:52,990 --> 01:12:54,630
+your primary
+caregiver at this age.
+
+1465
+01:12:54,630 --> 01:12:56,390
+You're a baby.
+
+1466
+01:12:56,390 --> 01:12:58,650
+And he said the
+crisis is, are you
+
+1467
+01:12:58,650 --> 01:13:00,950
+going to learn to
+trust your caregiver?
+
+1468
+01:13:00,950 --> 01:13:03,250
+So if you have a really
+good relationship
+
+1469
+01:13:03,250 --> 01:13:05,890
+with your primary
+caregiver because you're
+
+1470
+01:13:05,890 --> 01:13:07,550
+dependent on
+everything as a baby--
+
+1471
+01:13:07,550 --> 01:13:08,990
+you can't do
+anything by yourself.
+
+1472
+01:13:08,990 --> 01:13:11,250
+You have to depend on
+your caregiver completely
+
+1473
+01:13:11,250 --> 01:13:15,497
+for food, for getting
+changed, for comfort,
+
+1474
+01:13:15,497 --> 01:13:16,330
+everything you need.
+
+1475
+01:13:16,330 --> 01:13:18,570
+You can't do anything yourself.
+
+1476
+01:13:18,570 --> 01:13:20,330
+So if that relationship
+is good and you're
+
+1477
+01:13:20,330 --> 01:13:21,690
+getting well-cared
+for, it says you're
+
+1478
+01:13:21,690 --> 01:13:23,440
+going to start developing
+a sense of trust
+
+1479
+01:13:23,440 --> 01:13:24,230
+with other people.
+
+1480
+01:13:24,230 --> 01:13:28,210
+That's your first real
+social relationship.
+
+1481
+01:13:28,210 --> 01:13:31,810
+If things go poorly, you're
+not having a good caregiver
+
+1482
+01:13:31,810 --> 01:13:32,890
+relationship.
+
+1483
+01:13:32,890 --> 01:13:34,970
+Then you could start
+developing this identity
+
+1484
+01:13:34,970 --> 01:13:38,330
+of, I need to be scared
+of people or mistrust them
+
+1485
+01:13:38,330 --> 01:13:41,890
+because my caregiver
+is not reliable.
+
+1486
+01:13:41,890 --> 01:13:45,250
+So that's the idea,
+what's happening
+
+1487
+01:13:45,250 --> 01:13:49,250
+in terms of Erikson's idea
+at that first age, trust
+
+1488
+01:13:49,250 --> 01:13:51,730
+versus mistrust,
+or as an infant.
+
+1489
+01:13:51,730 --> 01:13:53,550
+We'll look at one more
+example next time.
+
+1490
+01:13:53,550 --> 01:13:54,980
+Otherwise, I'll let you guys go.
+
+1491
+01:13:54,980 --> 01:13:56,230
+Have a good rest of your week.
+
+1492
+01:13:56,230 --> 01:13:56,730
+Thanks.
+
+1493
+01:14:03,470 --> 01:14:05,190
+And if you want to
+take a look at Exam 2,
+
+1494
+01:14:05,190 --> 01:14:07,440
+I've got those with me.

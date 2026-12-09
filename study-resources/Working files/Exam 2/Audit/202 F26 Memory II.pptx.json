@@ -1,0 +1,744 @@
+[
+  {
+    "slide": 1,
+    "text": [
+      "1",
+      "Memory II"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image1.jpg",
+        "sha256": "d0c3fcb9266e24af9e825a406d2f38c717a4c8bcdbcfe0e43c972323c55e7ed8"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 2,
+    "text": [
+      "Lecture Overview",
+      "Accuracy of retrieval",
+      "Memory and emotion",
+      "Biology of memory",
+      "Forgetting",
+      "Methods for improving memory",
+      "2"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image2.jpg",
+        "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 3,
+    "text": [
+      "How Accurate is Retrieval?",
+      "3",
+      "Retrieval as reconstructive rather than literal",
+      "Susceptibility to memory distortion"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 4,
+    "text": [
+      "How Accurate is Retrieval?Example: Eyewitness Testimony and Misinformation Effect (Loftus)",
+      "Ps see only stop sign",
+      "IV: Ps read about stop or yield",
+      "DV: Recognition memory",
+      "4"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image4.jpg",
+        "sha256": "a6597bf485db978b0010fc96128620c927f03eef5a4b2797135663323504b8f5"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image5.jpg",
+        "sha256": "9f345a543e4bf389bb8de7de6829de09516c776b6beaa09461ee54a31b687fda"
+      }
+    ]
+  },
+  {
+    "slide": 5,
+    "text": [
+      "How Accurate is Retrieval?",
+      "Eyewitness testimony: Steven Avery case"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image6.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image7.jpg",
+        "sha256": "7539173693634021cb98ddfb77c7f2573f32c20da8f246f22dd6b2cdb109ba45"
+      }
+    ]
+  },
+  {
+    "slide": 6,
+    "text": [
+      "Eyewitness Testimony",
+      "Initial conviction in rape case based on ID by Penny Beerntsen"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image6.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image8.jpg",
+        "sha256": "e12b6e45818ea5c7890a907cf71b54fad4687557ec6b94f7eba39f7f1cb2b979"
+      }
+    ]
+  },
+  {
+    "slide": 7,
+    "text": [
+      "7",
+      "Eyewitness Testimony",
+      "Photo lineups"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image9.jpg",
+        "sha256": "778cbe52e9ab557150fcc1df723fe99a575a69e88fd1e081e6481486153b0e9d"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 8,
+    "text": [
+      "Eyewitness Testimony",
+      "Beerntsen saw Avery in lineup, not Allen"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image6.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image10.jpg",
+        "sha256": "61a108a2973ab6274eda1a6a19fe7667a197654604881f5f775fdcb482fe5eaa"
+      }
+    ]
+  },
+  {
+    "slide": 9,
+    "text": [
+      "Eyewitness Testimony",
+      "9",
+      "Penny Beerntsen interview"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image8.jpg",
+        "sha256": "e12b6e45818ea5c7890a907cf71b54fad4687557ec6b94f7eba39f7f1cb2b979"
+      },
+      {
+        "type": "hyperlink",
+        "url": "https://www.youtube.com/watch?app=desktop&v=o5lYlsWTDfM"
+      }
+    ]
+  },
+  {
+    "slide": 10,
+    "text": [
+      "Memory and Emotion",
+      "Memory and emotion can be strongly linked; adaptive",
+      "Role of amygdala and hippocampus"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image6.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 11,
+    "text": [
+      "Memory and Emotion",
+      "11",
+      "Mood Congruence Effect",
+      "Retrieve information more easily when same content as current emotional state"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image11.jpg",
+        "sha256": "10e18dfb7447531c69e63d5f1f6587b8d08110850943b67c25ee3103721d8519"
+      }
+    ]
+  },
+  {
+    "slide": 12,
+    "text": [
+      "Memory and Emotion",
+      "12",
+      "Weapon Focus Effect",
+      "Memory for detail",
+      "Looking time"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image12.jpg",
+        "sha256": "c68e13c5a72427998dcf972e728377f6f076cf307d28728501589cd8d8f58f92"
+      }
+    ]
+  },
+  {
+    "slide": 13,
+    "text": [
+      "Memory and Emotion",
+      "13",
+      "Flashbulb Memory"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image13.jpg",
+        "sha256": "f075b1dd98e66488e5b10c932301da7462d2d41cf7993d5bd9acad40f18a90e5"
+      }
+    ]
+  },
+  {
+    "slide": 14,
+    "text": [
+      "Memory and Emotion",
+      "14",
+      "Post-Traumatic Stress Disorder (PTSD)"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image14.jpg",
+        "sha256": "3d32c832c993dd15e4bde5158e498557c236b7f4a2994aa5349c0181024224c2"
+      }
+    ]
+  },
+  {
+    "slide": 15,
+    "text": [
+      "15",
+      "Biology of Memory",
+      "Synaptic level: Sensitization and habituation"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image15.jpg",
+        "sha256": "e9033e68d2b3c4c8f5bcfc9474702891dfb3ec4ab327404f97bb0684600b5495"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 16,
+    "text": [
+      "16",
+      "Biology of Memory",
+      "Synaptic level: Long-term potentiation"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image16.jpg",
+        "sha256": "44de743d62a7c21fd39ed296d22ad98ff0d188986437a7bb2fef5fc56383ef07"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 17,
+    "text": [
+      "Biology of Memory",
+      "Declarative vs. nondeclarative memory and brain damage",
+      "Remember:",
+      "Declarative: Explicit, conscious",
+      "Nondeclarative: Implicit, unconscious"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image6.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 18,
+    "text": [
+      "Biology of Memory",
+      "Henry Molaison (H.M.): Anterograde amnesia",
+      "Damage to hippocampus",
+      "Old memories intact",
+      "Unable to form new memories",
+      "Problems with declarative, but not nondeclarative, memory",
+      "18"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image4.jpg",
+        "sha256": "a6597bf485db978b0010fc96128620c927f03eef5a4b2797135663323504b8f5"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image17.jpg",
+        "sha256": "f8f89a4104fa963c0d27e4a9a11c3c3a7f3222eee4f1ccbb60a549f1757cc7fa"
+      }
+    ]
+  },
+  {
+    "slide": 19,
+    "text": [
+      "Biology of Memory",
+      "19",
+      "Parkinson’s and Huntington’s disease",
+      "Degeneration of basal ganglia",
+      "Difficulty with procedural memory (nondeclarative), but not declarative"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 20,
+    "text": [
+      "Biology of Memory",
+      "20",
+      "Declarative memory: Semantic",
+      "Activation of different lobes depending on type of memory or task"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image18.jpg",
+        "sha256": "c3141ab041319e2a41da0ecbd45218f483c82f5bd88faea304ee97687a3d3928"
+      }
+    ]
+  },
+  {
+    "slide": 21,
+    "text": [
+      "Biology of Memory",
+      "21",
+      "Alzheimer’s disease",
+      "Low levels of acetylcholine (Ach)",
+      "Changes in tau protein (tangles)"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image19.jpg",
+        "sha256": "92d0383c105ffcbe078978d4e0f3629a41f7cbc4a3685c66a420e782ca6c6c1d"
+      }
+    ]
+  },
+  {
+    "slide": 22,
+    "text": [
+      "Biology of Memory",
+      "Alzheimer’s disease",
+      "Less affected: Older episodic, semantic, nondeclarative-procedural ",
+      "More affected: formation of new memories",
+      "Often good memory for music: emotional connection"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image6.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 23,
+    "text": [
+      "Why do we forget?",
+      "23",
+      "Decay: Difficulty with retrieving information that has not been used in a long time",
+      "Measuring retention of ‘old’ information: Method of savings"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 24,
+    "text": [
+      "Why do we forget?",
+      "Interference: Competition between older and newer information in memory"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image6.jpg",
+        "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image20.jpg",
+        "sha256": "b2b806f4956aa9645b4d5cab193446985153b9889afb001a38d29eb8744952db"
+      }
+    ]
+  },
+  {
+    "slide": 25,
+    "text": [
+      "Why do we forget?",
+      "25",
+      "Proactive interference: Old information leads to problems remembering new information",
+      "Retroactive interference: New information leads to problems remembering old information"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 26,
+    "text": [
+      "How can we improve memory?",
+      "26",
+      "Distributed practice",
+      "Exercise: Increases neurogenesis",
+      "Sleep: Memory consolidation"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 27,
+    "text": [
+      "How can we improve memory?",
+      "27",
+      "Elaborative rehearsal",
+      "Self-quizzing vs. restudying",
+      "Verbalize material",
+      "Link information to self",
+      "Mnemonic devices"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 28,
+    "text": [
+      "How can we improve memory?",
+      "28",
+      "Demo: Mnemonic devices"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image21.png",
+        "sha256": "073b7675819eeee99e202119bb48c68486d256c7ea258674f9b4062e9e9b2292"
+      }
+    ]
+  },
+  {
+    "slide": 29,
+    "text": [
+      "How can we improve memory?",
+      "29",
+      "Demo: Mnemonic devices",
+      "Compared rote rehearsal to method of loci",
+      "Which method resulted in better recall? Why?"
+    ],
+    "relationships": [
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image3.jpg",
+        "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      }
+    ]
+  },
+  {
+    "slide": 30,
+    "text": [
+      "Credits",
+      "Special thanks to all the people who made and released these awesome resources for free:",
+      "Presentation template by SlidesCarnival",
+      "Photographs by Unsplash",
+      "30"
+    ],
+    "relationships": [
+      {
+        "type": "hyperlink",
+        "url": "http://www.slidescarnival.com/"
+      },
+      {
+        "type": "notes",
+        "text": [
+          ""
+        ]
+      },
+      {
+        "type": "image",
+        "file": "work/course-audit/media/202 F26 Memory II-image2.jpg",
+        "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"
+      },
+      {
+        "type": "hyperlink",
+        "url": "http://unsplash.com/"
+      }
+    ]
+  }
+]

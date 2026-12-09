@@ -1,0 +1,43 @@
+{
+  "total": 610,
+  "expanded": 444,
+  "original": 166,
+  "lessons": 53,
+  "cards": 304,
+  "textbookSections": 51,
+  "units": {
+    "Research methods": 179,
+    "Brain & behavior": 203,
+    "Sensation & perception": 113,
+    "Consciousness": 115
+  },
+  "types": {
+    "experiment": 42,
+    "application": 155,
+    "misconception": 50,
+    "comparison": 56,
+    "recall": 141
+  },
+  "repeatedDistractorTriples": [],
+  "absoluteChoiceWarnings": [
+    {
+      "id": "r2-science-contradiction",
+      "choices": [
+        "Apply the same recording rule to every selected observation"
+      ]
+    },
+    {
+      "id": "r2-pearson-scale-attitudes-format",
+      "choices": [
+        "Five points from almost never to almost always"
+      ]
+    },
+    {
+      "id": "r2-pearson-model-full-meaning",
+      "choices": [
+        "Every proposed indirect path was nonsignificant"
+      ]
+    }
+  ],
+  "checks": "Original IDs/concepts retained; effective wording/options/feedback audited; unique prompts/options; retained source strings; four disjoint 56-question forms; recent-exam avoidance; no three-only distractor pattern. Semantic review is separate from these structural checks."
+}

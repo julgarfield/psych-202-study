@@ -1,0 +1,197 @@
+Psych 202: Addington
+Fall 2026
+
+Exam 2 Review Sheet
+
+Exam 2 covers:
+Chapter 7: Emotion and Motivation
+Chapter 9: Memory (2 lectures)
+Chapter 8: Learning (2 lectures)
+
+NOTE:
+Chapter 10 (Language) will be covered on Exam 3, NOT on Exam 2.
+
+All material (lecture, videos, readings, text) is fair game for the exam unless specifically noted below. See the ‘Exam General Information and Study Tips’ document for guidelines on how exam material will be weighted.
+
+The following questions represent a sample of what you should know about each set of material; questions are not exhaustive (they are not meant to be representative of all information you need to know).
+
+Chapter 7: Emotion and Motivation
+
+How does viewing emotions as discrete differ from viewing them as continuous?
+Understand the three classic theories of emotion (James-Lange; Cannon-Bard; Schachter-Singer): how they are similar, and how they differ in explaining the expression of emotion.
+How does the contemporary SAME model of emotion differ from the classic theories?
+What are the 6 universal emotions?
+What different types of evidence exist to support the universal nature of these emotions?
+What are cultural display rules?
+How does suppression differ from reappraisal, in terms of the expression of emotion?
+How are Duchenne smiles different from ‘fake’ smiles?
+Can animals understand the human expression of disgust?
+What is the facial feedback hypothesis?  What types of experimental evidence support this hypothesis?
+According to research, how are autistic children different from matched controls in terms of the recognition of emotion?
+What is cognitive empathy?  Emotional empathy?
+What is reconciliation?  What do studies of reconciliation in primates tell us about the capacity for empathy in animals?
+What do research studies tell us about the capacity for empathy in rats?
+What is achievement motivation?
+What is the difference between intrinsic and extrinsic motivation?
+What is the minimal justification effect?
+How do performance goals differ from mastery goals?
+
+Video:
+
+Empathy in ratshttps://mediaspace.wisc.edu/media/Empathy%20in%20Rats/1_u2l22bj9
+
+
+
+
+
+Text:
+How is emotion different from mood?
+What is the Yerkes-Dodson law?
+What are the primary brain structures involved with the perception, expression and regulation of emotion?
+You DO NOT need to know material on motivation (section 7-4) that does not involve achievement motivation.
+
+Chapter 9: Memory
+
+What are the three basic processes of memory?
+What are the three types of memory storage?
+What is sensory memory?  What is its capacity?  Duration?
+What is short-term memory?  What is its capacity?  Duration?
+What is chunking, and how does it assist with short-term memory?  What are some examples of chunking?
+How does the model of working memory differ from that for short-term memory?
+What is long-term memory?  What is its capacity?  Duration?
+What does HSAM refer to?
+How does the model of spreading activation explain long-term memory?  The model of schemas?
+How is rehearsal important to moving information from short-term to long-term memory?
+What is the levels of processing / depth of processing model of long-term memory?
+What is the difference between declarative and nondeclarative memory?
+What are specific types of declarative memory?  Nondeclarative?
+What are some examples of context cues for retrieval of information from long-term memory?
+What is the tip-of-the-tongue (TOT) phenomenon?  What does it tell us about the retrieval process?
+What is the serial position effect?
+How accurate is retrieval from long-term memory?  
+What do studies on eyewitness testimony tell us about the accuracy of memory?
+How do memory processes interact with emotion?  What are some examples of effects that illustrate this interaction?
+What is flashbulb memory?
+How does emotion influence memory for persons with PTSD?
+How do neurons respond to sensitization and habituation?
+What is long-term potentiation?
+Which brain structures are involved with declarative memory?  Nondeclarative?  How do studies of people with brain disease or damage help us determine this information?
+Which areas of the cortex activate when people are using semantic memory?  How do these areas differ according to the type of task people are asked to do?
+What are some brain and memory changes that occur in people with Alzheimer’s disease?
+What are the processes involved in forgetting?
+What is the difference between proactive and retroactive interference?
+What are some techniques that can be used to improve memory?
+
+Video:
+
+Chunking: https://mediaspace.wisc.edu/media/The%20Chunking%20Trick%20%7C%20Brain%20Games/1_brmwidhx
+
+HSAM: https://mediaspace.wisc.edu/media/More%20people%20have%20%22Highly%20Superior%20Autobiographical%20Memory%22%20than%20originally%20thought/1_8ytma6g3
+
+Text:
+What are some examples of reconstruction during retrieval from long-term memory?
+What is gist, and how do we use it during retrieval?
+What is motivated forgetting?
+What are the main neurotransmitters involved with memory?
+
+Chapter 8: Learning
+What are some general differences between classical and operant conditioning?
+What is classical conditioning?
+What are the four components of classical conditioning?  Understand the process of how conditioned stimuli and conditioned responses are produced.
+What are some examples of classical conditioning?
+What is acquisition?  Extinction?  Spontaneous recovery?
+What is second-order conditioning?
+How does classical conditioning help explain taste aversions and PTSD triggers?
+What is a conditioned emotional response (CER)?  What are some examples of CERs?
+How does flooding differ from counterconditioning?
+What are the basic steps of counterconditioning?
+What is operant conditioning?
+Understand the four quadrants of operant conditioning.  What are examples of each?  How are they similar?  How are they different?
+What is the difference between a primary and secondary reinforcer?
+Who decides what is reinforcing – the trainer or the learner?
+What is the Premack Principle?  What are some examples of its use?
+What is shaping?  How does it work?
+What is the difference between continuous and intermittent (partial) reinforcement?  Why is intermittent reinforcement better for maintaining behavior once it’s established?
+What is the difference between fixed and variable schedules of reinforcement?  Interval and ratio schedules?  What are some examples of the resulting four schedule types?
+Which schedules work best for maintaining a high response rate?
+Why is punishment sometimes ineffective?
+How can classical and operant conditioning interact?  (Think of the dog-dog reactivity example.)
+What is social (observational) learning?  What are some examples?
+What do the results of Bandura’s ‘Bobo doll’ study tell us about observational learning?
+
+Videos:
+
+Classical conditioninghttps://www.youtube.com/watch?v=PBb1CH18Smg
+Shaping - TAG teaching the high jumphttps://www.youtube.com/watch?v=5uPSa--Nlt4
+Shaping – Dogs driving a car Ihttps://www.youtube.com/watch?v=xvQBdUqOUkU
+Shaping – Dogs driving a car IIhttps://www.youtube.com/watch?v=gRN_L3nTlLQ
+Observational learning – ‘Bobo doll’ experiment
+https://www.youtube.com/watch?v=zerCK0lRjp8
+Observational learning – ‘Do as I do’ training
+https://www.youtube.com/watch?v=TE52636mX50
+
+
+
+
+Text:
+What are reflexes?  Instincts?  Imprinting?  
+What is the difference between associative and nonassociative learning?
+What is the difference between habituation and sensitization?
+What is the difference between generalization and discrimination?
+What is inhibition, in the context of classical conditioning?  What is latent inhibition?
+How can classical conditioning processes help us to understand addiction?
+What is aversion therapy?
+What is latent learning?
+What is a token economy, and how does it relate to operant conditioning?
+How can learning be culturally transmitted?
+LINKS
+[
+  {
+    "Id": "rId8",
+    "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+    "Target": "https://mediaspace.wisc.edu/media/The%20Chunking%20Trick%20%7C%20Brain%20Games/1_brmwidhx",
+    "TargetMode": "External"
+  },
+  {
+    "Id": "rId13",
+    "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+    "Target": "https://www.youtube.com/watch?v=zerCK0lRjp8",
+    "TargetMode": "External"
+  },
+  {
+    "Id": "rId7",
+    "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+    "Target": "https://mediaspace.wisc.edu/media/Empathy%20in%20Rats/1_u2l22bj9",
+    "TargetMode": "External"
+  },
+  {
+    "Id": "rId12",
+    "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+    "Target": "https://www.youtube.com/watch?v=gRN_L3nTlLQ",
+    "TargetMode": "External"
+  },
+  {
+    "Id": "rId11",
+    "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+    "Target": "https://www.youtube.com/watch?v=xvQBdUqOUkU",
+    "TargetMode": "External"
+  },
+  {
+    "Id": "rId10",
+    "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+    "Target": "https://www.youtube.com/watch?v=5uPSa--Nlt4",
+    "TargetMode": "External"
+  },
+  {
+    "Id": "rId9",
+    "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+    "Target": "https://www.youtube.com/watch?v=PBb1CH18Smg",
+    "TargetMode": "External"
+  },
+  {
+    "Id": "rId14",
+    "Type": "http://schemas.openxmlformats.org/officeDocument/2006/relationships/hyperlink",
+    "Target": "https://www.youtube.com/watch?v=TE52636mX50",
+    "TargetMode": "External"
+  }
+]

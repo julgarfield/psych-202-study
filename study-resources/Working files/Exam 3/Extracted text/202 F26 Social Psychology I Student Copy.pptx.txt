@@ -1,0 +1,265 @@
+SLIDE 1
+1
+Social Psychology I
+
+SLIDE 2
+Lecture Overview
+Attribution
+Attitudes
+Persuasion
+Prejudice and stereotypes
+2
+
+SLIDE 3
+Attribution
+3
+How we make judgments about the causes of behavior
+Own behavior
+Others’ behavior
+
+SLIDE 4
+Attribution
+Two types of attribution:
+Dispositional: Behavior due to internal factors (e.g., personality, intelligence)
+Situational: Behavior due to external factors (e.g., environmental setting, distractions, circumstance)
+
+SLIDE 5
+Attributional Errors
+Correspondence bias
+Fundamental attribution error
+Actor-observer bias
+Self-serving bias
+Group-serving bias
+Just-world belief
+5
+
+SLIDE 6
+Attribution Errors
+6
+Correspondence bias
+General tendency to overestimate dispositional factors and underestimate situational factors
+
+SLIDE 7
+Attribution Errors
+Fundamental Attribution Error
+Similar to correspondence bias
+FAE a somewhat earlier theory
+Complete failure to consider situational factors; reliance on dispositional factors
+
+SLIDE 8
+Attribution Errors
+8
+Actor-observer bias
+Emphasize dispositional factors to explain behavior of others
+Emphasize situational factors to explain own behavior
+
+SLIDE 9
+Attribution Errors
+Self-serving bias
+Attribute our own successes to dispositional factors
+Attribute our own failures to situational factors
+
+SLIDE 10
+Attribution Errors
+10
+Group-serving bias
+Attributions made by a group or organization
+Attribute group’s successes to dispositional factors
+Attribute group’s failures to situational factors
+
+SLIDE 11
+Attribution Errors
+Just-world belief
+Assume that good things happen to good people
+Assume that bad things happen to bad people
+
+SLIDE 12
+Attribution Errors
+Just-world belief: Examples
+Victim blaming: Rape victim’s behavior caused the incident
+Poverty: Poor people aren’t trying hard enough
+AIDS: It’s your fault that you’re sick
+
+SLIDE 13
+Attitudes
+13
+Favorable or unfavorable evaluations that predispose behavior  toward a person, object or situation
+
+SLIDE 14
+Attitudes
+14
+Attitude formation: Where do our attitudes come from?
+Attitude adoption as social inclusion
+Learning: operant and classical conditioning; observational learning
+Genetic influences: twin studies
+
+SLIDE 15
+Attitudes
+15
+Attitude change: Influence of cognitive dissonance (Festinger)
+Uncomfortable cognitive state due to perception of contradictory information
+Action does not match beliefs
+
+SLIDE 16
+Attitudes
+16
+Cognitive dissonance example:
+Someone you highly respect has been accused of a crime
+How do you resolve the conflict that someone you think is a good person might be guilty?
+
+SLIDE 17
+Attitudes
+17
+Dissonance reduction to maintain cognitive consistency:
+Preference for holding congruent attitudes and beliefs
+
+SLIDE 18
+Attitudes
+18
+Dissonance reduction: Possible solution for example:
+“The person must be innocent – the prosecutors have made a mistake”
+
+SLIDE 19
+Attitudes
+Attitude change
+In response to our own cognitive processes: reduction of cognitive dissonance
+In response to efforts from others: persuasion
+
+SLIDE 20
+Attitude Change
+Elaboration Likelihood Model (ELM)
+Explanation for response to persuasive messages
+
+SLIDE 21
+Attitude Change
+Elaboration Likelihood Model (ELM)
+Central route: Consider arguments carefully and thoughtfully
+Quality of argument
+
+SLIDE 22
+Attitude Change
+Elaboration Likelihood Model (ELM)
+Peripheral route: Evaluation shortcuts
+Number of arguments; how message presented; characteristics of speaker
+Requires less attention
+
+SLIDE 23
+Attitude Change
+23
+Persuasion
+Are fear appeals effective?
+Defensive avoidance
+Anti-smoking ad
+
+SLIDE 24
+Attitude Change
+24
+How easily are attitudes and beliefs changed?
+Nyhan et al. (2014): Attitude change about the safety of vaccines
+
+SLIDE 25
+Attitude Change
+25
+Nyhan et al. (2014)
+Studied parents with various attitudes about safety of MMR vaccine, but focused on ‘anti-vaxxer’ parents
+
+SLIDE 26
+Attitude Change
+26
+Nyhan et al. (2014)
+IV: Type of informational intervention
+Disease risk
+Autism correction
+Narrative danger
+Disease images
+
+SLIDE 27
+Attitude Change
+27
+Nyhan et al. (2014)
+DV: Rating of how likely parent would vaccinate a future child for MMR
+
+SLIDE 28
+Attitude Change
+28
+Nyhan et al. (2014)
+Which type of intervention do you think worked best to change parents’ attitudes toward vaccines?
+
+SLIDE 29
+Attitude Change
+29
+Nyhan et al. (2014)
+Belief perserverance: The tendency to cling to one’s initial belief even after receiving new information that contradicts or disconfirms the basis of that belief
+
+SLIDE 30
+Attitude Change
+30
+Nyhan et al. (2014)
+Backfire effect: Given evidence against their beliefs, people can reject the evidence and believe even more strongly
+
+SLIDE 31
+Prejudice and Stereotypes
+Prejudice: Attitude or prejudgment about others. Usually negative.
+Stereotypes: Simplified sets of traits associated with group membership.
+31
+
+SLIDE 32
+Prejudice and Stereotypes
+Influence of confirmation bias:
+We search for, interpret, favor and recall information in a way that confirms our preexisting beliefs and hypotheses
+
+SLIDE 33
+Prejudice and Stereotypes
+Example: “All people of Type X are bad drivers”
+
+SLIDE 34
+Prejudice and Stereotypes
+Process of stereotyping:
+Arises from our tendency to categorize and generalize
+Stereotyped categories can contain accurate information, BUT become inaccurate by oversimplifying, exclusion of information
+
+SLIDE 35
+Prejudice and Stereotypes
+35
+In-group favoritism:
+We tend to favor people in our own group
+We tend to view people in an out-group more negatively
+Evolutionary basis
+
+SLIDE 36
+Prejudice and Stereotypes
+36
+Robbers Cave experiment (Sherif)
+Assigned boys to two groups at summer camp: Rattlers and Eagles
+
+SLIDE 37
+Prejudice and Stereotypes
+37
+Robbers Cave experiment
+Groups separated at first; in-group bonding
+Competitive events between groups
+Integration: Social activities
+Required cooperation (superordinate goals)
+
+SLIDE 38
+Prejudice and Stereotypes
+38
+Implicit Association Test (IAT)
+Tests unconscious attitudes
+Avoids social desirability effects
+Implicit Association Test
+
+SLIDE 39
+Prejudice and Stereotypes
+39
+Stereotype Threat
+Feeling of being at risk of conforming to stereotypes about your social group
+Priming of stereotype information
+Stereotype threat
+
+SLIDE 40
+Credits
+Special thanks to all the people who made and released these awesome resources for free:
+Presentation template by SlidesCarnival
+Photographs by Unsplash
+40

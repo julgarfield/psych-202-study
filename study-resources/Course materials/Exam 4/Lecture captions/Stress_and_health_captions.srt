@@ -1,0 +1,6474 @@
+1
+00:00:00,000 --> 00:00:03,000
+INSTRUCTOR: Topic today
+is stress and health.
+
+2
+00:00:03,000 --> 00:00:05,800
+And the good news is that we
+actually, now that everybody's
+
+3
+00:00:05,800 --> 00:00:07,960
+actually very stressed
+out because it's
+
+4
+00:00:07,960 --> 00:00:09,960
+getting to be the end
+of the semester, one
+
+5
+00:00:09,960 --> 00:00:12,800
+of the things we'll talk about
+is some practical suggestions
+
+6
+00:00:12,800 --> 00:00:14,020
+for handling stress.
+
+7
+00:00:14,020 --> 00:00:15,500
+So maybe that'll be helpful.
+
+8
+00:00:15,500 --> 00:00:16,000
+OK.
+
+9
+00:00:16,000 --> 00:00:17,583
+Let's actually just
+start with a bunch
+
+10
+00:00:17,583 --> 00:00:19,200
+of announcements and reminders.
+
+11
+00:00:19,200 --> 00:00:22,040
+I do have Exam 3
+results with me.
+
+12
+00:00:22,040 --> 00:00:24,040
+So if you're interested
+in taking a look at that
+
+13
+00:00:24,040 --> 00:00:27,320
+after class, you can do that.
+
+14
+00:00:27,320 --> 00:00:29,520
+I do have regular
+office hours today.
+
+15
+00:00:29,520 --> 00:00:31,600
+I did send out a
+message on email
+
+16
+00:00:31,600 --> 00:00:35,000
+that I'm not having any
+regular office hours tomorrow
+
+17
+00:00:35,000 --> 00:00:36,440
+due to the holiday break.
+
+18
+00:00:36,440 --> 00:00:40,100
+But I will resume my regular
+office hours next week.
+
+19
+00:00:43,120 --> 00:00:44,220
+Put this up last time.
+
+20
+00:00:44,220 --> 00:00:47,840
+But just again, heads up that
+the final extra credit quiz
+
+21
+00:00:47,840 --> 00:00:52,400
+opportunity is next
+Thursday, the 3,
+
+22
+00:00:52,400 --> 00:00:55,040
+at the usual time that it's
+offered, 5:00 to 6:00 PM.
+
+23
+00:00:55,040 --> 00:00:57,360
+As usual, look at
+the Extra Credit info
+
+24
+00:00:57,360 --> 00:00:59,620
+doc for all the
+details on what you
+
+25
+00:00:59,620 --> 00:01:04,532
+want to prepare for, if you're
+interested in taking that quiz.
+
+26
+00:01:04,532 --> 00:01:06,740
+Again, remember the last
+day that you can participate
+
+27
+00:01:06,740 --> 00:01:11,280
+in research for extra credit is
+the last day of classes on the 9
+
+28
+00:01:11,280 --> 00:01:14,660
+of December.
+
+29
+00:01:14,660 --> 00:01:18,620
+Actually have not
+gotten the exam
+
+30
+00:01:18,620 --> 00:01:20,540
+for review sheet posted
+yet, but I will get
+
+31
+00:01:20,540 --> 00:01:22,920
+it posted by this afternoon.
+
+32
+00:01:26,260 --> 00:01:29,700
+Just a reminder, don't forget
+that Quiz and Short Essay 11,
+
+33
+00:01:29,700 --> 00:01:31,320
+I got that posted last Thursday.
+
+34
+00:01:31,320 --> 00:01:33,780
+Again, that's not due
+this week because break.
+
+35
+00:01:33,780 --> 00:01:37,260
+It's due next Thursday, but
+just don't forget about it.
+
+36
+00:01:37,260 --> 00:01:40,700
+And again, we already talked
+about my office hours.
+
+37
+00:01:40,700 --> 00:01:44,500
+Questions about anything
+before we got started?
+
+38
+00:01:44,500 --> 00:01:46,780
+When can we leave?
+
+39
+00:01:46,780 --> 00:01:47,980
+OK, soon.
+
+40
+00:01:47,980 --> 00:01:48,600
+All right.
+
+41
+00:01:48,600 --> 00:01:51,280
+So here's what we want to cover
+today with stress and health.
+
+42
+00:01:51,280 --> 00:01:54,500
+We're going to look at some of
+the biological bases of stress
+
+43
+00:01:54,500 --> 00:01:57,302
+reactions.
+
+44
+00:01:57,302 --> 00:01:58,760
+Again, we'll look
+at the connection
+
+45
+00:01:58,760 --> 00:02:02,520
+between stress and health.
+
+46
+00:02:02,520 --> 00:02:04,220
+We'll look at how
+we cope with stress.
+
+47
+00:02:04,220 --> 00:02:07,400
+Again, hopefully having some
+good practical considerations
+
+48
+00:02:07,400 --> 00:02:09,880
+there in terms of
+how to handle stress.
+
+49
+00:02:09,880 --> 00:02:13,280
+And then we'll end with taking a
+look at a subfield of psychology
+
+50
+00:02:13,280 --> 00:02:18,200
+known as positive psychology.
+
+51
+00:02:18,200 --> 00:02:21,480
+So first some clarifications
+again between a couple of terms
+
+52
+00:02:21,480 --> 00:02:24,560
+that sometimes we use
+interchangeably but actually are
+
+53
+00:02:24,560 --> 00:02:25,820
+a little bit different.
+
+54
+00:02:25,820 --> 00:02:28,560
+So we want to look at the
+difference between stress
+
+55
+00:02:28,560 --> 00:02:29,740
+and a stressor.
+
+56
+00:02:32,520 --> 00:02:35,900
+So stressors are the things
+that are stressing you out.
+
+57
+00:02:35,900 --> 00:02:38,160
+Specific events,
+chronic pressures,
+
+58
+00:02:38,160 --> 00:02:39,840
+that put demands on
+a person or threaten
+
+59
+00:02:39,840 --> 00:02:41,280
+the person's well-being.
+
+60
+00:02:41,280 --> 00:02:46,320
+So again, a stressor
+is the thing, the event
+
+61
+00:02:46,320 --> 00:02:49,400
+or whatever that's
+stressing you out.
+
+62
+00:02:49,400 --> 00:02:53,800
+And then stress is the
+physiological or psychological
+
+63
+00:02:53,800 --> 00:02:55,820
+response to that stressor.
+
+64
+00:02:55,820 --> 00:02:58,900
+So again, it's a physical
+and a psychological response
+
+65
+00:02:58,900 --> 00:03:01,480
+to either internal or
+external stressors.
+
+66
+00:03:04,780 --> 00:03:07,540
+And we're going to take a look
+at this when we look at biology.
+
+67
+00:03:07,540 --> 00:03:09,780
+We know that stress
+can have what
+
+68
+00:03:09,780 --> 00:03:12,600
+we would refer to as acute
+effects, immediate effects.
+
+69
+00:03:12,600 --> 00:03:15,740
+And it certainly also
+can have chronic effects
+
+70
+00:03:15,740 --> 00:03:18,720
+or long-term or cumulative
+effects on our health.
+
+71
+00:03:21,500 --> 00:03:23,260
+So we're going to
+start by looking
+
+72
+00:03:23,260 --> 00:03:26,100
+at another theoretical model.
+
+73
+00:03:26,100 --> 00:03:31,740
+This is a theoretical model
+developed by a guy named Selye.
+
+74
+00:03:31,740 --> 00:03:34,140
+And he wanted to
+take a general look
+
+75
+00:03:34,140 --> 00:03:37,500
+at how we handle a stressor.
+
+76
+00:03:37,500 --> 00:03:41,120
+So it's called Selye's
+General Adaptation Response.
+
+77
+00:03:45,500 --> 00:03:48,740
+It's a good acronym, GAS.
+
+78
+00:03:48,740 --> 00:03:52,380
+So he suggested that there's
+three different periods
+
+79
+00:03:52,380 --> 00:03:57,200
+of a stress response; an
+alarm reaction, resistance,
+
+80
+00:03:57,200 --> 00:03:58,580
+and exhaustion.
+
+81
+00:04:10,560 --> 00:04:12,360
+So again, brief
+definitions and we'll
+
+82
+00:04:12,360 --> 00:04:14,800
+break it down with a graphic.
+
+83
+00:04:14,800 --> 00:04:16,760
+The alarm reaction
+happens first.
+
+84
+00:04:16,760 --> 00:04:18,980
+Your sympathetic nervous
+system is kicking in
+
+85
+00:04:18,980 --> 00:04:21,105
+so you're going to have a
+fight or flight response.
+
+86
+00:04:21,105 --> 00:04:23,460
+You're mobilizing resources
+to deal with the stressor.
+
+87
+00:04:26,080 --> 00:04:32,840
+The resistance phase is when
+you're coping with the stressor.
+
+88
+00:04:32,840 --> 00:04:35,020
+And then the exhaustion
+phase, he says,
+
+89
+00:04:35,020 --> 00:04:38,060
+well, you might have depleted
+reserves to deal with it,
+
+90
+00:04:38,060 --> 00:04:39,760
+and then maybe
+you've just given out
+
+91
+00:04:39,760 --> 00:04:41,820
+in terms of being
+able to deal with it.
+
+92
+00:04:41,820 --> 00:04:44,120
+So we'll take these three
+pieces and take a look
+
+93
+00:04:44,120 --> 00:04:47,640
+at a little more detail on how
+he thinks things are working.
+
+94
+00:04:47,640 --> 00:04:51,920
+So in this next slide
+those three reactions
+
+95
+00:04:51,920 --> 00:04:53,760
+are at the bottom on the x-axis.
+
+96
+00:04:53,760 --> 00:04:57,300
+So it says Phase 1 alarm,
+Phase 2 resistance,
+
+97
+00:04:57,300 --> 00:05:01,580
+and Phase 3 exhaustion.
+
+98
+00:05:01,580 --> 00:05:04,760
+Stress resistance
+is on the y-axis.
+
+99
+00:05:04,760 --> 00:05:05,440
+High on the top.
+
+100
+00:05:05,440 --> 00:05:06,740
+Low on the bottom.
+
+101
+00:05:06,740 --> 00:05:09,900
+So if the value
+is high that just
+
+102
+00:05:09,900 --> 00:05:13,460
+means you're resisting
+your stress well.
+
+103
+00:05:13,460 --> 00:05:16,220
+You're coping with it well.
+
+104
+00:05:16,220 --> 00:05:18,940
+If the value on
+the graph is low,
+
+105
+00:05:18,940 --> 00:05:21,757
+that means you're not dealing
+with your stress very well.
+
+106
+00:05:21,757 --> 00:05:22,840
+You're not coping with it.
+
+107
+00:05:22,840 --> 00:05:25,200
+You're not handling
+it very well.
+
+108
+00:05:28,020 --> 00:05:31,240
+So Selye suggests that at first.
+
+109
+00:05:31,240 --> 00:05:33,460
+Again, this should probably
+make intuitive sense,
+
+110
+00:05:33,460 --> 00:05:36,860
+I've just gotten
+word of the stressor.
+
+111
+00:05:36,860 --> 00:05:40,845
+So you just get word that
+something has happened.
+
+112
+00:05:40,845 --> 00:05:42,720
+Oh boy, that's going to
+really stress me out.
+
+113
+00:05:42,720 --> 00:05:44,220
+Something bad is happening.
+
+114
+00:05:44,220 --> 00:05:48,340
+So that's the pink
+stripe, stressor occurs.
+
+115
+00:05:48,340 --> 00:05:50,620
+It should again make
+intuitive sense that at first
+
+116
+00:05:50,620 --> 00:05:52,185
+your resistance
+ability, your ability
+
+117
+00:05:52,185 --> 00:05:54,060
+to cope with it is going
+to dip a little bit.
+
+118
+00:05:54,060 --> 00:05:55,227
+You just found out about it.
+
+119
+00:05:55,227 --> 00:05:58,020
+Maybe you're in shock, if
+it's a real serious situation.
+
+120
+00:05:58,020 --> 00:06:00,880
+Oh my God, what
+am I going to do.
+
+121
+00:06:00,880 --> 00:06:04,360
+So your resistance
+goes down a little bit.
+
+122
+00:06:04,360 --> 00:06:07,500
+But then again, it says, well
+now I'm mobilizing resources.
+
+123
+00:06:07,500 --> 00:06:09,760
+How am I going to
+handle this situation?
+
+124
+00:06:09,760 --> 00:06:13,480
+So now your resistance
+starts to go up.
+
+125
+00:06:13,480 --> 00:06:16,920
+And then at the resistance
+phase, stage 2 in the yellow,
+
+126
+00:06:16,920 --> 00:06:20,160
+Selye is suggesting again, now
+I'm coping with the stressor.
+
+127
+00:06:20,160 --> 00:06:21,740
+I'm figuring out
+how to handle it.
+
+128
+00:06:21,740 --> 00:06:24,000
+What do I need to get done?
+
+129
+00:06:24,000 --> 00:06:27,280
+What resources do
+I need to contact?
+
+130
+00:06:27,280 --> 00:06:30,120
+So now he suggests that again,
+your resistance, your ability
+
+131
+00:06:30,120 --> 00:06:33,640
+to deal with it, could go up.
+
+132
+00:06:33,640 --> 00:06:36,860
+OK, I'm putting resources in
+place to handle the situation.
+
+133
+00:06:40,435 --> 00:06:43,520
+It's likely that the stage
+3 or exhaustion phase
+
+134
+00:06:43,520 --> 00:06:49,000
+in the pink or the purple color
+doesn't necessarily always
+
+135
+00:06:49,000 --> 00:06:50,250
+happen.
+
+136
+00:06:50,250 --> 00:06:54,850
+Meaning, if you have a
+stressor that is short-term
+
+137
+00:06:54,850 --> 00:06:58,250
+and then it's over, you might
+never get to that stage.
+
+138
+00:06:58,250 --> 00:07:01,650
+So let's say it's oh, I
+don't know, final exams.
+
+139
+00:07:01,650 --> 00:07:03,830
+I'm really stressed
+out about finals.
+
+140
+00:07:03,830 --> 00:07:04,950
+I've got a lot to do.
+
+141
+00:07:04,950 --> 00:07:06,890
+Boy, I'm really worried
+about this chem exam
+
+142
+00:07:06,890 --> 00:07:08,470
+I have to take or whatever.
+
+143
+00:07:08,470 --> 00:07:12,490
+But then when finals
+are over, it's done.
+
+144
+00:07:12,490 --> 00:07:15,210
+And you're probably not
+ever dealing with stage 3.
+
+145
+00:07:15,210 --> 00:07:16,510
+Does that make sense?
+
+146
+00:07:16,510 --> 00:07:18,370
+Stage 3 is going to
+be happening when
+
+147
+00:07:18,370 --> 00:07:19,990
+it's a real long-term stressor.
+
+148
+00:07:19,990 --> 00:07:22,010
+Maybe let's say someone
+has a family member that
+
+149
+00:07:22,010 --> 00:07:24,730
+has a chronic
+illness and they're
+
+150
+00:07:24,730 --> 00:07:26,480
+just sick for really
+long periods of time,
+
+151
+00:07:26,480 --> 00:07:28,605
+and they're just getting
+worse and worse and worse,
+
+152
+00:07:28,605 --> 00:07:29,770
+and it's just not ending.
+
+153
+00:07:29,770 --> 00:07:33,170
+That could be a situation
+where you could hit stage 3.
+
+154
+00:07:33,170 --> 00:07:35,050
+It's basically
+saying, maybe there
+
+155
+00:07:35,050 --> 00:07:36,730
+could be a stage
+with some stressors
+
+156
+00:07:36,730 --> 00:07:39,770
+that I've run out of
+resources to handle this.
+
+157
+00:07:39,770 --> 00:07:43,410
+Mental resources,
+physical resources.
+
+158
+00:07:43,410 --> 00:07:46,110
+It's just going on too long,
+and now I can't cope with it.
+
+159
+00:07:46,110 --> 00:07:48,410
+And so that he suggested
+that exhaustion phase
+
+160
+00:07:48,410 --> 00:07:53,550
+you might have lower resistance
+if you hit that point.
+
+161
+00:07:53,550 --> 00:07:56,870
+So again, that's a pretty
+general theoretical model.
+
+162
+00:07:56,870 --> 00:07:58,290
+Any questions about that though?
+
+163
+00:08:01,350 --> 00:08:04,510
+Here's another look at some
+biological effects going on
+
+164
+00:08:04,510 --> 00:08:05,250
+with stress.
+
+165
+00:08:05,250 --> 00:08:09,590
+And this is looking at how
+a fear response is connected
+
+166
+00:08:09,590 --> 00:08:11,950
+to your limbic system.
+
+167
+00:08:11,950 --> 00:08:14,827
+So we're specifically looking
+at the action of the amygdala.
+
+168
+00:08:14,827 --> 00:08:16,910
+You guys again, remember
+that the amygdala handles
+
+169
+00:08:16,910 --> 00:08:22,350
+a lot of emotional responses,
+things like aggression and fear.
+
+170
+00:08:22,350 --> 00:08:24,675
+We don't need to know
+tons about this graphic.
+
+171
+00:08:24,675 --> 00:08:26,050
+I'm going to walk
+you through it.
+
+172
+00:08:26,050 --> 00:08:28,810
+But then I'll tell you
+what the takeaway point is.
+
+173
+00:08:28,810 --> 00:08:30,590
+We don't need to
+know all the details.
+
+174
+00:08:30,590 --> 00:08:36,590
+This is showing an example of
+a classically conditioned fear
+
+175
+00:08:36,590 --> 00:08:37,669
+response.
+
+176
+00:08:37,669 --> 00:08:43,990
+So on the left, at the top
+it says conditioned stimulus
+
+177
+00:08:43,990 --> 00:08:45,630
+pathway tone.
+
+178
+00:08:45,630 --> 00:08:49,450
+On the right it says
+UCS pathway shock.
+
+179
+00:08:49,450 --> 00:08:52,650
+So let's just imagine that
+this rat or mouse here
+
+180
+00:08:52,650 --> 00:08:57,010
+has gotten classically
+conditioned that a tone coming
+
+181
+00:08:57,010 --> 00:08:59,370
+on predicts a shock.
+
+182
+00:08:59,370 --> 00:09:01,970
+You do not need to
+review or remember
+
+183
+00:09:01,970 --> 00:09:04,207
+all the different pieces
+of classical conditioning.
+
+184
+00:09:04,207 --> 00:09:05,790
+We're not going to
+retest you on that.
+
+185
+00:09:05,790 --> 00:09:07,930
+But just let's assume
+that's already in place.
+
+186
+00:09:07,930 --> 00:09:11,850
+So this is saying, what's
+happening in your brain
+
+187
+00:09:11,850 --> 00:09:12,670
+when that happens?
+
+188
+00:09:12,670 --> 00:09:16,050
+Again, it's probably going
+to be classically conditioned
+
+189
+00:09:16,050 --> 00:09:17,750
+to learn to fear that tone.
+
+190
+00:09:17,750 --> 00:09:20,230
+Every time the tone
+comes on, I get shocked.
+
+191
+00:09:20,230 --> 00:09:24,450
+So I'm going to start
+being afraid of the tone.
+
+192
+00:09:24,450 --> 00:09:29,510
+So notably, we can see the
+second piece on each side,
+
+193
+00:09:29,510 --> 00:09:31,730
+on the blue side on the
+left, and the orange side
+
+194
+00:09:31,730 --> 00:09:32,650
+on the right.
+
+195
+00:09:32,650 --> 00:09:37,450
+It says, well, that information,
+the sound of the tone
+
+196
+00:09:37,450 --> 00:09:38,910
+is going to your thalamus.
+
+197
+00:09:38,910 --> 00:09:41,090
+Again, this is
+another good review.
+
+198
+00:09:41,090 --> 00:09:45,070
+Sensory relay station
+auditory information.
+
+199
+00:09:45,070 --> 00:09:46,790
+If we follow the
+left-hand path, it
+
+200
+00:09:46,790 --> 00:09:49,010
+says, well, now it's going
+to your auditory cortex.
+
+201
+00:09:49,010 --> 00:09:51,830
+Again, it's an auditory signal.
+
+202
+00:09:51,830 --> 00:09:55,550
+And then it's also going
+to go to your amygdala.
+
+203
+00:09:55,550 --> 00:09:57,630
+Because your amygdala is
+also processing the fact
+
+204
+00:09:57,630 --> 00:10:00,790
+that that tone is
+not neutral anymore.
+
+205
+00:10:00,790 --> 00:10:04,870
+It's associated with
+some type of fear.
+
+206
+00:10:04,870 --> 00:10:07,870
+On the right it
+says, well, if you're
+
+207
+00:10:07,870 --> 00:10:13,430
+getting a shock that
+feeling of getting shocked
+
+208
+00:10:13,430 --> 00:10:15,830
+is going to be processed
+by your thalamus
+
+209
+00:10:15,830 --> 00:10:17,970
+because it's a
+somatosensory input.
+
+210
+00:10:17,970 --> 00:10:20,110
+It's a feeling.
+
+211
+00:10:20,110 --> 00:10:22,890
+It's going to go to your
+somatosensory cortex.
+
+212
+00:10:22,890 --> 00:10:25,030
+This is again the
+right hand boxes.
+
+213
+00:10:25,030 --> 00:10:27,790
+But it's also going to get
+processed by your amygdala
+
+214
+00:10:27,790 --> 00:10:31,810
+because again, it's
+associated with fear.
+
+215
+00:10:31,810 --> 00:10:34,430
+So don't worry about
+remembering all the pieces
+
+216
+00:10:34,430 --> 00:10:35,870
+of classical conditioning.
+
+217
+00:10:35,870 --> 00:10:38,390
+I'm also not going to ask
+you about the thalamus again.
+
+218
+00:10:38,390 --> 00:10:41,150
+But just reviewing, oh
+we remember that thalamus
+
+219
+00:10:41,150 --> 00:10:43,370
+is that sensory relay station.
+
+220
+00:10:43,370 --> 00:10:45,290
+What you want to
+know is that it's
+
+221
+00:10:45,290 --> 00:10:48,310
+the amygdala that's processing
+part of this response,
+
+222
+00:10:48,310 --> 00:10:50,130
+because it's related to fear.
+
+223
+00:10:50,130 --> 00:10:54,010
+That's I think,
+the main takeaway.
+
+224
+00:10:54,010 --> 00:10:57,730
+Any questions about that?
+
+225
+00:10:57,730 --> 00:10:59,050
+OK.
+
+226
+00:10:59,050 --> 00:11:01,673
+Here's another piece of biology
+that we want to know about.
+
+227
+00:11:01,673 --> 00:11:03,090
+And this is a
+pretty important one
+
+228
+00:11:03,090 --> 00:11:05,530
+because it's looking at
+the general pathways,
+
+229
+00:11:05,530 --> 00:11:09,250
+how we handle stress hormones.
+
+230
+00:11:09,250 --> 00:11:12,570
+So we want to look at two
+different systems in our bodies.
+
+231
+00:11:12,570 --> 00:11:15,055
+Again, you can look at
+the title of the slide.
+
+232
+00:11:15,055 --> 00:11:16,930
+And then we're going to
+look at the very top.
+
+233
+00:11:16,930 --> 00:11:20,050
+So notice at the top it
+says it's the SAM, S-A-M
+
+234
+00:11:20,050 --> 00:11:22,830
+System and the HPA Axis.
+
+235
+00:11:28,770 --> 00:11:31,530
+We're going to
+start with the SAM
+
+236
+00:11:31,530 --> 00:11:34,150
+System, which is on the
+right-hand side of the diagram.
+
+237
+00:11:34,150 --> 00:11:35,858
+So if you look at the
+top of the diagram,
+
+238
+00:11:35,858 --> 00:11:38,130
+you see that little yellow bar.
+
+239
+00:11:38,130 --> 00:11:44,070
+It says that SAM stands for
+sympathetic adrenal medullary
+
+240
+00:11:44,070 --> 00:11:44,850
+system.
+
+241
+00:11:49,470 --> 00:11:52,870
+And as always you don't need
+to remember the words that
+
+242
+00:11:52,870 --> 00:11:55,010
+fill in the acronym of SAM.
+
+243
+00:11:55,010 --> 00:11:56,830
+But it might be
+helpful to remember
+
+244
+00:11:56,830 --> 00:11:59,110
+that S stands for
+sympathetic because that
+
+245
+00:11:59,110 --> 00:12:01,870
+might help you remember,
+this is the system that
+
+246
+00:12:01,870 --> 00:12:04,910
+handles acute stress, quick.
+
+247
+00:12:04,910 --> 00:12:08,570
+Right now immediate stress.
+
+248
+00:12:08,570 --> 00:12:10,610
+And again, you can
+see there's a pathway.
+
+249
+00:12:10,610 --> 00:12:14,810
+It's following all different
+types of body functions here.
+
+250
+00:12:14,810 --> 00:12:16,870
+We don't need to worry
+about all of them.
+
+251
+00:12:16,870 --> 00:12:21,510
+I think couple of things that we
+want to look at here is that A,
+
+252
+00:12:21,510 --> 00:12:24,530
+it's your sympathetic nervous
+system that's kicking in,
+
+253
+00:12:24,530 --> 00:12:27,590
+which should again make some
+intuitive sense, oh, fight
+
+254
+00:12:27,590 --> 00:12:28,630
+or flight.
+
+255
+00:12:28,630 --> 00:12:31,510
+I'm dealing with an
+immediate stressor.
+
+256
+00:12:31,510 --> 00:12:35,710
+And then if you go
+way to the bottom,
+
+257
+00:12:35,710 --> 00:12:38,870
+it says, well, what type
+of neurotransmitters
+
+258
+00:12:38,870 --> 00:12:41,070
+are happening at the time.
+
+259
+00:12:41,070 --> 00:12:44,110
+Well, it's things like
+norepinephrine and epinephrine.
+
+260
+00:12:44,110 --> 00:12:46,630
+And remember, epinephrine is
+the same thing as adrenaline.
+
+261
+00:12:46,630 --> 00:12:48,810
+So that also might make
+some intuitive sense.
+
+262
+00:12:48,810 --> 00:12:50,250
+My adrenaline is
+probably running
+
+263
+00:12:50,250 --> 00:12:55,890
+pretty high, if I'm dealing
+with a immediate stressor.
+
+264
+00:12:55,890 --> 00:12:59,510
+So also in that yellow box
+it says faster meaning again,
+
+265
+00:12:59,510 --> 00:13:01,210
+this is the quick
+response system
+
+266
+00:13:01,210 --> 00:13:07,170
+in our bodies dealing with an
+immediate or acute stressor.
+
+267
+00:13:07,170 --> 00:13:08,330
+Does that make sense?
+
+268
+00:13:08,330 --> 00:13:12,370
+On the left is the other
+system, the HPA Axis
+
+269
+00:13:12,370 --> 00:13:14,530
+that's in the blue box.
+
+270
+00:13:14,530 --> 00:13:17,370
+And notice that it says
+if you read that, it says
+
+271
+00:13:17,370 --> 00:13:20,410
+slower at the very top piece.
+
+272
+00:13:20,410 --> 00:13:23,010
+This is our system
+that deals with more
+
+273
+00:13:23,010 --> 00:13:29,250
+chronic or long-term
+longer lasting stress.
+
+274
+00:13:29,250 --> 00:13:32,590
+And I think of all the
+stuff that's on the slide,
+
+275
+00:13:32,590 --> 00:13:34,690
+we're going to just look
+at that tiny little strip
+
+276
+00:13:34,690 --> 00:13:37,610
+at the bottom that says the
+main thing to think about here
+
+277
+00:13:37,610 --> 00:13:39,330
+is the hormone cortisol.
+
+278
+00:13:39,330 --> 00:13:42,990
+It's one of the main stress
+hormones in our body.
+
+279
+00:13:42,990 --> 00:13:45,750
+So I think remember,
+oh, HPA Axis
+
+280
+00:13:45,750 --> 00:13:48,550
+is associated with cortisol.
+
+281
+00:13:48,550 --> 00:13:51,670
+And cortisol is going to
+be involved in dealing with
+
+282
+00:13:51,670 --> 00:13:56,370
+or involved with
+longer term stressors.
+
+283
+00:13:58,647 --> 00:14:01,230
+And then otherwise, don't worry
+about all the different organs
+
+284
+00:14:01,230 --> 00:14:04,470
+that are in play.
+
+285
+00:14:04,470 --> 00:14:06,830
+So any questions about the
+difference between those two
+
+286
+00:14:06,830 --> 00:14:07,650
+systems?
+
+287
+00:14:10,310 --> 00:14:15,750
+Let's look at the
+link between stress
+
+288
+00:14:15,750 --> 00:14:19,050
+and a social aspect of life.
+
+289
+00:14:19,050 --> 00:14:21,630
+And we're going to actually
+look at this in primates.
+
+290
+00:14:21,630 --> 00:14:25,070
+So this is a study
+by Abbott et al.
+
+291
+00:14:25,070 --> 00:14:26,610
+It was done by many researchers.
+
+292
+00:14:26,610 --> 00:14:31,510
+But the main researcher
+actually was working here at UW.
+
+293
+00:14:31,510 --> 00:14:34,870
+And they wanted to look
+at the link between stress
+
+294
+00:14:34,870 --> 00:14:36,410
+and social status.
+
+295
+00:14:39,002 --> 00:14:40,710
+So this is a pretty
+interesting question.
+
+296
+00:14:40,710 --> 00:14:46,370
+Meaning if you look at species
+that have dominance hierarchies,
+
+297
+00:14:46,370 --> 00:14:50,530
+where you have a status
+ranking within your group,
+
+298
+00:14:50,530 --> 00:14:52,670
+I'm number three in my
+group, or I'm number five,
+
+299
+00:14:52,670 --> 00:14:56,277
+or I'm at the bottom,
+or I'm at the top.
+
+300
+00:14:56,277 --> 00:14:58,610
+Research says there's lots
+and lots of different primate
+
+301
+00:14:58,610 --> 00:15:00,910
+species that have
+dominance hierarchies.
+
+302
+00:15:00,910 --> 00:15:03,530
+Every primate species is
+different, but many of them
+
+303
+00:15:03,530 --> 00:15:06,090
+have dominance hierarchy
+structures as well as
+
+304
+00:15:06,090 --> 00:15:08,050
+other animals too.
+
+305
+00:15:08,050 --> 00:15:09,850
+And a question that
+people have often asked
+
+306
+00:15:09,850 --> 00:15:13,170
+is, if you live in a
+dominance hierarchy
+
+307
+00:15:13,170 --> 00:15:17,210
+and you're at the
+bottom of the ladder,
+
+308
+00:15:17,210 --> 00:15:20,730
+maybe that's a
+stressful place to live.
+
+309
+00:15:20,730 --> 00:15:23,890
+Meaning you're
+literally at the bottom.
+
+310
+00:15:23,890 --> 00:15:29,010
+There are a number of pretty
+strict dominance hierarchy type
+
+311
+00:15:29,010 --> 00:15:32,210
+social systems where
+they can have what
+
+312
+00:15:32,210 --> 00:15:35,550
+we refer to as omega animals.
+
+313
+00:15:35,550 --> 00:15:38,930
+And they're literally at the
+very last rung of the ladder.
+
+314
+00:15:38,930 --> 00:15:43,750
+Omega animals, we see this
+in wolves, for instance.
+
+315
+00:15:43,750 --> 00:15:46,910
+Omega animals are
+often scapegoated.
+
+316
+00:15:46,910 --> 00:15:49,830
+They're often a
+scapegoat for the group.
+
+317
+00:15:49,830 --> 00:15:53,370
+I had a pretty cool experience
+my junior year after college.
+
+318
+00:15:53,370 --> 00:15:56,560
+I got to do a summer internship
+at a place called Wolf Park that
+
+319
+00:15:56,560 --> 00:15:57,810
+had a bunch of captive wolves.
+
+320
+00:15:57,810 --> 00:16:00,710
+And I was doing some
+research observations there.
+
+321
+00:16:00,710 --> 00:16:04,270
+They had a big wolf, a
+captive wolf pack there,
+
+322
+00:16:04,270 --> 00:16:08,230
+and there was an animal in the
+group that was an omega wolf.
+
+323
+00:16:08,230 --> 00:16:10,770
+And it was very sad because
+he literally was a scapegoat.
+
+324
+00:16:10,770 --> 00:16:13,110
+Meaning everybody beat him up.
+
+325
+00:16:13,110 --> 00:16:14,410
+He was older.
+
+326
+00:16:14,410 --> 00:16:16,990
+He had to stay off to the side.
+
+327
+00:16:16,990 --> 00:16:18,470
+Why did they beat him up?
+
+328
+00:16:18,470 --> 00:16:19,950
+Because they could.
+
+329
+00:16:19,950 --> 00:16:22,090
+It's just the way it worked.
+
+330
+00:16:22,090 --> 00:16:25,690
+And it's just weird to think
+that that would happen.
+
+331
+00:16:25,690 --> 00:16:27,670
+But there's a number
+of social societies
+
+332
+00:16:27,670 --> 00:16:30,030
+that will have an omega animal.
+
+333
+00:16:30,030 --> 00:16:33,830
+But nevertheless, again, being
+the bottom of the ladder,
+
+334
+00:16:33,830 --> 00:16:37,270
+even if you're not an omega, it
+probably is pretty stressful.
+
+335
+00:16:37,270 --> 00:16:38,908
+Or you'd think it
+would be stressful.
+
+336
+00:16:38,908 --> 00:16:40,450
+It's important to
+note that if you're
+
+337
+00:16:40,450 --> 00:16:43,370
+thinking about dominant
+status, what does it mean
+
+338
+00:16:43,370 --> 00:16:45,630
+to be at the top of a group?
+
+339
+00:16:45,630 --> 00:16:48,250
+What if you're the alpha animal.
+
+340
+00:16:48,250 --> 00:16:51,690
+Typically, most species have an
+alpha male and an alpha female.
+
+341
+00:16:51,690 --> 00:16:55,890
+But if you have top status,
+all that really means
+
+342
+00:16:55,890 --> 00:16:59,830
+is you get priority access
+to preferred resources.
+
+343
+00:16:59,830 --> 00:17:01,810
+That's really what
+status refers to.
+
+344
+00:17:01,810 --> 00:17:04,250
+Priority access to
+preferred resources.
+
+345
+00:17:04,250 --> 00:17:07,952
+So if you're the alpha animal
+or one of the alpha animals
+
+346
+00:17:07,952 --> 00:17:09,369
+or you're high
+ranking, that means
+
+347
+00:17:09,369 --> 00:17:11,230
+you get first access to food.
+
+348
+00:17:11,230 --> 00:17:15,430
+You get first access
+to water, space, mates.
+
+349
+00:17:15,430 --> 00:17:17,290
+Everything.
+
+350
+00:17:17,290 --> 00:17:20,170
+And then how quickly
+you get and how much
+
+351
+00:17:20,170 --> 00:17:22,810
+you get access to that is going
+to decline with your lower
+
+352
+00:17:22,810 --> 00:17:23,432
+ranking.
+
+353
+00:17:23,432 --> 00:17:24,849
+And then the bottom
+ranked animals
+
+354
+00:17:24,849 --> 00:17:28,050
+are going to get last
+access to everything.
+
+355
+00:17:28,050 --> 00:17:31,070
+So this leads to this question.
+
+356
+00:17:31,070 --> 00:17:34,250
+Well, maybe your status then is
+going to be linked to stress.
+
+357
+00:17:34,250 --> 00:17:36,188
+It seems like a
+subordinate animal,
+
+358
+00:17:36,188 --> 00:17:38,230
+a lower ranking animal
+would be more stressed out
+
+359
+00:17:38,230 --> 00:17:39,490
+than a dominant animal.
+
+360
+00:17:43,350 --> 00:17:45,110
+So did my non-straightforward
+explanation
+
+361
+00:17:45,110 --> 00:17:49,430
+make sense in terms of
+what the question is?
+
+362
+00:17:49,430 --> 00:17:50,690
+So this is a study.
+
+363
+00:17:50,690 --> 00:17:53,990
+It actually is taking many
+different individual studies
+
+364
+00:17:53,990 --> 00:17:55,930
+and looking at
+them collectively.
+
+365
+00:17:55,930 --> 00:17:58,390
+They did a comparative
+study of all different kinds
+
+366
+00:17:58,390 --> 00:18:00,030
+of primate species.
+
+367
+00:18:00,030 --> 00:18:02,470
+The two species
+in the photo here
+
+368
+00:18:02,470 --> 00:18:05,410
+are just two examples of
+the species they studied.
+
+369
+00:18:05,410 --> 00:18:07,450
+Those are all of
+baboons on the left.
+
+370
+00:18:07,450 --> 00:18:10,723
+Those are common
+marmosets on the right.
+
+371
+00:18:10,723 --> 00:18:13,390
+And they wanted to say across a
+bunch of different species, what
+
+372
+00:18:13,390 --> 00:18:16,790
+do we know about the link
+between dominant status
+
+373
+00:18:16,790 --> 00:18:17,510
+and stress.
+
+374
+00:18:17,510 --> 00:18:20,310
+And the way they're going to
+measure stress quantitatively
+
+375
+00:18:20,310 --> 00:18:25,790
+or operationally is by
+measuring cortisol levels.
+
+376
+00:18:25,790 --> 00:18:29,630
+So they're going to predict that
+lower ranking animals should
+
+377
+00:18:29,630 --> 00:18:32,140
+have higher cortisol levels.
+
+378
+00:18:35,800 --> 00:18:37,990
+So what did they find?
+
+379
+00:18:37,990 --> 00:18:39,740
+Again, remember this
+isn't a single study.
+
+380
+00:18:39,740 --> 00:18:42,080
+It's looking collectively
+at lots and lots
+
+381
+00:18:42,080 --> 00:18:46,220
+of different studies of
+different species Surprisingly,
+
+382
+00:18:46,220 --> 00:18:48,960
+they didn't find
+really clear results.
+
+383
+00:18:48,960 --> 00:18:53,480
+Did they find for some species
+that lower ranking animals
+
+384
+00:18:53,480 --> 00:18:57,060
+had higher cortisol levels and
+thus predictably higher stress?
+
+385
+00:18:57,060 --> 00:18:58,000
+They did.
+
+386
+00:18:58,000 --> 00:19:03,060
+So they did find for some
+of the species studied,
+
+387
+00:19:03,060 --> 00:19:05,560
+that subordinates did
+indeed have higher cortisol
+
+388
+00:19:05,560 --> 00:19:07,780
+levels than dominants,
+as they predicted.
+
+389
+00:19:12,000 --> 00:19:15,000
+But if you can look at the other
+two bullet points, they also
+
+390
+00:19:15,000 --> 00:19:17,380
+found every other
+possible result.
+
+391
+00:19:17,380 --> 00:19:21,880
+For a number of other species,
+they found exactly the opposite.
+
+392
+00:19:21,880 --> 00:19:27,960
+Dominant animals had higher
+cortisol than the subordinates.
+
+393
+00:19:27,960 --> 00:19:29,710
+And for a third set
+of studies, they
+
+394
+00:19:29,710 --> 00:19:31,460
+found out that there
+wasn't any difference
+
+395
+00:19:31,460 --> 00:19:33,780
+between dominant and
+subordinate animals
+
+396
+00:19:33,780 --> 00:19:35,580
+in terms of their
+cortisol levels.
+
+397
+00:19:35,580 --> 00:19:39,660
+So basically every possible
+combination of results happened.
+
+398
+00:19:39,660 --> 00:19:43,120
+So their first conclusion
+was it's really not clear.
+
+399
+00:19:43,120 --> 00:19:46,700
+It doesn't seem that
+dominant status is directly
+
+400
+00:19:46,700 --> 00:19:50,840
+linked to stress because the
+results are all over the place.
+
+401
+00:19:53,380 --> 00:19:56,877
+Any questions about that so far?
+
+402
+00:19:56,877 --> 00:19:58,960
+What they then wanted to
+look for is to say, well,
+
+403
+00:19:58,960 --> 00:20:01,300
+if dominant status, whether
+you're a high or low ranking
+
+404
+00:20:01,300 --> 00:20:05,260
+animal, doesn't explain
+your stress level
+
+405
+00:20:05,260 --> 00:20:10,540
+very well, what other factors
+might explain it better?
+
+406
+00:20:10,540 --> 00:20:15,480
+I also want to back up a second
+and before we talk about those,
+
+407
+00:20:15,480 --> 00:20:18,300
+let's look at that
+middle result.
+
+408
+00:20:18,300 --> 00:20:20,540
+Sometimes dominant
+animals in some species
+
+409
+00:20:20,540 --> 00:20:22,700
+had higher cortisol
+than subordinates.
+
+410
+00:20:22,700 --> 00:20:26,840
+The hypothesis there was that
+even though if you're high
+
+411
+00:20:26,840 --> 00:20:29,920
+ranking you get priority access
+to everything, being a dominant
+
+412
+00:20:29,920 --> 00:20:32,820
+can be very stressful because
+you have to be in charge.
+
+413
+00:20:32,820 --> 00:20:35,580
+You have to do everything
+to control the group.
+
+414
+00:20:35,580 --> 00:20:39,080
+Dominant animals typically
+like when groups need to move,
+
+415
+00:20:39,080 --> 00:20:41,940
+maybe they're migrating or they
+need to get a new territory,
+
+416
+00:20:41,940 --> 00:20:45,240
+the dominant animals are in
+charge of orchestrating that.
+
+417
+00:20:45,240 --> 00:20:48,160
+They're often again
+overseeing the whole group.
+
+418
+00:20:48,160 --> 00:20:50,120
+And it's like being the boss.
+
+419
+00:20:50,120 --> 00:20:52,380
+And being a boss can
+be really stressful.
+
+420
+00:20:52,380 --> 00:20:55,092
+So they say, well,
+maybe it's again,
+
+421
+00:20:55,092 --> 00:20:57,300
+subordinates have their
+particular type of stressors,
+
+422
+00:20:57,300 --> 00:20:59,680
+but dominants can
+be stressed too.
+
+423
+00:20:59,680 --> 00:21:04,720
+So now let's look at what
+other factors better predicted
+
+424
+00:21:04,720 --> 00:21:08,000
+stress levels, meaning
+cortisol levels, better
+
+425
+00:21:08,000 --> 00:21:10,760
+than dominant status.
+
+426
+00:21:10,760 --> 00:21:14,700
+The first one again, might
+seem straightforward.
+
+427
+00:21:14,700 --> 00:21:18,720
+Well, for particular individual
+animals that had higher-- whoop,
+
+428
+00:21:18,720 --> 00:21:22,880
+there we go-- higher
+levels of stressors.
+
+429
+00:21:22,880 --> 00:21:23,540
+Hang on.
+
+430
+00:21:28,580 --> 00:21:32,220
+For the animals that had
+higher levels of stressors
+
+431
+00:21:32,220 --> 00:21:34,798
+because just those individuals
+were stressed out more
+
+432
+00:21:34,798 --> 00:21:36,840
+for some reason, they had
+higher cortisol levels,
+
+433
+00:21:36,840 --> 00:21:39,540
+so that might again be a
+straightforward result.
+
+434
+00:21:39,540 --> 00:21:43,620
+But the second one
+is pretty important.
+
+435
+00:21:43,620 --> 00:21:45,620
+Cortisol level was
+much better predicted
+
+436
+00:21:45,620 --> 00:21:49,620
+rather than dominant status
+by an animal's decreased
+
+437
+00:21:49,620 --> 00:21:52,628
+opportunity for social support.
+
+438
+00:21:52,628 --> 00:21:54,420
+If they didn't have a
+lot of social support
+
+439
+00:21:54,420 --> 00:21:58,360
+in the social group, then they
+had higher cortisol levels.
+
+440
+00:21:58,360 --> 00:22:00,820
+And we want to hang
+on to that result
+
+441
+00:22:00,820 --> 00:22:04,180
+because we're going to see it
+pop up in human studies too.
+
+442
+00:22:04,180 --> 00:22:07,980
+So social support was really
+important for decreasing stress
+
+443
+00:22:07,980 --> 00:22:09,680
+decreasing cortisol levels.
+
+444
+00:22:13,500 --> 00:22:17,800
+So any other questions about
+the Abbott et al study?
+
+445
+00:22:22,340 --> 00:22:26,720
+So now let's switch over
+and look at some links
+
+446
+00:22:26,720 --> 00:22:29,660
+between stress and health.
+
+447
+00:22:29,660 --> 00:22:32,040
+And an area that you
+probably might already
+
+448
+00:22:32,040 --> 00:22:33,880
+realize is really
+heavily studied
+
+449
+00:22:33,880 --> 00:22:37,620
+is the link between stress
+and cardiovascular health.
+
+450
+00:22:46,200 --> 00:22:49,200
+So they found out that
+these traits in people
+
+451
+00:22:49,200 --> 00:22:52,260
+can be linked to increased
+rates of heart disease.
+
+452
+00:22:52,260 --> 00:22:55,600
+So someone who is
+highly intense, they
+
+453
+00:22:55,600 --> 00:23:01,120
+have high drive, a lot of
+anger, and a lot of hostility,
+
+454
+00:23:01,120 --> 00:23:04,920
+those traits seem to be linked
+to increased rates of heart
+
+455
+00:23:04,920 --> 00:23:05,660
+disease.
+
+456
+00:23:10,040 --> 00:23:13,020
+So when researchers originally
+looked at that set of traits,
+
+457
+00:23:13,020 --> 00:23:18,520
+they thought maybe it's the
+so-called type A personality
+
+458
+00:23:18,520 --> 00:23:20,480
+that's driving this result.
+
+459
+00:23:20,480 --> 00:23:22,260
+Because collectively
+we can think
+
+460
+00:23:22,260 --> 00:23:25,300
+of a lot of these traits
+as fitting a so-called type
+
+461
+00:23:25,300 --> 00:23:28,420
+A personality or type
+A behavior pattern.
+
+462
+00:23:28,420 --> 00:23:29,480
+So what is that?
+
+463
+00:23:29,480 --> 00:23:33,460
+So someone exhibiting a type
+A behavior pattern tends
+
+464
+00:23:33,460 --> 00:23:38,240
+to be someone who gets easily,
+physiologically just buzzed up,
+
+465
+00:23:38,240 --> 00:23:40,460
+easily hostile.
+
+466
+00:23:40,460 --> 00:23:45,460
+They tend to be
+pretty impatient,
+
+467
+00:23:45,460 --> 00:23:47,772
+which matches with again
+sense of time urgency.
+
+468
+00:23:47,772 --> 00:23:48,480
+We got to go now.
+
+469
+00:23:48,480 --> 00:23:49,940
+We got to go do this now.
+
+470
+00:23:49,940 --> 00:23:54,140
+They also tend to be
+very competitive people,
+
+471
+00:23:54,140 --> 00:23:58,660
+really striving for
+lots of achievement.
+
+472
+00:23:58,660 --> 00:24:00,520
+So that was the original idea.
+
+473
+00:24:00,520 --> 00:24:04,820
+Maybe those cluster of
+traits means it's type
+
+474
+00:24:04,820 --> 00:24:07,620
+A personality or type
+A behavior pattern
+
+475
+00:24:07,620 --> 00:24:12,540
+that is linked specifically
+to heart disease rate risk.
+
+476
+00:24:12,540 --> 00:24:15,300
+But later research
+found that it actually
+
+477
+00:24:15,300 --> 00:24:19,860
+wasn't all of these traits that
+really were driving the system.
+
+478
+00:24:19,860 --> 00:24:23,080
+Meaning how competitive
+you were didn't
+
+479
+00:24:23,080 --> 00:24:25,820
+seem to matter with
+your heart disease risk.
+
+480
+00:24:25,820 --> 00:24:28,340
+How impatient you were
+didn't seem to matter.
+
+481
+00:24:28,340 --> 00:24:30,800
+What they singled
+out was actually
+
+482
+00:24:30,800 --> 00:24:33,380
+hostility rates or
+hostility scores,
+
+483
+00:24:33,380 --> 00:24:38,160
+and that alone seemed to be best
+predictive of people's heart
+
+484
+00:24:38,160 --> 00:24:39,440
+disease risk.
+
+485
+00:24:39,440 --> 00:24:44,520
+So that's what this
+next slide shows.
+
+486
+00:24:44,520 --> 00:24:47,540
+So it says percentage of
+hostility scores on the x-axis.
+
+487
+00:24:47,540 --> 00:24:50,520
+So again, they're going to
+give people some questionnaire
+
+488
+00:24:50,520 --> 00:24:52,480
+to measure their
+hostility level.
+
+489
+00:24:55,360 --> 00:24:58,840
+And then CHD incidence this
+is just a heart disease
+
+490
+00:24:58,840 --> 00:24:59,937
+measure on the y-axis.
+
+491
+00:24:59,937 --> 00:25:01,520
+And you can see that
+again, the people
+
+492
+00:25:01,520 --> 00:25:03,600
+with the highest
+hostility scores
+
+493
+00:25:03,600 --> 00:25:08,880
+are having the highest
+heart disease problems.
+
+494
+00:25:08,880 --> 00:25:10,640
+So it's hostility
+that seems to be
+
+495
+00:25:10,640 --> 00:25:14,400
+driving or associated with
+these heart disease risk
+
+496
+00:25:14,400 --> 00:25:18,060
+rather than again, just
+a broader type A pattern.
+
+497
+00:25:22,680 --> 00:25:24,580
+So lots and lots of
+other health studies
+
+498
+00:25:24,580 --> 00:25:27,860
+linking stress to health,
+but that's one example.
+
+499
+00:25:27,860 --> 00:25:32,100
+Now let's take a look at how
+we end up interpreting stress.
+
+500
+00:25:32,100 --> 00:25:34,020
+And how we end up
+interpreting stress
+
+501
+00:25:34,020 --> 00:25:35,980
+can really make a
+big difference in how
+
+502
+00:25:35,980 --> 00:25:37,900
+in terms of how
+you handle stress
+
+503
+00:25:37,900 --> 00:25:42,100
+and how it ends up
+affecting your health.
+
+504
+00:25:42,100 --> 00:25:44,340
+So we're going to look at
+lots of different stress
+
+505
+00:25:44,340 --> 00:25:46,135
+interpretation issues here.
+
+506
+00:25:46,135 --> 00:25:48,260
+We want to start with
+thinking about the difference
+
+507
+00:25:48,260 --> 00:25:52,360
+between a primary and a
+secondary stress appraisal.
+
+508
+00:25:55,500 --> 00:25:59,260
+So really, when you
+encounter a stressor
+
+509
+00:25:59,260 --> 00:26:01,300
+you're taking a two-step system.
+
+510
+00:26:01,300 --> 00:26:05,540
+Primary appraisal means
+it's your initial judgment
+
+511
+00:26:05,540 --> 00:26:06,860
+of the situation.
+
+512
+00:26:06,860 --> 00:26:10,780
+Interpretation of the
+stimulus is stressful or not
+
+513
+00:26:10,780 --> 00:26:15,300
+So I've gotten this news that
+potentially is a stressor.
+
+514
+00:26:15,300 --> 00:26:17,780
+And you're basically
+just deciding, OK,
+
+515
+00:26:17,780 --> 00:26:20,920
+is this a stressor
+for me or isn't it?
+
+516
+00:26:20,920 --> 00:26:25,750
+The secondary piece
+or step is, if you
+
+517
+00:26:25,750 --> 00:26:28,467
+do determine that
+thing to be a stressor,
+
+518
+00:26:28,467 --> 00:26:30,800
+now you're determining whether
+the stressor is something
+
+519
+00:26:30,800 --> 00:26:32,860
+you can handle, or not.
+
+520
+00:26:32,860 --> 00:26:35,600
+You have control over or not.
+
+521
+00:26:35,600 --> 00:26:37,260
+Is this thing stressful to me?
+
+522
+00:26:37,260 --> 00:26:39,900
+If it is, how can I handle it?
+
+523
+00:26:42,620 --> 00:26:44,680
+So we're thinking about
+two steps of appraisal
+
+524
+00:26:44,680 --> 00:26:46,520
+when you encounter a stressor.
+
+525
+00:26:46,520 --> 00:26:49,000
+Now we're going to
+look at different ways
+
+526
+00:26:49,000 --> 00:26:53,520
+to interpret a stressor.
+
+527
+00:26:53,520 --> 00:26:57,040
+So now let's assume that the
+person has recognized something
+
+528
+00:26:57,040 --> 00:26:57,780
+as a stressor.
+
+529
+00:26:57,780 --> 00:27:00,560
+Yes, this information
+is stressing me out.
+
+530
+00:27:00,560 --> 00:27:03,680
+They can go a couple
+ways with that.
+
+531
+00:27:03,680 --> 00:27:07,880
+If you take a negative or
+use a negative appraisal,
+
+532
+00:27:07,880 --> 00:27:10,580
+you're responding to that
+stressor as a threat.
+
+533
+00:27:13,655 --> 00:27:14,780
+Let me give you an example.
+
+534
+00:27:14,780 --> 00:27:18,260
+Let's say someone, their
+boss walks into their office
+
+535
+00:27:18,260 --> 00:27:21,980
+and says, I'm really sorry to
+tell you, you've been laid off.
+
+536
+00:27:21,980 --> 00:27:25,260
+I would imagine that's
+a pretty big stressor.
+
+537
+00:27:25,260 --> 00:27:29,420
+If this person is using
+a negative appraisal,
+
+538
+00:27:29,420 --> 00:27:30,920
+again, this would be easy to do.
+
+539
+00:27:30,920 --> 00:27:33,520
+Saying, oh my God,
+after the boss left,
+
+540
+00:27:33,520 --> 00:27:35,620
+like, oh my God,
+my life is over.
+
+541
+00:27:35,620 --> 00:27:36,980
+What am I going to do?
+
+542
+00:27:36,980 --> 00:27:38,400
+How am I going to pay my bills?
+
+543
+00:27:38,400 --> 00:27:40,620
+How am I going to
+feed my family?
+
+544
+00:27:40,620 --> 00:27:41,760
+This is horrible.
+
+545
+00:27:41,760 --> 00:27:44,260
+You just think of all
+the negative consequences
+
+546
+00:27:44,260 --> 00:27:48,220
+that could happen as a
+result of this stressor.
+
+547
+00:27:48,220 --> 00:27:50,420
+Again, probably pretty
+normal response.
+
+548
+00:27:50,420 --> 00:27:55,220
+But a positive
+appraisal says, maybe
+
+549
+00:27:55,220 --> 00:27:59,700
+I can also respond to a
+stressor as a challenge.
+
+550
+00:27:59,700 --> 00:28:03,860
+So I think I want to
+make an important point.
+
+551
+00:28:03,860 --> 00:28:07,800
+When we're talking about
+rethinking a stressor,
+
+552
+00:28:07,800 --> 00:28:11,820
+it's never saying that you're
+saying that piece of information
+
+553
+00:28:11,820 --> 00:28:13,260
+isn't stressful.
+
+554
+00:28:13,260 --> 00:28:16,960
+Meaning if somebody tells
+you, oh, don't worry about it.
+
+555
+00:28:16,960 --> 00:28:17,840
+You've been laid off.
+
+556
+00:28:17,840 --> 00:28:18,340
+So what?
+
+557
+00:28:18,340 --> 00:28:19,480
+You'll figure it out.
+
+558
+00:28:19,480 --> 00:28:21,120
+That's not going to work.
+
+559
+00:28:21,120 --> 00:28:24,780
+Yes, I have to acknowledge this
+is a very stressful situation.
+
+560
+00:28:24,780 --> 00:28:27,640
+So we're not doubting
+whether this situation
+
+561
+00:28:27,640 --> 00:28:29,140
+is stressful for the person.
+
+562
+00:28:29,140 --> 00:28:32,000
+We're just thinking about how
+they're thinking about it.
+
+563
+00:28:32,000 --> 00:28:35,640
+A positive appraisal might say,
+you know what, getting laid off
+
+564
+00:28:35,640 --> 00:28:36,420
+sucks.
+
+565
+00:28:36,420 --> 00:28:37,460
+This is horrible.
+
+566
+00:28:37,460 --> 00:28:40,240
+But you know what,
+I've been thinking
+
+567
+00:28:40,240 --> 00:28:42,520
+about leaving this job
+for a while, because I
+
+568
+00:28:42,520 --> 00:28:44,977
+was thinking about maybe
+starting my own business.
+
+569
+00:28:44,977 --> 00:28:46,560
+Maybe this is the
+kick in the rear end
+
+570
+00:28:46,560 --> 00:28:48,840
+that I need to get that started.
+
+571
+00:28:48,840 --> 00:28:51,520
+And maybe I can see this as
+an opportunity and a challenge
+
+572
+00:28:51,520 --> 00:28:54,680
+rather than just a
+terrible disaster.
+
+573
+00:28:54,680 --> 00:28:59,200
+So that would be a different way
+of thinking about the stressor,
+
+574
+00:28:59,200 --> 00:29:02,360
+but still acknowledging that it
+probably is a sucky situation
+
+575
+00:29:02,360 --> 00:29:04,360
+and it's stressful.
+
+576
+00:29:04,360 --> 00:29:07,600
+Does that difference make sense?
+
+577
+00:29:07,600 --> 00:29:12,340
+So now let's look at some ways
+that people cope with stress.
+
+578
+00:29:12,340 --> 00:29:15,107
+These are going
+to be intertwined.
+
+579
+00:29:15,107 --> 00:29:16,940
+But we want to look at
+three different areas
+
+580
+00:29:16,940 --> 00:29:19,060
+of coping strategies.
+
+581
+00:29:19,060 --> 00:29:20,480
+What we can do mentally.
+
+582
+00:29:20,480 --> 00:29:23,820
+So referring to mind management.
+
+583
+00:29:23,820 --> 00:29:26,800
+How we can manage physically.
+
+584
+00:29:26,800 --> 00:29:29,220
+So body management.
+
+585
+00:29:29,220 --> 00:29:33,100
+And then how we can manage
+the situation or situation
+
+586
+00:29:33,100 --> 00:29:33,880
+management.
+
+587
+00:29:33,880 --> 00:29:35,640
+And these again are
+all interlocked.
+
+588
+00:29:41,140 --> 00:29:44,940
+So mind management is going to
+go into more detail with things
+
+589
+00:29:44,940 --> 00:29:46,340
+like we were just talking about.
+
+590
+00:29:46,340 --> 00:29:48,260
+What are different
+ways we can think
+
+591
+00:29:48,260 --> 00:29:52,500
+about stressors that might help
+us cope with them differently
+
+592
+00:29:52,500 --> 00:29:53,400
+or better.
+
+593
+00:29:56,980 --> 00:30:01,642
+So we got a lot of again,
+contrasting strategies here.
+
+594
+00:30:01,642 --> 00:30:03,100
+So now let's look
+at the difference
+
+595
+00:30:03,100 --> 00:30:07,720
+between repressive coping
+and rational coping.
+
+596
+00:30:10,230 --> 00:30:12,450
+So repressive coping.
+
+597
+00:30:12,450 --> 00:30:14,670
+Again, you're
+repressing the stressor
+
+598
+00:30:14,670 --> 00:30:17,170
+and you're basically
+pushing it down and saying,
+
+599
+00:30:17,170 --> 00:30:20,350
+I'm going to try to just not
+think about it or avoid it.
+
+600
+00:30:20,350 --> 00:30:22,950
+So you could be avoiding
+situations or thoughts that
+
+601
+00:30:22,950 --> 00:30:24,870
+are reminders of your stressor.
+
+602
+00:30:24,870 --> 00:30:29,910
+You might be maintaining an
+artificially positive viewpoint.
+
+603
+00:30:29,910 --> 00:30:34,310
+Maybe I'll go and just continue
+to use our person being laid off
+
+604
+00:30:34,310 --> 00:30:37,390
+as our example here
+throughout all of these.
+
+605
+00:30:37,390 --> 00:30:41,730
+So if that person was using
+a repressive coping strategy,
+
+606
+00:30:41,730 --> 00:30:44,895
+they might be going, OK,
+I got laid off today.
+
+607
+00:30:44,895 --> 00:30:45,770
+It's really horrible.
+
+608
+00:30:45,770 --> 00:30:46,770
+I'm just going to
+go about my day.
+
+609
+00:30:46,770 --> 00:30:48,353
+I'm going to pretend
+it didn't happen.
+
+610
+00:30:48,353 --> 00:30:51,710
+I'm going to go have my Friday
+night meal with my family.
+
+611
+00:30:51,710 --> 00:30:54,190
+Everything's fine.
+
+612
+00:30:54,190 --> 00:30:55,690
+You're just again,
+pushing it down.
+
+613
+00:30:55,690 --> 00:30:59,087
+You're just avoiding it.
+
+614
+00:30:59,087 --> 00:31:01,170
+Rational coping, on the
+other hand, you're saying,
+
+615
+00:31:01,170 --> 00:31:03,710
+well, I'm going to just
+face the stressor head on
+
+616
+00:31:03,710 --> 00:31:05,610
+and I'm going to
+work to overcome it.
+
+617
+00:31:05,610 --> 00:31:07,650
+So you're just being
+rational about it.
+
+618
+00:31:07,650 --> 00:31:08,610
+OK, I got laid off.
+
+619
+00:31:08,610 --> 00:31:12,090
+What do I need to do to
+start fixing this situation?
+
+620
+00:31:12,090 --> 00:31:18,450
+I'm going to face it even
+though it's really difficult.
+
+621
+00:31:18,450 --> 00:31:20,610
+Difference makes sense?
+
+622
+00:31:20,610 --> 00:31:21,330
+OK.
+
+623
+00:31:21,330 --> 00:31:26,610
+So it might seem like repressive
+coping would be a negative way
+
+624
+00:31:26,610 --> 00:31:29,210
+to handle things like, maybe
+that doesn't sound very healthy
+
+625
+00:31:29,210 --> 00:31:31,250
+and sometimes it isn't.
+
+626
+00:31:31,250 --> 00:31:34,730
+But repressive coping
+isn't always negative.
+
+627
+00:31:34,730 --> 00:31:37,890
+Let's imagine that
+someone has just gotten
+
+628
+00:31:37,890 --> 00:31:39,270
+word of a really big stressor.
+
+629
+00:31:39,270 --> 00:31:42,510
+Maybe again it was a sudden
+death of a family member.
+
+630
+00:31:45,490 --> 00:31:47,730
+It's possible that
+repressing that for some time
+
+631
+00:31:47,730 --> 00:31:49,610
+is actually really beneficial.
+
+632
+00:31:49,610 --> 00:31:52,430
+That information
+is just too much.
+
+633
+00:31:52,430 --> 00:31:53,770
+It's too shocking.
+
+634
+00:31:53,770 --> 00:31:56,130
+I've got to process
+it in pieces.
+
+635
+00:31:56,130 --> 00:31:57,890
+I can't handle it right now.
+
+636
+00:31:57,890 --> 00:32:00,210
+And so I'm going to
+push it aside and just
+
+637
+00:32:00,210 --> 00:32:02,250
+try to move through my life.
+
+638
+00:32:02,250 --> 00:32:04,990
+And I will process it
+in pieces as I go along.
+
+639
+00:32:04,990 --> 00:32:08,272
+So don't think of repressive
+coping as always a bad thing.
+
+640
+00:32:08,272 --> 00:32:10,230
+It certainly could be a
+very effective strategy
+
+641
+00:32:10,230 --> 00:32:13,790
+when people are maybe trying to
+deal with a pretty big stressor
+
+642
+00:32:13,790 --> 00:32:15,650
+that they can't
+handle all at once.
+
+643
+00:32:19,130 --> 00:32:24,310
+Here are some more specific mind
+management techniques or ways
+
+644
+00:32:24,310 --> 00:32:25,710
+to handle a stressor.
+
+645
+00:32:25,710 --> 00:32:27,910
+So we're going to look
+at problem-focused,
+
+646
+00:32:27,910 --> 00:32:32,590
+emotion-focused, and
+relationship-focused coping.
+
+647
+00:32:32,590 --> 00:32:37,150
+And all of these could be
+in play by a given person.
+
+648
+00:32:37,150 --> 00:32:41,230
+So problem-focused
+coping would be
+
+649
+00:32:41,230 --> 00:32:44,330
+linked in with that rational
+coping we were talking about.
+
+650
+00:32:44,330 --> 00:32:48,030
+We're going back to
+our layoff example.
+
+651
+00:32:48,030 --> 00:32:50,690
+Address specific problems
+by finding solution.
+
+652
+00:32:50,690 --> 00:32:52,910
+You're just super
+practical about it.
+
+653
+00:32:52,910 --> 00:32:53,590
+I got laid off.
+
+654
+00:32:53,590 --> 00:32:55,840
+Again, I'm acknowledging
+that this is really stressful
+
+655
+00:32:55,840 --> 00:32:57,030
+and it sucks.
+
+656
+00:32:57,030 --> 00:32:59,950
+But let's just start
+getting a plan together.
+
+657
+00:32:59,950 --> 00:33:04,150
+I need to contact the
+unemployment office to start
+
+658
+00:33:04,150 --> 00:33:06,290
+my unemployment pay going.
+
+659
+00:33:06,290 --> 00:33:08,650
+I need to update my resume.
+
+660
+00:33:08,650 --> 00:33:13,650
+I need to start contacting
+other people I know again
+
+661
+00:33:13,650 --> 00:33:17,530
+in the business to put feelers
+out for what other jobs might
+
+662
+00:33:17,530 --> 00:33:20,370
+be available.
+
+663
+00:33:20,370 --> 00:33:22,357
+I need to talk to my
+old boss at my old job
+
+664
+00:33:22,357 --> 00:33:24,190
+and see if there's
+possibilities back there.
+
+665
+00:33:24,190 --> 00:33:24,890
+Whatever.
+
+666
+00:33:24,890 --> 00:33:26,870
+But the person is just
+very practical, saying,
+
+667
+00:33:26,870 --> 00:33:31,170
+I'm just going to
+make some plans here.
+
+668
+00:33:31,170 --> 00:33:33,053
+Emotion-focused coping.
+
+669
+00:33:33,053 --> 00:33:35,470
+Again, looking at, again, these
+aren't mutually exclusive.
+
+670
+00:33:35,470 --> 00:33:38,690
+They could all be
+happening at the same time.
+
+671
+00:33:38,690 --> 00:33:42,090
+The person is really trying to
+target their negative emotions.
+
+672
+00:33:42,090 --> 00:33:44,170
+Again, this is a bad
+situation, but how can I
+
+673
+00:33:44,170 --> 00:33:46,050
+think more positively
+about things
+
+674
+00:33:46,050 --> 00:33:50,090
+rather than thinking
+only negatively.
+
+675
+00:33:50,090 --> 00:33:51,730
+And then
+relationship-focused coping
+
+676
+00:33:51,730 --> 00:33:53,850
+is going back to that
+idea we were talking
+
+677
+00:33:53,850 --> 00:33:57,570
+about with the monkey study,
+which is social support is super
+
+678
+00:33:57,570 --> 00:33:58,570
+important.
+
+679
+00:33:58,570 --> 00:34:03,770
+So how can I really make sure to
+maintain my social relationships
+
+680
+00:34:03,770 --> 00:34:05,870
+just generally so
+that I have support
+
+681
+00:34:05,870 --> 00:34:07,010
+through this whole thing.
+
+682
+00:34:13,830 --> 00:34:17,310
+One really important factor,
+regardless of what strategy
+
+683
+00:34:17,310 --> 00:34:21,550
+you're using, is how
+much control you perceive
+
+684
+00:34:21,550 --> 00:34:24,570
+you have in the situation.
+
+685
+00:34:24,570 --> 00:34:28,750
+We know from lots of research
+that perceived control
+
+686
+00:34:28,750 --> 00:34:32,030
+of stressful events can be
+related to people coping
+
+687
+00:34:32,030 --> 00:34:33,929
+with that stressor much better.
+
+688
+00:34:37,429 --> 00:34:40,190
+And conversely,
+again, if you perceive
+
+689
+00:34:40,190 --> 00:34:42,270
+you don't have any control
+over a situation that
+
+690
+00:34:42,270 --> 00:34:44,070
+can just add to your stress.
+
+691
+00:34:44,070 --> 00:34:47,650
+And notice again, it's not
+whether you have actual control.
+
+692
+00:34:47,650 --> 00:34:49,130
+It's your perceived control.
+
+693
+00:34:49,130 --> 00:34:51,570
+So how you feel
+things are going,
+
+694
+00:34:51,570 --> 00:34:53,689
+what your perception of
+your controllability is,
+
+695
+00:34:53,689 --> 00:34:56,690
+is more important than your
+actual ability to control it.
+
+696
+00:35:01,350 --> 00:35:04,690
+Some other bits of
+mind management.
+
+697
+00:35:04,690 --> 00:35:09,530
+Again, you can see that some of
+these concepts are very similar.
+
+698
+00:35:09,530 --> 00:35:12,970
+So reframing.
+
+699
+00:35:12,970 --> 00:35:15,370
+Again, it's very similar
+to this idea of reappraisal
+
+700
+00:35:15,370 --> 00:35:19,570
+we talked about earlier when
+we were talking about emotion
+
+701
+00:35:19,570 --> 00:35:22,370
+processing in the semester.
+
+702
+00:35:22,370 --> 00:35:25,290
+Reframing is thinking about
+finding a new creative way
+
+703
+00:35:25,290 --> 00:35:29,570
+to think about a stressor
+that reduces its threat.
+
+704
+00:35:29,570 --> 00:35:33,410
+So an example of reframing
+that we were just talking about
+
+705
+00:35:33,410 --> 00:35:36,642
+would be, again, if the person
+who got laid off at their job
+
+706
+00:35:36,642 --> 00:35:38,850
+said, again, I'm acknowledging
+that this is stressful
+
+707
+00:35:38,850 --> 00:35:39,910
+and it sucks.
+
+708
+00:35:39,910 --> 00:35:42,490
+But maybe this is
+a great opportunity
+
+709
+00:35:42,490 --> 00:35:44,690
+to look into starting my
+own business that I've
+
+710
+00:35:44,690 --> 00:35:46,810
+wanted to do for years.
+
+711
+00:35:46,810 --> 00:35:49,110
+So just flipping the whole
+situation on its head.
+
+712
+00:35:49,110 --> 00:35:52,130
+I'm going to think of how
+to think of this situation
+
+713
+00:35:52,130 --> 00:35:56,650
+creatively that makes the
+stressor less threatening to me.
+
+714
+00:35:56,650 --> 00:35:57,790
+It's a challenge.
+
+715
+00:35:57,790 --> 00:36:02,090
+It's an opportunity rather than
+just my life is over situation.
+
+716
+00:36:05,830 --> 00:36:07,670
+This is just a
+mention of something
+
+717
+00:36:07,670 --> 00:36:10,370
+that can be used in a
+therapeutic session.
+
+718
+00:36:10,370 --> 00:36:12,490
+It's called stress
+inoculation training.
+
+719
+00:36:12,490 --> 00:36:15,270
+It's taking the
+same idea in therapy
+
+720
+00:36:15,270 --> 00:36:17,630
+and helping people to cope
+with stressful situations
+
+721
+00:36:17,630 --> 00:36:20,750
+by developing ways that they
+can think more positively
+
+722
+00:36:20,750 --> 00:36:21,810
+about a situation.
+
+723
+00:36:21,810 --> 00:36:27,710
+Again, not dismissing the
+stressor, but how can we
+
+724
+00:36:27,710 --> 00:36:30,750
+think of this as maybe more of
+an opportunity and a challenge
+
+725
+00:36:30,750 --> 00:36:33,430
+than just a negative thing.
+
+726
+00:36:33,430 --> 00:36:36,610
+That can really help.
+
+727
+00:36:36,610 --> 00:36:39,230
+So lots of different mind
+management techniques
+
+728
+00:36:39,230 --> 00:36:41,870
+or mental management techniques.
+
+729
+00:36:41,870 --> 00:36:43,350
+Second thing we
+want to look at is
+
+730
+00:36:43,350 --> 00:36:47,050
+how can we maintain ourselves
+physically with stress.
+
+731
+00:36:47,050 --> 00:36:50,470
+So that's dealing
+with body management.
+
+732
+00:36:50,470 --> 00:36:54,990
+Lots of different ways to help
+with body management and stress.
+
+733
+00:36:54,990 --> 00:36:56,290
+These are a couple examples.
+
+734
+00:36:56,290 --> 00:37:00,890
+Again, there's lots of different
+therapeutic methods out there.
+
+735
+00:37:00,890 --> 00:37:03,890
+So these are just a
+couple of examples.
+
+736
+00:37:03,890 --> 00:37:07,410
+There is a therapy dealing
+with relaxation techniques.
+
+737
+00:37:07,410 --> 00:37:09,730
+It specifically coaches
+people through how
+
+738
+00:37:09,730 --> 00:37:13,010
+to reduce the tension in
+their muscles of the body.
+
+739
+00:37:13,010 --> 00:37:19,650
+Often they have someone lying
+down in the therapy room,
+
+740
+00:37:19,650 --> 00:37:22,990
+and specifically coaching
+them like OK, relax your toes.
+
+741
+00:37:22,990 --> 00:37:26,090
+Now relax your ankles, and
+just moving up your body.
+
+742
+00:37:26,090 --> 00:37:28,070
+And often you have
+to be taught that.
+
+743
+00:37:31,730 --> 00:37:35,770
+Often we get lots of muscle
+tension when we're stressed out.
+
+744
+00:37:35,770 --> 00:37:38,410
+And so how can we
+teach our bodies
+
+745
+00:37:38,410 --> 00:37:40,530
+to relax in those situations.
+
+746
+00:37:40,530 --> 00:37:44,710
+There's lots of really
+effective types of biofeedback.
+
+747
+00:37:44,710 --> 00:37:48,250
+The general idea is that you
+get some measurement device
+
+748
+00:37:48,250 --> 00:37:50,850
+that measures some
+physiological response
+
+749
+00:37:50,850 --> 00:37:54,450
+your heart rate, your blood
+pressure, your breathing rate.
+
+750
+00:37:54,450 --> 00:37:57,170
+So you have some
+monitoring device
+
+751
+00:37:57,170 --> 00:38:00,110
+that monitors something
+physiological.
+
+752
+00:38:00,110 --> 00:38:02,350
+And then there's a way
+to train your brain
+
+753
+00:38:02,350 --> 00:38:05,150
+to be able to actually
+control those things.
+
+754
+00:38:05,150 --> 00:38:10,110
+So being able to physically,
+now that we can see here
+
+755
+00:38:10,110 --> 00:38:11,688
+is your heart rate monitor.
+
+756
+00:38:11,688 --> 00:38:12,730
+You're hooked up to that.
+
+757
+00:38:12,730 --> 00:38:14,390
+And now we're going to
+develop techniques for you
+
+758
+00:38:14,390 --> 00:38:16,372
+to actually be able to
+control your heart rate.
+
+759
+00:38:16,372 --> 00:38:17,830
+If your heart rate
+is too high, how
+
+760
+00:38:17,830 --> 00:38:20,950
+can you physically
+actually bring it down
+
+761
+00:38:20,950 --> 00:38:25,430
+using some particular
+techniques to do that.
+
+762
+00:38:25,430 --> 00:38:28,150
+And we actually do have
+lots of mental control
+
+763
+00:38:28,150 --> 00:38:31,230
+over some of those things.
+
+764
+00:38:31,230 --> 00:38:33,730
+This again, is a really
+straightforward fix,
+
+765
+00:38:33,730 --> 00:38:37,110
+but we know that things as
+simple as aerobic exercise
+
+766
+00:38:37,110 --> 00:38:42,630
+promotes a lot of stress relief
+and psychological well-being.
+
+767
+00:38:42,630 --> 00:38:47,090
+So if you're stressed out, just
+go get some aerobic exercise.
+
+768
+00:38:47,090 --> 00:38:49,090
+Go running, go biking,
+just go walking.
+
+769
+00:38:49,090 --> 00:38:51,750
+Just anything, getting
+out of the house.
+
+770
+00:38:51,750 --> 00:38:54,390
+We think again, we talked
+about that runner's high
+
+771
+00:38:54,390 --> 00:38:56,910
+that runners can
+get while running.
+
+772
+00:38:56,910 --> 00:38:58,730
+But even just again,
+getting some fresh air
+
+773
+00:38:58,730 --> 00:38:59,830
+and going for a walk.
+
+774
+00:38:59,830 --> 00:39:02,850
+We think may and just help with
+your serotonin and endorphin
+
+775
+00:39:02,850 --> 00:39:04,940
+levels.
+
+776
+00:39:04,940 --> 00:39:06,690
+So that's something
+pretty straightforward
+
+777
+00:39:06,690 --> 00:39:09,370
+that people can do.
+
+778
+00:39:09,370 --> 00:39:11,970
+And then the third
+category we want to look at
+
+779
+00:39:11,970 --> 00:39:14,410
+is how can I manage
+the situation
+
+780
+00:39:14,410 --> 00:39:16,470
+I'm in to help with my stress.
+
+781
+00:39:16,470 --> 00:39:19,090
+So this is situation management.
+
+782
+00:39:19,090 --> 00:39:22,010
+So we just want to mention
+a couple of things here.
+
+783
+00:39:22,010 --> 00:39:25,370
+Getting back to that
+idea of social support.
+
+784
+00:39:25,370 --> 00:39:30,170
+So how can I change my life
+situation to reduce stress?
+
+785
+00:39:30,170 --> 00:39:32,110
+Relying on social support.
+
+786
+00:39:32,110 --> 00:39:34,750
+So getting in touch with
+your social network,
+
+787
+00:39:34,750 --> 00:39:36,330
+if you're dealing
+with a stressor.
+
+788
+00:39:36,330 --> 00:39:38,870
+Asking for help, getting
+just some people to say,
+
+789
+00:39:38,870 --> 00:39:40,330
+hey, I've got your back.
+
+790
+00:39:40,330 --> 00:39:43,890
+We know that's super,
+super important.
+
+791
+00:39:43,890 --> 00:39:46,530
+An interesting
+little snippet here
+
+792
+00:39:46,530 --> 00:39:50,370
+is that we know that even though
+both men and women, do seek out
+
+793
+00:39:50,370 --> 00:39:55,550
+social support, women seem to be
+a little more likely to seek out
+
+794
+00:39:55,550 --> 00:39:58,390
+social support under
+stressful situations.
+
+795
+00:39:58,390 --> 00:40:01,630
+And sometimes it's been referred
+to as the tend and befriend
+
+796
+00:40:01,630 --> 00:40:02,610
+response.
+
+797
+00:40:08,290 --> 00:40:11,510
+So there's a bunch of
+different coping strategies.
+
+798
+00:40:11,510 --> 00:40:14,010
+What I want to do next
+is play you a video.
+
+799
+00:40:14,010 --> 00:40:17,330
+This is actually from a Ted
+Talk by health psychologist.
+
+800
+00:40:17,330 --> 00:40:18,870
+Her name is Kelly McGonigal.
+
+801
+00:40:18,870 --> 00:40:20,370
+And this is a bit
+of a longer video,
+
+802
+00:40:20,370 --> 00:40:23,410
+but I think it's really useful
+and it's very interesting.
+
+803
+00:40:23,410 --> 00:40:25,190
+So we're going to
+watch the whole thing.
+
+804
+00:40:25,190 --> 00:40:26,648
+And you're going
+to see her talking
+
+805
+00:40:26,648 --> 00:40:29,850
+about lots of different issues
+that we just talked about.
+
+806
+00:40:29,850 --> 00:40:31,910
+The link between stress
+and heart disease,
+
+807
+00:40:31,910 --> 00:40:35,698
+and coping strategies, and new
+ways of thinking about things.
+
+808
+00:40:35,698 --> 00:40:37,990
+So let's go ahead and watch
+it, and we'll break it down
+
+809
+00:40:37,990 --> 00:40:38,890
+afterwards.
+
+810
+00:40:58,610 --> 00:41:00,270
+Just wait for the ad to finish.
+
+811
+00:41:06,638 --> 00:41:08,594
+[VIDEO PLAYBACK]
+
+812
+00:41:10,550 --> 00:41:15,130
+KELLY MCGONIGAL: I have
+a confession to make.
+
+813
+00:41:15,130 --> 00:41:21,890
+But first, I want you to make
+a little confession to me.
+
+814
+00:41:21,890 --> 00:41:23,650
+In the past year,
+I want you just
+
+815
+00:41:23,650 --> 00:41:25,890
+raise your hand if
+you've experienced
+
+816
+00:41:25,890 --> 00:41:28,190
+relatively little stress.
+
+817
+00:41:28,190 --> 00:41:30,690
+Anyone?
+
+818
+00:41:30,690 --> 00:41:33,930
+How about a moderate
+amount of stress?
+
+819
+00:41:33,930 --> 00:41:36,430
+Who's experienced
+a lot of stress?
+
+820
+00:41:36,430 --> 00:41:39,010
+Yeah, me too.
+
+821
+00:41:39,010 --> 00:41:41,090
+But that is not my confession.
+
+822
+00:41:41,090 --> 00:41:43,010
+My confession is this.
+
+823
+00:41:43,010 --> 00:41:45,890
+I'm a health psychologist,
+and my mission
+
+824
+00:41:45,890 --> 00:41:49,890
+is to help people be
+happier and healthier.
+
+825
+00:41:49,890 --> 00:41:54,020
+But I fear that something I've
+been teaching for the last 10
+
+826
+00:41:54,020 --> 00:41:57,380
+years is doing more
+harm than good,
+
+827
+00:41:57,380 --> 00:41:59,940
+and it has to do with stress.
+
+828
+00:41:59,940 --> 00:42:03,020
+For years I've been telling
+people stress makes you sick.
+
+829
+00:42:03,020 --> 00:42:04,740
+It increases the
+risk of everything
+
+830
+00:42:04,740 --> 00:42:08,220
+from the common cold to
+cardiovascular disease.
+
+831
+00:42:08,220 --> 00:42:12,540
+Basically, I've turned
+stress into the enemy.
+
+832
+00:42:12,540 --> 00:42:15,300
+But I changed my
+mind about stress.
+
+833
+00:42:15,300 --> 00:42:19,100
+And today, I want
+to change yours.
+
+834
+00:42:19,100 --> 00:42:21,660
+Let me start with the
+study that made me rethink
+
+835
+00:42:21,660 --> 00:42:24,140
+my whole approach to stress.
+
+836
+00:42:24,140 --> 00:42:27,900
+This study tracked 30,000 adults
+in the United States for eight
+
+837
+00:42:27,900 --> 00:42:31,420
+years, and they started
+by asking people,
+
+838
+00:42:31,420 --> 00:42:35,180
+how much stress have you
+experienced in the last year.
+
+839
+00:42:35,180 --> 00:42:39,260
+They also asked, do
+you believe that stress
+
+840
+00:42:39,260 --> 00:42:42,660
+is harmful for your health.
+
+841
+00:42:42,660 --> 00:42:47,420
+And then they used public death
+records to find out who died.
+
+842
+00:42:47,420 --> 00:42:49,300
+OK.
+
+843
+00:42:49,300 --> 00:42:51,400
+Some bad news first.
+
+844
+00:42:51,400 --> 00:42:54,600
+People who experience a lot
+of stress in the previous year
+
+845
+00:42:54,600 --> 00:42:58,720
+had a 43% increased
+risk of dying.
+
+846
+00:42:58,720 --> 00:43:02,640
+But that was only
+true for the people
+
+847
+00:43:02,640 --> 00:43:06,300
+who also believed that stress
+is harmful for your health.
+
+848
+00:43:09,000 --> 00:43:11,160
+People who experience
+a lot of stress
+
+849
+00:43:11,160 --> 00:43:13,280
+but did not view
+stress as harmful
+
+850
+00:43:13,280 --> 00:43:15,060
+were no more likely to die.
+
+851
+00:43:15,060 --> 00:43:17,800
+In fact, they had
+the lowest risk
+
+852
+00:43:17,800 --> 00:43:19,820
+of dying than
+anyone in the study,
+
+853
+00:43:19,820 --> 00:43:22,898
+including people who had
+relatively little stress.
+
+854
+00:43:22,898 --> 00:43:25,440
+Now, the researchers estimated
+that over the eight years they
+
+855
+00:43:25,440 --> 00:43:30,580
+were tracking deaths, 182,000
+Americans died prematurely,
+
+856
+00:43:30,580 --> 00:43:34,320
+not from stress, but from
+the belief that stress is bad
+
+857
+00:43:34,320 --> 00:43:35,020
+for you.
+
+858
+00:43:35,020 --> 00:43:36,600
+[LAUGHTER]
+
+859
+00:43:36,600 --> 00:43:40,040
+That is over 20,000
+deaths a year.
+
+860
+00:43:40,040 --> 00:43:42,960
+Now, if that
+estimate is correct,
+
+861
+00:43:42,960 --> 00:43:45,260
+that would make believing
+stress is bad for you
+
+862
+00:43:45,260 --> 00:43:48,340
+the 15 largest cause of
+death in the United States
+
+863
+00:43:48,340 --> 00:43:52,300
+last year, killing more people
+than skin cancer, HIV/AIDS,
+
+864
+00:43:52,300 --> 00:43:55,350
+and homicide.
+
+865
+00:43:55,350 --> 00:43:57,700
+[LAUGHTER]
+
+866
+00:43:57,700 --> 00:44:00,300
+You can see why this
+study freaked me out.
+
+867
+00:44:00,300 --> 00:44:04,860
+Here I've been spending so much
+energy telling people stress
+
+868
+00:44:04,860 --> 00:44:07,260
+is bad for your health.
+
+869
+00:44:07,260 --> 00:44:09,220
+So this study got
+me wondering, can
+
+870
+00:44:09,220 --> 00:44:13,120
+changing how you think about
+stress make you healthier?
+
+871
+00:44:13,120 --> 00:44:14,980
+And here the science says yes.
+
+872
+00:44:14,980 --> 00:44:17,120
+When you change your
+mind about stress,
+
+873
+00:44:17,120 --> 00:44:20,540
+you can change your
+body's response to stress.
+
+874
+00:44:20,540 --> 00:44:22,460
+Now, to explain
+how this works, I
+
+875
+00:44:22,460 --> 00:44:24,700
+want you all to
+pretend that you are
+
+876
+00:44:24,700 --> 00:44:28,220
+participants in a study
+designed to stress you out.
+
+877
+00:44:28,220 --> 00:44:30,820
+It's called the
+social stress test.
+
+878
+00:44:30,820 --> 00:44:33,260
+You come into the
+laboratory and you're
+
+879
+00:44:33,260 --> 00:44:37,340
+told you have to give a
+five-minute, impromptu speech
+
+880
+00:44:37,340 --> 00:44:41,660
+on your personal weaknesses,
+to a panel of expert evaluators
+
+881
+00:44:41,660 --> 00:44:43,095
+sitting right in front of you.
+
+882
+00:44:43,095 --> 00:44:44,720
+And to make sure you
+feel the pressure,
+
+883
+00:44:44,720 --> 00:44:50,680
+there are bright lights and a
+camera in your face, like this.
+
+884
+00:44:50,680 --> 00:44:53,520
+And the evaluators
+have been trained
+
+885
+00:44:53,520 --> 00:44:57,360
+to give you discouraging
+non-verbal feedback.
+
+886
+00:44:57,360 --> 00:44:58,300
+Like this.
+
+887
+00:45:03,093 --> 00:45:05,001
+[SIGHS]
+
+888
+00:45:07,400 --> 00:45:10,640
+Now that you're sufficiently
+demoralized, time for part two,
+
+889
+00:45:10,640 --> 00:45:12,400
+a math test.
+
+890
+00:45:12,400 --> 00:45:15,400
+And unbeknownst to
+you, the experimenter
+
+891
+00:45:15,400 --> 00:45:18,400
+has been trained to
+harass you during it.
+
+892
+00:45:18,400 --> 00:45:20,780
+Now, we're going to
+all do this together.
+
+893
+00:45:20,780 --> 00:45:23,640
+It's going to be fun, for me.
+
+894
+00:45:23,640 --> 00:45:25,840
+OK.
+
+895
+00:45:25,840 --> 00:45:30,000
+I want you all to count
+backwards from 996
+
+896
+00:45:30,000 --> 00:45:31,420
+in increments of seven.
+
+897
+00:45:31,420 --> 00:45:34,960
+You're going to do this out
+loud as fast as you can,
+
+898
+00:45:34,960 --> 00:45:37,140
+starting with 996.
+
+899
+00:45:37,140 --> 00:45:39,290
+Go.
+
+900
+00:45:39,290 --> 00:45:41,040
+Go faster.
+
+901
+00:45:41,040 --> 00:45:42,280
+Faster, please.
+
+902
+00:45:42,280 --> 00:45:44,780
+You're going too slow.
+
+903
+00:45:44,780 --> 00:45:46,500
+Stop, stop, stop, stop.
+
+904
+00:45:46,500 --> 00:45:47,800
+That guy made a mistake.
+
+905
+00:45:47,800 --> 00:45:50,980
+We're going to have to
+start all over again.
+
+906
+00:45:50,980 --> 00:45:53,260
+You're not very good
+at this, are you?
+
+907
+00:45:53,260 --> 00:45:54,800
+OK, so you get the idea.
+
+908
+00:45:54,800 --> 00:45:56,520
+Now, if you were
+actually, in this study,
+
+909
+00:45:56,520 --> 00:45:58,420
+you'd probably be a
+little stressed out.
+
+910
+00:45:58,420 --> 00:46:00,040
+Your heart might be pounding.
+
+911
+00:46:00,040 --> 00:46:03,420
+You might be breathing faster,
+maybe breaking out into a sweat.
+
+912
+00:46:03,420 --> 00:46:06,420
+And normally, we interpret
+these physical changes
+
+913
+00:46:06,420 --> 00:46:09,700
+as anxiety or signs that
+we aren't coping very well
+
+914
+00:46:09,700 --> 00:46:11,300
+with the pressure.
+
+915
+00:46:11,300 --> 00:46:13,620
+But what if you viewed
+them instead as signs
+
+916
+00:46:13,620 --> 00:46:16,700
+that your body was
+energized, was preparing
+
+917
+00:46:16,700 --> 00:46:19,220
+you to meet this challenge.
+
+918
+00:46:19,220 --> 00:46:21,060
+Now, that is exactly
+what participants
+
+919
+00:46:21,060 --> 00:46:24,740
+were told in a study conducted
+at Harvard University.
+
+920
+00:46:24,740 --> 00:46:27,498
+Before they went through
+the social stress test,
+
+921
+00:46:27,498 --> 00:46:29,540
+they were taught to rethink
+their stress response
+
+922
+00:46:29,540 --> 00:46:30,780
+as helpful.
+
+923
+00:46:30,780 --> 00:46:34,540
+That pounding heart is
+preparing you for action.
+
+924
+00:46:34,540 --> 00:46:37,040
+If you're breathing
+faster, it's no problem.
+
+925
+00:46:37,040 --> 00:46:39,940
+It's getting more
+oxygen to your brain.
+
+926
+00:46:39,940 --> 00:46:43,080
+And participants who learned
+to view the stress response as
+
+927
+00:46:43,080 --> 00:46:45,440
+helpful for their
+performance, well, they
+
+928
+00:46:45,440 --> 00:46:48,600
+were less stressed out, less
+anxious, more confident.
+
+929
+00:46:48,600 --> 00:46:50,760
+But the most fascinating
+finding to me
+
+930
+00:46:50,760 --> 00:46:54,040
+was how their physical
+stress response changed.
+
+931
+00:46:54,040 --> 00:46:55,860
+Now, in a typical
+stress response,
+
+932
+00:46:55,860 --> 00:46:59,780
+your heart rate goes up, and
+your blood vessels constrict,
+
+933
+00:46:59,780 --> 00:47:02,600
+like this.
+
+934
+00:47:02,600 --> 00:47:05,640
+And this is one of the reasons
+that chronic stress is sometimes
+
+935
+00:47:05,640 --> 00:47:07,860
+associated with
+cardiovascular disease.
+
+936
+00:47:07,860 --> 00:47:11,588
+It's not really healthy to be
+in this state all the time.
+
+937
+00:47:11,588 --> 00:47:13,880
+But in the study, when
+participants viewed their stress
+
+938
+00:47:13,880 --> 00:47:16,640
+response as helpful,
+their blood vessels
+
+939
+00:47:16,640 --> 00:47:19,320
+stayed relaxed like this.
+
+940
+00:47:19,320 --> 00:47:20,660
+Their heart was still pounding.
+
+941
+00:47:20,660 --> 00:47:24,000
+But this is a much healthier
+cardiovascular profile.
+
+942
+00:47:24,000 --> 00:47:28,720
+It actually looks a lot like
+what happens in moments of joy,
+
+943
+00:47:28,720 --> 00:47:31,520
+and courage.
+
+944
+00:47:31,520 --> 00:47:35,480
+Over a lifetime of stressful
+experiences this one,
+
+945
+00:47:35,480 --> 00:47:39,400
+biological change, could be
+the difference between a stress
+
+946
+00:47:39,400 --> 00:47:44,580
+induced heart attack at age 50
+and living well into your 90s.
+
+947
+00:47:44,580 --> 00:47:47,840
+And this is really what the
+new science of stress reveals.
+
+948
+00:47:47,840 --> 00:47:51,420
+That how you think
+about stress matters.
+
+949
+00:47:51,420 --> 00:47:54,280
+So my goal as a health
+psychologist has changed.
+
+950
+00:47:54,280 --> 00:47:56,440
+I no longer want to
+get rid of your stress.
+
+951
+00:47:56,440 --> 00:47:59,500
+I want to make you
+better at stress.
+
+952
+00:47:59,500 --> 00:48:02,020
+And we just did a
+little intervention.
+
+953
+00:48:02,020 --> 00:48:03,740
+If you raised your
+hand and said you'd
+
+954
+00:48:03,740 --> 00:48:05,660
+had a lot of stress
+in the last year,
+
+955
+00:48:05,660 --> 00:48:07,420
+we could have saved your life.
+
+956
+00:48:07,420 --> 00:48:09,660
+Because hopefully the
+next time your heart
+
+957
+00:48:09,660 --> 00:48:13,180
+is pounding from stress, you're
+going to remember this talk
+
+958
+00:48:13,180 --> 00:48:15,180
+and you're going to
+think to yourself,
+
+959
+00:48:15,180 --> 00:48:20,420
+this is my body helping
+me rise to this challenge.
+
+960
+00:48:20,420 --> 00:48:24,740
+And when you view stress in that
+way, your body believes you,
+
+961
+00:48:24,740 --> 00:48:28,580
+and your stress response
+becomes healthier.
+
+962
+00:48:28,580 --> 00:48:32,580
+Now, I said, I have over a
+decade of demonizing stress
+
+963
+00:48:32,580 --> 00:48:34,480
+to redeem myself from.
+
+964
+00:48:34,480 --> 00:48:37,220
+So we are going to do
+one more intervention.
+
+965
+00:48:37,220 --> 00:48:40,360
+I want to tell you about one
+of the most underappreciated
+
+966
+00:48:40,360 --> 00:48:42,200
+aspects of the stress response.
+
+967
+00:48:42,200 --> 00:48:47,600
+And the idea is this,
+stress makes you social.
+
+968
+00:48:47,600 --> 00:48:49,220
+To understand this
+side of stress,
+
+969
+00:48:49,220 --> 00:48:52,200
+we need to talk about
+a hormone, oxytocin.
+
+970
+00:48:52,200 --> 00:48:55,680
+And I know oxytocin has
+already gotten as much hype
+
+971
+00:48:55,680 --> 00:48:57,080
+as a hormone can get.
+
+972
+00:48:57,080 --> 00:49:00,500
+It even has its own cute
+nickname, the cuddle hormone,
+
+973
+00:49:00,500 --> 00:49:03,080
+because it's released
+when you hug someone.
+
+974
+00:49:03,080 --> 00:49:07,680
+But this is a very small part
+of what oxytocin is involved in.
+
+975
+00:49:07,680 --> 00:49:10,060
+Oxytocin is a neurohormone.
+
+976
+00:49:10,060 --> 00:49:14,080
+It fine tunes your
+brain's social instincts.
+
+977
+00:49:14,080 --> 00:49:19,680
+It primes you to do things that
+strengthen close relationships.
+
+978
+00:49:19,680 --> 00:49:22,360
+Oxytocin makes you
+crave physical contact
+
+979
+00:49:22,360 --> 00:49:24,400
+with your friends and family.
+
+980
+00:49:24,400 --> 00:49:26,240
+It enhances your empathy.
+
+981
+00:49:26,240 --> 00:49:28,840
+It even makes you more
+willing to help and support
+
+982
+00:49:28,840 --> 00:49:32,000
+the people you care about.
+
+983
+00:49:32,000 --> 00:49:37,360
+Some people have even suggested
+we should snort oxytocin,
+
+984
+00:49:37,360 --> 00:49:41,380
+to become more
+compassionate and caring.
+
+985
+00:49:41,380 --> 00:49:46,300
+But here's what most people
+don't understand about oxytocin.
+
+986
+00:49:46,300 --> 00:49:49,380
+It's a stress hormone.
+
+987
+00:49:49,380 --> 00:49:52,340
+Your pituitary gland
+pumps this stuff out
+
+988
+00:49:52,340 --> 00:49:54,160
+as part of the stress response.
+
+989
+00:49:54,160 --> 00:49:55,580
+It's as much a
+part of your stress
+
+990
+00:49:55,580 --> 00:50:00,380
+response as the adrenaline
+that makes your heart pound.
+
+991
+00:50:00,380 --> 00:50:03,240
+And when oxytocin is released
+in the stress response,
+
+992
+00:50:03,240 --> 00:50:06,460
+it is motivating
+you to seek support.
+
+993
+00:50:06,460 --> 00:50:08,580
+Your biological
+stress response is
+
+994
+00:50:08,580 --> 00:50:11,140
+nudging you to tell
+someone how you
+
+995
+00:50:11,140 --> 00:50:14,340
+feel instead of bottling it up.
+
+996
+00:50:14,340 --> 00:50:16,500
+Your stress response
+wants to make sure
+
+997
+00:50:16,500 --> 00:50:19,860
+you notice when someone else
+in your life is struggling,
+
+998
+00:50:19,860 --> 00:50:22,740
+so that you can
+support each other.
+
+999
+00:50:22,740 --> 00:50:25,460
+When life is difficult,
+your stress response
+
+1000
+00:50:25,460 --> 00:50:31,760
+wants you to be surrounded
+by people who care about you.
+
+1001
+00:50:31,760 --> 00:50:33,700
+So how is knowing
+this side of stress
+
+1002
+00:50:33,700 --> 00:50:35,780
+going to make you healthier?
+
+1003
+00:50:35,780 --> 00:50:38,500
+Well, oxytocin doesn't
+only act on your brain,
+
+1004
+00:50:38,500 --> 00:50:40,760
+it also acts on your body.
+
+1005
+00:50:40,760 --> 00:50:43,000
+And one of its main
+roles in your body
+
+1006
+00:50:43,000 --> 00:50:45,720
+is to protect your
+cardiovascular system
+
+1007
+00:50:45,720 --> 00:50:48,160
+from the effects of stress.
+
+1008
+00:50:48,160 --> 00:50:50,760
+It's a natural
+anti-inflammatory.
+
+1009
+00:50:50,760 --> 00:50:54,160
+It also helps your blood vessels
+stay relaxed during stress.
+
+1010
+00:50:54,160 --> 00:50:57,680
+But my favorite effect on the
+body is actually on the heart.
+
+1011
+00:50:57,680 --> 00:51:01,440
+Your heart has receptors
+for this hormone.
+
+1012
+00:51:01,440 --> 00:51:05,960
+And oxytocin helps heart
+cells regenerate and heal
+
+1013
+00:51:05,960 --> 00:51:08,920
+from any stress induced damage.
+
+1014
+00:51:08,920 --> 00:51:13,720
+This stress hormone
+strengthens your heart.
+
+1015
+00:51:13,720 --> 00:51:16,880
+And the cool thing is that
+all of these physical benefits
+
+1016
+00:51:16,880 --> 00:51:20,360
+of oxytocin are enhanced
+by social contact
+
+1017
+00:51:20,360 --> 00:51:22,080
+and social support.
+
+1018
+00:51:22,080 --> 00:51:24,920
+So when you reach out
+to others under stress,
+
+1019
+00:51:24,920 --> 00:51:28,480
+either to seek support
+or to help someone else,
+
+1020
+00:51:28,480 --> 00:51:30,380
+you release more
+of this hormone.
+
+1021
+00:51:30,380 --> 00:51:32,600
+Your stress response
+becomes healthier.
+
+1022
+00:51:32,600 --> 00:51:35,820
+And you actually recover
+faster from stress.
+
+1023
+00:51:35,820 --> 00:51:38,100
+I find this amazing.
+
+1024
+00:51:38,100 --> 00:51:42,940
+That your stress response has
+a built in mechanism for stress
+
+1025
+00:51:42,940 --> 00:51:44,740
+resilience.
+
+1026
+00:51:44,740 --> 00:51:49,380
+And that mechanism
+is human connection.
+
+1027
+00:51:49,380 --> 00:51:52,540
+I want to finish by telling
+you about one more study.
+
+1028
+00:51:52,540 --> 00:51:56,780
+And listen up, because this
+study can also save a life.
+
+1029
+00:51:56,780 --> 00:52:00,240
+This study tracked about 1,000
+adults in the United States,
+
+1030
+00:52:00,240 --> 00:52:04,140
+and they ranged in
+age from 34 to 93.
+
+1031
+00:52:04,140 --> 00:52:06,620
+And they started
+the study by asking,
+
+1032
+00:52:06,620 --> 00:52:10,820
+how much stress have you
+experienced in the last year?
+
+1033
+00:52:10,820 --> 00:52:13,740
+They also asked, how
+much time have you
+
+1034
+00:52:13,740 --> 00:52:17,400
+spent helping out
+friends, neighbors,
+
+1035
+00:52:17,400 --> 00:52:20,460
+people in your community.
+
+1036
+00:52:20,460 --> 00:52:23,100
+And then they used public
+records for the next five years
+
+1037
+00:52:23,100 --> 00:52:26,200
+to find out who died.
+
+1038
+00:52:26,200 --> 00:52:31,060
+So the bad news first, for every
+major stressful life experience
+
+1039
+00:52:31,060 --> 00:52:34,400
+like financial difficulties
+or family crisis,
+
+1040
+00:52:34,400 --> 00:52:38,600
+that increased the
+risk of dying by 30%.
+
+1041
+00:52:38,600 --> 00:52:42,600
+But, and I hope you are
+expecting a but by now,
+
+1042
+00:52:42,600 --> 00:52:45,080
+but that wasn't
+true for everyone.
+
+1043
+00:52:45,080 --> 00:52:48,800
+People who spent time
+caring for others
+
+1044
+00:52:48,800 --> 00:52:54,880
+showed absolutely no stress
+related increase in dying, zero.
+
+1045
+00:52:54,880 --> 00:52:58,440
+Caring created resilience.
+
+1046
+00:52:58,440 --> 00:53:01,240
+And so we see once again
+that the harmful effects
+
+1047
+00:53:01,240 --> 00:53:04,680
+of stress on your health
+are not inevitable.
+
+1048
+00:53:04,680 --> 00:53:08,440
+How you think and how
+you act can transform
+
+1049
+00:53:08,440 --> 00:53:11,080
+your experience of stress.
+
+1050
+00:53:11,080 --> 00:53:16,040
+When you choose to view your
+stress response as helpful,
+
+1051
+00:53:16,040 --> 00:53:20,640
+you create the
+biology of courage.
+
+1052
+00:53:20,640 --> 00:53:24,040
+And when you choose to connect
+with others under stress,
+
+1053
+00:53:24,040 --> 00:53:27,720
+you can create resilience.
+
+1054
+00:53:27,720 --> 00:53:32,410
+Now, I wouldn't necessarily ask
+for more stressful experiences
+
+1055
+00:53:32,410 --> 00:53:33,490
+in my life.
+
+1056
+00:53:33,490 --> 00:53:37,370
+But the science has given
+me a whole new appreciation
+
+1057
+00:53:37,370 --> 00:53:39,610
+for stress.
+
+1058
+00:53:39,610 --> 00:53:43,970
+Stress gives us
+access to our hearts.
+
+1059
+00:53:43,970 --> 00:53:47,610
+The compassionate heart
+that finds joy and meaning
+
+1060
+00:53:47,610 --> 00:53:49,490
+in connecting with others.
+
+1061
+00:53:49,490 --> 00:53:52,930
+And yes, your pounding
+physical heart
+
+1062
+00:53:52,930 --> 00:53:58,170
+working so hard to give
+you strength and energy.
+
+1063
+00:53:58,170 --> 00:54:01,490
+And when you choose to
+view stress in this way,
+
+1064
+00:54:01,490 --> 00:54:04,070
+you're not just getting
+better at stress,
+
+1065
+00:54:04,070 --> 00:54:07,850
+you're actually making a
+pretty profound statement.
+
+1066
+00:54:07,850 --> 00:54:11,090
+You're saying that
+you can trust yourself
+
+1067
+00:54:11,090 --> 00:54:14,130
+to handle life's challenges.
+
+1068
+00:54:14,130 --> 00:54:19,970
+And you're remembering that you
+don't have to face them alone.
+
+1069
+00:54:19,970 --> 00:54:20,550
+Thank you.
+
+1070
+00:54:20,550 --> 00:54:22,388
+[APPLAUSE]
+
+1071
+00:54:22,388 --> 00:54:23,280
+[END VIDEO PLAYBACK]
+
+1072
+00:54:23,280 --> 00:54:24,890
+INSTRUCTOR: All right.
+
+1073
+00:54:24,890 --> 00:54:27,970
+So again, she incorporated quite
+a number of different things
+
+1074
+00:54:27,970 --> 00:54:30,590
+that we've been
+talking about today.
+
+1075
+00:54:30,590 --> 00:54:32,530
+So let's do a little recap.
+
+1076
+00:54:32,530 --> 00:54:34,430
+And before I do
+that, let me just
+
+1077
+00:54:34,430 --> 00:54:36,590
+ask if you have any
+questions about what
+
+1078
+00:54:36,590 --> 00:54:37,850
+Kelly was talking about.
+
+1079
+00:54:42,070 --> 00:54:48,190
+So I would like to make three
+main takeaways points or three
+
+1080
+00:54:48,190 --> 00:54:50,470
+takeaway areas from her video.
+
+1081
+00:54:50,470 --> 00:54:53,332
+So the first one,
+again, we're going
+
+1082
+00:54:53,332 --> 00:54:54,790
+to tie in what she
+was saying, what
+
+1083
+00:54:54,790 --> 00:54:56,250
+we were talking about earlier.
+
+1084
+00:54:56,250 --> 00:54:58,650
+Number one is thinking style.
+
+1085
+00:55:03,030 --> 00:55:05,390
+So this goes back
+to, again, that idea
+
+1086
+00:55:05,390 --> 00:55:10,750
+of reframing or reappraisal
+or positive appraisals.
+
+1087
+00:55:10,750 --> 00:55:13,990
+And she was talking
+about how just
+
+1088
+00:55:13,990 --> 00:55:16,470
+the way you end up
+thinking about stress
+
+1089
+00:55:16,470 --> 00:55:19,710
+can change your risk
+of heart disease.
+
+1090
+00:55:19,710 --> 00:55:22,950
+And at the beginning, again, she
+was talking about just the fact
+
+1091
+00:55:22,950 --> 00:55:27,030
+that people think of stress
+as negative can actually
+
+1092
+00:55:27,030 --> 00:55:30,770
+increase their risk of
+dying from heart problems.
+
+1093
+00:55:30,770 --> 00:55:33,410
+But changing the
+way they're thinking
+
+1094
+00:55:33,410 --> 00:55:35,230
+can really turn things around.
+
+1095
+00:55:35,230 --> 00:55:37,310
+And she said just
+because of again,
+
+1096
+00:55:37,310 --> 00:55:42,150
+training to think of things as
+a challenge, I'm courageous.
+
+1097
+00:55:42,150 --> 00:55:45,050
+I'm feeling all these
+sympathetic nervous system
+
+1098
+00:55:45,050 --> 00:55:46,870
+effects on my body again.
+
+1099
+00:55:46,870 --> 00:55:48,150
+I feel my heart racing.
+
+1100
+00:55:48,150 --> 00:55:50,930
+I feel my breathing
+rate increasing.
+
+1101
+00:55:50,930 --> 00:55:55,670
+But I'm rising to the challenge
+of this sucky situation.
+
+1102
+00:55:55,670 --> 00:55:58,170
+And I can have
+courage to do that.
+
+1103
+00:55:58,170 --> 00:56:03,250
+That was really changing a
+lot of things for people.
+
+1104
+00:56:03,250 --> 00:56:04,570
+So that's point one.
+
+1105
+00:56:04,570 --> 00:56:10,770
+Connected with that is, so point
+number two, biological effects.
+
+1106
+00:56:10,770 --> 00:56:13,490
+And that's when she was
+talking about how this thinking
+
+1107
+00:56:13,490 --> 00:56:18,910
+style actually changed
+people's heart vessels.
+
+1108
+00:56:18,910 --> 00:56:22,010
+So she said again, when you're
+experiencing a big adrenaline
+
+1109
+00:56:22,010 --> 00:56:25,770
+rush, that tends to
+constrict your blood vessels.
+
+1110
+00:56:25,770 --> 00:56:28,190
+Again, that's a natural part
+of the sympathetic nervous
+
+1111
+00:56:28,190 --> 00:56:29,130
+response.
+
+1112
+00:56:29,130 --> 00:56:32,470
+But she said, again, if you're
+dealing with that long-term,
+
+1113
+00:56:32,470 --> 00:56:36,210
+if your heart blood vessels
+are always constricted,
+
+1114
+00:56:36,210 --> 00:56:39,270
+then that can lead to
+big health problems.
+
+1115
+00:56:39,270 --> 00:56:41,030
+Not healthy to have that.
+
+1116
+00:56:41,030 --> 00:56:47,310
+But she said, again, the people
+who got this reframing training
+
+1117
+00:56:47,310 --> 00:56:49,250
+to say I can think
+of a stressor,
+
+1118
+00:56:49,250 --> 00:56:54,090
+even though again,
+it's bad, it's harmful,
+
+1119
+00:56:54,090 --> 00:56:56,990
+it's not fun to deal with, I
+can think of it as a challenge
+
+1120
+00:56:56,990 --> 00:56:58,770
+or I can rise to the occasion.
+
+1121
+00:56:58,770 --> 00:57:01,310
+She said that those people
+had blood vessels that
+
+1122
+00:57:01,310 --> 00:57:04,590
+didn't constrict as much.
+
+1123
+00:57:04,590 --> 00:57:06,870
+And that that's probably
+leading to the fact
+
+1124
+00:57:06,870 --> 00:57:11,150
+that they stayed healthier.
+
+1125
+00:57:11,150 --> 00:57:13,730
+I really love this quote
+that she mentioned.
+
+1126
+00:57:13,730 --> 00:57:16,770
+And so let me give
+this out to you.
+
+1127
+00:57:16,770 --> 00:57:20,370
+So at some point, she said,
+when you think this way,
+
+1128
+00:57:20,370 --> 00:57:23,470
+meaning getting this
+more positive appraisal,
+
+1129
+00:57:23,470 --> 00:57:28,570
+when you think this way,
+your body believes you.
+
+1130
+00:57:28,570 --> 00:57:34,010
+So that's really underscoring
+the really strong connection
+
+1131
+00:57:34,010 --> 00:57:37,050
+we know that we have between
+our minds and our bodies.
+
+1132
+00:57:37,050 --> 00:57:41,850
+That we actually have mental
+control over what our bodies do.
+
+1133
+00:57:41,850 --> 00:57:43,930
+So just by changing
+your way of thinking
+
+1134
+00:57:43,930 --> 00:57:46,970
+can actually really have a
+profound effect on something
+
+1135
+00:57:46,970 --> 00:57:50,730
+like your physical health.
+
+1136
+00:57:50,730 --> 00:57:52,073
+So that's point number two.
+
+1137
+00:57:52,073 --> 00:57:53,490
+And then the third
+important point
+
+1138
+00:57:53,490 --> 00:57:55,698
+was what she was talking
+about towards the end, which
+
+1139
+00:57:55,698 --> 00:57:57,590
+is the importance
+of social support.
+
+1140
+00:58:02,330 --> 00:58:03,890
+Again, that's linked
+to, again, she's
+
+1141
+00:58:03,890 --> 00:58:06,370
+talking about the
+hormone oxytocin.
+
+1142
+00:58:06,370 --> 00:58:09,650
+Again, she said interestingly
+it's a stress hormone.
+
+1143
+00:58:09,650 --> 00:58:14,250
+But again oxytocin
+promotes you to want
+
+1144
+00:58:14,250 --> 00:58:18,330
+to seek out social contact
+and social support.
+
+1145
+00:58:18,330 --> 00:58:20,770
+So not only is that
+tying in to what
+
+1146
+00:58:20,770 --> 00:58:23,490
+we talked about before,
+having social support
+
+1147
+00:58:23,490 --> 00:58:24,990
+is really important.
+
+1148
+00:58:24,990 --> 00:58:27,750
+That you should seek
+out social support
+
+1149
+00:58:27,750 --> 00:58:29,850
+if you're dealing
+with a stressor,
+
+1150
+00:58:29,850 --> 00:58:32,230
+because that can
+very much help you.
+
+1151
+00:58:32,230 --> 00:58:34,548
+But I really thought
+that also the study
+
+1152
+00:58:34,548 --> 00:58:37,090
+she mentioned towards the end
+was really, really interesting.
+
+1153
+00:58:37,090 --> 00:58:38,830
+And that was the
+study where they said,
+
+1154
+00:58:38,830 --> 00:58:43,910
+people who actually engage
+social support not by receiving
+
+1155
+00:58:43,910 --> 00:58:46,470
+help, but by giving help.
+
+1156
+00:58:46,470 --> 00:58:51,630
+The people who were helping,
+maybe volunteering at the food
+
+1157
+00:58:51,630 --> 00:58:54,470
+bank or doing this
+helpful activity
+
+1158
+00:58:54,470 --> 00:58:57,070
+or doing that helpful
+activity, actually
+
+1159
+00:58:57,070 --> 00:59:02,750
+decrease their risk of
+death in that last study.
+
+1160
+00:59:02,750 --> 00:59:04,170
+So think about that too.
+
+1161
+00:59:04,170 --> 00:59:06,850
+Well, I should seek out
+social support if I need it,
+
+1162
+00:59:06,850 --> 00:59:11,830
+but if I'm able to, I can give
+social support to someone else.
+
+1163
+00:59:11,830 --> 00:59:13,990
+And we can actually link
+that back to something
+
+1164
+00:59:13,990 --> 00:59:16,830
+we talked about
+last week, which is,
+
+1165
+00:59:16,830 --> 00:59:19,510
+one of the explanations
+for altruism.
+
+1166
+00:59:19,510 --> 00:59:22,197
+We could think of giving
+someone else social support.
+
+1167
+00:59:22,197 --> 00:59:24,030
+I know so and so is
+having a real hard time.
+
+1168
+00:59:24,030 --> 00:59:25,650
+I'm going to go help them out.
+
+1169
+00:59:25,650 --> 00:59:27,590
+You can say, well,
+maybe that's altruistic.
+
+1170
+00:59:27,590 --> 00:59:31,230
+But we can also now see that
+that's also helpful to you.
+
+1171
+00:59:31,230 --> 00:59:34,570
+It's selfish too to say
+hey, I can help them out
+
+1172
+00:59:34,570 --> 00:59:36,110
+if they're having a hard time.
+
+1173
+00:59:36,110 --> 00:59:39,730
+But she talked about how,
+again, people giving help also
+
+1174
+00:59:39,730 --> 00:59:43,370
+improved their health
+just by providing
+
+1175
+00:59:43,370 --> 00:59:47,270
+social support to other people.
+
+1176
+00:59:47,270 --> 00:59:49,950
+So any questions about
+those three takeaways?
+
+1177
+00:59:53,570 --> 00:59:57,387
+I know personally I am terrible
+about dealing with stress.
+
+1178
+00:59:57,387 --> 00:59:58,970
+And I think I'm like
+most people and I
+
+1179
+00:59:58,970 --> 01:00:01,910
+tend to think very negatively
+when I have a stressor hit.
+
+1180
+01:00:01,910 --> 01:00:04,350
+I always try, every
+time I watch this video,
+
+1181
+01:00:04,350 --> 01:00:08,170
+I try to keep coming
+back to it and say, this
+
+1182
+01:00:08,170 --> 01:00:11,690
+is really a useful thing to give
+it a try because it really has
+
+1183
+01:00:11,690 --> 01:00:14,190
+some profound impacts on you.
+
+1184
+01:00:19,050 --> 01:00:21,190
+OK, let's go ahead and
+just check in with Top Hat
+
+1185
+01:00:21,190 --> 01:00:22,570
+while we've got a chance here.
+
+1186
+01:01:00,390 --> 01:01:03,030
+So the remainder of
+our lecture today, we
+
+1187
+01:01:03,030 --> 01:01:05,350
+want to look at a
+subfield of psychology
+
+1188
+01:01:05,350 --> 01:01:08,390
+known as positive psychology.
+
+1189
+01:01:08,390 --> 01:01:12,690
+It's an approach to psychology.
+
+1190
+01:01:12,690 --> 01:01:16,310
+They deal with lots of different
+areas of human behavior.
+
+1191
+01:01:16,310 --> 01:01:19,730
+But it emphasizes instead
+of emphasizing problems
+
+1192
+01:01:19,730 --> 01:01:23,230
+and normal behavior,
+abnormal behavior,
+
+1193
+01:01:23,230 --> 01:01:27,370
+it emphasizes normal
+behavior and human strengths.
+
+1194
+01:01:27,370 --> 01:01:31,330
+So some of the things that
+positive psychologists study
+
+1195
+01:01:31,330 --> 01:01:34,370
+are like, what are factors
+that create resilience,
+
+1196
+01:01:34,370 --> 01:01:36,970
+as Kelly was talking about.
+
+1197
+01:01:36,970 --> 01:01:40,450
+What are ways we can find
+and maintain happiness.
+
+1198
+01:01:40,450 --> 01:01:43,130
+So really focusing on the
+good aspects of human behavior
+
+1199
+01:01:43,130 --> 01:01:45,550
+rather than always
+focusing on the negatives.
+
+1200
+01:01:50,130 --> 01:01:52,570
+So this is just one example.
+
+1201
+01:01:52,570 --> 01:01:54,850
+Someone who is a
+positive psychologist
+
+1202
+01:01:54,850 --> 01:01:56,890
+and also engages
+in therapy might
+
+1203
+01:01:56,890 --> 01:02:00,930
+be using something called
+positive psychotherapy.
+
+1204
+01:02:00,930 --> 01:02:04,490
+So this is one
+just small example.
+
+1205
+01:02:04,490 --> 01:02:07,170
+To use a particular
+treatment for depression
+
+1206
+01:02:07,170 --> 01:02:11,010
+that focuses on again increasing
+positive emotions, engagement,
+
+1207
+01:02:11,010 --> 01:02:12,650
+and meaning.
+
+1208
+01:02:12,650 --> 01:02:14,990
+So rather than targeting
+negative symptoms.
+
+1209
+01:02:14,990 --> 01:02:17,270
+So you're having this
+problem and that problem
+
+1210
+01:02:17,270 --> 01:02:18,870
+and this other problem.
+
+1211
+01:02:18,870 --> 01:02:20,290
+Yes, we want to improve those.
+
+1212
+01:02:20,290 --> 01:02:25,490
+But let's think on the
+positive side of things.
+
+1213
+01:02:25,490 --> 01:02:26,970
+How can we make you happier?
+
+1214
+01:02:26,970 --> 01:02:31,550
+How can we focus on increasing
+your positive emotional states?
+
+1215
+01:02:31,550 --> 01:02:33,510
+So it's just a
+particular approach
+
+1216
+01:02:33,510 --> 01:02:34,810
+to thinking about things.
+
+1217
+01:02:42,739 --> 01:02:48,030
+Here are some exercises
+that again in a therapy
+
+1218
+01:02:48,030 --> 01:02:52,250
+setting therapists could be
+using to help people out.
+
+1219
+01:02:52,250 --> 01:02:55,810
+But they're also very
+accessible to just everyday use.
+
+1220
+01:02:55,810 --> 01:02:58,390
+So I want to go through these.
+
+1221
+01:02:58,390 --> 01:03:01,630
+And some of them have
+some weird names.
+
+1222
+01:03:01,630 --> 01:03:04,950
+So these are some positive
+psychology exercises.
+
+1223
+01:03:04,950 --> 01:03:07,390
+So the first one doesn't
+sound very positive but it is.
+
+1224
+01:03:07,390 --> 01:03:09,790
+It's called obituary biography.
+
+1225
+01:03:09,790 --> 01:03:12,090
+And we'll go through each
+one of these in a minute.
+
+1226
+01:03:12,090 --> 01:03:14,330
+There's active
+constructive responding.
+
+1227
+01:03:17,170 --> 01:03:19,610
+Savoring.
+
+1228
+01:03:19,610 --> 01:03:22,130
+A blessings exercise.
+
+1229
+01:03:22,130 --> 01:03:24,590
+And a gratitude visit.
+
+1230
+01:03:28,230 --> 01:03:30,040
+As we go through
+things, I mean, I
+
+1231
+01:03:30,040 --> 01:03:32,290
+think when I first encountered
+this list, some of this
+
+1232
+01:03:32,290 --> 01:03:34,290
+sounds a little cheesy.
+
+1233
+01:03:34,290 --> 01:03:37,850
+But some of these, I think
+they can be very, very helpful
+
+1234
+01:03:37,850 --> 01:03:39,690
+to, again, everyday
+people, not just
+
+1235
+01:03:39,690 --> 01:03:43,610
+people who might be seeking
+out more specific therapy.
+
+1236
+01:03:43,610 --> 01:03:46,410
+So let's look at what
+these exercises do
+
+1237
+01:03:46,410 --> 01:03:47,590
+and what the point is.
+
+1238
+01:03:47,590 --> 01:03:50,250
+Again, trying to
+focus on improving
+
+1239
+01:03:50,250 --> 01:03:52,450
+the good things in life.
+
+1240
+01:03:52,450 --> 01:03:55,550
+So this first exercise called
+obituary biography, again,
+
+1241
+01:03:55,550 --> 01:03:57,210
+even though it doesn't
+sound positive,
+
+1242
+01:03:57,210 --> 01:03:59,490
+is you would imagine
+what you would
+
+1243
+01:03:59,490 --> 01:04:04,210
+want your own obituary to say at
+the end of a long and positive
+
+1244
+01:04:04,210 --> 01:04:04,830
+life.
+
+1245
+01:04:07,370 --> 01:04:09,428
+And then you'd write
+about it saying, well, I'm
+
+1246
+01:04:09,428 --> 01:04:10,470
+going to write that down.
+
+1247
+01:04:10,470 --> 01:04:12,262
+What would I want people
+to think about me,
+
+1248
+01:04:12,262 --> 01:04:14,150
+remember about me, say about me?
+
+1249
+01:04:14,150 --> 01:04:17,790
+What would I like to be
+remembered about the most?
+
+1250
+01:04:17,790 --> 01:04:22,090
+So a way to specifically focus
+on positive things in your life.
+
+1251
+01:04:24,630 --> 01:04:26,630
+In a therapy setting,
+they literally
+
+1252
+01:04:26,630 --> 01:04:29,950
+might have someone
+write that down.
+
+1253
+01:04:29,950 --> 01:04:38,590
+This next exercise is called
+active constructive responding.
+
+1254
+01:04:38,590 --> 01:04:41,970
+It ties into that
+social connection issue.
+
+1255
+01:04:45,725 --> 01:04:49,383
+When you receive good
+news from someone else,
+
+1256
+01:04:49,383 --> 01:04:51,550
+oh good friend of mine just
+got into the grad school
+
+1257
+01:04:51,550 --> 01:04:53,070
+of their choice.
+
+1258
+01:04:53,070 --> 01:04:55,530
+My mom just found out she
+got a promotion at work.
+
+1259
+01:04:58,270 --> 01:05:02,350
+My best friend just got
+engaged or whatever it is.
+
+1260
+01:05:02,350 --> 01:05:05,170
+Really give them some
+feedback about that.
+
+1261
+01:05:05,170 --> 01:05:07,970
+React in a visibly positive
+and enthusiastic way.
+
+1262
+01:05:07,970 --> 01:05:13,000
+It can help your own mood
+by just giving support
+
+1263
+01:05:13,000 --> 01:05:15,640
+to other people with good news.
+
+1264
+01:05:15,640 --> 01:05:19,040
+Thinking about responding
+actively and constructively
+
+1265
+01:05:19,040 --> 01:05:21,280
+to someone you know
+at least once a day.
+
+1266
+01:05:21,280 --> 01:05:25,000
+What can I say that's
+positive about someone else
+
+1267
+01:05:25,000 --> 01:05:27,140
+and maybe try that at
+least once per day.
+
+1268
+01:05:29,840 --> 01:05:32,520
+Rather than again focusing
+on the negatives or all
+
+1269
+01:05:32,520 --> 01:05:34,780
+the trolling on the
+internet or whatever it is.
+
+1270
+01:05:37,880 --> 01:05:42,000
+I personally particularly think
+this next one is pretty useful.
+
+1271
+01:05:42,000 --> 01:05:48,380
+I don't know about you, but
+I tend to be a person who,
+
+1272
+01:05:48,380 --> 01:05:50,000
+again, although I
+think it's natural,
+
+1273
+01:05:50,000 --> 01:05:52,120
+to think about
+stress as a negative.
+
+1274
+01:05:52,120 --> 01:05:57,080
+I'm also a person who tends
+to rush through the day.
+
+1275
+01:05:57,080 --> 01:06:00,360
+I've got a million things to
+do, as probably all of you do,
+
+1276
+01:06:00,360 --> 01:06:03,458
+and my brain is always
+on the next thing.
+
+1277
+01:06:03,458 --> 01:06:05,500
+I've got to teach class,
+now what do I got to do?
+
+1278
+01:06:05,500 --> 01:06:06,540
+And when am I
+going to get lunch?
+
+1279
+01:06:06,540 --> 01:06:07,820
+And what do I have
+to do after lunch?
+
+1280
+01:06:07,820 --> 01:06:09,140
+And then what am I
+eating for dinner?
+
+1281
+01:06:09,140 --> 01:06:10,240
+And what do I have to
+do tonight, and what
+
+1282
+01:06:10,240 --> 01:06:11,700
+I have to prepare for tomorrow?
+
+1283
+01:06:11,700 --> 01:06:13,440
+And all that stuff.
+
+1284
+01:06:13,440 --> 01:06:16,380
+You guys probably
+do the same things.
+
+1285
+01:06:16,380 --> 01:06:19,320
+This exercise tries
+to combat that a lot.
+
+1286
+01:06:19,320 --> 01:06:21,820
+And it really ties into
+that something we again
+
+1287
+01:06:21,820 --> 01:06:23,940
+talked about earlier
+in the semester, that
+
+1288
+01:06:23,940 --> 01:06:28,500
+mindfulness state of meditation
+or just mindfulness in general.
+
+1289
+01:06:28,500 --> 01:06:32,020
+Which says let's do some
+exercises that put you back
+
+1290
+01:06:32,020 --> 01:06:34,160
+in the living in
+the present moment,
+
+1291
+01:06:34,160 --> 01:06:36,160
+rather than what do
+I got to do next.
+
+1292
+01:06:36,160 --> 01:06:37,620
+What do I got to do next.
+
+1293
+01:06:37,620 --> 01:06:40,418
+And this is the
+savoring exercise.
+
+1294
+01:06:40,418 --> 01:06:41,960
+Again, it might seem
+a little cheesy,
+
+1295
+01:06:41,960 --> 01:06:44,860
+but I think it's really useful.
+
+1296
+01:06:44,860 --> 01:06:47,460
+Maybe at least once
+a day, take some time
+
+1297
+01:06:47,460 --> 01:06:50,180
+to just slow down
+and enjoy something
+
+1298
+01:06:50,180 --> 01:06:51,520
+you might hurry through.
+
+1299
+01:06:54,140 --> 01:06:56,920
+Maybe you're often again
+during the class week,
+
+1300
+01:06:56,920 --> 01:06:58,733
+you're gobbling down
+lunch because you're
+
+1301
+01:06:58,733 --> 01:07:00,400
+trying to get from
+one class to another.
+
+1302
+01:07:00,400 --> 01:07:04,740
+Or you're preparing for a test,
+or you're just racing around.
+
+1303
+01:07:04,740 --> 01:07:08,720
+And you say, you know what
+today I've got some extra time.
+
+1304
+01:07:08,720 --> 01:07:10,400
+I'm going to go to
+my favorite place
+
+1305
+01:07:10,400 --> 01:07:12,700
+and grab some take out lunch.
+
+1306
+01:07:12,700 --> 01:07:15,637
+And I'm going to sit down
+and I'm going to enjoy it.
+
+1307
+01:07:15,637 --> 01:07:18,220
+I'm just going to taste and I'm
+going to get my favorite meal.
+
+1308
+01:07:18,220 --> 01:07:20,320
+I'm going to taste every bite.
+
+1309
+01:07:20,320 --> 01:07:23,180
+And I'm just going
+to slow it down.
+
+1310
+01:07:23,180 --> 01:07:25,540
+I'm going to go to a coffee
+shop and just enjoy myself.
+
+1311
+01:07:25,540 --> 01:07:28,000
+Or I'm going to go
+for a nice walk.
+
+1312
+01:07:28,000 --> 01:07:29,922
+Rather than racing from
+one place to another,
+
+1313
+01:07:29,922 --> 01:07:31,880
+I'm going to take my time
+and enjoy the scenery
+
+1314
+01:07:31,880 --> 01:07:34,260
+and just enjoy the fresh air.
+
+1315
+01:07:34,260 --> 01:07:36,620
+So again, it might sound
+a little silly or cheesy,
+
+1316
+01:07:36,620 --> 01:07:38,560
+but I think it's really helpful.
+
+1317
+01:07:38,560 --> 01:07:42,160
+And again, it can be really
+simple, just like eating a meal.
+
+1318
+01:07:42,160 --> 01:07:44,710
+I'm going to take the time to
+call my family this weekend
+
+1319
+01:07:44,710 --> 01:07:46,460
+and really have a nice,
+long conversation.
+
+1320
+01:07:46,460 --> 01:07:50,520
+I'm not going to care
+if it's taking time.
+
+1321
+01:07:50,520 --> 01:07:54,240
+I'll take the long way to
+class and enjoy the view.
+
+1322
+01:07:54,240 --> 01:07:56,020
+And then again, in
+a therapy setting,
+
+1323
+01:07:56,020 --> 01:07:58,120
+maybe they would
+suggest, well, write down
+
+1324
+01:07:58,120 --> 01:08:02,640
+what you did differently and how
+did it feel differently for you.
+
+1325
+01:08:02,640 --> 01:08:06,700
+This is another not only
+living in the present moment,
+
+1326
+01:08:06,700 --> 01:08:11,940
+but also, feeling like my
+life actually has positives.
+
+1327
+01:08:11,940 --> 01:08:13,980
+This is a blessings exercise.
+
+1328
+01:08:13,980 --> 01:08:18,979
+Again, super easy for us to
+just get to the end of the day
+
+1329
+01:08:18,979 --> 01:08:21,439
+and think about all the
+bad things that happen.
+
+1330
+01:08:21,439 --> 01:08:24,260
+Boy, that test
+didn't go so well.
+
+1331
+01:08:24,260 --> 01:08:28,060
+What was I thinking when
+I said that to my friend?
+
+1332
+01:08:28,060 --> 01:08:31,520
+I said, this really stupid
+thing to her or just whatever.
+
+1333
+01:08:31,520 --> 01:08:34,020
+You just run through all
+the negatives in your day.
+
+1334
+01:08:34,020 --> 01:08:37,340
+This changes it around and
+says, maybe each evening
+
+1335
+01:08:37,340 --> 01:08:40,472
+write down three things
+good that happened to you.
+
+1336
+01:08:40,472 --> 01:08:41,680
+And it could be really minor.
+
+1337
+01:08:41,680 --> 01:08:48,460
+It could be like, well, the
+bus showed up on time for once.
+
+1338
+01:08:48,460 --> 01:08:52,899
+I got to my class early
+and I didn't have to rush.
+
+1339
+01:08:52,899 --> 01:08:56,287
+Or my boss said
+something really nice
+
+1340
+01:08:56,287 --> 01:08:58,120
+to me today and said I
+was doing a good job.
+
+1341
+01:08:58,120 --> 01:08:59,760
+It could be really small.
+
+1342
+01:08:59,760 --> 01:09:02,260
+But just think of three
+good things that happened.
+
+1343
+01:09:02,260 --> 01:09:03,200
+Write them down.
+
+1344
+01:09:03,200 --> 01:09:05,020
+Why did they happen?
+
+1345
+01:09:05,020 --> 01:09:07,182
+Again, it's just
+flipping your mind around
+
+1346
+01:09:07,182 --> 01:09:09,640
+to rather than thinking of all
+the bad things that happened
+
+1347
+01:09:09,640 --> 01:09:11,967
+to your day, really
+focusing on there's
+
+1348
+01:09:11,967 --> 01:09:14,300
+some good things that happened
+today and what were they.
+
+1349
+01:09:18,134 --> 01:09:21,120
+And then a gratitude
+visit is again,
+
+1350
+01:09:21,120 --> 01:09:24,080
+trying to focus on the
+positives of things.
+
+1351
+01:09:24,080 --> 01:09:28,428
+Think about something, someone
+to whom you might be grateful.
+
+1352
+01:09:28,428 --> 01:09:30,720
+But maybe I've never properly
+thanked them for the help
+
+1353
+01:09:30,720 --> 01:09:31,660
+they gave me.
+
+1354
+01:09:31,660 --> 01:09:35,163
+Sit down and write a letter to
+them describing your gratitude.
+
+1355
+01:09:35,163 --> 01:09:37,080
+Maybe again, you just
+do that writing exercise
+
+1356
+01:09:37,080 --> 01:09:38,163
+and never give it to them.
+
+1357
+01:09:38,163 --> 01:09:40,200
+But maybe you actually do.
+
+1358
+01:09:40,200 --> 01:09:42,840
+And again, enhancing
+that social support
+
+1359
+01:09:42,840 --> 01:09:46,359
+and that positive
+connection between people.
+
+1360
+01:09:46,359 --> 01:09:51,680
+So those are some examples of
+positive psychology exercises.
+
+1361
+01:09:51,680 --> 01:09:55,860
+And finally for I think maybe
+a positive psychology exercise,
+
+1362
+01:09:55,860 --> 01:09:56,860
+we're done for the day.
+
+1363
+01:09:56,860 --> 01:10:02,350
+So have a fantastic break and
+we will see you next week.

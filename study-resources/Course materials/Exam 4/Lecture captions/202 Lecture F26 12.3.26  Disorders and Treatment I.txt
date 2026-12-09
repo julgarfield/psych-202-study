@@ -1,0 +1,2459 @@
+INSTRUCTOR: Psychological
+disorders and treatment--
+OK, before we
+launch into things,
+again, you've seen many
+of these reminders before,
+but I'll just give them
+the last couple days.
+Just so everybody
+knows, again, remember
+that your final opportunity
+to take an extra-credit quiz
+is today.
+Again, same system
+as it has been,
+drop-in session from 5:00 to
+6:00 next door in room 107.
+Again, just check
+the extra credit info
+doc for all the details.
+Last day for extra-credit
+research participation,
+remember, is a week from
+yesterday, so next Wednesday,
+the 9th.
+Again, our last exam is on
+our finals period, Thursday,
+the 17th, from 2:45
+to 4:45 in here.
+Again, remember,
+it's not cumulative.
+It's not a final.
+It's just a regular
+56-item test,
+just like all the other three.
+Covers material
+just since exam 3.
+I will once again have a review
+session that's optional on Zoom.
+That'll be on the 13th, on
+Sunday, from 1:00 to 2:15.
+I don't have the listing up
+yet, but as soon as I do,
+it'll be in the usual spot
+in Canvas announcements.
+And, once again, I'm just
+going to make this announcement
+for anybody who watches this
+lecture on the recording
+from the other lecture.
+Remember, if you're in
+lecture 2, the 4:00 lecture,
+your exam is at a
+different time and date.
+Questions about anything
+before we get started?
+OK.
+So we've got a bunch of
+different psychological
+disorders that we want to look
+at over the next couple of days.
+Again, we certainly
+won't cover everything,
+but we'll take a
+selection of looks here.
+Today, we're going to cover some
+childhood disorders, otherwise
+known as neurodevelopmental
+disorders.
+And then we'll also take a
+look at some anxiety disorders.
+So when we go through
+disorders and treatment,
+we're going to come up
+with the following plan.
+This will be true
+next Tuesday as well.
+So we'll take a look at
+the disorder symptoms
+and characteristics
+for each disorder.
+We'll consider what might
+be some causal factors
+with that disorder.
+And then we'll look at
+treatment for a disorder.
+Sometimes we'll take causal
+factors and treatment
+in batches.
+So if there are a bunch
+of individual disorders,
+we might take those collectively
+when we look at treatment.
+And you'll notice that the
+textbook splits up the disorder
+information and the
+treatment information in two
+separate chapters.
+We'll put it all
+together during lecture.
+So just one note
+of caution, as we
+go through these
+disorders in class,
+it sometimes can be easy
+to listen to the symptoms
+and go, hmm, gee, maybe I've
+got this disorder, or gee,
+I wonder if my brother
+has this, or my roommate
+might have this problem.
+So it sometimes
+can be easy to make
+an armchair-style diagnosis.
+Do realize that a
+formal diagnosis
+of a psychological
+disorder needs
+to come from a
+licensed clinician,
+because there's lots
+of aspects to it.
+But also really know if anything
+you're hearing about today
+concerns you regarding
+yourself or someone else, lots
+of resources available.
+Certainly feel free
+to always reach out
+to us or other
+entities on campus
+if you have any concerns
+about these disorders,
+again, regarding yourself
+or somebody else.
+So a good general
+question to start out
+with is, what qualifies as
+a psychological disorder?
+We've got three different
+types of definitions
+that people have
+used over the years.
+One way people have
+thought about a disorder
+is that it might be a
+statistical abnormality
+in the population.
+So you might be familiar with
+this thing, kind of loosely
+known as a bell curve.
+It's actually something called
+a normal distribution more
+formally.
+So if you map out
+where people fall
+on a particular
+trait or behavior,
+again, many things fall on a
+normal distribution or a bell
+curve.
+Most people fall
+somewhere in the middle.
+Again, this is
+frequency over here.
+So you're measuring
+how many people
+have this level of this trait
+or this level of this trait.
+Most people fall
+somewhere in the middle,
+but some people fall on the
+low end or the high end.
+So some people might define
+a disorder as somebody
+with a trait or behavior or
+a set of traits or behaviors
+as kind of on the
+edges of the curve,
+out here with the kind
+of low-frequency areas.
+So that's what we're
+talking about in terms
+of statistical
+abnormality, are you
+on the fringes of the
+measurement scale.
+Another way people have
+defined disorder is maybe
+it's traits or behaviors that
+deviate from what we would
+expect to be ideal behavior.
+I think you can probably
+already recognize
+the problem with that one, which
+is, what do you mean by ideal?
+Maybe that's very subjective.
+But it's another way
+people have defined it.
+But the most common
+kind of current way
+that we think about
+psychological disorder
+is that it's an
+abnormal behavior that's
+both distressing and harmful
+to the person's own self and/or
+other people.
+So even with the
+statistical abnormality--
+OK, well, we can measure
+this and maybe someone
+is unusual in their trait,
+they're very high or very low,
+but they're still part
+of the population.
+So some people
+would argue, well it
+doesn't matter where
+you fall on the curve,
+everybody's different.
+So maybe that's not
+an ideal way to do it.
+Again, the second one
+is really subjective,
+what qualifies as ideal.
+This one, this last--
+again, definition is probably
+the most commonly used now
+and it's really practical--
+is this a situation where
+the situation that's happening,
+the traits the person have
+or the behaviors the person
+is doing or experiencing
+or the feelings
+they're experiencing,
+is that coming to
+the point where
+they're just really distressed
+and maybe they're just really
+having a hard time functioning?
+Maybe it's causing distress
+or harm to other people,
+at the point at which
+somebody is probably
+going to be reaching
+out and seeking help.
+So that's the typical
+way we currently
+think about a lot of disorders.
+We also want to just touch on
+some background information
+here really quickly.
+There are again
+particular manuals
+for clinicians, or
+licensed clinicians,
+in terms of how they
+diagnose a disorder.
+And certainly they go through
+lots and lots of training
+to be able to make a diagnosis.
+There's two main
+systems for diagnosis.
+There's one called the DSM.
+It's actually a manual.
+And that's put out by
+the American Psychiatric
+Association.
+And there's also
+one called the ICD,
+which is put out by the WHO,
+the World Health Organization.
+You don't need to know the
+difference between them.
+The DSM is most heavily
+used in the United States.
+So typically when we're looking
+at symptom lists and diagnoses,
+we'll probably use the
+DSM system most often.
+So here's another issue--
+again, more general
+issue-- regarding diagnosis.
+So this diagnosis system,
+again, clinicians--
+we'll talk about symptoms of
+each disorder in a moment--
+they're going to
+be using, again,
+a particular system to figure
+out what's going on with a given
+individual.
+And then they might
+be diagnosing them
+with a particular disorder.
+So doing that, kind of
+labeling a particular disorder
+with a name--
+OK, this person seems to
+have this particular issue--
+being able to diagnose them
+with that certainly is helpful.
+Maybe now the
+person has insight--
+OK, now I know
+what's wrong with me
+or now I know what
+I'm struggling with.
+It helps professionals
+communicate with each other.
+We've got multiple people on
+this person's treatment team,
+we're dealing with
+this issue, how do
+we move forward with treatment?
+But certainly we also know that
+labeling and diagnosing people
+with disorders can also
+potentially lead to stigmas.
+So now that I've
+got a diagnosis,
+I'm going to be labeled as x.
+Maybe that's going
+to stigmatize me.
+Other people might
+stigmatize me.
+And sometimes it
+could even relate
+to somebody kind of falling
+into a self-fulfilling prophecy.
+I'm doing these
+behaviors maybe that are
+destructive in some ways to me.
+Well, I've been
+diagnosed with x.
+I'm an x now, so maybe
+that's just who I am.
+And you kind of just
+live that reality out.
+So we can see
+diagnoses as having
+a positive and a
+negative aspect to them.
+Another issue with
+labeling, in terms
+of when someone has a diagnosis
+of a particular disorder,
+there has been a lot
+of changes and talk
+about this issue in
+the community of people
+who have disorders.
+And that's, again,
+one more theme
+that we've been touching on
+throughout the semester, which
+is use of language.
+So this isn't a
+research study on it,
+but just two different ways
+to think about labeling
+and language with disorders.
+When I was going
+through graduate school,
+it was most common
+for-- let's say
+you have someone who's
+diagnosed with autism spectrum
+disorder or, usually
+short-handed, autism.
+So we've got someone
+diagnosed with autism
+or we've got someone diagnosed
+with bipolar disorder
+or whatever it is.
+Back in the day, it was
+very common, or most common,
+for us to refer to that
+person as an autistic person,
+or this person is bipolar.
+It was just the
+language that was used.
+At some point, folks kind of
+raised their hand up and went,
+I don't know if we're so
+comfortable with this.
+So some people
+said, for instance,
+like, OK, if you're
+calling me autistic,
+you're basically saying that my
+entire identity is my diagnosis,
+that that's my whole self.
+And some people really pressed
+back against that and said,
+yes, I have autism, but my
+whole identity, my whole being,
+isn't just being autistic.
+I have lots and lots of
+things that make me who I am.
+And I don't like
+referring to-- people
+referring to me as autistic.
+So those folks said, well, why
+don't we change the language?
+So when we're referring
+to someone who's autistic
+or someone who's
+bipolar, we would call
+that identity-first labeling.
+Some people again pushed back
+and said, don't love that.
+And so the suggestion was made
+to switch to a person-first
+labeling system--
+I'm a person with autism, I'm
+a person with bipolar disorder.
+Again, person comes first.
+I'm a whole person.
+I happen to have
+this disorder too,
+but it's not my whole identity.
+Does that difference make sense?
+And it might seem minor.
+But, again, I think if you
+are someone with a disorder,
+it's important to say,
+I want to be portrayed
+in a certain way
+out in the world
+and language does matter to me.
+But since this switchover to
+the person-first labeling,
+then there was more pushback.
+And some people said, I
+don't like that either.
+[CHUCKLES] I don't
+really like being
+called a person with autism.
+It just sounds too
+cold or something.
+So some folks said, for
+instance, they said,
+I am a person with autism.
+I'm autistic.
+I'm proud of that.
+That is who I am.
+Please call me autistic.
+So I think the
+takeaway message here,
+know, understand the
+two different systems
+and how that might make people
+feel more or less included.
+But the bottom line is, is
+there a right way to do it?
+There isn't.
+I don't think there's a
+right way or a wrong way
+to do it because everybody has
+a different opinion on what
+they prefer.
+I think the main
+thing to do is if you
+are interacting with someone
+with a particular disorder,
+ask them.
+Just see what they prefer.
+How would you like me to
+refer to this situation
+if it comes up?
+Because I don't think there's
+any right way to do it.
+So let's start looking at some
+neurodevelopmental disorders,
+otherwise known as childhood
+disorders, things that, again,
+often develop in childhood.
+Children can have all
+sorts of disorders,
+so we're only just
+focusing-- we're just
+going to pick two as examples.
+But we could look at
+all sorts of things.
+Kids can have most of the
+disorders that adults can have,
+with the exception of
+a personality disorder.
+So remember that when we think
+about personality, again,
+that we only call it
+personality for adults,
+someone who is at least 18.
+And remember, the
+reason for that
+is because your personality is
+still developing as a child.
+That's why we've referred
+to younger people having
+temperaments instead of
+personalities, or temperament
+traits instead of
+personality traits.
+So just recall that, so that
+can kids have personality
+disorder-like situations.
+Certainly they can.
+They're just not called that.
+They're referred to, kind of
+a childhood version of that.
+So what we're going to look
+on is two specific examples
+of a neurodevelopmental
+disorder.
+We're going to look at
+autism, more formally known
+as autism spectrum
+disorder or ASD for short.
+And then we're also going to
+take a look at attention deficit
+hyperactivity disorder,
+which is ADHD for short.
+So let's start looking at autism
+spectrum disorder, or ASD.
+So it's called a so-called
+wide spectrum disorder
+because we see that people have
+a really wide range of symptoms
+and severity of symptoms.
+So the spectrum can
+really range from someone
+who is very mildly
+affected, and maybe
+if you just met them on
+the street you might never
+know that they have
+autism, to someone
+who is very
+significantly impacted
+and they might have
+pretty severe deficits
+in certain areas.
+So that's why it's called
+a wide spectrum disorder.
+You might have heard the
+term Asperger's disorder,
+or Asperger's syndrome.
+That used to be the term for
+people kind of on the milder
+end of the scale.
+They've since gotten
+rid of that term
+and they just put folks with
+Asperger's on the same spectrum
+as everybody else.
+So, again, varies
+from person to person.
+And, again, the severity is
+going to differ by person.
+But here are some big areas
+where someone with ASD
+often has challenges.
+And, again, we've
+touched on some of this
+before when we've talked about
+autism before here and there.
+They often have issues or
+problems with social situations.
+We think that they have a
+hard time understanding what's
+happening in a social
+situation, like interpreting
+what's going on.
+I believe we had talked about
+misunderstanding or misreading
+emotional states on
+people's faces sometimes.
+They often have
+problems with some sort
+of communication skill.
+They might have language
+delays as they're growing up.
+Again, you could have someone
+on the mild end who really
+has no communication
+problems at all,
+to someone who is
+completely non-verbal
+and maybe only can communicate
+by some simple hand signal signs
+or pointing to a picture
+board or something like that.
+But there's often language-based
+delays and deficits.
+Sometimes there's additional
+cognitive impairments.
+We think that maybe
+some folks with ASD
+struggle with not being
+able to understand or get
+the whole idea of
+theory of mind.
+There's a suggestion there,
+that they struggle with that.
+And maybe that helps explain
+why sometimes social situations
+are hard.
+If you can't get into someone
+else's head, maybe then
+it's going to be hard to
+understand a social interaction.
+Here are some other
+common symptoms.
+You often see what
+we often refer
+to as stereotypies, or
+repetitive behavior,
+repetitive motion
+types of things.
+So that could be constant
+rocking back and forth,
+spinning-- spinning
+your whole body,
+sometimes they spin objects--
+repetitive hand
+movements like this.
+More informally, people
+in the autism community
+often refer to that as stimming.
+So this is just a short clip
+of some children exhibiting
+stimming.
+Everybody can show some
+repetitive motions every once
+in a while, but these tend
+to be very stereotypical.
+They usually use the
+same type of motion,
+like hand motions, every time.
+And they often are
+very long-lasting.
+They could do it from minutes
+to sometimes even hours
+during the day.
+So let's just take a look at
+that, what that looks like.
+[VIDEO PLAYBACK]
+- Heyyy, what are you doing?
+- Heyyy, what are you doinggg?
+- Don't do that.
+[CHILD SCREAMING]
+- Six feet down, as in length.
+- I sing ABC song!
+- That's so cool.
+- And the bluebirds.
+She did?
+Ooh.
+- [HUMMING]
+- It's enough to drive.
+[END PLAYBACK]
+INSTRUCTOR: OK, so
+it just gives you
+a little bit of an
+idea of what stimming,
+or stereotypical repetitive
+behaviors, look like.
+If you think about that second
+boy there, he was really active.
+He was jumping around and moving
+around quickly around the room.
+It's not just being
+really active.
+You can say, well, lots of
+kids are really active when
+they're that age
+and they're going
+to be zinging around the room.
+But it's very
+noticeable in terms
+of it's this repetitive
+pattern again,
+often goes on for
+long periods of time.
+Sometimes it's hard
+to interrupt the child
+when they're doing that.
+And, again, it's
+very stereotypical.
+Again, it's the same
+motions over and over again.
+So it's different than just
+being a super-active kid.
+Again, we can't ask all autistic
+people what their feelings are
+about stimming or
+stereotypic behavior
+because, again, of those
+communication issues.
+But for some autistic people--
+and, by the way,
+when I use labeling,
+I'll try to mix and match
+between person-first
+and identity-first, just
+kind of using both--
+so when we've been able to
+ask some autistic people,
+why do you stim, why do
+you do that, the folks that
+are able to tell us have
+said a couple of things.
+Temple Grandin, who I mentioned
+earlier in the semester,
+said that stimming, or
+these repetitive behaviors,
+I think she talked about doing
+them more when she was a kid,
+and I don't think she
+uses them much anymore.
+But she said, again,
+autism is literally
+you're in your own world.
+You're shutting the world out.
+That's the main thing that we
+think is happening with autism.
+And she said it was--
+stimming, or these
+repetitive motion behaviors,
+were a way for her to cope.
+It allowed her-- again,
+the world was too much,
+so she shut it out.
+And she said doing those
+stereotypies helped me just
+cope with the situation.
+Other folks have said
+something similar.
+We're going to look
+at this symptom
+here next, which, again,
+often people with autism
+are hypersensitive to
+environmental stimuli.
+So they might say
+that lighting that
+might be kind of
+normal to some people--
+like, OK, this room has
+kind of average lighting,
+this lighting might
+be just way too
+bright for them,
+and to the point
+where it literally hurts them.
+It's like the lights are
+so bright my head hurts.
+Or maybe average crowd
+noise, or even average sound,
+might be too much.
+They're hypersensitive to it.
+It's not uncommon
+for autistic people
+to not really enjoy
+crowds, one, because it's
+too socially kind of busy,
+and also it's just too loud.
+And they'll just say, that's
+just too much noise for me,
+I can't take it.
+So some folks have said
+the stimming has helped
+me shut out those environmental
+stimuli that I feel
+are too overwhelming for me.
+One other stimulus that often
+is tricky for people with autism
+is just touch.
+So you often will
+see young children,
+especially when their symptoms
+are first developing--
+so parents often notice some
+symptoms early on, somewhere
+around 18-ish months old.
+And they might say
+something like,
+well, my kid kind of seemed
+to be developing normally,
+they were hitting
+all their milestones,
+and then, all of a sudden,
+things started to change.
+They will see changes in some
+of these issues, these things
+starting to come up.
+My kid was kind of on
+their regular trajectory
+of language development.
+They were starting to talk.
+They were babbling.
+Then they were
+using words and then
+they were starting to
+speak whole sentences.
+And then they'll
+see that drop off.
+Now my kid is using
+less language.
+Now they're not talking at all.
+Or they used to be really
+interactive and social,
+and now that's kind
+of dropped back too.
+You'll also see them sometimes
+being really resistant to touch.
+Again, there's that kind
+of hypersensitivity.
+They used to love being
+touched and hugged,
+and now they pull away.
+They don't want to look
+you in the eye anymore.
+They're kind of pulling
+into themselves.
+So that often happens when the
+first diagnosis is happening
+early on in the child's life.
+Yet another common symptom,
+or common situation,
+is that autistic
+folks often really
+have a desire for
+some strict routines.
+So some parents
+with autistic kids
+often find that having
+a very rigid routine
+really helps their kid.
+And it might be to the point
+where, OK, the kid wakes up
+and we have a list on the
+kitchen cabinet which says,
+step A, get bowl out
+of cabinet, step B,
+take milk out of refrigerator,
+step C, get cereal.
+And the kid just really does
+well with that real rigid set
+of instructions
+and routine steps.
+And let's do the
+same thing every day.
+We also want to talk about a
+subset of folks with autism.
+This is a fairly
+rare phenomenon.
+It's something called
+savantism, or having someone
+who is an autistic savant.
+If you've ever watched
+the classic movie Rain
+Man with Dustin
+Hoffman and Tom Cruise,
+Dustin Hoffman portrays someone
+with savantism in that movie.
+Again, it's relatively
+rare, but these people
+have the classic
+symptoms of autism,
+but they also have some really
+exceptionally amazing abilities
+in very narrow areas.
+So they might be
+exceptionally amazing
+with some kind of art form--
+drawing, painting.
+They might be musically
+very talented,
+for instance,
+being able to, say,
+you can play me a
+tune on the piano
+and I can recreate that tune
+immediately and just play it
+completely correctly.
+Sometimes really good spatial
+skills, arithmetic skills.
+We looked at-- when
+we were looking
+at people with HSAM, that
+kind of exceptional ability
+to retrieve information,
+some of those people
+again have that
+calendar ability, who
+said like, you tell them a
+date, September 16, 1954,
+and they can say, oh
+yeah, it's Tuesday.
+[CHUCKLES]
+Some autistic savants can do
+that kind of mathematical kind
+of calendar counting, too.
+Or they might have some
+kind of very amazing ability
+to do things like basic math.
+It's often multiplication
+or something like that.
+It's often not
+super-high-level math.
+But they might have really cool
+arithmetic tricks and skills.
+Let's take a look at
+someone with savantism.
+This is a gentleman
+named Stephen Wiltshire.
+He's from England and he
+has, as you're going to see,
+some remarkable
+artistic talents.
+So let's take a look at that
+if I can get my-- sorry,
+get my mouse to work here.
+One moment.
+[VIDEO PLAYBACK]
+- (SINGING) I used
+to wake up grumpy.
+- Detailed and intriguing
+images of cityscapes
+from around the world have
+made Stephen Wiltshire famous
+internationally.
+[MUSIC PLAYING]
+A selection of his work is on
+sale at his London gallery.
+A drawing by Stephen Wiltshire
+can cost anything between 1,700
+and 200,000 euros.
+INSTRUCTOR: I'm really
+satisfied from my work
+because I like the way
+I am going to do it.
+I'm going to do it in my way.
+[MUSIC PLAYING]
+- Stephen Wiltshire is a
+born and bred Londoner.
+And the city is a constant
+source of inspiration to him.
+He sometimes takes photos
+of views that speak to him,
+but he draws and
+paints from memory.
+- It's just so
+beautiful out there.
+I can see the London Eye.
+And I see the half of the county
+hall and Hungerford footbridge,
+and a bit of a revival
+Royal Festival Hall.
+- Back in his studio, with the
+view still fresh in his mind,
+Stephen Wiltshire begins
+drawing Westminster Bridge.
+[MUSIC PLAYING]
+- I love doing this work.
+And I memorize it because
+it gives me a hard work,
+and I love my job.
+Sometimes I do some quick sketch
+of it and much for very natural.
+But not-- this going to be
+detailed this time because very
+bit of a quickie sketch.
+- A quickie sketch that
+is astonishingly detailed,
+a true-to-life snapshot of the
+world as the artist sees it.
+- I think of the
+important stuff.
+And important stuff,
+it means that-- it
+means to concentrate,
+and realize,
+and to memorize it by my mind.
+[MUSIC PLAYING]
+- Stephen Wiltshire was
+diagnosed with autism
+when he was 3.
+He began drawing when he was 5.
+His talent was
+immediately obvious.
+He won a series of
+art competitions,
+went on to graduate
+from art school,
+and is now a celebrated
+artist and draftsman
+with an international
+reputation.
+[MUSIC PLAYING]
+- I think I might
+get better at doing
+drawing if I like it to do.
+To do it must--
+doing the best.
+And I'll never stop.
+[MUSIC PLAYING]
+- Stephen Wiltshire often takes
+helicopter trips over cities,
+storing what he
+sees in his memory
+and later recreating the view in
+the form of gigantic panoramas.
+Here in Mexico City,
+he spent several days
+on a panorama of
+the city, working
+in full view of the public.
+Around 100,000
+people came to watch.
+Meanwhile, he has worked
+all over the world.
+- Like, New York
+is my best place.
+And looked about many times,
+so about eight times, I think.
+And I've been to Dubai,
+Singapore, Hong Kong,
+and I've been to Tokyo.
+And some plenty of them,
+lots of places in there,
+and do some panoramas.
+[MUSIC PLAYING]
+- This summer,
+Stephen Wiltshire will
+be visiting Los Angeles, one
+more city to cross off his list.
+[MUSIC PLAYING]
+[END PLAYBACK]
+INSTRUCTOR: OK, so there's a
+look at someone with savantism.
+Again, he's a
+really good artist.
+But I think, notably, again,
+it's just his attention
+to extreme detail,
+which often can
+be a trait of other
+people with autism,
+is they can super fixate
+on details in very
+narrow areas of interest.
+But it's really amazing
+that Stephen here,
+if you look at his
+drawings, again, you
+can see the buildings
+on the London skyline.
+And you look at the
+windows that he's drawn,
+they'll be accurate exactly.
+They're exactly
+the correct number
+of windows on this building.
+You can see that he was doing
+that panoramic view of Mexico
+City.
+And although, again, he
+has taken photos sometimes
+when he visited cities to
+do those types of things,
+he was doing that five-day
+drawing of the entire city
+of Mexico City from his memory.
+And it's completely accurate.
+So it's just really incredible
+what kind of skills he has.
+So let's take a look at what
+we know about what might
+cause autism spectrum disorder.
+We know that it has a very
+strong biological component.
+I don't think we've come
+run across this term yet.
+We were talking about
+some other genetic terms
+on Tuesday, things
+like heritability
+that will come back up later.
+But let's look at this term,
+it's called concordance,
+because that's going
+to come up a lot
+in the next couple of days.
+Concordance means
+if you are a twin
+of either fraternal
+or identical--
+so let's say I'm a twin,
+concordance means if I've
+been diagnosed with a
+particular disorder--
+so I'm a person who
+has a twin and I've
+been diagnosed with
+ASD, for instance,
+what's the likelihood my twin
+also has the same disorder?
+So if we have the
+same diagnosis,
+that would be
+called concordance.
+That make sense?
+So you can see-- so,
+again, a concordance rate
+is that, again, you're going to
+get a lot of genetic influence.
+Because that means we're going
+to match up very closely.
+So concordance rates
+for monozygotic twins--
+remember, those are
+the identical twins--
+are real high,
+between 70% and 90%.
+Again, if one identical
+twin has autism,
+the likelihood the other one
+has autism is very, very high.
+So that speaks to a pretty
+strong biological component.
+We think that-- or they know
+that parental age is a risk
+factor for having a child
+who has autism, older parents
+being at higher risk.
+And it's not just a
+behavioral difference
+that just shows
+up out of nowhere,
+meaning if you
+look at brains of--
+brain activity and
+brain structures
+of people with autism,
+there are differences.
+We don't need to talk about
+what the differences are,
+but they are rooted in their
+structure of their brain.
+So it certainly has a
+biological foundation.
+People studying
+folks with autism
+have found that their brain
+growth during the first couple
+of years of life tends
+to be exceedingly
+fast relative to other
+people, but kind of
+seems to be abnormally slow
+once they hit adolescence.
+As we've mentioned before,
+there is zero empirical evidence
+to suggest that autism
+disorder has any relationship
+to vaccinations of any type.
+And we might have
+mentioned this before,
+but one factor that
+might lead people
+to think that
+vaccinations are involved
+are the fact that autism
+symptoms tend to develop,
+or parents start tending
+to notice them, at about
+18 months of age, give or take.
+And that's also often
+the exact same age
+where you're receiving
+a lot of vaccinations.
+So it might be, again,
+just a complete time
+coincidence that links
+those two in people's heads.
+An issue of concern is
+that a lot of people
+have said that how many
+folks out there are diagnosed
+with autism seems to have
+gone way up in the last,
+I don't know, 40 years
+or so, 30 to 40 years.
+And so people have
+been really concerned,
+is it the case that
+more and more people
+are diagnosed with autism?
+Is it really
+increasing and maybe
+we need to worry about some
+environmental influence
+on autism?
+Is there some
+pollution out there?
+Is there some
+environmental change
+that is causing all these
+new people to be diagnosed?
+So people of have
+been looking at
+potential environmental
+influences or changes
+over the last few years.
+This is really a big
+point of controversy here.
+There are folks,
+a lot of people,
+who study autism really think
+that it's actually probably not
+the case that autism
+rates are just going up.
+It's probably more
+of a diagnosis issue,
+meaning we're better and
+better about diagnosing autism.
+And so maybe that's why more
+and more people have now
+been classified as autistic
+versus more people having
+the disorder.
+But that's still
+kind of an issue
+where people are kind of
+debating what's really going on.
+Let's take a look at
+some treatments for ASD.
+This treatment is often used
+more on the end of someone
+who is more severely
+affected, having
+more of serious
+communication difficulties
+or social difficulties.
+It's something called applied
+behavioral analysis, or ABA
+for short.
+We'll see a clip of
+this in a moment.
+It was developed by a
+guy named Ivar Lovaas.
+And you're going
+to see in the clip
+why they started this treatment.
+He's going to talk
+about kids in earlier,
+kind of mid-20th century
+who ended up being-- again,
+we didn't understand autism
+very well at that point
+and they had been
+institutionalized and diagnosed
+with all sorts of things,
+sometimes very misdiagnosed.
+And he'll talk about why
+they started the program
+to help those kids.
+It's heavily based on
+learning theory, specifically
+operant conditioning.
+So really breaking-- it
+takes that idea of shaping.
+If a child is having difficulty
+with a certain situation,
+it breaks it down
+into small tasks
+and works a lot
+on rewarding them
+for behavior that's positive.
+One tricky thing about this
+therapy is it's very intensive.
+Again, for a child who might be
+having more difficulties, more
+intensely effected,
+it might be a real--
+it might be like a
+full-time job for them
+to be going through treatment,
+like a minimum of 40 hours
+a week where they have a
+personal therapist that
+comes to their home
+and works with them up
+to eight hours a day.
+And you can imagine that not
+only is intensive, time-wise,
+but it's also very,
+very expensive.
+And that limits some
+people's access to it.
+There's lots of pushes now for
+things like Medicare or Medicaid
+or other assistance,
+medical assistance, to say,
+hey, can we open this
+up to more people,
+more people financially, so
+they can have more access to it.
+So this is a clip looking
+at Ivar Lovaas and him
+talking about why they
+developed this treatment.
+[VIDEO PLAYBACK]
+- Children were placed in the
+large institutions, large state
+holding tanks, literally
+speaking, where
+there were hundreds and
+hundreds of children and youth
+and adults.
+And they went nowhere.
+- In 1966, Doctor
+Ole Ivar Lovaas
+was on staff at UCLA's
+neuropsychiatric Institute
+when he was asked to consult
+at the local mental ward.
+Despite the efforts
+of well-meaning staff,
+autistic children were beating
+themselves almost to death.
+- The person would be sort of
+hitting himself in the eyes
+till it detached retinas,
+or beating their heads
+till the ears were
+full of blood,
+and maybe hitting the kidneys
+so there was derivative
+of blood in the urine.
+And that was just about fatal.
+So the child, or a
+person, was saying,
+essentially, I don't
+know how to talk,
+so I'm going to beat myself.
+And as we started
+working with them,
+trying to teach them some ways
+of communicating without beating
+themselves to death, we
+found out that many of them
+are really quite smart
+and that the diagnosis
+of severe mental retardation
+and idiocy, and all
+of that, severe brain damage,
+an irreversible pathology, it
+just didn't apply that well.
+So there were inspirations
+from the very beginning
+that there was some hope here.
+- [SCREAMING]
+- Stop.
+- Lovaas took on a mission most
+experts considered hopeless.
+- Sit down.
+Sit down.
+- Over the next 20 years,
+he crafted a method
+of teaching autistic children.
+- Oh, that's good sitting!
+Yes!
+- It's a system
+used at the Ron Leaf
+School in Seal
+Beach, California,
+to help children
+focus on learning.
+Their progress is constantly
+reinforced and rewarded
+in repetitive tasks.
+Therapists entice children to
+form sentences and use numbers.
+A clear response is instantly
+reinforced with praise.
+- Very nice!
+Austin, how many
+beans do you want?
+- Two beans.
+- Pretty good.
+How many do you want?
+- Two beans.
+- Very nice.
+Count.
+- 1, 2.
+- All right, don't
+spill the beans.
+1, 2!
+Nice job!
+- And this is more
+than a game of catch.
+Rick Schroeder uses
+reinforcements and rewards
+to help Kyle learn his numbers
+and to interact with others.
+- Pick up!
+Bring it back!
+- Kyle knows he'll get the ball
+only on the count of three.
+Rick stops at one,
+leaving it up to Kyle
+to finish saying two and three.
+- Here we go.
+1-- oh, listen.
+1.
+- 2, 3.
+- Good talking.
+What a catch!
+- Kyle is rewarded with the
+ball and a well-earned hug.
+- Good job!
+Good job!
+All right!
+[END PLAYBACK]
+INSTRUCTOR: OK, so
+there's a little glimpse
+into ABA treatment.
+So, as Doctor Lovaas was talking
+about, again, if you look at--
+you think about those
+stimming examples
+we were looking at in the
+earlier video, you might say,
+OK, well, this kid
+is flapping his hands
+or spinning around the room,
+what's the harm in that?
+But some children-- it's
+certainly still true today
+that some kids, their
+stereotypical behaviors are
+turning into self-harm,
+meaning they're not just
+flapping their hands,
+they're hitting themselves.
+And there are some kids who have
+really severe problems with that
+and they're just
+giving themselves
+sometimes even fatal
+injuries doing that.
+And there are some
+folks who are still
+trying to find ways to help
+kids with that severe issue.
+But that's kind of was the
+impetus for them starting up
+this ABA treatment with those
+kids in the mental institution,
+and how can we help
+reach out to them.
+And notice that, again,
+as we talked about
+with operant conditioning,
+it's breaking tasks down
+into very little pieces for
+folks that again might be really
+having some difficulties
+with basic communication
+or interaction.
+OK, let's switch over to
+the other neurodevelopmental
+disorder we have, we want to
+look at, attention deficit
+hyperactivity disorder, ADHD.
+And I should mention
+that even though we're
+focusing on this as a children's
+disorder, certainly, of course,
+people who are
+adults have autism.
+And people who are
+adults have ADHD.
+And some people will be
+diagnosed as adults too.
+But we're thinking about
+it as a children's disorder
+just because many folks also
+get diagnosed earlier in life.
+So this is a disorder
+dealing with impulse control.
+So someone with ADHD
+might be real restless.
+They might be super impulsive.
+They might have a real hard
+time paying attention to things.
+Someone with ADHD diagnosis can
+just have the attention deficit
+portion.
+They might just have the
+hyperactivity portion,
+getting kind of too active.
+Or they might have both.
+Typically they will
+struggle with things
+like following instructions,
+maintaining their attention,
+just doing things.
+Sometimes that can
+even affect them
+being able to hold on to and
+maintain social relationships
+like friendships.
+A recent estimate was that 11%
+of boys in the United States
+and 4% of girls have ADHD.
+It's pretty high.
+But the issue comes
+up again, just
+like it does with
+autism, which is
+the numbers of kids
+diagnosed with ADHD has
+gone way up in recent years.
+And so the question is,
+is it actually the case
+that more and more
+kids have ADHD,
+or are we better
+at diagnosing it?
+So that same issue applies.
+And the other issue, too,
+with especially with ADHD,
+is the potential that
+we're overdiagnosing it.
+So certainly get a clinician.
+A registered
+certified psychologist
+has the skills to be able
+to correctly identify ADHD.
+So it can be correctly
+identified and treated.
+But there is some
+suggestion that maybe there
+are folks-- especially
+in educational settings,
+like in schools, maybe
+a teacher is noticing
+that a child is highly
+active and thinks,
+yeah, maybe this kid has ADHD.
+So there is a
+suggestion out there
+that some kids are
+getting basically
+diagnosed with ADHD
+when all they are
+is a pretty normal kid
+who's just super active.
+If you look at kids
+again, who are 4 or 5,
+6, 7, and you look at
+them trying to sit still
+in school in second grade--
+I mean, it's hard for us
+to sit here and listen.
+I'm sure it's hard for
+you to sit here and listen
+to me for 75 minutes.
+That's kind of a stretch.
+But a six-year-old sitting in
+class, they're little kids.
+They want to be active.
+They want to move around.
+So maybe what we're doing is
+just saying-- we're taking kids,
+especially because boys,
+diagnosis is higher--
+both boys and girls
+can be super active,
+but it tends to be a little
+bit more common with boys--
+maybe this is just
+a really active boy
+and he wants to move his
+body and he can't sit still
+in his seat because that's
+really hard for a six-year-old.
+So that's just something
+we want to be aware
+of in terms of
+whether there might
+be some overdiagnosis
+going on there.
+So what do we know about the
+potential causes of ADHD?
+Once again, we want to take a
+look at that concordance rate.
+You can see that it's lower
+than it is for autism,
+but it's still pretty high for
+monozygotic or identical twins.
+It's 55%.
+Don't worry about-- again,
+just like I've never had you
+worry about specific
+numbers or percentages,
+don't worry about the
+percentage value itself.
+Just know that it's a pretty
+strong biological component.
+People have studied brain
+activity of people with ADHD.
+It seems to be that
+there is a problem
+with the connection
+between their frontal lobes
+and their limbic system.
+Some environmental
+risk factors that
+have been identified
+as increasing
+your risk of having ADHD is lead
+exposure when you're a child.
+We know that lead
+exposure as a child
+has all sorts of
+negative effects on kids.
+Kids who are low birth weight,
+prenatal exposure to things
+like alcohol and tobacco also
+raise risk rates for ADHD.
+So how is attention deficit
+hyperactivity disorder treated?
+Certainly the one route for
+treatment is medications.
+So, again, don't worry
+about remembering
+the names of the medications,
+but common medications
+that are used to treat ADHD
+are things like Ritalin,
+Adderall, Dexedrine.
+I won't force you to remember
+how these are connected
+to neurotransmitters,
+but just FYI,
+those tend to be
+medications that
+are dopamine and
+norepinephrine agonists.
+I think the thing we want
+to think about, though,
+which can be puzzling on
+the surface, is OK, well,
+we know that--
+I mean, dopamine,
+again, we think--
+part of what it does
+is make you feel good.
+But norepinephrine is one
+of those arousal-based
+neurotransmitters,
+meaning generally this
+is increasing arousal.
+So collectively these
+medications are stimulants.
+And that on the surface
+seems really weird.
+OK, we've got a kid who's
+got diagnosed with ADHD.
+And let's assume that, again,
+they have a hard time focusing
+and they're too active.
+They're hyperactive.
+They can't sit
+still for a moment.
+Why in the heck would you
+want to give them a stimulant?
+That doesn't seem to make
+any sense whatsoever.
+So the answer here
+is that they've
+determined that part of what's
+going wrong with their brains
+is that their frontal
+lobes are underactive.
+And remember that you have
+part of your frontal lobe--
+we talked about this when
+we talked about addiction,
+we've talked about it when we
+talked about impulse control--
+there is a section
+of your frontal lobe
+that controls your
+impulse, ability
+to regulate your impulses.
+And we think that's the part
+of the brain that isn't working
+very well in someone with ADHD.
+So because that's underactive,
+what seems to be happening
+is that the medications
+are targeting that area
+and making them
+correctly active,
+increasing their activity so
+that the person has more impulse
+control.
+And that's why a
+stimulant seems to work.
+Questions about that?
+Here is a study looking
+at how medication for ADHD
+ends up impacting a variety
+of issues that folks with ADHD
+might be struggling with.
+So, just walking
+through the slide,
+it says positive behaviors on
+the top on the left and negative
+behaviors on the right.
+Positive behaviors meaning if
+we can help treat this child,
+for instance, can we increase
+how many positive-type
+behaviors they have?
+So notice that on the x-axis
+on the left-hand side,
+it says we looked at
+following rules, positive peer
+interactions and
+percentage being attentive.
+So those will all be
+good things to have.
+And then we're just looking
+at frequency on the y-axis.
+So the green bar is a
+placebo, just a sugar pill.
+And then blue is the medication.
+So what you can see on
+the left-hand graph set
+is that the
+medication does better
+at increasing positive behaviors
+than just placebo alone does.
+So that's a good thing.
+And then, also, if
+you look on the right,
+it seems to decrease the
+frequency of negative behaviors.
+So on the bottom,
+on the right, you've
+got noncompliance,
+conduct problems,
+negative verbal issues,
+and interrupting behavior.
+So there, the fact
+that medication
+is lowering the frequency
+of the negative behaviors
+is a good thing.
+So that's just looking at
+more specific aspects of what
+medications are targeting.
+Also, a lot of behavioral
+treatment types for ADHD.
+We won't go into
+these in detail,
+but there are
+treatments also, just
+like for autism, involving
+aspects of operant conditioning.
+Often treatment
+might be involved
+in getting the parents involved,
+how can the parents help
+the child deal with their
+attention and hyperactivity
+problems.
+It often also involves
+involving educators
+and teachers, how can we
+better manage the classroom
+situation for this child.
+So any questions about
+either of those two
+neurodevelopmental disorders
+before we move forward?
+OK.
+So before we get to our
+next disorder collection,
+we want to talk about a
+model used for understanding
+all different types of
+disorders, because this will
+help us understand not
+only the rest of today,
+but also our
+discussion on Tuesday.
+We want to talk about something
+called the diaphysis stress
+model.
+And this is really the
+leading theoretical model
+for understanding
+what's happening
+with psychological disorders,
+and why they happen,
+why they show up in people.
+So again, it gives us
+a general framework
+for understanding causes
+of a variety of disorders.
+So let's look at the two pieces
+of the diaphysis stress model.
+Let's look at the first piece,
+the hard-to-pronounce piece,
+the diaphysis piece.
+Diaphysis refers to
+predisposing factors
+for a particular disorder,
+so what type of factors
+could give me a
+predisposition to have autism
+or bipolar disorder or anxiety
+or depression or whatever it is.
+It could be any
+disorder we talk about.
+So that could be
+my genetic profile,
+could give me a
+predisposition My personality
+traits or my temperament traits
+could be a predisposing factor.
+Some environmental
+type of input--
+I got exposed to lead
+when I was a baby
+or I had a real poor
+social environment
+when I was a young child.
+And then, tied with that,
+early and prolonged stressors.
+Maybe you had a super
+dysfunctional family
+early on or some kind of trauma
+happening early in my life.
+So this talks about
+predispositions.
+Does that make sense?
+And notice that it's
+not just genetics.
+Genetics can give you lots of
+predispositions, but notice also
+there's lots of environmental
+factors on the list too.
+The second part of the
+model, the stress part,
+is precipitating or
+triggering factors.
+So the way you can think
+about it is someone
+has a predisposition for
+developing a certain disorder
+because of their genes,
+because of their personality,
+because of their
+early environment.
+Whatever it is, I've got
+this predisposition in place.
+Whether or not the
+disorder shows up
+is whether it gets
+triggered to come out.
+And that's what
+the stress part is.
+So it says, well, if you go
+through a stressful major life
+event, that might
+trigger the disorder
+to come out and show its onset.
+Again, these things
+can happen at any time,
+but there are many
+disorders that
+start showing up when somebody's
+a teenager or early adulthood.
+So maybe I have a
+predisposition for x, y or z,
+and then I've gone through
+some really big stressor,
+a stressful life
+event, which is now
+kind of bringing my
+predisposition to the surface
+and making my full-blown
+disorder show up.
+So any questions about just
+the idea behind that model?
+Again, the predominant model
+for understanding causality,
+general causality, in all
+different sorts of disorders.
+So now let's take a look at
+a bunch of different anxiety
+disorders.
+Just to make sure
+we're clear here,
+if we're thinking
+about anxiety, we're
+talking about real strong
+negative emotions, which
+can be things worry and fear.
+It's often the case that
+someone dealing with anxiety
+is experiencing a lot of
+physical tension because
+of anticipation of danger.
+So you can think once again
+about your sympathetic nervous
+system kicking in.
+There are certainly
+situations where
+somebody can have anxiety about
+an actual dangerous situation.
+I'm about to do something
+that is risky or dangerous,
+and so maybe I have
+anxiety about it
+because I know, ooh,
+I'm anticipating
+real potential danger here.
+Maybe I have to go have surgery
+and the surgery is risky.
+It would make sense if you
+had anxiety about that.
+I'm anticipating a
+potential of danger here.
+Maybe there's complications or
+this is a real risky surgery.
+But the important
+part here is often
+there are many situations
+when people can have anxiety
+and they anticipate danger, but
+there isn't any real danger.
+It's just all in their heads.
+That doesn't mean that
+it's not relevant for them,
+but there's no actual danger out
+there, but I feel like there is.
+I'm anticipating
+bad things happening
+and so therefore I have these
+really bad emotions about it.
+We want to look at
+five different anxiety
+disorders for examples.
+So we'll go through
+one of these--
+each one of these in turn.
+We're going to look
+at generalized anxiety
+disorder, panic disorder,
+phobic disorders or phobias,
+obsessive compulsive
+disorder, or OCD,
+and we'll at least
+recap, because we've
+talked about it
+quite a bit already,
+post-traumatic stress
+disorder, or PTSD.
+OK, let's go ahead and
+deal with Top Hat now.
+It's a good time to do that.
+Sneak that in.
+So let's go through one
+of these one at a time.
+They are certainly all
+interrelated because they're all
+anxiety disorders,
+but they all are
+a little bit different
+in terms of diagnosis.
+So let's look at the first
+one, called generalized anxiety
+disorder, or GAD for short.
+And these, again, we're going
+to look at some symptom lists.
+And this would be, again,
+something that a clinician would
+be asking the client or
+patient about in terms of can
+you tell me what types of
+things you're experiencing.
+Everybody has anxiety.
+Anxiety is normal to have.
+We're talking about anxiety
+that tends to be excessive.
+Again, it's too much.
+It's getting to
+the point where--
+if you think about our earlier
+definition of a disorder,
+it's getting to the point where
+this person cannot feel like
+they can function
+in everyday life.
+It's causing them
+distress and harm
+and so now they've
+seeking out help for it.
+So it's not just regular,
+every-once-in-a-while anxiety.
+It's excessive anxiety and worry
+more days than not for at least
+a six-month period.
+And the person is finding
+really difficult just
+to control that worry.
+On the next slide, you're going
+to see a lot of symptom lists.
+Again, the DSM the
+diagnostic manual--
+one of the diagnostic
+manuals for disorders
+often has a huge list of
+symptoms for each disorder.
+And again the clinician
+is going to be identifying
+which symptoms fit this person.
+They don't necessarily
+have to fit all of them.
+But I'm just going
+to give you a heads
+up for today, and
+especially for Tuesday,
+is you're going to
+see big symptoms list.
+Don't try to memorize or know
+or remember every single thing
+on the list.
+That's just way too much.
+Just try to get a feel for
+what collection of things
+would tell me that this
+person-- this is the disorder
+going on, and being able to
+discriminate between disorders
+rather than knowing every single
+disorder symptom on the list.
+But here's a symptom
+list for GAD.
+Here the clinician is going to
+be looking for at least three
+of these following symptoms.
+Again, you don't have to
+worry about that number.
+Is the person reporting
+feeling really restless,
+feeling keyed up,
+feeling really on edge?
+Being easily fatigued.
+Maybe they're having a lot
+of difficulty concentrating
+or their mind kind
+of goes blank a lot.
+Maybe they feel
+really irritable.
+Maybe they have a lot
+of muscle tension.
+And then you'll see
+this symptom show up
+in a lot of disorder lists,
+which is sleep disturbance.
+So we wouldn't say
+that if you have
+generalized anxiety disorder you
+sleep too much or too little.
+Sleep disturbance
+just means something
+is happening with your
+sleep patterns that's
+different than
+what it used to be.
+So someone might be
+sleeping way too much.
+OK, I can't get out of bed.
+I sleep 18 hours a day.
+Or they could be
+sleeping too little--
+I can't sleep, I can only
+sleep two hours a night
+or one hour a night.
+So just their regular
+patterns are really disrupted.
+One more thing I
+want to mention,
+which we've talked
+about before--
+don't try to jot down
+all these symptoms again.
+You already have the
+slide available for you,
+so just get the
+feeling collectively
+about what's happening.
+So let's look at another anxiety
+disorder, this panic disorder.
+Dealing with anxiety, this
+is often a real sudden onset
+type of thing.
+So it's a sudden onset
+of feeling lots and lots
+of different
+physiological symptoms
+that feel like you're
+just kind of having just
+often a sheer sense of terror.
+So often we refer to
+panic attacks here.
+I think a couple
+things can happen,
+which is some people will
+have panic attacks from a kind
+of a known causal trigger.
+I'm just going to make
+something up here.
+Let's imagine that
+someone has had
+some kind of trauma
+in their past
+and it happened at a bus stop.
+Maybe they had some kind of
+crime committed against them.
+And they now know, well, if
+I pass a certain bus stop,
+I'm going to have
+a panic attack.
+So it can be triggered by
+certain situations or sights
+or sounds or
+something like that.
+But other times people
+can have panic attacks
+that really come
+out of the blue,
+meaning they can't really
+identify a known trigger.
+So they might just say
+I was walking to school,
+everything was fine, and
+just out of the blue,
+all of a sudden, I
+just start feeling--
+I just felt this sheer sense of
+absolute terror come over me.
+I don't know what triggered
+it-- nothing was happening,
+nobody came up to
+me-- it just hit me.
+So that can also happen
+with a panic attack.
+Which, of course, neither
+one is fun to go with,
+but it can be really mystifying.
+It's like, what set this off?
+We have another disorder
+listed with this.
+This one is one of
+the phobic disorders.
+It's called agoraphobia.
+And that's an extreme fear of
+going out into public, sometimes
+going out of your house
+or going into open spaces
+or public spaces.
+And the reason why we
+have it listed here
+is it often is what we refer to
+as comorbid with panic disorder,
+meaning often correlates
+with panic disorder,
+meaning someone with
+panic disorder not always,
+but sometimes, also is
+diagnosed with agoraphobia.
+And that's just what the
+top of this next slide says.
+So somebody can be dealing
+with panic disorder
+with or without
+agoraphobia coming with it.
+Again, we want to realize
+that a lot of stuff
+that we're talking about, again,
+is just normal human existence.
+Again, you can have panic
+attacks in your life
+and not be diagnosed
+with panic disorder.
+It's estimated that
+approximately 22%
+of the US population
+has reported
+having at least one panic
+attack in their lifetime.
+But someone with panic
+disorder is dealing with it
+on a fairly regular basis, not
+just it happened to me once.
+Let's look next at phobias,
+or phobic disorders.
+So we refer to those as having
+an excessive fear of something,
+an object, or a situation,
+or a circumstance.
+You probably already know that.
+Again, there's lots of different
+names for all different kinds
+of specific phobias.
+People can be afraid of
+certain animals-- snakes, mice,
+spiders--
+being afraid of heights, again,
+being afraid of open spaces,
+getting in an elevator,
+driving on the highway.
+You name it, someone
+has a phobia about it--
+germ, germophobia, being afraid
+of being dirty or getting sick.
+There are phobias specifically
+dealing with social issues.
+Social anxiety, so really being
+afraid or being very fearful
+of being judged or
+scrutinized by other people.
+Maybe it's an extreme
+fear of meeting new people
+or interacting with new
+people or public speaking.
+And then again we've got
+agoraphobia, that we just
+mentioned a second ago.
+Just a kind of a clarification
+issue, so another way
+that often can be used
+to define a phobia
+is that it's an irrational
+fear of something.
+But we want to make some
+qualifiers about that.
+For some phobias,
+you could say, do
+they have a basis
+in rationality,
+meaning would it be reasonable
+to be afraid of that thing.
+And the answer is
+yes, meaning there are
+some snakes that can kill you.
+They are poisonous.
+Is it reasonable to be kind
+of cautious around some snake
+species?
+Sure.
+Fear of heights-- is it
+rational and reasonable
+to be, if you're on
+the edge of a cliff,
+to be a little bit anxious about
+that because you could really--
+you could die if you fell off?
+Sure.
+So some of these have
+foundations in rationality.
+But the phobia has
+gotten to the point
+where it's now
+situations that aren't
+life-threatening or serious.
+So now this person is so afraid
+of snakes they can't even
+think about a
+picture of a snake,
+or dealing with a garter snake
+that's completely harmless,
+or getting up on a ladder on one
+step, which shouldn't generally
+shouldn't be too harmful.
+So there's that.
+And the other part
+we want to realize
+with this idea of
+irrational fear
+is if you told someone--
+let's say someone has a phobia
+and they just say, I'm terrified
+of again, getting in elevators.
+I never take elevators,
+I always take the stairs.
+They just scare
+the heck out of me.
+It does not help for you to
+tell them that's irrational.
+Again, yes, can something bad
+happen to you in an elevator?
+Yes, but that's
+really, really rare.
+Elevators are really,
+really safe generally.
+Just don't worry about it.
+Just get in.
+Your fear is irrational.
+That is not going to
+help because probably
+what that person will
+tell you is, I know.
+[CHUCKLES] They understand
+it's irrational,
+meaning, I know that
+generally, having
+this much fear of an
+elevator is crazy,
+that they're generally safe.
+You're still not
+getting me in one.
+So we need to
+recognize that too.
+The person usually
+realizes that the fear
+is kind of over-the-top.
+But again, they
+might be now seeking
+help because this
+fear is so bad,
+I can't function
+in everyday life.
+I can't take the elevator, so
+now what do I do when I have
+a 40-story building to go into?
+Or I can't drive on
+the highway anymore,
+so I have to commute two hours
+to work instead of 20 minutes.
+So often people are
+seeking treatment
+because the fear is
+so excessive there,
+it's really
+interfering with them
+to be able to function
+from day to day.
+So here's another
+anxiety-based disorder,
+which is OCD, or obsessive
+compulsive disorder.
+The two pieces of it
+we want to understand,
+the obsession part and
+the compulsion part
+So the obsessions are
+the cognitive portion
+of disorder, the repetitive,
+intrusive thoughts.
+And they could be from
+all sorts of things.
+So often, again, this
+person is kind of again
+unusually afraid of
+something happening--
+I have repetitive thoughts that
+I'm going to harm my child,
+I have repetitive
+thoughts of someone
+coming in my house, somebody
+coming through my front door
+and attacking me.
+I am terrified that I'm going
+to get sick or get a really bad
+disease if I go out in public.
+So they have these
+really intrusive thoughts
+that just won't stop.
+The compulsion is the behavioral
+part, meaning people with OCD
+often engage in ritualistic
+type of behaviors
+that they do them to try to
+fend off their compulsions.
+So if you look at what tends to
+happen with someone with OCD,
+they kind of go in this cycle.
+So at the top, it says, well,
+I'm dealing with an obsession.
+Let's say the
+person is obsessing
+about being clean
+because they're
+terrified of getting sick or
+getting dirty or getting a germ
+or getting a virus or
+something like that.
+So just their head won't stop
+about just you have to be clean.
+You have to wash your hands,
+you can't go out in public,
+somebody's going
+to make you sick.
+That's causing tons
+and tons of anxiety.
+They might now be
+engaging in behavior
+to try to ward off those
+thoughts-- obsessive
+hand-washing,
+obsessive showering.
+Somebody with OCD might be
+in the shower for hours.
+They might be washing
+their hands for hours.
+Or, again, I will not
+leave my house ever.
+So they're trying to engage
+in behavior that's trying
+to ward off these bad thoughts.
+That tends to give them
+some relief for a bit.
+Like, OK, I've washed my
+hand for two hours, maybe
+that makes me feel a little
+bit better because my hands are
+clean.
+But it's very temporary
+relief and then
+their intrusive
+thoughts come back
+and they just go all
+through the cycle
+again, which, again,
+you can imagine
+is pretty terrifying if
+you're dealing with that.
+So on that really happy
+note, we'll stop for today.
+We'll continue this
+section next time
+and then look at some
+other disorders on Tuesday.
+Thanks, everybody.

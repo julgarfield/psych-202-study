@@ -1,0 +1,263 @@
+
+ppt/slides/slide1.xml
+1
+Personality
+
+ppt/slides/slide2.xml
+Lecture Overview
+Theoretical approaches
+Early/classical
+Contemporary
+Biological bases of personality
+Personality assessment
+2
+
+ppt/slides/slide3.xml
+Personality
+3
+Characteristic patterns of thinking, feeling and behaving
+Universal patterns
+Individual differences
+
+ppt/slides/slide4.xml
+ Early (Classical) Approaches to Personality
+Psychodynamic/Freud
+Neo-Freudian
+Behaviorist
+Humanistic
+4
+
+ppt/slides/slide5.xml
+ Psychodynamic Approach: Freud
+Id
+Ego
+Superego
+5
+
+ppt/slides/slide6.xml
+Psychodynamic Approach: Freud
+6
+Id: Primitive drives; present at birth
+Ego: The self that others see
+Superego: Internalized rules for right and wrong; conscience
+Ego attempts to balance demands of id and superego
+
+ppt/slides/slide7.xml
+Psychodynamic Approach: Freud
+7
+Unconscious: Id
+Preconscious: Ego and superego
+Conscious: Ideas, thoughts and feelings of which you are aware
+
+ppt/slides/slide8.xml
+8
+Psychodynamic Approach: Freud
+
+ppt/slides/slide9.xml
+Psychodynamic Approach: Freud
+Defense mechanisms:
+Protective behaviors of the ego
+Manage threats to the balance of id and superego
+
+ppt/slides/slide10.xml
+10
+Freud: Defense Mechanisms
+
+ppt/slides/slide11.xml
+Psychodynamic Approach: Freud
+Psychosexual stages of development
+How developing personality deals with sexual impulses of id
+
+ppt/slides/slide12.xml
+12
+Freud: Psychosexual Stages
+
+ppt/slides/slide13.xml
+Psychodynamic Approach: Freud
+13
+Freudian slip
+Verbal or memory mistake linked to the unconscious mind
+
+ppt/slides/slide14.xml
+Evaluation of Freud’s Approach
+14
+Ideas no longer used
+Psychosexual development
+Too much emphasis on sexual issues as root of personality types and psychological problems
+
+ppt/slides/slide15.xml
+Evaluation of Freud’s Approach
+15
+Ideas still used
+Unconscious (but not as important as Freud believed)
+Defense mechanisms
+
+ppt/slides/slide16.xml
+Psychodynamic Approach: Neo-Freudian
+Social competence instead of sexuality as major motivation for behavior
+Carl Jung: Collective unconscious; introversion and extroversion
+Karen Horney: Different views from Freud on men and women
+
+ppt/slides/slide17.xml
+Behaviorist Approach
+17
+Learning as a major influence on personality
+Example: Learn to be conscientious through operant conditioning
+
+ppt/slides/slide18.xml
+Humanistic Approach
+18
+Response to psychodynamic and learning approaches
+Views behavior as basically good
+De-emphasize abnormal behavior; focus instead on successes
+
+ppt/slides/slide19.xml
+19
+Humanistic Approach
+Maslow’s Hierarchy of Needs
+
+ppt/slides/slide20.xml
+Contemporary Approaches
+20
+Trait theory
+Trait: Personality characteristic that meets three criteria
+Consistent
+Stable
+Varies from person to person
+
+ppt/slides/slide21.xml
+Contemporary Approaches
+21
+Trait theory
+Clusters of characteristics to help explain individual differences in personality
+Factor analysis 
+
+ppt/slides/slide22.xml
+Contemporary Approaches
+22
+Early trait theory: Eysenck’s Two Factor Model
+Two dimensions:
+Introversion/extroversion
+Neuroticism/stability
+
+ppt/slides/slide23.xml
+Contemporary Approaches
+23
+Eysenck’s Two Factor Model
+
+ppt/slides/slide24.xml
+Contemporary Approaches
+24
+Current dominant model:
+The Big Five
+Openness
+Conscientiousness
+Extroversion
+Agreeableness
+Neuroticism
+
+ppt/slides/slide25.xml
+25
+Big Five Model
+
+ppt/slides/slide26.xml
+ Biological Bases of Personality
+Temperament
+Genetics
+Evolutionary approaches
+26
+
+ppt/slides/slide27.xml
+Biological Bases of Personality
+27
+Temperament
+Recall Kagan’s reactivity test
+Individual differences in activity level, emotionality, sociability
+
+ppt/slides/slide28.xml
+Biological Bases of Personality
+28
+Genetics
+Measures of heritability
+Monozygotic (MZ) vs. dizygotic (DZ) twins
+Adoption studies
+
+ppt/slides/slide29.xml
+Biological Bases of Personality
+29
+Heritability:
+Degree of variation in a personality trait in a population that is due to genetic variation between individuals in that population
+Ranges between 0-100%
+
+ppt/slides/slide30.xml
+30
+Biological Bases of Personality
+MZ vs DZ twins
+
+ppt/slides/slide31.xml
+Biological Bases of Personality
+Adoption studies
+Twins similar in traits regardless of whether they were raised together
+Adopted siblings are no more alike in personality than randomly selected persons
+Personalities of adopted children largely unrelated to those of adoptive parents
+
+ppt/slides/slide32.xml
+Biological Bases of Personality
+32
+Evolutionary approaches
+View personality traits as adaptive
+Roots of personality in animal temperaments
+
+ppt/slides/slide33.xml
+Personality Assessment
+Direct observation
+Self-report inventories
+Projective tests
+33
+
+ppt/slides/slide34.xml
+Personality Assessment
+34
+Direct observation
+High reliability, BUT:
+Time-consuming, expensive
+Some aspects of personality can be concealed
+
+ppt/slides/slide35.xml
+Personality Assessment
+35
+Personality Inventories
+Must be tested for reliability and validity
+Rely on self report: problems with social desirability
+
+ppt/slides/slide36.xml
+Personality Assessment
+36
+Personality Inventories
+Example: MMPI (Minnesota Multiphasic Personality Inventory)
+
+ppt/slides/slide37.xml
+Personality Assessment
+37
+Projective Tests
+Standard series of ambiguous stimuli designed to elicit responses that reveal inner aspects of an individual’s personality
+Ps “project” personalities as they describe what they see
+
+ppt/slides/slide38.xml
+Personality Assessment
+38
+Projective Tests
+Example: Rorschach Inkblot Test
+
+ppt/slides/slide39.xml
+39
+Rorschach Test
+
+ppt/slides/slide40.xml
+Credits
+Special thanks to all the people who made and released these awesome resources for free:
+Presentation template by SlidesCarnival
+Photographs by Unsplash
+40
+http://www.slidescarnival.com/
+http://unsplash.com/

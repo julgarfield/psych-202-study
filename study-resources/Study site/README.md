@@ -1,0 +1,39 @@
+# Psych 202 Study Lab
+
+Published site: https://psych-202-exam-study.juliangarfield.chatgpt.site
+
+The editable site is in `site/`, with access handling in `worker/`. `dist/` contains the deployment build. The site uses the existing ChatGPT account sign-in and progress sync.
+
+## Development
+
+Use Node.js to run:
+
+```sh
+npm run test:content
+npm run test:progress
+npm test
+node scripts/build-offline.mjs
+npm run build
+```
+
+The standalone local study copy is `site/offline.html`. Account sign-in and syncing require the hosted service.
+
+## Content
+
+Includes the October 22, 2026 audit of all five Exam 2 slide decks, 87 review prompts, and assigned textbook Chapters 7–10. Chapter 10 is separated into Exam 3. Excluded motivation material remains optional. Assigned video contents have not been fully audited.
+
+`site/exam2-gap-fill.js` (October 22) appends 7 lessons and 70 practice questions for review-sheet prompts that had thin or no question coverage. It changes no existing lesson, question or ID. Content marked "background research" goes beyond the supplied slides.
+
+`site/exam3-gap-fill.js` (November 12) audits Exam 3 against the five lecture decks and the instructor review sheet. With its data files (`exam3-gap-language.js`, `exam3-gap-development.js`, `exam3-gap-social.js`) it appends 24 lessons and 221 practice questions, adds 14 recall groups and all 15 assigned clips, links every review-sheet prompt to a lesson, and replaces filler distractors on 17 earlier questions. Existing lesson and question IDs are unchanged. Study results not written on the slides (Moon 2013, Gollan 2014, Koeser 2015, Nyhan 2014) were checked against the published abstracts. Content marked "background research" goes beyond the supplied slides. The assigned clips and the eText were not available for this audit. `node scripts/audit-exam3.mjs` checks the structure.
+
+`site/exam3-nov12-lecture.js` (November 14) rewrites the two Social Psychology II sections and extends the prejudice section from the complete November 12 class transcript, including the required segment from 1:07:11 to the end, and adds the assigned CNN Abu Ghraib article. `site/exam3-balance.js` rewrites answer options so length no longer gives the answer away: the correct answer had been the longest option in 52% of Exam 3 questions and is now the longest in about a quarter, with correct answers and distractors the same average length. Question IDs, prompts and correct answers are unchanged, and `scripts/audit-exam3.mjs` checks all of this.
+
+## Design layer and shared features (November 14)
+
+`site/design.css` loads after `style.css` and re-skins every exam space; layout behaviour stays in `style.css`. The look borrows from the answer sheet: each exam keeps its own ink colour (set in `exam-spaces.js`), answer letters are bubbles that fill in, the progress strip is a track with one mark per section, and flashcards are ruled index cards. Type is Archivo (interface, condensed for headings) and Literata (reading), self-hosted in `site/assets/fonts` so the offline copy matches; the Google Fonts request is gone. A dark theme hangs off `:root[data-theme="dark"]` and follows the system setting until the header switch is used.
+
+`site/features.js` adds the theme switch, the section track, and keyboard shortcuts (A–D or 1–4 answer, arrows move through a session, Space turns a flashcard, `/` searches, `?` lists them) for all exams. Exam 3 also gains, in `exam3-study.js`: a Today tab (countdown, sections per day, weak spots, next steps), a mock exam (25 or 50 questions, answers hidden until scored, results by unit), and weak-spot practice. The review sheet has a saved "I can answer this" bubble per prompt; those marks ride on the existing lesson-review event with ids starting `exam3-prompt-`, so they sync without a schema change and are ignored by lesson counts.
+
+The sign-in and access pages served by `worker/` are unchanged.
+
+Sites project: `appgprj_6abc330e6534819199785fbb210e759b`.

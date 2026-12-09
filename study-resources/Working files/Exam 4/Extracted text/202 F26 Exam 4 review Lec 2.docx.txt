@@ -1,0 +1,151 @@
+
+word/document.xml
+Psych 202: Addington
+Fall 2026
+Lecture 2
+Exam 4 Review Sheet
+Exam 4 will be held during the finals period, on Monday, December 14th, from 7:25-9:25 PM in the regular classroom.  Exam 4 is a regular 56-item exam, and NOT a cumulative final.  However, you may use the full 2-hour period to complete the exam if needed.
+Exam 4 covers:
+Chapter 13: Social Psychology (sections 13-10 and 13-11 ONLY)
+Chapter 16: Stress and Health
+Chapter 12: Personality
+Chapters 14 and 15: Disorders and Treatment (2-3 lectures)
+All material (lecture, videos, readings, text) is fair game for the exam unless specifically noted below. See the ‘Exam General Information and Study Tips’ document for guidelines on how exam material will be weighted.
+The following questions represent a sample of what you should know about each set of material; questions are not exhaustive (they are not meant to be representative of all information you need to know).
+Chapter 13: Social Psychology (Sections 13-10 and 13-11 ONLY)
+What is the Prisoner’s Dilemma?  What does it tell us about the prevalence of cooperation?
+What is the tit-for-tat strategy?
+What is altruism? Why is its existence hard to explain, in terms of evolutionary theory?
+What are the three explanations for altruism?  Be able to provide examples for each explanation.
+What types of psychological studies were spurred by the murder of Kitty Genovese?
+What is the bystander effect?  What factors influence the strength of the bystander effect?
+What is diffusion of responsibility?
+What are some sex differences in the expression of aggression?
+What is the intrauterine position effect, and how does it demonstrate the effect of testosterone on aggression?
+What are some aggression correlates of low serotonin levels?
+How does observational learning influence aggression?
+How did Lee et al. (2013) investigate the effects of spanking on child aggression?  What were the main results?
+What is catharsis?
+How did Bushman (2002) investigate the effect of catharsis on the expression of aggression?  What were the main results?
+Text:
+What is the difference between instrumental and relational aggression?
+What are some effects of testosterone on aggression, beyond the intrauterine position effect?
+Chapter 16: Stress and Health
+What is the difference between stress and stressors?
+What are the main components of Selye’s General Adaptation Response model?
+What role does the amygdala play in the regulation of the fear response?
+How do the SAM (sympathetic adrenal medullary) system and the HPA (hypothalamic pituitary adrenal) axis respond differently to stress?
+What did the Abbott et al. (2003) study find about the relationship between social status and cortisol in primates?
+Is ‘Type A’ behavior a risk for heart disease?
+What are some ways in which people interpret stress?  What are some strategies people use to cope with stress?
+What is the importance of perceived control to coping effectiveness?
+What is positive psychology?  What are some examples of positive psychology exercises?
+Video:
+Kelly McGonigal and stress:
+https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend
+Text:
+How can stress produce cross-generational effects?
+How do the effects of stress vary according to gender and socioeconomic status?
+How does stress produce epigenetic effects?
+How does stress affect the immune system?
+How does stress affect mood, sleep, and weight?
+What is resilience, and how does it affect the response to stress?
+You DO NOT need to know about health psychology (that is, you can SKIP section 16-5)
+What are some examples of using positive psychology to examine happiness?
+What is flow?
+Chapter 12: Personality
+What are the roles of the id, ego and superego, according to Freud?
+What are the roles of the unconscious, preconscious, and conscious?
+What is the function of a defense mechanism?  What are some examples of Freud’s defense mechanisms?
+What is Freud’s theory of psychosexual development?  What is a Freudian slip?
+What ideas from Freud are still used today?  Not used?
+How did the neo-Freudians differ from Freud, in terms of their approach to explaining personality and development?
+How does the humanistic approach view personality development?  The behaviorist approach?
+What is trait theory?
+What are the main dimensions of Eysenck’s personality model?  The Big Five model?
+What types of evidence exist for a biological basis to personality?
+How does the evolutionary approach view personality?
+What is the difference between a self-report inventory and a projective test?  What are some examples of each?
+Text:
+What is locus of control?  Reciprocal determinism?
+You DO NOT need to know about the self (that is, you can SKIP section 12-7)
+Chapters 14 and 15: Disorders and Treatment
+What are different ways to define ‘disorder’?
+What are the two main systems used for diagnosing disorders?
+Why are personality disorders not diagnosed in children?
+What are the symptoms of autism spectrum disorder (ASD)?  Why is it considered a ‘wide spectrum’ disorder?
+What is savantism?
+What are causal factors for ASD?
+What is Applied Behavior Analysis (ABA), and how is it used in the treatment of autism?
+What are the symptoms of attention deficit hyperactivity disorder (ADHD)?
+What are causal factors for ADHD?
+Why are stimulant medications used to treat ADHD?
+What are some behavioral therapies for ADHD?
+What are the main components of the diathesis-stress model?  How can this model help us to understand causal factors for many disorders?
+Be familiar with the primary symptoms of the five different anxiety disorders discussed in lecture: Generalized Anxiety Disorder (GAD), Panic Disorder, Phobic Disorders, Obsessive-Compulsive Disorder (OCD), Post-Traumatic Stress Disorder (PTSD)
+What are causal factors for OCD?
+What is cognitive therapy?  Cognitive-behavioral therapy (CBT)?
+What is systematic desensitization, and how is it used to treat anxiety disorders such as phobias?
+What are some effective medications for anxiety disorders?
+What is most effective for treatment of anxiety disorders: medication, psychotherapy, or both?
+What are the symptoms of major depressive disorder (MDD)?
+What is dysthymia, and how is it different from MDD?
+What are the differences between Bipolar I and Bipolar II disorders?
+What occurs during a manic episode?  A hypomanic episode?
+What is cyclothymic disorder?
+What is Seasonal Affective Disorder (SAD)?
+What are causal factors for mood disorders?
+What are the differences between the psychoanalytic, humanistic, and behavioral approaches in the treatment of mood disorders?
+How does the cognitive-behavioral approach address treatment?
+What are the main components of Seligman’s ABCDE treatment model?
+What are the primary medications used to treat mood disorders?  How do they affect neurotransmitters?
+How effective is psychotherapy for mood disorder treatment?
+What is electroconvulsive therapy (ECT), and what is it used for?
+What are the five defining characteristics of personality disorders?
+What are the primary symptoms of Narcissistic Personality Disorder (NPD), Antisocial Personality Disorder (ASPD) and Borderline Personality Disorder (BPD)?
+What is the difference between ASPD and psychopathy?  What are the defining characteristics of psychopathy?
+How effective is treatment for personality disorders?
+What is psychosis?  Why is schizophrenia different than other disorders?
+What is the difference between a delusion and a hallucination?
+What are the symptoms of schizophrenia?
+What is the difference between positive and negative symptoms?
+What are some examples of specific types of delusions?
+What are the different subtypes of schizophrenia?
+What are causal factors for schizophrenia?
+How do medications for schizophrenia affect neurotransmitters?
+How effective are medications for treatment of schizophrenia?  Psychotherapy?
+Video:
+ASD repetitive behavior (‘stimming’)
+https://www.youtube.com/watch?v=4ALy6I1J1uo
+Autistic savant – Steven Wiltshire
+https://www.youtube.com/watch?v=CqKRfZHpYBs
+ABA treatment for ASD
+http://go.wisc.edu/965559
+Obsessive-compulsive disorder
+https://www.youtube.com/watch?v=obJMeV_ESj8
+Systematic desensitization for snake phobia
+http://go.wisc.edu/cw53kd
+Virtual reality treatment for phobia
+http://go.wisc.edu/xb2636
+Manic episode
+http://go.wisc.edu/00m3b9
+Narcissistic personality disorder (NPD)
+http://go.wisc.edu/su472a 
+Text:
+What is body dysmorphic disorder?
+What are some examples of dissociative disorders?
+What is somatic symptom disorder?
+What is evidence-based practice (EBP)?
+What are the different types of professions that offer therapy?
+What is deep brain stimulation, and how is it used therapeutically?
+What is neurofeedback?
+https://www.youtube.com/watch?v=4ALy6I1J1uo
+http://go.wisc.edu/xb2636
+https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend
+http://go.wisc.edu/cw53kd
+http://go.wisc.edu/su472a
+https://www.youtube.com/watch?v=obJMeV_ESj8
+http://go.wisc.edu/su472a
+http://go.wisc.edu/965559
+https://www.youtube.com/watch?v=CqKRfZHpYBs
+http://go.wisc.edu/00m3b9

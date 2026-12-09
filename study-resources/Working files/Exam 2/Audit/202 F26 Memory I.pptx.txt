@@ -1,0 +1,206 @@
+SLIDE 1
+1
+Memory I
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image1.jpg", "sha256": "d7a4551f07ec6b2bcba403ca6bd104ebe5b813dd7191bab50135cd32efde58be"}, {"type": "notes", "text": [""]}]
+
+SLIDE 2
+Lecture Overview
+Three processes of memory
+Memory storage types
+Long-term memory processes
+2
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "notes", "text": [""]}]
+
+SLIDE 3
+Three Basic Memory Processes
+Encoding: Acquiring information and transferring to memory
+Storage: Retention of memory
+Retrieval: Recovery of stored information
+3
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "notes", "text": [""]}]
+
+SLIDE 4
+Three Types of Memory Storage
+Sensory memory
+Short-term/working memory
+Long-term memory
+4
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "notes", "text": [""]}]
+
+SLIDE 5
+Sensory Memory
+5
+Duration: 1 second or less
+Capacity: Very large
+Visual, touch (haptic), acoustic (echoic)
+Function of sensory memory
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}]
+
+SLIDE 6
+Sensory Memory
+6
+Moving a memory from sensory short-term?
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}, {"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image4.png", "sha256": "d59ec0f855137ff8adb105161f078eda4df0c73a7258e14ad1bf88b4719fcf01"}]
+
+SLIDE 7
+Short-Term Memory (STM)
+Duration: Several seconds
+Capacity: “Magic” number of 7 +/- 2 (other estimates ~ 4)
+Importance of rehearsal
+Effects of chunking
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image5.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 8
+Chunking
+8
+Grouping information into ‘bits’; group similar information
+Each ‘bit’ can now be stored as 7 +/- 2; increased STM capacity
+Chunking
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}, {"type": "hyperlink", "url": "https://mediaspace.wisc.edu/media/The%20Chunking%20Trick%20%7C%20Brain%20Games/1_brmwidhx"}]
+
+SLIDE 9
+Working Memory
+Updated model of short-term memory
+More active process of storage than original STM model
+More complex processing than STM
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image5.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 10
+10
+Working Memory
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image6.jpg", "sha256": "b02c0794613ab77f0ab953daf10e5357737f2692b734aa2ca9f16b417592d302"}, {"type": "notes", "text": [""]}]
+
+SLIDE 11
+Short Term/Working Memory
+11
+Moving a memory from short term long-term?
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}, {"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image7.jpg", "sha256": "e84ad716d12643a02cf190f6a6a73b0a9e5b674cbe8e69f48cf9a817e31a856c"}]
+
+SLIDE 12
+Long-Term Memory
+12
+Duration: Probably unlimited
+Capacity: Probably unlimited
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}]
+
+SLIDE 13
+Long-Term Memory
+13
+Highly Superior Autobiographical Memory (HSAM)
+HSAM example
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}, {"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image8.jpg", "sha256": "27854779279cf658cb57a6486a7851f44feaffa142578878ce20bb8f48d49af1"}, {"type": "hyperlink", "url": "https://mediaspace.wisc.edu/media/More%20people%20have%20%22Highly%20Superior%20Autobiographical%20Memory%22%20than%20originally%20thought/1_8ytma6g3"}]
+
+SLIDE 14
+14
+Models of Long-Term Memory
+Spreading Activation
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image9.jpg", "sha256": "27cd3eddf375383c70195a0835455d8661cfaf68166eba13f7dc58b0904906ac"}, {"type": "notes", "text": [""]}]
+
+SLIDE 15
+15
+Models of Long-Term Memory
+Schemas: Sets of expectations about objects and situations
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image10.jpg", "sha256": "1ff2362e73b916d8056876cbeae0b4cc27b1f4d1acd18839f946ebe69adaf10a"}, {"type": "notes", "text": [""]}]
+
+SLIDE 16
+Long-Term Memory
+Importance of rehearsal to move information from STM to LTM
+Maintenance rehearsal: Simple repetition
+Elaborative rehearsal: Link new material to known material; active process
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image5.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 17
+Long-Term Memory: Levels of Processing
+17
+Depth of processing affects strength of memory
+Structural (looks like): Is the word printed in all caps?
+Phonemic (sounds like): Does the word sound the same as [comparison word]?
+Semantic (meaning): Does the word mean the same thing as [comparison word]?
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}]
+
+SLIDE 18
+Levels of Processing
+18
+Sample word: TOSS
+Is the word printed in all caps?
+Does the word sound the same as moss?
+Does the word mean the same thing as throw?
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}]
+
+SLIDE 19
+19
+Long-Term Memory
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image11.jpg", "sha256": "b304f0c1072c7150d343fe9ed62cf5807b0451c5d5a546c8c9f0c1af350eb66c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 20
+Types of Long-Term Memory
+Declarative: Explicit, conscious
+Nondeclarative: Implicit, unconscious
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image5.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 21
+Declarative Memory
+21
+Semantic: General world knowledge (facts, concepts, meanings, etc.)
+Episodic: Observational information attached to specific life events
+Autobiographical: Blend of semantic and episodic
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}]
+
+SLIDE 22
+Nondeclarative Memory
+22
+Procedural: How to carry out skilled movement
+Classical Conditioning: Stimulus-response associations
+Priming: Exposure to a stimulus changes response to subsequent stimulus
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}]
+
+SLIDE 23
+Long-Term Memory: Retrieval
+Importance of cuing
+ Provides context (hints) for retrieval
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image5.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 24
+Long-Term Memory: Retrieval
+Experimental example: How context affects retrieval
+Bransford and Johnson (1972)
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image5.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 25
+Long-Term Memory: Retrieval
+Importance of cuing:
+Provides context for retrieval
+Encoding specificity
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image5.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 26
+Encoding Specificity: Experiment
+26
+Ps bilingual in Russian and English
+Asked to recall first memory coming to mind after a cue word
+If cued with Russian word, recalled memory from Russian-speaking context
+If cued with English word, recalled memory from English-speaking context
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}]
+
+SLIDE 27
+Long-Term Memory: Retrieval
+Importance of cuing:
+Provides context for retrieval
+Encoding specificity
+Recognition vs. recall
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image5.jpg", "sha256": "687407ed4baefe66252ad55f59b3ba80b7b6abdb0755ab071b2351fadc1ac90c"}, {"type": "notes", "text": [""]}]
+
+SLIDE 28
+Long-Term Memory: Retrieval
+28
+Tip-of-the-tongue (TOT) phenomenon
+Hints at gradual retrieval process
+[{"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image3.jpg", "sha256": "6f1073393d0e0e5c57c2b1d35d8960c390d3c7e484083f1e8302f48ecca85e60"}, {"type": "notes", "text": [""]}, {"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image12.jpg", "sha256": "2ea4a4fea6e274137b5ae78cd8b11454171b868d0c142faa8221af836eace03d"}]
+
+SLIDE 29
+Credits
+Special thanks to all the people who made and released these awesome resources for free:
+Presentation template by SlidesCarnival
+Photographs by Unsplash
+29
+[{"type": "hyperlink", "url": "http://www.slidescarnival.com/"}, {"type": "notes", "text": [""]}, {"type": "image", "file": "work/course-audit/media/202 F26 Memory I-image2.jpg", "sha256": "017a9bbd8bdca3112d2521c47e89188eb582caffa4748a6ec4a3054aab64c5e9"}, {"type": "hyperlink", "url": "http://unsplash.com/"}]

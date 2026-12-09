@@ -1,0 +1,7201 @@
+1
+00:00:04,117 --> 00:00:06,200
+INSTRUCTOR: All right, so
+again, as you guys know,
+
+2
+00:00:06,200 --> 00:00:10,240
+we're about one lecture behind
+now on the syllabus schedule.
+
+3
+00:00:10,240 --> 00:00:11,940
+But again, we'll
+make it all work out.
+
+4
+00:00:11,940 --> 00:00:14,482
+But that just means we're going
+to talk about language today.
+
+5
+00:00:14,482 --> 00:00:16,040
+Certainly, if we
+have time, we'll
+
+6
+00:00:16,040 --> 00:00:17,580
+start in on the
+development section,
+
+7
+00:00:17,580 --> 00:00:20,400
+which is the next section up.
+
+8
+00:00:20,400 --> 00:00:22,840
+But I'm kind of thinking that
+we probably will only stick
+
+9
+00:00:22,840 --> 00:00:25,720
+to language today given time.
+
+10
+00:00:25,720 --> 00:00:28,160
+A bunch of
+announcements for you.
+
+11
+00:00:28,160 --> 00:00:31,320
+So I do expect that exam 2
+results will be ready for you
+
+12
+00:00:31,320 --> 00:00:33,100
+by this weekend sometime.
+
+13
+00:00:33,100 --> 00:00:36,140
+Just like I did before, as soon
+as they're ready to be posted,
+
+14
+00:00:36,140 --> 00:00:38,920
+I'll send out an email,
+give you the statistics
+
+15
+00:00:38,920 --> 00:00:42,180
+on the exam and all
+that other information.
+
+16
+00:00:45,000 --> 00:00:48,280
+Just wanted to do another
+promotion for extra credit
+
+17
+00:00:48,280 --> 00:00:50,080
+opportunities.
+
+18
+00:00:50,080 --> 00:00:53,220
+We just got word from the
+extra credit coordinators
+
+19
+00:00:53,220 --> 00:00:56,760
+that business for
+the research studies
+
+20
+00:00:56,760 --> 00:00:58,460
+has taken a little
+bit of a lull.
+
+21
+00:00:58,460 --> 00:01:00,960
+So they really want to promote
+having you guys come in.
+
+22
+00:01:00,960 --> 00:01:02,720
+Again, it really helps
+them for you guys
+
+23
+00:01:02,720 --> 00:01:04,053
+to participate in those studies.
+
+24
+00:01:04,053 --> 00:01:06,320
+And it certainly helps you out.
+
+25
+00:01:06,320 --> 00:01:08,760
+Remember that, again,
+an in-person study
+
+26
+00:01:08,760 --> 00:01:11,860
+is going to earn you more
+points than an online study.
+
+27
+00:01:11,860 --> 00:01:12,700
+You can do both.
+
+28
+00:01:12,700 --> 00:01:15,400
+But certainly, you're
+going to collect points
+
+29
+00:01:15,400 --> 00:01:17,640
+faster if you can
+take advantage of some
+
+30
+00:01:17,640 --> 00:01:19,897
+of those in-person studies.
+
+31
+00:01:19,897 --> 00:01:21,480
+Again, if you're
+still thinking you're
+
+32
+00:01:21,480 --> 00:01:25,480
+interested in extra credit but
+didn't yet sign in or get a Sona
+
+33
+00:01:25,480 --> 00:01:28,120
+account, you can still do that.
+
+34
+00:01:28,120 --> 00:01:31,320
+Again, contact Valerie Ahl,
+the extra credit coordinator
+
+35
+00:01:31,320 --> 00:01:34,120
+if you need help with that.
+
+36
+00:01:34,120 --> 00:01:36,180
+And again, a reminder
+that although, again,
+
+37
+00:01:36,180 --> 00:01:38,678
+research studies, extra credit
+opportunities will still
+
+38
+00:01:38,678 --> 00:01:40,220
+be available throughout
+the semester,
+
+39
+00:01:40,220 --> 00:01:43,940
+they will start falling
+off the last few weeks,
+
+40
+00:01:43,940 --> 00:01:46,735
+especially after Thanksgiving.
+
+41
+00:01:46,735 --> 00:01:49,360
+A good time to do it if you're
+interested in getting some extra
+
+42
+00:01:49,360 --> 00:01:52,900
+credit points is now because,
+again, the last couple of weeks,
+
+43
+00:01:52,900 --> 00:01:56,680
+sometimes you get a big scramble
+for all 1,000 people competing
+
+44
+00:01:56,680 --> 00:01:57,900
+for those studies.
+
+45
+00:01:57,900 --> 00:02:00,930
+And sometimes they're hard
+to get slots at that point.
+
+46
+00:02:00,930 --> 00:02:03,410
+So do think about that.
+
+47
+00:02:03,410 --> 00:02:07,330
+Big election day
+coming up next Tuesday.
+
+48
+00:02:07,330 --> 00:02:10,930
+Let me just give you
+actually a University group
+
+49
+00:02:10,930 --> 00:02:13,610
+that asked us to promote some
+information for you, just
+
+50
+00:02:13,610 --> 00:02:15,930
+so you're kind of
+familiar with what to do.
+
+51
+00:02:15,930 --> 00:02:18,990
+So if you are eligible to vote
+in this upcoming election,
+
+52
+00:02:18,990 --> 00:02:21,573
+we strongly encourage
+you to do so.
+
+53
+00:02:21,573 --> 00:02:23,490
+Again, let me just show
+you a couple of things
+
+54
+00:02:23,490 --> 00:02:25,770
+that I've been sent.
+
+55
+00:02:25,770 --> 00:02:30,270
+So although early voting looks
+like it stops tomorrow, again,
+
+56
+00:02:30,270 --> 00:02:33,650
+there are locations around
+campus where you can early vote
+
+57
+00:02:33,650 --> 00:02:36,150
+looks through 5:00
+or 5:30 PM tomorrow.
+
+58
+00:02:39,035 --> 00:02:40,410
+State of Wisconsin
+does allow you
+
+59
+00:02:40,410 --> 00:02:43,710
+to register at the polling site
+on the day of the election.
+
+60
+00:02:43,710 --> 00:02:46,950
+So if you would like to vote
+but still haven't registered,
+
+61
+00:02:46,950 --> 00:02:50,615
+you can still do that, again,
+to go to vote.wisc.edu.
+
+62
+00:02:50,615 --> 00:02:52,490
+And that'll give you
+all the details in terms
+
+63
+00:02:52,490 --> 00:02:53,448
+of what you need to do.
+
+64
+00:02:53,448 --> 00:02:55,890
+It's pretty straightforward.
+
+65
+00:02:55,890 --> 00:02:59,678
+Again, there are polling places
+on campus on election day.
+
+66
+00:02:59,678 --> 00:03:01,970
+Again, you need to find out
+where your assigned polling
+
+67
+00:03:01,970 --> 00:03:03,130
+place is.
+
+68
+00:03:03,130 --> 00:03:05,210
+You need to have your ID ready.
+
+69
+00:03:05,210 --> 00:03:07,890
+Again, go that website
+for all the details.
+
+70
+00:03:07,890 --> 00:03:13,090
+And then certainly, there's lots
+of important things on the fall
+
+71
+00:03:13,090 --> 00:03:16,032
+ballot, including voting
+for the Wisconsin governor.
+
+72
+00:03:16,032 --> 00:03:17,490
+And certainly, some
+of these things
+
+73
+00:03:17,490 --> 00:03:21,810
+really impact your life
+directly by impacting things
+
+74
+00:03:21,810 --> 00:03:24,930
+like how much funding
+this University gets
+
+75
+00:03:24,930 --> 00:03:28,330
+and what classes are
+offered and how many spots
+
+76
+00:03:28,330 --> 00:03:31,070
+there are in class and
+resources for classes.
+
+77
+00:03:31,070 --> 00:03:32,950
+So do take a look at that.
+
+78
+00:03:32,950 --> 00:03:35,450
+I will go ahead and get this
+slide set posted on our Canvas
+
+79
+00:03:35,450 --> 00:03:39,510
+page later today if you need
+to refer back to any of that.
+
+80
+00:03:45,850 --> 00:03:49,617
+And then finally, hopefully
+some good news for you.
+
+81
+00:03:49,617 --> 00:03:50,950
+It's the middle of the semester.
+
+82
+00:03:50,950 --> 00:03:53,530
+I think everybody's
+feeling a little exhausted.
+
+83
+00:03:53,530 --> 00:03:54,630
+I get that sense.
+
+84
+00:03:54,630 --> 00:03:56,610
+I feel the same way.
+
+85
+00:03:56,610 --> 00:03:59,130
+So what you're going
+to notice on Canvas
+
+86
+00:03:59,130 --> 00:04:02,890
+is that you're not going to
+see any weekly assignment
+
+87
+00:04:02,890 --> 00:04:04,063
+show up for next week.
+
+88
+00:04:04,063 --> 00:04:05,730
+So our upcoming
+assignment for next week
+
+89
+00:04:05,730 --> 00:04:08,190
+should be quiz eight
+and short essay eight.
+
+90
+00:04:08,190 --> 00:04:12,130
+The good news is that you
+don't have to do anything.
+
+91
+00:04:12,130 --> 00:04:14,650
+I'm just going to give you
+free points for that one.
+
+92
+00:04:14,650 --> 00:04:16,472
+Yay.
+
+93
+00:04:16,472 --> 00:04:21,089
+[APPLAUSE]
+
+94
+00:04:21,089 --> 00:04:24,450
+So what I will do is
+I'll put in grade columns
+
+95
+00:04:24,450 --> 00:04:27,010
+in Canvas SpeedGrader
+for both of those.
+
+96
+00:04:27,010 --> 00:04:28,230
+I won't do that right away.
+
+97
+00:04:28,230 --> 00:04:30,890
+But eventually, you'll just
+see full points for everybody
+
+98
+00:04:30,890 --> 00:04:31,910
+for both of those.
+
+99
+00:04:31,910 --> 00:04:33,930
+So you get a week off.
+
+100
+00:04:33,930 --> 00:04:35,850
+Hallelujah, OK.
+
+101
+00:04:35,850 --> 00:04:40,430
+Questions about anything before
+we get digging into material?
+
+102
+00:04:44,770 --> 00:04:47,675
+All right, so we want to
+talk about language today.
+
+103
+00:04:47,675 --> 00:04:50,050
+We are going to look at some
+basic components of language
+
+104
+00:04:50,050 --> 00:04:52,170
+to start out with.
+
+105
+00:04:52,170 --> 00:04:57,290
+We're going to talk a little
+bit about language development.
+
+106
+00:04:57,290 --> 00:05:00,810
+We'll also take a look at how
+adults learn language, which
+
+107
+00:05:00,810 --> 00:05:04,610
+is quite different in some ways
+than how young children learn
+
+108
+00:05:04,610 --> 00:05:06,650
+language.
+
+109
+00:05:06,650 --> 00:05:09,630
+We'll look at a couple examples
+of some language disorders.
+
+110
+00:05:12,410 --> 00:05:14,890
+And we'll end this
+section by revisiting
+
+111
+00:05:14,890 --> 00:05:17,630
+that question of words
+matter, language matters.
+
+112
+00:05:17,630 --> 00:05:21,070
+And we'll look at a study that
+looked at bias and language.
+
+113
+00:05:26,450 --> 00:05:28,690
+So let's just lay out
+some basic components
+
+114
+00:05:28,690 --> 00:05:33,850
+of what we're going to see with
+various language topics here.
+
+115
+00:05:33,850 --> 00:05:37,150
+So let's look at these
+three terms first.
+
+116
+00:05:37,150 --> 00:05:40,830
+We want to consider phonemes,
+morphemes, and grammar.
+
+117
+00:05:51,300 --> 00:05:54,428
+OK, so phonemes are
+basic sounds of speech.
+
+118
+00:05:54,428 --> 00:05:56,220
+Of course, those are
+going to be different,
+
+119
+00:05:56,220 --> 00:05:59,780
+depending on which language
+you're referring to.
+
+120
+00:05:59,780 --> 00:06:03,880
+So if you're looking at
+English, for instance,
+
+121
+00:06:03,880 --> 00:06:08,620
+you could say that a hard C,
+like something-- the "word"
+
+122
+00:06:08,620 --> 00:06:15,300
+crack uses a hard C,
+whereas cent, the penny,
+
+123
+00:06:15,300 --> 00:06:20,220
+C-E-N-T uses a soft C. So how
+you pronounce C in two different
+
+124
+00:06:20,220 --> 00:06:21,860
+ways would be a phoneme.
+
+125
+00:06:21,860 --> 00:06:28,980
+How you pronounce T-H, th, S-H,
+so just those basic components
+
+126
+00:06:28,980 --> 00:06:34,780
+of sounds in any given language
+are going to be phonemes, OK?
+
+127
+00:06:34,780 --> 00:06:37,500
+Morphemes are the smallest
+components of speech that
+
+128
+00:06:37,500 --> 00:06:41,140
+carry some sort of meaning.
+
+129
+00:06:41,140 --> 00:06:43,920
+Typically, those are
+entire words now.
+
+130
+00:06:43,920 --> 00:06:45,920
+They're not just sounds,
+but they're whole words
+
+131
+00:06:45,920 --> 00:06:49,500
+because, obviously, sounds don't
+have meaning, but words do.
+
+132
+00:06:49,500 --> 00:06:53,940
+But you can also consider
+morphemes as sometimes
+
+133
+00:06:53,940 --> 00:06:59,780
+as prefixes or things like
+suffixes or word endings.
+
+134
+00:06:59,780 --> 00:07:06,620
+OK, so in English, the
+prefix U-N, un, usually
+
+135
+00:07:06,620 --> 00:07:09,260
+reverses the meaning of a word.
+
+136
+00:07:09,260 --> 00:07:12,400
+So if you consider the word
+done, if you say undone,
+
+137
+00:07:12,400 --> 00:07:14,760
+that means you're doing
+the opposite thing.
+
+138
+00:07:14,760 --> 00:07:16,180
+You're undoing something.
+
+139
+00:07:16,180 --> 00:07:19,880
+So done because it's a whole
+word would be a morpheme.
+
+140
+00:07:19,880 --> 00:07:23,860
+But U-N, the un prefix would
+also be considered a morpheme
+
+141
+00:07:23,860 --> 00:07:25,380
+here too, OK?
+
+142
+00:07:25,380 --> 00:07:30,280
+The ending N-E-S-S, so
+the quality of some state,
+
+143
+00:07:30,280 --> 00:07:34,840
+so if you take the word "happy"
+and say happiness, that says,
+
+144
+00:07:34,840 --> 00:07:36,940
+well, that's the
+quality of being happy.
+
+145
+00:07:36,940 --> 00:07:40,740
+So ness has a specific meaning.
+
+146
+00:07:40,740 --> 00:07:42,680
+So those are morphemes, OK?
+
+147
+00:07:42,680 --> 00:07:45,720
+And then, of course, I think
+you're familiar with this
+
+148
+00:07:45,720 --> 00:07:46,660
+certainly.
+
+149
+00:07:46,660 --> 00:07:49,580
+Grammar just again says,
+well, that's the rules for how
+
+150
+00:07:49,580 --> 00:07:52,020
+we put morphemes
+together into things
+
+151
+00:07:52,020 --> 00:07:53,600
+like phrases and sentences.
+
+152
+00:07:53,600 --> 00:07:59,300
+It's our rules for how we put
+information together usually,
+
+153
+00:07:59,300 --> 00:08:00,720
+again, in sentence form.
+
+154
+00:08:04,220 --> 00:08:06,980
+We also want to consider the
+difference between production
+
+155
+00:08:06,980 --> 00:08:09,630
+and comprehension.
+
+156
+00:08:09,630 --> 00:08:11,380
+We actually talked
+about this a little bit
+
+157
+00:08:11,380 --> 00:08:14,460
+when we were talking about
+different areas of the brain.
+
+158
+00:08:14,460 --> 00:08:17,700
+But let's just make sure
+we're clear on this, OK?
+
+159
+00:08:17,700 --> 00:08:19,700
+So if you're talking
+about production,
+
+160
+00:08:19,700 --> 00:08:25,060
+that refers to your ability
+to use language, produce it.
+
+161
+00:08:25,060 --> 00:08:27,660
+Comprehension, of course,
+refers to your ability
+
+162
+00:08:27,660 --> 00:08:29,700
+to understand language.
+
+163
+00:08:29,700 --> 00:08:33,700
+So those terms will pop
+up as we go through things
+
+164
+00:08:33,700 --> 00:08:35,700
+in terms of whether we're
+considering production
+
+165
+00:08:35,700 --> 00:08:36,760
+or comprehension.
+
+166
+00:08:42,539 --> 00:08:45,700
+OK, let's take a look at
+what's happening with babies
+
+167
+00:08:45,700 --> 00:08:47,300
+and young children
+in terms of how
+
+168
+00:08:47,300 --> 00:08:50,900
+does language start to show up.
+
+169
+00:08:50,900 --> 00:08:55,760
+OK, this first bit is important,
+given what we just talked about.
+
+170
+00:08:55,760 --> 00:08:59,940
+So if you look at a very, very
+young child, comprehension,
+
+171
+00:08:59,940 --> 00:09:02,420
+again, they're usually
+talking about an infant here,
+
+172
+00:09:02,420 --> 00:09:05,598
+comprehension is going to
+develop before production.
+
+173
+00:09:05,598 --> 00:09:08,140
+So we're going to talk about
+the other bullet points in terms
+
+174
+00:09:08,140 --> 00:09:13,420
+of how babies and young
+children start using language
+
+175
+00:09:13,420 --> 00:09:14,540
+in a second.
+
+176
+00:09:14,540 --> 00:09:16,300
+That's the rest of the slide.
+
+177
+00:09:16,300 --> 00:09:19,960
+But you are starting, even at
+a kind of a rudimentary level,
+
+178
+00:09:19,960 --> 00:09:23,160
+you're starting to understand
+what you're hearing around you.
+
+179
+00:09:23,160 --> 00:09:25,140
+If you're a deaf
+person, you're starting
+
+180
+00:09:25,140 --> 00:09:29,720
+to understand what you're seeing
+if you're learning ASL, OK?
+
+181
+00:09:29,720 --> 00:09:31,700
+You're starting
+to learn that well
+
+182
+00:09:31,700 --> 00:09:34,740
+before you start producing
+your own language.
+
+183
+00:09:34,740 --> 00:09:36,900
+And we're going to
+talk in a minute
+
+184
+00:09:36,900 --> 00:09:40,940
+also about some of
+that comprehension.
+
+185
+00:09:40,940 --> 00:09:42,500
+This would be for--
+
+186
+00:09:42,500 --> 00:09:45,670
+again, I don't know what would
+be equivalent for a nonhearing
+
+187
+00:09:45,670 --> 00:09:46,170
+person.
+
+188
+00:09:46,170 --> 00:09:47,950
+But certainly, for
+a hearing person,
+
+189
+00:09:47,950 --> 00:09:49,390
+you're already
+learning something
+
+190
+00:09:49,390 --> 00:09:51,150
+before you were
+even born because we
+
+191
+00:09:51,150 --> 00:09:55,070
+know that fetuses are hearing
+things outside the womb
+
+192
+00:09:55,070 --> 00:09:58,950
+and are influenced by those
+sounds, which we'll actually
+
+193
+00:09:58,950 --> 00:10:01,150
+talk about in a second.
+
+194
+00:10:01,150 --> 00:10:03,670
+OK, so your ability to
+understand language or at least
+
+195
+00:10:03,670 --> 00:10:10,030
+starting to is pre-dating when
+you're starting to use it.
+
+196
+00:10:10,030 --> 00:10:12,390
+So if you're a baby,
+what do you start
+
+197
+00:10:12,390 --> 00:10:17,230
+with in terms of using
+language or producing language?
+
+198
+00:10:17,230 --> 00:10:18,710
+That's babbling.
+
+199
+00:10:18,710 --> 00:10:21,350
+So that usually starts
+showing up somewhere
+
+200
+00:10:21,350 --> 00:10:23,630
+between four and
+six months of age.
+
+201
+00:10:23,630 --> 00:10:27,110
+Just a reminder that, again,
+with all these different numbers
+
+202
+00:10:27,110 --> 00:10:28,930
+that we're always
+looking at, again,
+
+203
+00:10:28,930 --> 00:10:30,470
+don't worry about
+the actual numbers
+
+204
+00:10:30,470 --> 00:10:31,595
+that we're presenting here.
+
+205
+00:10:31,595 --> 00:10:36,670
+Just get the gist of
+the flow of stages here.
+
+206
+00:10:36,670 --> 00:10:38,910
+Typically, babies start
+using their first whole words
+
+207
+00:10:38,910 --> 00:10:42,910
+somewhere around
+10 to 12 months.
+
+208
+00:10:42,910 --> 00:10:45,230
+By about 18 months
+of age, they usually
+
+209
+00:10:45,230 --> 00:10:46,870
+have a small
+vocabulary, somewhere
+
+210
+00:10:46,870 --> 00:10:49,510
+between 30 and 50 words.
+
+211
+00:10:49,510 --> 00:10:51,990
+And they don't really start
+using grammar, meaning
+
+212
+00:10:51,990 --> 00:10:54,470
+word order, until
+about 18, somewhere
+
+213
+00:10:54,470 --> 00:10:56,570
+between 18 and 24 months.
+
+214
+00:11:04,590 --> 00:11:09,150
+OK, so let's look at this first
+step of production babbling.
+
+215
+00:11:09,150 --> 00:11:12,390
+That's where babies are just
+starting out to experiment
+
+216
+00:11:12,390 --> 00:11:19,730
+with the sounds of language and
+their first step at production.
+
+217
+00:11:22,630 --> 00:11:27,230
+So what does babbling look like
+in terms of its components?
+
+218
+00:11:27,230 --> 00:11:30,430
+So babies are going to
+be producing phonemes,
+
+219
+00:11:30,430 --> 00:11:34,270
+again, little sound pieces, OK?
+
+220
+00:11:34,270 --> 00:11:35,752
+They are not yet
+using morphemes.
+
+221
+00:11:35,752 --> 00:11:37,210
+They're not saying
+whole words yet.
+
+222
+00:11:37,210 --> 00:11:41,150
+They're just using sound
+pieces of language.
+
+223
+00:11:41,150 --> 00:11:44,850
+They are not using
+grammar at all.
+
+224
+00:11:44,850 --> 00:11:47,693
+We were just looking at how
+using grammar order rules
+
+225
+00:11:47,693 --> 00:11:50,110
+doesn't really happen until
+you're about a year and a half
+
+226
+00:11:50,110 --> 00:11:51,430
+old, OK?
+
+227
+00:11:51,430 --> 00:11:53,930
+So that's not in play yet.
+
+228
+00:11:53,930 --> 00:11:57,270
+And you're going to see lots and
+lots of repetition of sounds.
+
+229
+00:11:57,270 --> 00:12:00,830
+OK, so my guess is
+most if not all of us
+
+230
+00:12:00,830 --> 00:12:02,525
+have heard a baby babble before.
+
+231
+00:12:02,525 --> 00:12:04,150
+But that's when a
+baby is just starting
+
+232
+00:12:04,150 --> 00:12:09,010
+to do things like saying
+baa-baa-paa, ta-ta, OK?
+
+233
+00:12:09,010 --> 00:12:11,510
+Just making little sounds.
+
+234
+00:12:11,510 --> 00:12:12,730
+Again, they're phonemes.
+
+235
+00:12:12,730 --> 00:12:13,770
+They're not morphemes.
+
+236
+00:12:13,770 --> 00:12:15,928
+You're going to see lots
+of them repeating stuff.
+
+237
+00:12:15,928 --> 00:12:18,470
+They'll get one on one sound
+and just repeat it over and over
+
+238
+00:12:18,470 --> 00:12:20,990
+again, baa-baa-baa-baa.
+
+239
+00:12:20,990 --> 00:12:23,850
+And again, they'll mix and match
+all different kinds of sounds.
+
+240
+00:12:23,850 --> 00:12:26,890
+There's no rhyme or reason to
+the order that they do it in.
+
+241
+00:12:33,230 --> 00:12:36,190
+OK, so again, although my guess
+is almost everybody in here
+
+242
+00:12:36,190 --> 00:12:38,567
+has heard a baby babble
+before, here's one example.
+
+243
+00:12:38,567 --> 00:12:40,150
+This is kind of an
+interesting example
+
+244
+00:12:40,150 --> 00:12:44,850
+because it's a pair of twins who
+are babbling with each other.
+
+245
+00:12:44,850 --> 00:12:46,730
+Let me show you that
+clip for a second here.
+
+246
+00:12:50,130 --> 00:12:50,630
+Oops.
+
+247
+00:13:16,990 --> 00:13:17,810
+OK, hang on.
+
+248
+00:13:17,810 --> 00:13:21,050
+Let me just get
+the sound correct.
+
+249
+00:13:38,009 --> 00:13:38,676
+[VIDEO PLAYBACK]
+
+250
+00:13:38,676 --> 00:13:43,660
+[BABIES BABBLING]
+
+251
+00:14:52,857 --> 00:14:53,440
+[END PLAYBACK]
+
+252
+00:14:53,440 --> 00:14:56,280
+INSTRUCTOR: OK, it goes on.
+
+253
+00:14:56,280 --> 00:14:58,283
+But you get the idea.
+
+254
+00:14:58,283 --> 00:15:00,200
+And notice up at the
+top, if you see the-- oh,
+
+255
+00:15:00,200 --> 00:15:02,320
+maybe it doesn't
+show on your screen.
+
+256
+00:15:02,320 --> 00:15:03,720
+Oh, there it goes.
+
+257
+00:15:03,720 --> 00:15:06,080
+The title of the
+video clip says,
+
+258
+00:15:06,080 --> 00:15:08,200
+"Babbling Twin Babies Part 2."
+
+259
+00:15:08,200 --> 00:15:09,940
+So there was actually
+a part 1 too.
+
+260
+00:15:12,620 --> 00:15:14,620
+Twins are a little bit
+different because, again,
+
+261
+00:15:14,620 --> 00:15:16,703
+they often have a deep
+connection with each other.
+
+262
+00:15:16,703 --> 00:15:17,220
+Who knows.
+
+263
+00:15:17,220 --> 00:15:19,762
+I mean, it seems like they're
+having a very deep conversation
+
+264
+00:15:19,762 --> 00:15:24,320
+about something, about
+socks or something or other,
+
+265
+00:15:24,320 --> 00:15:26,840
+but that's what
+babbling sounds like.
+
+266
+00:15:26,840 --> 00:15:28,580
+OK, here's an
+interesting question,
+
+267
+00:15:28,580 --> 00:15:31,760
+which is, if you look at
+children who are learning
+
+268
+00:15:31,760 --> 00:15:34,500
+a visual language instead
+of a vocal language,
+
+269
+00:15:34,500 --> 00:15:37,640
+so something like
+American Sign Language,
+
+270
+00:15:37,640 --> 00:15:40,960
+what does babbling
+look like there?
+
+271
+00:15:40,960 --> 00:15:43,480
+Turns out that, again, if
+you're-- and it doesn't matter
+
+272
+00:15:43,480 --> 00:15:44,940
+whether the child
+is deaf or not.
+
+273
+00:15:44,940 --> 00:15:47,440
+It just matters what language
+they're learning in their home
+
+274
+00:15:47,440 --> 00:15:48,480
+environment.
+
+275
+00:15:48,480 --> 00:15:51,210
+So if you're a young
+child, you're learning ASL,
+
+276
+00:15:51,210 --> 00:15:52,960
+we also know that,
+again, even though it's
+
+277
+00:15:52,960 --> 00:15:57,000
+a gestural or visual
+language, they babble also.
+
+278
+00:15:57,000 --> 00:15:58,640
+The same rules apply.
+
+279
+00:15:58,640 --> 00:16:02,160
+So what you'll see
+ASL learning kids do
+
+280
+00:16:02,160 --> 00:16:06,840
+is they'll start moving their
+hands in the shape approximating
+
+281
+00:16:06,840 --> 00:16:09,900
+a particular ASL sign, but
+it's not quite formed yet.
+
+282
+00:16:09,900 --> 00:16:12,380
+So it's a partial sign.
+
+283
+00:16:12,380 --> 00:16:14,720
+So that's equivalent
+to a phoneme,
+
+284
+00:16:14,720 --> 00:16:17,542
+even though it's not a sound.
+
+285
+00:16:17,542 --> 00:16:19,000
+And they will follow
+the same rules
+
+286
+00:16:19,000 --> 00:16:20,220
+we just talked about before.
+
+287
+00:16:20,220 --> 00:16:22,040
+They'll do lots of repetition.
+
+288
+00:16:22,040 --> 00:16:26,480
+They will not follow
+any order or grammar.
+
+289
+00:16:26,480 --> 00:16:31,520
+And again, they're only doing
+pieces of the full form sign.
+
+290
+00:16:31,520 --> 00:16:33,920
+Parents of kids
+learning ASL will often
+
+291
+00:16:33,920 --> 00:16:35,640
+report they'll check
+in on their kids
+
+292
+00:16:35,640 --> 00:16:37,223
+while they're in
+their cribs at night,
+
+293
+00:16:37,223 --> 00:16:40,040
+and they'll see them
+babbling with their hands
+
+294
+00:16:40,040 --> 00:16:44,080
+as they're getting
+ready to go to sleep.
+
+295
+00:16:44,080 --> 00:16:44,943
+So same process.
+
+296
+00:16:44,943 --> 00:16:46,360
+It doesn't really
+matter if you're
+
+297
+00:16:46,360 --> 00:16:49,000
+learning a verbal language
+or a gestural language.
+
+298
+00:16:49,000 --> 00:16:51,120
+Another interesting
+question is people
+
+299
+00:16:51,120 --> 00:16:53,920
+have looked at whether
+animals babble.
+
+300
+00:16:53,920 --> 00:16:55,320
+So here's that
+question we've run
+
+301
+00:16:55,320 --> 00:17:00,520
+into before with other topics,
+which is a lot of people
+
+302
+00:17:00,520 --> 00:17:02,160
+are really, really
+interested in terms
+
+303
+00:17:02,160 --> 00:17:03,860
+of the evolution of
+language meaning.
+
+304
+00:17:03,860 --> 00:17:06,440
+And we know that really, humans
+are the only species that
+
+305
+00:17:06,440 --> 00:17:07,880
+have a true language.
+
+306
+00:17:07,880 --> 00:17:12,260
+Many animal species have
+communication systems.
+
+307
+00:17:12,260 --> 00:17:14,599
+And they can have pretty
+complicated communication
+
+308
+00:17:14,599 --> 00:17:18,220
+systems, not always
+vocal or auditory,
+
+309
+00:17:18,220 --> 00:17:21,000
+but many animal species
+have pretty well-developed
+
+310
+00:17:21,000 --> 00:17:22,579
+communication systems.
+
+311
+00:17:22,579 --> 00:17:26,680
+But no system seems to
+match what humans can do.
+
+312
+00:17:26,680 --> 00:17:29,000
+So once again, people
+are interested is
+
+313
+00:17:29,000 --> 00:17:31,060
+where does language come from?
+
+314
+00:17:31,060 --> 00:17:32,970
+So one thing they
+look at is we know
+
+315
+00:17:32,970 --> 00:17:35,830
+that humans start practicing
+their language by babbling.
+
+316
+00:17:35,830 --> 00:17:37,510
+Do animals do the same thing?
+
+317
+00:17:37,510 --> 00:17:40,170
+There actually is some
+evidence for something
+
+318
+00:17:40,170 --> 00:17:44,130
+very close to babbling
+in some types of animals.
+
+319
+00:17:44,130 --> 00:17:46,490
+OK, so the evidence
+comes from some species
+
+320
+00:17:46,490 --> 00:17:48,550
+of birds, some
+species of monkeys,
+
+321
+00:17:48,550 --> 00:17:52,530
+and actually in bats too,
+if you can believe that.
+
+322
+00:17:52,530 --> 00:17:56,850
+OK, let's look at an example of
+a study that looked at babbling
+
+323
+00:17:56,850 --> 00:18:00,090
+in songbirds, OK, a
+little bit of background
+
+324
+00:18:00,090 --> 00:18:03,130
+information on a songbird.
+
+325
+00:18:03,130 --> 00:18:07,810
+If you're a songbird in
+the Northern hemisphere,
+
+326
+00:18:07,810 --> 00:18:12,050
+pretty much the only
+birds that sing are males.
+
+327
+00:18:12,050 --> 00:18:14,390
+In the tropics, in the
+Southern hemisphere,
+
+328
+00:18:14,390 --> 00:18:16,250
+the rules are different.
+
+329
+00:18:16,250 --> 00:18:19,750
+But Northern hemisphere birds
+is males sing, females don't.
+
+330
+00:18:19,750 --> 00:18:23,010
+And the reason why
+is that songs perform
+
+331
+00:18:23,010 --> 00:18:25,010
+important functions for males.
+
+332
+00:18:25,010 --> 00:18:26,730
+The one thing that
+a song does, meaning
+
+333
+00:18:26,730 --> 00:18:28,272
+if it's a robin
+singing in the spring
+
+334
+00:18:28,272 --> 00:18:31,330
+or whatever songbird
+you want to look at,
+
+335
+00:18:31,330 --> 00:18:34,490
+they're singing to help defend
+a territory in the spring
+
+336
+00:18:34,490 --> 00:18:37,450
+when they're setting up
+a territory for mating.
+
+337
+00:18:37,450 --> 00:18:41,490
+Song will also help attract
+females, attract mates.
+
+338
+00:18:41,490 --> 00:18:46,290
+And it will also help compete
+against other males for access
+
+339
+00:18:46,290 --> 00:18:47,690
+to those females.
+
+340
+00:18:47,690 --> 00:18:50,290
+So it's really
+important that a male
+
+341
+00:18:50,290 --> 00:18:55,390
+can sing real well so he can
+be successful for reproduction.
+
+342
+00:18:58,090 --> 00:19:01,670
+OK, let's take a look at some
+sonograms of this species.
+
+343
+00:19:01,670 --> 00:19:04,970
+It's a species called
+the Bewick's wren.
+
+344
+00:19:04,970 --> 00:19:07,470
+I actually do have some
+recordings of these guys.
+
+345
+00:19:07,470 --> 00:19:11,730
+But they've taken out
+our DVD and CD players
+
+346
+00:19:11,730 --> 00:19:13,230
+in these lecterns.
+
+347
+00:19:13,230 --> 00:19:17,690
+So let's just take a look
+at the sonogram instead.
+
+348
+00:19:17,690 --> 00:19:19,418
+OK, so we've seen
+a sonogram before.
+
+349
+00:19:19,418 --> 00:19:21,710
+Let me just remind you how
+to read one of these things.
+
+350
+00:19:26,410 --> 00:19:27,830
+Let me start with this one.
+
+351
+00:19:30,770 --> 00:19:33,410
+OK, so remember this
+is a picture of sound.
+
+352
+00:19:33,410 --> 00:19:35,370
+Time is on the
+x-axis in seconds.
+
+353
+00:19:35,370 --> 00:19:38,610
+Frequency in kilohertz
+is on the y-axis.
+
+354
+00:19:38,610 --> 00:19:42,230
+So this is a particular
+adult male Bewick's wren.
+
+355
+00:19:42,230 --> 00:19:43,730
+And so we can
+picture-- he actually
+
+356
+00:19:43,730 --> 00:19:47,190
+has a number of
+different songs he sings.
+
+357
+00:19:49,890 --> 00:19:52,270
+And these are pictures
+of his different songs.
+
+358
+00:19:52,270 --> 00:19:54,930
+So this just lets us visualize
+the individual note types
+
+359
+00:19:54,930 --> 00:19:55,830
+that he uses.
+
+360
+00:19:55,830 --> 00:19:57,970
+So here's a kind of
+a trill-like note.
+
+361
+00:19:57,970 --> 00:20:01,450
+This here's a series of notes,
+all different types and shapes
+
+362
+00:20:01,450 --> 00:20:03,770
+of notes.
+
+363
+00:20:03,770 --> 00:20:08,690
+These four lines are examples
+of four different songs
+
+364
+00:20:08,690 --> 00:20:11,090
+that this male sings.
+
+365
+00:20:11,090 --> 00:20:13,610
+So notice that, again,
+the individual note types
+
+366
+00:20:13,610 --> 00:20:14,470
+are very distinct.
+
+367
+00:20:14,470 --> 00:20:15,830
+You can tell them apart.
+
+368
+00:20:15,830 --> 00:20:19,410
+They sound a certain way if
+you listen to the recording.
+
+369
+00:20:19,410 --> 00:20:22,690
+And he's going to have basically
+a form of grammar, meaning
+
+370
+00:20:22,690 --> 00:20:24,290
+in his species,
+there's going to be
+
+371
+00:20:24,290 --> 00:20:26,910
+some rules about what notes
+you sing first or second
+
+372
+00:20:26,910 --> 00:20:29,570
+or how you combine
+notes together.
+
+373
+00:20:29,570 --> 00:20:32,410
+So what I want to
+look at is compare
+
+374
+00:20:32,410 --> 00:20:34,650
+this guy who is a fully
+adult male who's a breeding
+
+375
+00:20:34,650 --> 00:20:36,430
+male to a juvenile male.
+
+376
+00:20:36,430 --> 00:20:37,730
+So he's a youngster.
+
+377
+00:20:37,730 --> 00:20:39,910
+And he's just starting
+to learn how to sing.
+
+378
+00:20:42,570 --> 00:20:48,090
+So, for instance, here's
+one of the juveniles songs.
+
+379
+00:20:48,090 --> 00:20:51,530
+What I want you to notice is
+that there are note types that
+
+380
+00:20:51,530 --> 00:20:53,630
+are similar to the adult males.
+
+381
+00:20:53,630 --> 00:20:57,570
+Let me just turn the
+lights down a little bit.
+
+382
+00:20:57,570 --> 00:21:01,950
+So these notes are quite
+similar to the adult notes.
+
+383
+00:21:01,950 --> 00:21:04,590
+But you can see they're
+kind of not fully formed.
+
+384
+00:21:04,590 --> 00:21:06,590
+They're not quite perfect yet.
+
+385
+00:21:06,590 --> 00:21:11,315
+So that's, again, a similar idea
+to something like a phoneme.
+
+386
+00:21:11,315 --> 00:21:12,690
+The other thing
+you should notice
+
+387
+00:21:12,690 --> 00:21:17,530
+is that some of his other
+calls are like this one, OK?
+
+388
+00:21:17,530 --> 00:21:20,070
+This is probably going
+to turn into this.
+
+389
+00:21:20,070 --> 00:21:22,630
+But notice how
+much messier it is.
+
+390
+00:21:22,630 --> 00:21:23,630
+It's a lot noisier.
+
+391
+00:21:23,630 --> 00:21:25,050
+It has a lot of feedback.
+
+392
+00:21:25,050 --> 00:21:29,160
+By the time the male becomes an
+adult and perfects his system,
+
+393
+00:21:29,160 --> 00:21:31,660
+it's a lot cleaner, OK?
+
+394
+00:21:31,660 --> 00:21:36,977
+So a lot of these calls, again,
+he's making very similar notes,
+
+395
+00:21:36,977 --> 00:21:39,060
+but you can see there's
+lots of noise and feedback
+
+396
+00:21:39,060 --> 00:21:41,780
+and buzz in them.
+
+397
+00:21:41,780 --> 00:21:46,323
+And then finally, again, if
+you look at the order of notes
+
+398
+00:21:46,323 --> 00:21:47,740
+or you know Bewick's
+wrens and you
+
+399
+00:21:47,740 --> 00:21:50,900
+know what order the
+notes typically come in,
+
+400
+00:21:50,900 --> 00:21:53,540
+this mail is mixing
+and matching in terms
+
+401
+00:21:53,540 --> 00:21:56,740
+of which notes he uses when,
+whereas this is going to be
+
+402
+00:21:56,740 --> 00:21:59,260
+more solidified with the adult.
+
+403
+00:21:59,260 --> 00:22:02,420
+So that gives us some
+evidence that maybe something
+
+404
+00:22:02,420 --> 00:22:06,060
+like a songbird, because
+it's so important for a male
+
+405
+00:22:06,060 --> 00:22:08,760
+to get really good at
+singing for later life,
+
+406
+00:22:08,760 --> 00:22:12,100
+that that might really
+be similar to what humans
+
+407
+00:22:12,100 --> 00:22:13,860
+are doing when they're
+practicing language
+
+408
+00:22:13,860 --> 00:22:15,080
+at a really young age.
+
+409
+00:22:19,260 --> 00:22:21,120
+Any questions so far?
+
+410
+00:22:25,980 --> 00:22:28,460
+OK, so here's a really
+important concept
+
+411
+00:22:28,460 --> 00:22:30,740
+about language development,
+especially when we're
+
+412
+00:22:30,740 --> 00:22:35,678
+looking at young children, is
+that we know that humans have--
+
+413
+00:22:35,678 --> 00:22:36,720
+whoops, sorry about that.
+
+414
+00:22:36,720 --> 00:22:41,420
+I always forget to change
+the screen back over.
+
+415
+00:22:41,420 --> 00:22:42,740
+Apologize.
+
+416
+00:22:42,740 --> 00:22:43,760
+Turn this off.
+
+417
+00:22:47,300 --> 00:22:50,820
+Meaning we know that humans
+have a sensitive period
+
+418
+00:22:50,820 --> 00:22:54,060
+for learning language.
+
+419
+00:22:54,060 --> 00:22:56,160
+What does that mean?
+
+420
+00:22:56,160 --> 00:22:59,400
+And that means that somewhere
+between seven months in utero,
+
+421
+00:22:59,400 --> 00:23:03,020
+meaning when you're
+about two months--
+
+422
+00:23:03,020 --> 00:23:07,260
+gestation is about nine months
+long, typically, in a human.
+
+423
+00:23:07,260 --> 00:23:09,740
+So about two months
+before you're born,
+
+424
+00:23:09,740 --> 00:23:11,820
+that's when it starts.
+
+425
+00:23:11,820 --> 00:23:14,240
+And then it runs to,
+again, estimates vary,
+
+426
+00:23:14,240 --> 00:23:17,060
+but maybe until you're
+about six years old.
+
+427
+00:23:17,060 --> 00:23:18,600
+What does this mean?
+
+428
+00:23:18,600 --> 00:23:21,140
+It means during that
+time, it is essential
+
+429
+00:23:21,140 --> 00:23:25,620
+that you have
+exposure to language.
+
+430
+00:23:25,620 --> 00:23:28,060
+So you need critical
+or sensitive--
+
+431
+00:23:28,060 --> 00:23:32,060
+it's a sensitive period for
+critical exposure to language.
+
+432
+00:23:32,060 --> 00:23:34,020
+And that's going to make
+it much, much easier
+
+433
+00:23:34,020 --> 00:23:37,180
+for you to pick language up.
+
+434
+00:23:37,180 --> 00:23:40,540
+We know that when you're
+looking at language learning
+
+435
+00:23:40,540 --> 00:23:42,652
+in young kids, sometimes
+it's hard for us
+
+436
+00:23:42,652 --> 00:23:44,860
+to remember what it was like
+for ourselves because we
+
+437
+00:23:44,860 --> 00:23:46,940
+were real little then.
+
+438
+00:23:46,940 --> 00:23:49,080
+But kids, when they're in
+their sensitive period,
+
+439
+00:23:49,080 --> 00:23:50,440
+they just pick language up.
+
+440
+00:23:50,440 --> 00:23:53,260
+It's like almost effortless.
+
+441
+00:23:53,260 --> 00:23:54,560
+It just happens.
+
+442
+00:23:57,220 --> 00:23:58,848
+And they don't have
+to go to school
+
+443
+00:23:58,848 --> 00:24:00,140
+to learn their native language.
+
+444
+00:24:00,140 --> 00:24:04,740
+They just pick it
+up very naturally.
+
+445
+00:24:04,740 --> 00:24:07,940
+OK, here's another
+interesting question.
+
+446
+00:24:07,940 --> 00:24:10,620
+So I'll throw this in
+because this really
+
+447
+00:24:10,620 --> 00:24:13,100
+shows the value of you guys
+asking questions, which
+
+448
+00:24:13,100 --> 00:24:16,100
+is I think the first
+time I presented
+
+449
+00:24:16,100 --> 00:24:18,940
+this information in class, we
+were looking at this timeline.
+
+450
+00:24:18,940 --> 00:24:21,360
+And a student asked a
+really good question, says,
+
+451
+00:24:21,360 --> 00:24:23,180
+OK, well, if that
+sensitive period
+
+452
+00:24:23,180 --> 00:24:26,100
+starts before you're
+born, how do we know that?
+
+453
+00:24:26,100 --> 00:24:28,100
+Because again, you can't
+measure-- how do you
+
+454
+00:24:28,100 --> 00:24:29,940
+measure something in a fetus?
+
+455
+00:24:29,940 --> 00:24:31,960
+That was a super good question.
+
+456
+00:24:31,960 --> 00:24:35,180
+So I looked up some
+studies to find out
+
+457
+00:24:35,180 --> 00:24:36,800
+how researchers know that.
+
+458
+00:24:36,800 --> 00:24:39,780
+So here's an example of
+one of those studies.
+
+459
+00:24:39,780 --> 00:24:45,193
+We actually know just
+some backstory here.
+
+460
+00:24:45,193 --> 00:24:46,860
+How do we know that
+the sensitive period
+
+461
+00:24:46,860 --> 00:24:49,100
+begins before you're born?
+
+462
+00:24:49,100 --> 00:24:51,300
+We know that fetuses can hear.
+
+463
+00:24:51,300 --> 00:24:53,693
+Their hearing system is
+functional by about 30 weeks,
+
+464
+00:24:53,693 --> 00:24:55,860
+weeks of gestational age,
+again, knowing that you're
+
+465
+00:24:55,860 --> 00:24:58,420
+going to go to about 40 weeks.
+
+466
+00:24:58,420 --> 00:25:02,020
+So you can hear things
+outside your mother's body.
+
+467
+00:25:02,020 --> 00:25:04,260
+So we're going to look
+briefly at a study
+
+468
+00:25:04,260 --> 00:25:07,523
+by Moon et al that
+looked at testing.
+
+469
+00:25:07,523 --> 00:25:09,940
+They're not going to test
+fetuses because you can't really
+
+470
+00:25:09,940 --> 00:25:10,560
+do that.
+
+471
+00:25:10,560 --> 00:25:12,980
+But they're going to look at
+newborn babies, the closest
+
+472
+00:25:12,980 --> 00:25:15,540
+possible to fetuses.
+
+473
+00:25:15,540 --> 00:25:17,040
+And this is a pretty
+amazing study,
+
+474
+00:25:17,040 --> 00:25:18,580
+just because they're
+going to catch
+
+475
+00:25:18,580 --> 00:25:24,410
+kids who are only 30 hours old,
+so they're only a day plus old.
+
+476
+00:25:24,410 --> 00:25:29,045
+That's about as early as you can
+do any testing for a human, OK?
+
+477
+00:25:29,045 --> 00:25:30,670
+They're going to have
+the parents bring
+
+478
+00:25:30,670 --> 00:25:32,558
+their babies into the lab.
+
+479
+00:25:32,558 --> 00:25:34,350
+And they're going to
+have the babies listen
+
+480
+00:25:34,350 --> 00:25:38,190
+to vowel sounds of language.
+
+481
+00:25:38,190 --> 00:25:41,070
+The participants, the
+babies in the study
+
+482
+00:25:41,070 --> 00:25:43,510
+are coming from two
+different countries.
+
+483
+00:25:43,510 --> 00:25:46,990
+There are kids from
+the United States,
+
+484
+00:25:46,990 --> 00:25:50,830
+and there are kids from Sweden.
+
+485
+00:25:50,830 --> 00:25:53,890
+And so when they
+present vowel sounds,
+
+486
+00:25:53,890 --> 00:25:59,110
+they're going to present
+to the babies vowel sounds
+
+487
+00:25:59,110 --> 00:26:02,950
+from those two different
+languages, meaning for the US,
+
+488
+00:26:02,950 --> 00:26:04,790
+it's going to be English.
+
+489
+00:26:04,790 --> 00:26:07,370
+Even though there's lots of
+languages spoken in the US,
+
+490
+00:26:07,370 --> 00:26:11,750
+they're going to use English
+for the American kids
+
+491
+00:26:11,750 --> 00:26:13,390
+being their native
+language and then
+
+492
+00:26:13,390 --> 00:26:15,830
+Swedish for the Swedish kids.
+
+493
+00:26:15,830 --> 00:26:19,030
+OK, so if I'm an
+American baby, I'm
+
+494
+00:26:19,030 --> 00:26:21,188
+going to listen to
+vowel sounds in English,
+
+495
+00:26:21,188 --> 00:26:23,230
+and then I'm also going
+to listen to vowel sounds
+
+496
+00:26:23,230 --> 00:26:25,640
+in Swedish, which are
+going to be foreign to me.
+
+497
+00:26:25,640 --> 00:26:26,890
+I've never heard those before.
+
+498
+00:26:26,890 --> 00:26:30,290
+But I would have heard
+English sounds, OK?
+
+499
+00:26:30,290 --> 00:26:32,490
+Of course, if you're
+talking about American kids,
+
+500
+00:26:32,490 --> 00:26:35,230
+they're going to choose kids
+whose native language is English
+
+501
+00:26:35,230 --> 00:26:36,750
+for this particular study.
+
+502
+00:26:36,750 --> 00:26:38,730
+And then the reverse
+will be true.
+
+503
+00:26:38,730 --> 00:26:42,818
+So Swedish kids will hear
+English vowel sounds.
+
+504
+00:26:42,818 --> 00:26:44,610
+That is going to be
+their foreign language.
+
+505
+00:26:44,610 --> 00:26:48,150
+And then Swedish vowel sounds,
+that is their native language.
+
+506
+00:26:48,150 --> 00:26:50,470
+So each group gets both types.
+
+507
+00:26:50,470 --> 00:26:51,370
+Yeah.
+
+508
+00:26:51,370 --> 00:26:56,070
+STUDENT: I was going to ask,
+in the video of the two babies,
+
+509
+00:26:56,070 --> 00:27:01,060
+[INAUDIBLE] like
+intonation for question--
+
+510
+00:27:01,060 --> 00:27:02,310
+INSTRUCTOR: Yeah, it's-- yeah.
+
+511
+00:27:02,310 --> 00:27:06,445
+STUDENT: --how do we start
+learning what like intonation--
+
+512
+00:27:06,445 --> 00:27:07,570
+INSTRUCTOR: Oh, intonation.
+
+513
+00:27:07,570 --> 00:27:08,450
+That's a really good question.
+
+514
+00:27:08,450 --> 00:27:09,410
+I don't know the answer to that.
+
+515
+00:27:09,410 --> 00:27:10,450
+I'll have to find out.
+
+516
+00:27:10,450 --> 00:27:13,830
+And again, the babies in
+the video are, I think,
+
+517
+00:27:13,830 --> 00:27:15,950
+a special case
+because they're twins.
+
+518
+00:27:15,950 --> 00:27:17,378
+And again, we know
+that twins have
+
+519
+00:27:17,378 --> 00:27:19,670
+all sorts of really amazing
+connections with each other
+
+520
+00:27:19,670 --> 00:27:22,630
+that we don't even really
+totally understand yet
+
+521
+00:27:22,630 --> 00:27:24,570
+because it does look
+like in that case,
+
+522
+00:27:24,570 --> 00:27:27,430
+even though, of course,
+they're not really speaking,
+
+523
+00:27:27,430 --> 00:27:29,650
+they're not using words
+or grammar or anything,
+
+524
+00:27:29,650 --> 00:27:32,710
+they just really seem to know
+what they're talking about.
+
+525
+00:27:32,710 --> 00:27:36,470
+And they are using some
+intonation and lots of gestures
+
+526
+00:27:36,470 --> 00:27:37,035
+too.
+
+527
+00:27:37,035 --> 00:27:38,410
+So I'll have to
+find out for you.
+
+528
+00:27:38,410 --> 00:27:40,430
+That's a really good question.
+
+529
+00:27:40,430 --> 00:27:41,850
+OK, back to this one.
+
+530
+00:27:41,850 --> 00:27:46,310
+So it makes sense what the setup
+is, American kids, Swedish kids,
+
+531
+00:27:46,310 --> 00:27:48,450
+you get vowel sounds in
+your own native language,
+
+532
+00:27:48,450 --> 00:27:50,550
+and then you get vowel
+sounds in the new language
+
+533
+00:27:50,550 --> 00:27:53,110
+that you've never heard before.
+
+534
+00:27:53,110 --> 00:27:53,990
+Got it?
+
+535
+00:27:53,990 --> 00:27:58,230
+OK, so here's a
+question we dealt
+
+536
+00:27:58,230 --> 00:27:59,730
+with early in the semester.
+
+537
+00:27:59,730 --> 00:28:01,370
+You've got 30-hour old babies.
+
+538
+00:28:01,370 --> 00:28:04,910
+How the heck are you going
+to test what they understand?
+
+539
+00:28:04,910 --> 00:28:07,730
+I mean, they barely
+have been born yet.
+
+540
+00:28:07,730 --> 00:28:10,650
+What kind of measurement
+do we use, OK?
+
+541
+00:28:10,650 --> 00:28:12,330
+So here's the
+dependent variable.
+
+542
+00:28:12,330 --> 00:28:16,187
+They're going to hook up
+these kids to a machine that--
+
+543
+00:28:16,187 --> 00:28:17,770
+they're going to
+give them a pacifier.
+
+544
+00:28:17,770 --> 00:28:21,430
+And then the pacifier is going
+to be hooked up to a measurement
+
+545
+00:28:21,430 --> 00:28:26,310
+device so you can measure
+sucking duration on the pacifier
+
+546
+00:28:26,310 --> 00:28:29,910
+since you can measure that in
+a newborn infant but not a lot
+
+547
+00:28:29,910 --> 00:28:30,490
+else.
+
+548
+00:28:36,910 --> 00:28:41,110
+What they found was
+that the children,
+
+549
+00:28:41,110 --> 00:28:44,510
+both the Swedish babies
+and the American babies,
+
+550
+00:28:44,510 --> 00:28:47,350
+sucked for significantly longer
+durations when they heard
+
+551
+00:28:47,350 --> 00:28:50,670
+the unfamiliar vowel sounds,
+so the ones that would qualify
+
+552
+00:28:50,670 --> 00:28:52,170
+as their foreign language.
+
+553
+00:28:52,170 --> 00:28:54,070
+So the Americans, when
+they heard Swedish,
+
+554
+00:28:54,070 --> 00:28:55,610
+sucked for longer durations.
+
+555
+00:28:55,610 --> 00:28:57,870
+The Swedish kids
+who heard English
+
+556
+00:28:57,870 --> 00:28:59,530
+sucked for longer durations.
+
+557
+00:28:59,530 --> 00:29:06,190
+OK, the important result
+here is not which condition,
+
+558
+00:29:06,190 --> 00:29:09,710
+which language they
+sucked longer for, OK?
+
+559
+00:29:09,710 --> 00:29:11,350
+That doesn't really matter.
+
+560
+00:29:11,350 --> 00:29:13,830
+What matters is that the
+kids were discriminating
+
+561
+00:29:13,830 --> 00:29:16,920
+between the two
+sets of sounds, OK?
+
+562
+00:29:16,920 --> 00:29:20,680
+So they were shorter duration
+for sucking in one condition
+
+563
+00:29:20,680 --> 00:29:22,960
+and longer duration for
+sucking in the other.
+
+564
+00:29:22,960 --> 00:29:26,080
+And it was the same pattern
+for both sets of kids.
+
+565
+00:29:26,080 --> 00:29:27,720
+So that at least
+tells us we don't
+
+566
+00:29:27,720 --> 00:29:29,420
+know what's going
+on in their heads,
+
+567
+00:29:29,420 --> 00:29:33,000
+but we know that they can tell
+those two different language
+
+568
+00:29:33,000 --> 00:29:34,800
+sets apart.
+
+569
+00:29:34,800 --> 00:29:38,160
+And that must mean
+something about I'm
+
+570
+00:29:38,160 --> 00:29:42,440
+familiar with one of them and
+not familiar with the other one.
+
+571
+00:29:42,440 --> 00:29:44,320
+OK, I must have
+heard one of them
+
+572
+00:29:44,320 --> 00:29:46,760
+before because it's
+different than the one I
+
+573
+00:29:46,760 --> 00:29:48,160
+haven't heard before.
+
+574
+00:29:48,160 --> 00:29:49,700
+OK, does that make sense?
+
+575
+00:29:49,700 --> 00:29:51,700
+OK, so that's a pretty
+neat study because again,
+
+576
+00:29:51,700 --> 00:29:54,188
+not many studies that are
+going to use 30-hour old babies
+
+577
+00:29:54,188 --> 00:29:55,980
+to find out what's
+going on in their heads.
+
+578
+00:29:59,320 --> 00:30:02,580
+OK, so here's another
+super interesting question,
+
+579
+00:30:02,580 --> 00:30:04,860
+lots of super interesting
+questions with language,
+
+580
+00:30:04,860 --> 00:30:08,560
+which is what
+happens if you don't
+
+581
+00:30:08,560 --> 00:30:10,280
+get critical
+exposure to language
+
+582
+00:30:10,280 --> 00:30:12,680
+during your
+sensitive period, OK?
+
+583
+00:30:12,680 --> 00:30:16,080
+Thankfully, this is a
+very rare phenomenon
+
+584
+00:30:16,080 --> 00:30:18,440
+because we know that
+missing that exposure
+
+585
+00:30:18,440 --> 00:30:20,880
+is actually quite devastating.
+
+586
+00:30:20,880 --> 00:30:23,640
+But we want to look
+at area of study
+
+587
+00:30:23,640 --> 00:30:26,680
+with a real rare
+situation, which
+
+588
+00:30:26,680 --> 00:30:29,160
+are looking at kids
+who have been dubbed
+
+589
+00:30:29,160 --> 00:30:33,320
+feral children, semi-wild, OK?
+
+590
+00:30:33,320 --> 00:30:36,400
+I'm going to show you a
+video clip in a moment.
+
+591
+00:30:36,400 --> 00:30:39,360
+And this is going to feature
+two different so-called feral
+
+592
+00:30:39,360 --> 00:30:40,260
+children.
+
+593
+00:30:40,260 --> 00:30:45,200
+One of the girls is named
+Genie, and the other girl
+
+594
+00:30:45,200 --> 00:30:46,720
+is named Oxana.
+
+595
+00:30:46,720 --> 00:30:49,480
+Just super briefly,
+they'll talk a little bit
+
+596
+00:30:49,480 --> 00:30:52,640
+about these girls in a second.
+
+597
+00:30:52,640 --> 00:30:55,940
+Genie was actually
+discovered in 1970.
+
+598
+00:30:55,940 --> 00:31:00,880
+And again, she wasn't in some
+rural area or some developing
+
+599
+00:31:00,880 --> 00:31:01,380
+country.
+
+600
+00:31:01,380 --> 00:31:03,760
+She was in Los Angeles.
+
+601
+00:31:03,760 --> 00:31:07,860
+And they found that she had
+been living in her house.
+
+602
+00:31:07,860 --> 00:31:11,160
+She had a real abusive father
+who was also mentally ill.
+
+603
+00:31:11,160 --> 00:31:14,440
+Her father had
+basically prevented her
+
+604
+00:31:14,440 --> 00:31:18,200
+from having any social
+contact with anybody until--
+
+605
+00:31:18,200 --> 00:31:21,000
+and they found her
+when she was 13.
+
+606
+00:31:21,000 --> 00:31:25,360
+So she had been living her whole
+life living inside her bedroom
+
+607
+00:31:25,360 --> 00:31:26,080
+with--
+
+608
+00:31:26,080 --> 00:31:28,680
+basically the only person
+she had social contact with
+
+609
+00:31:28,680 --> 00:31:30,400
+was her dad.
+
+610
+00:31:30,400 --> 00:31:31,615
+And that was basically it.
+
+611
+00:31:31,615 --> 00:31:32,740
+She had a mom in the house.
+
+612
+00:31:32,740 --> 00:31:34,032
+She had a brother in the house.
+
+613
+00:31:34,032 --> 00:31:36,840
+They weren't allowed
+to see her either.
+
+614
+00:31:36,840 --> 00:31:39,800
+It was incredibly not only
+neglectful but abusive.
+
+615
+00:31:39,800 --> 00:31:44,480
+During the day, she was kept
+chained to her bed or chained
+
+616
+00:31:44,480 --> 00:31:46,320
+to a potty chair.
+
+617
+00:31:46,320 --> 00:31:48,000
+At night, she was
+chained to her bed.
+
+618
+00:31:48,000 --> 00:31:51,000
+And she lived that
+until she was 13.
+
+619
+00:31:51,000 --> 00:31:53,620
+So she basically obviously
+had lots of social deficits,
+
+620
+00:31:53,620 --> 00:31:57,400
+but she basically had
+zero exposure to language
+
+621
+00:31:57,400 --> 00:31:59,140
+from anybody but her dad.
+
+622
+00:31:59,140 --> 00:32:01,560
+So it was a real extreme case.
+
+623
+00:32:01,560 --> 00:32:03,880
+Oxana is the girl on the right.
+
+624
+00:32:03,880 --> 00:32:06,360
+She's from the Ukraine.
+
+625
+00:32:06,360 --> 00:32:10,800
+And she had a similarly really
+devastatingly sad story.
+
+626
+00:32:10,800 --> 00:32:14,920
+Her parents were
+chronic alcoholics.
+
+627
+00:32:14,920 --> 00:32:17,400
+She was about three, I
+believe, and they were kind of
+
+628
+00:32:17,400 --> 00:32:18,140
+on a bender.
+
+629
+00:32:18,140 --> 00:32:19,580
+One night she was outside.
+
+630
+00:32:19,580 --> 00:32:20,220
+It was cold.
+
+631
+00:32:20,220 --> 00:32:21,180
+It was winter.
+
+632
+00:32:21,180 --> 00:32:23,640
+She was out in the
+outside in their backyard.
+
+633
+00:32:23,640 --> 00:32:27,120
+And they forgot to bring her in.
+
+634
+00:32:27,120 --> 00:32:31,640
+She lived out in the yard
+with basically the farm dogs
+
+635
+00:32:31,640 --> 00:32:32,460
+that they had.
+
+636
+00:32:32,460 --> 00:32:33,835
+They had dogs that
+lived outside.
+
+637
+00:32:33,835 --> 00:32:36,820
+And they had a little
+shed to live in.
+
+638
+00:32:36,820 --> 00:32:40,780
+She lived with the
+dogs for six years.
+
+639
+00:32:40,780 --> 00:32:43,322
+They never got her
+back in the house.
+
+640
+00:32:43,322 --> 00:32:45,280
+And they found her when
+she was about, I think,
+
+641
+00:32:45,280 --> 00:32:46,560
+eight or something.
+
+642
+00:32:46,560 --> 00:32:48,520
+So she also pretty
+much missed out
+
+643
+00:32:48,520 --> 00:32:51,600
+on any social interaction,
+language contact
+
+644
+00:32:51,600 --> 00:32:52,720
+with other people.
+
+645
+00:32:52,720 --> 00:32:55,260
+So let's take a little bit
+of a look at this video clip.
+
+646
+00:32:55,260 --> 00:32:57,218
+I won't play the whole
+thing because it's long,
+
+647
+00:32:57,218 --> 00:33:01,053
+but let's get the idea
+for what's going on here.
+
+648
+00:33:01,053 --> 00:33:01,720
+[VIDEO PLAYBACK]
+
+649
+00:33:01,720 --> 00:33:04,080
+- Right now, a lot of
+people want your vote.
+
+650
+00:33:04,080 --> 00:33:06,680
+Me, I want your questions.
+
+651
+00:33:06,680 --> 00:33:08,630
+With the--
+
+652
+00:33:08,630 --> 00:33:12,670
+- It's an extraordinary story,
+a little girl, neglected,
+
+653
+00:33:12,670 --> 00:33:16,270
+rejected, abandoned by
+her parents for comfort.
+
+654
+00:33:16,270 --> 00:33:19,850
+She snuggles up in the
+farmyard kennels with the dogs.
+
+655
+00:33:19,850 --> 00:33:21,470
+That becomes her home.
+
+656
+00:33:21,470 --> 00:33:24,570
+They become her family
+for the next six years.
+
+657
+00:33:24,570 --> 00:33:28,650
+They protect her, feed
+her, maybe even love her.
+
+658
+00:33:28,650 --> 00:33:31,850
+And in return, she
+begins to act like them.
+
+659
+00:33:31,850 --> 00:33:35,750
+It's a remarkable case, one that
+startled the world of science,
+
+660
+00:33:35,750 --> 00:33:37,770
+especially when the
+doctors tried to teach
+
+661
+00:33:37,770 --> 00:33:39,690
+her to be a normal child.
+
+662
+00:33:39,690 --> 00:33:41,770
+In fact, the film
+you're about to see
+
+663
+00:33:41,770 --> 00:33:45,330
+reignites the whole nature
+versus nurture debate.
+
+664
+00:33:45,330 --> 00:33:47,130
+And it could make
+you think twice
+
+665
+00:33:47,130 --> 00:33:49,270
+about the way we
+bring up our kids.
+
+666
+00:33:56,370 --> 00:34:00,350
+At first, this looks like
+some kind of strange hoax,
+
+667
+00:34:00,350 --> 00:34:04,810
+Ukrainian girl, Oxana Malaya,
+running, jumping, eating
+
+668
+00:34:04,810 --> 00:34:09,650
+and barking just like a dog.
+
+669
+00:34:09,650 --> 00:34:11,290
+But this is no fraud.
+
+670
+00:34:11,290 --> 00:34:15,210
+Oxana's behavior is the result
+of the most cruel childhood
+
+671
+00:34:15,210 --> 00:34:18,750
+neglect, neglect that
+began when she was three.
+
+672
+00:34:21,350 --> 00:34:23,570
+- Mom had too many kids.
+
+673
+00:34:23,570 --> 00:34:25,290
+We didn't have enough beds.
+
+674
+00:34:25,290 --> 00:34:30,050
+So I crawled to the dog and
+started living with her.
+
+675
+00:34:30,050 --> 00:34:32,690
+- Her parents were alcoholics.
+
+676
+00:34:32,690 --> 00:34:35,050
+And one night,
+too drunk to care,
+
+677
+00:34:35,050 --> 00:34:38,929
+they left their infant
+daughter outside in the cold.
+
+678
+00:34:38,929 --> 00:34:42,929
+Looking for warmth, Oxana
+crawled into the farm kennel.
+
+679
+00:34:42,929 --> 00:34:48,380
+Curling up with the mongrel
+dogs probably saved her life.
+
+680
+00:34:48,380 --> 00:34:50,250
+- I would talk to them.
+
+681
+00:34:50,250 --> 00:34:54,130
+They would bark, and
+I would repeat it.
+
+682
+00:34:54,130 --> 00:34:57,820
+That was our way
+of communication.
+
+683
+00:34:57,820 --> 00:35:01,370
+- For the next six years, from
+the age of three to eight,
+
+684
+00:35:01,370 --> 00:35:06,050
+the kennel was Oxana's home,
+and the dogs her family.
+
+685
+00:35:06,050 --> 00:35:08,410
+She had very little
+human contact.
+
+686
+00:35:08,410 --> 00:35:10,530
+And when finally
+discovered, it was
+
+687
+00:35:10,530 --> 00:35:13,450
+obvious there'd been
+catastrophic consequences
+
+688
+00:35:13,450 --> 00:35:15,270
+for Oxana's development.
+
+689
+00:35:18,100 --> 00:35:22,770
+- She was more like a little
+dog than a human child.
+
+690
+00:35:22,770 --> 00:35:25,370
+She used to show her
+tongue when she saw water,
+
+691
+00:35:25,370 --> 00:35:29,436
+and she used to eat with her
+tongue and not her hands.
+
+692
+00:35:29,436 --> 00:35:34,330
+- Oxana is now 22 and lives
+in a special care home.
+
+693
+00:35:34,330 --> 00:35:36,710
+Remarkably, she
+is able to speak,
+
+694
+00:35:36,710 --> 00:35:39,050
+able to communicate
+some feelings,
+
+695
+00:35:39,050 --> 00:35:41,730
+and that's some progress.
+
+696
+00:35:41,730 --> 00:35:44,930
+- Well, I remember her when
+she was initially brought here.
+
+697
+00:35:44,930 --> 00:35:46,810
+She wasn't like a human being.
+
+698
+00:35:46,810 --> 00:35:48,810
+She was like a small animal.
+
+699
+00:35:48,810 --> 00:35:53,262
+About half a year later,
+she had completely changed.
+
+700
+00:35:53,262 --> 00:35:57,170
+- But certain situations
+still trigger deeply ingrained
+
+701
+00:35:57,170 --> 00:35:58,310
+responses.
+
+702
+00:35:58,310 --> 00:36:02,130
+- When I feel lonely, I
+find myself doing anything.
+
+703
+00:36:02,130 --> 00:36:04,250
+I crawl on all fours.
+
+704
+00:36:04,250 --> 00:36:06,410
+This is how lonely I am.
+
+705
+00:36:06,410 --> 00:36:10,170
+Because I have nobody, I
+spend my time with dogs.
+
+706
+00:36:10,170 --> 00:36:13,410
+I go for walks and do
+anything I want to.
+
+707
+00:36:13,410 --> 00:36:17,136
+Nobody notices that
+I crawl on all fours.
+
+708
+00:36:17,136 --> 00:36:19,490
+- When we're talking
+about how does
+
+709
+00:36:19,490 --> 00:36:21,610
+a child learn to live
+with dogs, there's
+
+710
+00:36:21,610 --> 00:36:25,010
+obviously no deal as such,
+but there's give and take.
+
+711
+00:36:25,010 --> 00:36:28,910
+So the dogs are giving up
+their love, their attention,
+
+712
+00:36:28,910 --> 00:36:31,730
+their acceptance, in a sense.
+
+713
+00:36:31,730 --> 00:36:34,650
+And what the child must
+give is that they've
+
+714
+00:36:34,650 --> 00:36:37,270
+got to learn to adapt
+to the dog situation.
+
+715
+00:36:37,270 --> 00:36:39,010
+And if that means
+eating raw meat
+
+716
+00:36:39,010 --> 00:36:40,990
+and scavenging a
+rubbish tip, that's
+
+717
+00:36:40,990 --> 00:36:43,490
+what they're going to have to
+learn to do because otherwise,
+
+718
+00:36:43,490 --> 00:36:46,302
+they're not going to survive.
+
+719
+00:36:46,302 --> 00:36:49,090
+- I'd like you to ask
+Oxana if this house is
+
+720
+00:36:49,090 --> 00:36:50,810
+a particular place she knows.
+
+721
+00:36:50,810 --> 00:36:54,730
+- Using drawings, child
+psychologist, Lynn Fry,
+
+722
+00:36:54,730 --> 00:36:57,610
+tries to determine what
+damage the years spent
+
+723
+00:36:57,610 --> 00:37:01,380
+with dogs have done to Oxana's
+intellectual and social
+
+724
+00:37:01,380 --> 00:37:03,220
+development.
+
+725
+00:37:03,220 --> 00:37:05,660
+A drawing of a person
+has always been
+
+726
+00:37:05,660 --> 00:37:10,138
+taken as quite a good judge
+of basic ability, if you like.
+
+727
+00:37:10,138 --> 00:37:12,180
+And her drawing was very
+similar to how you would
+
+728
+00:37:12,180 --> 00:37:14,780
+expect from a six-year-old.
+
+729
+00:37:14,780 --> 00:37:19,500
+Cognitive tests also show this
+22-year-old has the mental age
+
+730
+00:37:19,500 --> 00:37:21,460
+of a five or six-year-old.
+
+731
+00:37:21,460 --> 00:37:24,900
+And because Oxana missed
+out on so much human contact
+
+732
+00:37:24,900 --> 00:37:28,060
+during her early years, she
+also missed out on the chance
+
+733
+00:37:28,060 --> 00:37:30,940
+to learn basic human skills.
+
+734
+00:37:30,940 --> 00:37:35,300
+Psychologists believe she'll
+never be able to catch up.
+
+735
+00:37:35,300 --> 00:37:37,100
+- I don't think that
+she's ever going
+
+736
+00:37:37,100 --> 00:37:39,780
+to learn to read or do
+anything else there that's
+
+737
+00:37:39,780 --> 00:37:42,380
+going to be useful, not
+now, because I suspect
+
+738
+00:37:42,380 --> 00:37:46,800
+she was reluctant to learn
+that in the first place.
+
+739
+00:37:46,800 --> 00:37:49,580
+- Cases like Oxana
+Malaya provide
+
+740
+00:37:49,580 --> 00:37:52,820
+extraordinary opportunities
+for scientists, opportunities
+
+741
+00:37:52,820 --> 00:37:55,180
+that could never
+otherwise be replicated
+
+742
+00:37:55,180 --> 00:37:56,780
+because of their cruelty.
+
+743
+00:37:56,780 --> 00:38:00,340
+In this day and age,
+experimenting on newborn babies
+
+744
+00:38:00,340 --> 00:38:02,300
+is obviously a no-no.
+
+745
+00:38:02,300 --> 00:38:04,580
+So the so-called
+feral children are
+
+746
+00:38:04,580 --> 00:38:06,340
+like the forbidden experiment.
+
+747
+00:38:06,340 --> 00:38:09,160
+They give us an insight
+into the age-old debate,
+
+748
+00:38:09,160 --> 00:38:11,360
+nature versus nurture.
+
+749
+00:38:11,360 --> 00:38:13,780
+Are we a product of
+our genes or are we
+
+750
+00:38:13,780 --> 00:38:18,404
+a product of our experiences?
+
+751
+00:38:18,404 --> 00:38:21,900
+- Back in the 1930s, there
+weren't the same ethical
+
+752
+00:38:21,900 --> 00:38:23,580
+concerns about children.
+
+753
+00:38:23,580 --> 00:38:26,300
+And American scientist,
+Winthrop Kellogg,
+
+754
+00:38:26,300 --> 00:38:29,340
+used his own
+18-month-old son, Donald,
+
+755
+00:38:29,340 --> 00:38:32,620
+in an experiment
+with a chimpanzee.
+
+756
+00:38:32,620 --> 00:38:36,540
+The idea was that by spending
+lots of time together every day,
+
+757
+00:38:36,540 --> 00:38:39,820
+the chimpanzee would take on
+human characteristics learned
+
+758
+00:38:39,820 --> 00:38:41,140
+from the child.
+
+759
+00:38:41,140 --> 00:38:42,660
+And that happened.
+
+760
+00:38:42,660 --> 00:38:46,660
+But unexpectedly, the child
+also began barking and yelping
+
+761
+00:38:46,660 --> 00:38:49,020
+like the chimp, mimicking it.
+
+762
+00:38:49,020 --> 00:38:52,300
+By accident, Kellogg had
+shown the vulnerability
+
+763
+00:38:52,300 --> 00:38:55,980
+of early childhood, how
+infants adapt to changes
+
+764
+00:38:55,980 --> 00:38:57,900
+in their environment.
+
+765
+00:38:57,900 --> 00:38:59,900
+- The question
+that's always been
+
+766
+00:38:59,900 --> 00:39:03,140
+asked by people who have studied
+these children in the past
+
+767
+00:39:03,140 --> 00:39:06,020
+is about, what does it
+really mean to be human?
+
+768
+00:39:06,020 --> 00:39:08,060
+We look at the
+development of language.
+
+769
+00:39:08,060 --> 00:39:09,820
+What happens if you
+don't get language up
+
+770
+00:39:09,820 --> 00:39:11,240
+to a critical period?
+
+771
+00:39:11,240 --> 00:39:15,140
+And that critical period
+is, I think, now generally
+
+772
+00:39:15,140 --> 00:39:17,680
+accepted that if you haven't
+got language by about five,
+
+773
+00:39:17,680 --> 00:39:20,512
+you're not going to
+get language at all.
+
+774
+00:39:20,512 --> 00:39:24,140
+- Officials have taken custody
+of a 13-year-old girl that they
+
+775
+00:39:24,140 --> 00:39:27,580
+say was kept in such isolation
+by her parents that she never
+
+776
+00:39:27,580 --> 00:39:28,740
+even learned to talk.
+
+777
+00:39:28,740 --> 00:39:32,980
+- Perhaps most inexplicable
+of all these feral children is
+
+778
+00:39:32,980 --> 00:39:36,940
+Genie Wylie, found not in some
+poverty-stricken third world
+
+779
+00:39:36,940 --> 00:39:41,240
+country, but right in the heart
+of middle class Los Angeles.
+
+780
+00:39:41,240 --> 00:39:43,500
+- The girl still
+wore diapers and was
+
+781
+00:39:43,500 --> 00:39:45,120
+uttering infantile noises.
+
+782
+00:39:45,120 --> 00:39:47,900
+The social worker discovered
+the case two weeks ago.
+
+783
+00:39:47,900 --> 00:39:49,620
+But the authorities
+are hoping she still
+
+784
+00:39:49,620 --> 00:39:51,880
+may have a normal
+learning capacity.
+
+785
+00:39:51,880 --> 00:39:54,740
+- For the first 13
+years of her life,
+
+786
+00:39:54,740 --> 00:39:58,950
+Genie endured almost total
+sensory and social deprivation,
+
+787
+00:39:58,950 --> 00:40:01,110
+isolated in her bedroom.
+
+788
+00:40:01,110 --> 00:40:03,830
+By day, she was strapped
+onto a potty chair,
+
+789
+00:40:03,830 --> 00:40:07,550
+by night, chained to her bed.
+
+790
+00:40:07,550 --> 00:40:10,070
+Detective Frank Linley was
+one of the first people
+
+791
+00:40:10,070 --> 00:40:13,530
+to see her when she
+was discovered in 1970.
+
+792
+00:40:13,530 --> 00:40:17,430
+- The child obviously had
+been severely mistreated.
+
+793
+00:40:17,430 --> 00:40:19,510
+She was still in
+diapers, couldn't walk.
+
+794
+00:40:19,510 --> 00:40:22,630
+She had no verbal skills
+at all at that point.
+
+795
+00:40:22,630 --> 00:40:26,070
+- It was Genie's dominating
+and mentally unstable
+
+796
+00:40:26,070 --> 00:40:29,930
+father, Clark Wiley, who cut
+his daughter off from the world,
+
+797
+00:40:29,930 --> 00:40:33,470
+even from her own
+mother and brother.
+
+798
+00:40:33,470 --> 00:40:36,330
+Then a few tentative
+steps closer.
+
+799
+00:41:24,407 --> 00:41:24,990
+[END PLAYBACK]
+
+800
+00:41:24,990 --> 00:41:27,650
+INSTRUCTOR: Sorry, there
+was a bit that seems to--
+
+801
+00:41:27,650 --> 00:41:29,250
+I don't know why the
+video skipped it.
+
+802
+00:41:29,250 --> 00:41:31,577
+I'm going to go ahead
+and just stop it here
+
+803
+00:41:31,577 --> 00:41:33,910
+because I think we've got at
+least the picture of what's
+
+804
+00:41:33,910 --> 00:41:34,690
+going on.
+
+805
+00:41:42,270 --> 00:41:44,950
+So, of course, again,
+really extreme cases here
+
+806
+00:41:44,950 --> 00:41:47,030
+with Genie and with Oxana.
+
+807
+00:41:47,030 --> 00:41:50,450
+And thankfully, this situation
+doesn't happen very often.
+
+808
+00:41:50,450 --> 00:41:52,630
+It's very, very rare.
+
+809
+00:41:52,630 --> 00:41:57,350
+But what it tells us
+is, again, how important
+
+810
+00:41:57,350 --> 00:42:01,228
+that sensitive period is.
+
+811
+00:42:01,228 --> 00:42:01,770
+I don't know.
+
+812
+00:42:01,770 --> 00:42:05,150
+Again, the video kind of
+skipped out on something
+
+813
+00:42:05,150 --> 00:42:07,110
+that I was trying to show you.
+
+814
+00:42:07,110 --> 00:42:08,870
+With Oxana, you can
+see that, again, it's
+
+815
+00:42:08,870 --> 00:42:10,610
+like she has some
+language skills.
+
+816
+00:42:10,610 --> 00:42:12,175
+Again, you saw her
+on the videotape
+
+817
+00:42:12,175 --> 00:42:13,550
+talking, even
+though you couldn't
+
+818
+00:42:13,550 --> 00:42:14,592
+hear what she was saying.
+
+819
+00:42:14,592 --> 00:42:17,910
+And she was speaking
+in Ukrainian anyway.
+
+820
+00:42:17,910 --> 00:42:20,510
+But she has some
+language skills.
+
+821
+00:42:20,510 --> 00:42:22,070
+It's not that she
+doesn't have any.
+
+822
+00:42:22,070 --> 00:42:25,590
+But what she could have been
+in terms of the language skills
+
+823
+00:42:25,590 --> 00:42:27,150
+that she could
+have had if she had
+
+824
+00:42:27,150 --> 00:42:28,890
+had a normal
+developmental period,
+
+825
+00:42:28,890 --> 00:42:30,510
+they're never going to be there.
+
+826
+00:42:30,510 --> 00:42:34,510
+So there are some deficits
+that Oxana has that she's never
+
+827
+00:42:34,510 --> 00:42:36,310
+going to get back.
+
+828
+00:42:36,310 --> 00:42:38,873
+Again, sometimes therapists
+are hopeful and saying,
+
+829
+00:42:38,873 --> 00:42:40,290
+well, maybe we can
+teach her this,
+
+830
+00:42:40,290 --> 00:42:42,190
+or maybe with time,
+this can happen.
+
+831
+00:42:42,190 --> 00:42:44,690
+And we just know from
+the sensitive period,
+
+832
+00:42:44,690 --> 00:42:47,030
+it's like, if you missed
+out on that critical window,
+
+833
+00:42:47,030 --> 00:42:49,110
+you are not going to
+get certain skills.
+
+834
+00:42:49,110 --> 00:42:54,290
+So again, lots of things are
+damaged in Oxana's brain.
+
+835
+00:42:54,290 --> 00:42:55,770
+She's got social deficits.
+
+836
+00:42:55,770 --> 00:42:59,430
+She's got cognitive deficits.
+
+837
+00:42:59,430 --> 00:43:01,565
+But her language deficits,
+some of the things,
+
+838
+00:43:01,565 --> 00:43:03,190
+again, she's never
+going to figure out.
+
+839
+00:43:03,190 --> 00:43:07,150
+So she can speak, but there's
+some more detailed aspects
+
+840
+00:43:07,150 --> 00:43:08,950
+of language she can never do.
+
+841
+00:43:08,950 --> 00:43:12,270
+What I wanted to show you with
+the Genie piece is when she got
+
+842
+00:43:12,270 --> 00:43:15,790
+rescued and then she
+got into foster care
+
+843
+00:43:15,790 --> 00:43:18,470
+and she started working
+with a therapist,
+
+844
+00:43:18,470 --> 00:43:20,690
+Genie was actually
+hungry for language.
+
+845
+00:43:20,690 --> 00:43:22,570
+And she started learning
+vocabulary words.
+
+846
+00:43:22,570 --> 00:43:24,708
+And she kept-- she
+started talking.
+
+847
+00:43:24,708 --> 00:43:26,750
+And she started asking,
+what's the word for this?
+
+848
+00:43:26,750 --> 00:43:27,792
+What's the word for that?
+
+849
+00:43:27,792 --> 00:43:32,210
+I mean, everything was brand new
+to her, even though she was 13.
+
+850
+00:43:32,210 --> 00:43:35,010
+They interviewed her therapist
+on the videotape years later,
+
+851
+00:43:35,010 --> 00:43:38,790
+and she said she was
+just hungry to learn.
+
+852
+00:43:38,790 --> 00:43:41,830
+And she picked up all
+sorts of vocabulary.
+
+853
+00:43:41,830 --> 00:43:44,090
+She said, but what is language?
+
+854
+00:43:44,090 --> 00:43:45,170
+It's not vocabulary.
+
+855
+00:43:45,170 --> 00:43:45,930
+It's not words.
+
+856
+00:43:45,930 --> 00:43:46,650
+It's grammar.
+
+857
+00:43:46,650 --> 00:43:49,070
+It's using those
+words in a sentence.
+
+858
+00:43:49,070 --> 00:43:53,600
+And she said, what she couldn't
+pick up is grammar rules.
+
+859
+00:43:53,600 --> 00:43:56,360
+So she only got so far
+with her language learning
+
+860
+00:43:56,360 --> 00:43:58,460
+and then just couldn't get it.
+
+861
+00:43:58,460 --> 00:44:02,800
+And sadly, with Genie, she ended
+up stopping with the therapy
+
+862
+00:44:02,800 --> 00:44:05,940
+because her original
+family, not her dad,
+
+863
+00:44:05,940 --> 00:44:08,280
+but her mom actually tried to--
+
+864
+00:44:08,280 --> 00:44:10,160
+won custody of her back.
+
+865
+00:44:10,160 --> 00:44:13,200
+So she ended up going back to
+that same house she grew up
+
+866
+00:44:13,200 --> 00:44:15,880
+in with her mother
+and her brother.
+
+867
+00:44:15,880 --> 00:44:20,325
+And apparently she
+deteriorated again.
+
+868
+00:44:20,325 --> 00:44:22,700
+And I don't know if we know
+what's going on with her now.
+
+869
+00:44:22,700 --> 00:44:25,000
+She should still be around.
+
+870
+00:44:25,000 --> 00:44:27,700
+But again, there's only
+so much she could learn.
+
+871
+00:44:27,700 --> 00:44:29,863
+And because she missed
+that critical window,
+
+872
+00:44:29,863 --> 00:44:31,280
+there are some
+aspects of language
+
+873
+00:44:31,280 --> 00:44:35,000
+she's never going to
+be able to figure out.
+
+874
+00:44:35,000 --> 00:44:36,580
+Any questions about that?
+
+875
+00:44:41,860 --> 00:44:45,100
+So switching away from
+the feral children,
+
+876
+00:44:45,100 --> 00:44:49,640
+this is just looking at normal
+language development, OK?
+
+877
+00:44:49,640 --> 00:44:52,920
+We know that social interaction
+during language development when
+
+878
+00:44:52,920 --> 00:44:55,920
+you're young is really important
+to developing good language
+
+879
+00:44:55,920 --> 00:44:57,400
+skills.
+
+880
+00:44:57,400 --> 00:45:01,560
+So studies, for
+instance, have compared
+
+881
+00:45:01,560 --> 00:45:04,400
+people who interact with
+children with language.
+
+882
+00:45:04,400 --> 00:45:07,520
+Talking with the child,
+having a little conversation
+
+883
+00:45:07,520 --> 00:45:10,440
+actually seems to be better for
+language comprehension for them
+
+884
+00:45:10,440 --> 00:45:12,440
+than just reading to them.
+
+885
+00:45:12,440 --> 00:45:15,060
+So if a parent is doing
+a little reading session,
+
+886
+00:45:15,060 --> 00:45:17,560
+not just reading to them,
+but reading the book
+
+887
+00:45:17,560 --> 00:45:20,280
+and then having a little
+talk about what's in the book
+
+888
+00:45:20,280 --> 00:45:23,200
+would actually help that child.
+
+889
+00:45:23,200 --> 00:45:27,440
+They've compared children
+listening to language
+
+890
+00:45:27,440 --> 00:45:31,120
+from a live human speaker
+versus hearing it on TV
+
+891
+00:45:31,120 --> 00:45:33,520
+or hearing it on a computer.
+
+892
+00:45:33,520 --> 00:45:38,520
+They find better
+language development
+
+893
+00:45:38,520 --> 00:45:41,578
+when kids can hear a real live
+speaker versus the other two.
+
+894
+00:45:41,578 --> 00:45:42,620
+The other two aren't bad.
+
+895
+00:45:42,620 --> 00:45:45,240
+Again, we learn lots through
+the TV and the computer.
+
+896
+00:45:45,240 --> 00:45:48,320
+But a real speaker is best.
+
+897
+00:45:48,320 --> 00:45:53,520
+So that live social
+interaction is important.
+
+898
+00:45:53,520 --> 00:45:57,720
+The next thing we want to do is
+look at three different theories
+
+899
+00:45:57,720 --> 00:45:59,020
+of language development.
+
+900
+00:45:59,020 --> 00:46:02,680
+Again, we're going to be
+fairly brief with this.
+
+901
+00:46:02,680 --> 00:46:05,600
+But we want to compare
+these three approaches,
+
+902
+00:46:05,600 --> 00:46:10,200
+the behaviorist approach,
+the nativist approach,
+
+903
+00:46:10,200 --> 00:46:12,580
+and the interactionist approach.
+
+904
+00:46:17,590 --> 00:46:19,340
+So again, this is going
+to be theoretical.
+
+905
+00:46:19,340 --> 00:46:22,520
+How do we think about
+language development?
+
+906
+00:46:22,520 --> 00:46:24,620
+So here's one good hint.
+
+907
+00:46:24,620 --> 00:46:27,720
+This is I think maybe one of
+the first times we've come up
+
+908
+00:46:27,720 --> 00:46:32,000
+with this term of a behaviorist
+approach in terms of a theory.
+
+909
+00:46:32,000 --> 00:46:34,200
+Anytime you see the
+word behaviorist
+
+910
+00:46:34,200 --> 00:46:37,240
+like this, basically,
+that's always
+
+911
+00:46:37,240 --> 00:46:42,080
+going to be that person sees
+the world through learning.
+
+912
+00:46:42,080 --> 00:46:45,140
+So in this case, someone
+like B.F Skinner,
+
+913
+00:46:45,140 --> 00:46:47,500
+he was the father of
+operant conditioning.
+
+914
+00:46:47,500 --> 00:46:49,840
+He was the guy who came up
+with all those quadrants
+
+915
+00:46:49,840 --> 00:46:51,400
+of operant conditioning.
+
+916
+00:46:51,400 --> 00:46:54,180
+If you ask B.F Skinner what he
+thought of language development,
+
+917
+00:46:54,180 --> 00:46:56,340
+he would say it's
+all about learning.
+
+918
+00:46:56,340 --> 00:46:59,640
+Specifically, it's all
+about operant conditioning.
+
+919
+00:46:59,640 --> 00:47:01,280
+So, for instance, he
+might see language
+
+920
+00:47:01,280 --> 00:47:06,780
+learning as a parent gives
+a sample phrase or sentence,
+
+921
+00:47:06,780 --> 00:47:09,300
+and then the kid
+replies to that.
+
+922
+00:47:09,300 --> 00:47:11,160
+And then they get
+somehow rewarded
+
+923
+00:47:11,160 --> 00:47:15,000
+for responding correctly.
+
+924
+00:47:15,000 --> 00:47:17,680
+It's like all positive
+reinforcement type of situations
+
+925
+00:47:17,680 --> 00:47:22,160
+or other learning quadrants.
+
+926
+00:47:22,160 --> 00:47:25,780
+OK, behaviorists, again, if you
+look the history of psychology,
+
+927
+00:47:25,780 --> 00:47:30,880
+the behaviorist movement
+actually started in the early
+
+928
+00:47:30,880 --> 00:47:34,480
+20th century, early
+to mid 20th century.
+
+929
+00:47:34,480 --> 00:47:37,520
+And some of the so-called--
+sometimes you'll
+
+930
+00:47:37,520 --> 00:47:40,460
+hear them be called the
+radical behaviorists.
+
+931
+00:47:40,460 --> 00:47:43,720
+Again, some kind of behaviorist
+at the far end of the spectrum
+
+932
+00:47:43,720 --> 00:47:46,410
+really saw every
+psychological process.
+
+933
+00:47:46,410 --> 00:47:48,790
+It's basically in
+the nature nurture
+
+934
+00:47:48,790 --> 00:47:51,170
+debate, all nurture, no nature.
+
+935
+00:47:51,170 --> 00:47:54,010
+So with something like language
+development, they would say,
+
+936
+00:47:54,010 --> 00:47:56,010
+you start out as a blank slate.
+
+937
+00:47:56,010 --> 00:47:58,070
+You have the opportunity
+to learn anything,
+
+938
+00:47:58,070 --> 00:48:02,570
+and everything you acquire with
+language is all learning-based.
+
+939
+00:48:02,570 --> 00:48:03,710
+So that's their approach.
+
+940
+00:48:03,710 --> 00:48:05,890
+That's their philosophy.
+
+941
+00:48:05,890 --> 00:48:08,710
+There are some problems with
+that theoretical approach,
+
+942
+00:48:08,710 --> 00:48:11,810
+meaning we know that not
+everything is all learning-based
+
+943
+00:48:11,810 --> 00:48:15,130
+or everything is all nurture
+or environmentally-based.
+
+944
+00:48:15,130 --> 00:48:19,050
+So, for instance,
+if you look at how
+
+945
+00:48:19,050 --> 00:48:22,170
+kids learn how to use grammar
+in their native language,
+
+946
+00:48:22,170 --> 00:48:24,910
+they just figure it out.
+
+947
+00:48:24,910 --> 00:48:27,800
+They don't learn it in
+the sense of if you're
+
+948
+00:48:27,800 --> 00:48:30,050
+a native English speaker,
+meaning your family when you
+
+949
+00:48:30,050 --> 00:48:32,110
+were born spoke
+English primarily,
+
+950
+00:48:32,110 --> 00:48:35,710
+you didn't have to go
+to school to say, oh,
+
+951
+00:48:35,710 --> 00:48:38,350
+how do I put a sentence
+together when you're one.
+
+952
+00:48:38,350 --> 00:48:39,310
+You didn't do that.
+
+953
+00:48:39,310 --> 00:48:40,690
+You just picked it up.
+
+954
+00:48:40,690 --> 00:48:42,430
+It just kind of
+happened naturally.
+
+955
+00:48:42,430 --> 00:48:46,690
+Later, did I have to go and sit
+in English class in fourth grade
+
+956
+00:48:46,690 --> 00:48:49,790
+and learn diagram sentences
+and fill out this worksheet?
+
+957
+00:48:49,790 --> 00:48:51,050
+Sure, OK?
+
+958
+00:48:51,050 --> 00:48:53,750
+But that's not how you
+learned English grammar.
+
+959
+00:48:53,750 --> 00:48:55,330
+It just happened.
+
+960
+00:48:55,330 --> 00:48:58,630
+So that argues against
+the behaviorist viewpoint,
+
+961
+00:48:58,630 --> 00:49:01,130
+meaning you don't have to
+be actively taught grammar
+
+962
+00:49:01,130 --> 00:49:02,810
+to pick it up.
+
+963
+00:49:02,810 --> 00:49:05,290
+Another piece of
+evidence that really
+
+964
+00:49:05,290 --> 00:49:07,750
+argues against the
+behaviorist approach,
+
+965
+00:49:07,750 --> 00:49:11,050
+again, it's more extreme
+view that everything's all
+
+966
+00:49:11,050 --> 00:49:16,690
+about learning is children,
+especially early on when they're
+
+967
+00:49:16,690 --> 00:49:19,333
+just learning how to talk,
+generate novel sentences all
+
+968
+00:49:19,333 --> 00:49:21,250
+the time, meaning they
+put together a sentence
+
+969
+00:49:21,250 --> 00:49:26,970
+that they're not just imitating
+their brother or their mom, OK?
+
+970
+00:49:26,970 --> 00:49:28,990
+Oh, you say this,
+I say this back.
+
+971
+00:49:28,990 --> 00:49:31,690
+They generate brand new things.
+
+972
+00:49:31,690 --> 00:49:34,730
+And that speaks to, again,
+it's a lot more complicated
+
+973
+00:49:34,730 --> 00:49:37,970
+than just imitating and getting
+rewarded for saying everything
+
+974
+00:49:37,970 --> 00:49:40,210
+that you say.
+
+975
+00:49:40,210 --> 00:49:42,658
+So there's one approach,
+the behaviorist approach.
+
+976
+00:49:42,658 --> 00:49:44,950
+Again, we'll run into that
+again later in the semester.
+
+977
+00:49:44,950 --> 00:49:46,825
+So every time you see
+the word "behaviorist,"
+
+978
+00:49:46,825 --> 00:49:49,530
+you can think learning
+is going to be key.
+
+979
+00:49:49,530 --> 00:49:53,710
+The next approach is really at
+the other end of the spectrum.
+
+980
+00:49:53,710 --> 00:49:56,210
+And that's the
+nativist approach.
+
+981
+00:49:56,210 --> 00:49:59,310
+So now, if we're thinking about
+the nature and nurture debate,
+
+982
+00:49:59,310 --> 00:50:04,130
+the nativist approach goes all
+the way to the nature side.
+
+983
+00:50:04,130 --> 00:50:10,090
+So native is somebody like
+Noam Chomsky is a nativist.
+
+984
+00:50:10,090 --> 00:50:12,790
+They argue that language
+learning is an innate capacity.
+
+985
+00:50:12,790 --> 00:50:14,470
+Again, it's not learned.
+
+986
+00:50:14,470 --> 00:50:16,490
+It's just something
+you're born with.
+
+987
+00:50:16,490 --> 00:50:20,030
+It's genetically programmed in.
+
+988
+00:50:25,450 --> 00:50:27,050
+It's really what
+we're asking here
+
+989
+00:50:27,050 --> 00:50:29,210
+is, what's some
+evidence for why we
+
+990
+00:50:29,210 --> 00:50:33,290
+think that there is some
+innate or hardwired capacity
+
+991
+00:50:33,290 --> 00:50:34,410
+for language?
+
+992
+00:50:34,410 --> 00:50:38,090
+One piece of evidence
+here for this viewpoint
+
+993
+00:50:38,090 --> 00:50:42,490
+is a disorder called
+genetic dysphagia.
+
+994
+00:50:42,490 --> 00:50:45,250
+And it's someone who has
+really a complete inability
+
+995
+00:50:45,250 --> 00:50:46,850
+to learn grammar.
+
+996
+00:50:46,850 --> 00:50:48,997
+It's a genetic disorder.
+
+997
+00:50:48,997 --> 00:50:51,330
+And interestingly, again,
+this person with this disorder
+
+998
+00:50:51,330 --> 00:50:53,990
+might have no other
+problems cognitively,
+
+999
+00:50:53,990 --> 00:50:55,770
+but they just can't
+learn grammar.
+
+1000
+00:50:55,770 --> 00:50:58,270
+And because it's
+genetically-based,
+
+1001
+00:50:58,270 --> 00:51:01,010
+we can say, well,
+that's maybe part
+
+1002
+00:51:01,010 --> 00:51:04,810
+of how you learn grammar
+is also genetically-based.
+
+1003
+00:51:04,810 --> 00:51:06,730
+You just have it.
+
+1004
+00:51:06,730 --> 00:51:10,290
+The fact that the feral
+children, Oxana and Genie
+
+1005
+00:51:10,290 --> 00:51:16,570
+and other feral kids are able
+to get to some language usage,
+
+1006
+00:51:16,570 --> 00:51:17,903
+again, Oxana can talk.
+
+1007
+00:51:17,903 --> 00:51:19,070
+She can have a conversation.
+
+1008
+00:51:19,070 --> 00:51:22,330
+She just, again, is missing
+a bunch of critical skills.
+
+1009
+00:51:22,330 --> 00:51:24,890
+So that states that there's
+got to be some inborn
+
+1010
+00:51:24,890 --> 00:51:26,250
+capabilities for her.
+
+1011
+00:51:26,250 --> 00:51:28,630
+She's got virtually no
+exposure to language,
+
+1012
+00:51:28,630 --> 00:51:32,250
+and she's still able to do
+some language production.
+
+1013
+00:51:32,250 --> 00:51:35,850
+So that speaks to some kind
+of biological or genetic basis
+
+1014
+00:51:35,850 --> 00:51:38,420
+to those language skills.
+
+1015
+00:51:38,420 --> 00:51:46,260
+So the third viewpoint is
+really probably the most--
+
+1016
+00:51:46,260 --> 00:51:47,980
+adhered to right now.
+
+1017
+00:51:47,980 --> 00:51:50,312
+And that's not unusual
+given that if you're
+
+1018
+00:51:50,312 --> 00:51:52,020
+thinking about the
+nature-nurture debate,
+
+1019
+00:51:52,020 --> 00:51:54,620
+for any of the topics we
+talk about over the semester,
+
+1020
+00:51:54,620 --> 00:51:57,260
+usually the answer,
+almost always the answer
+
+1021
+00:51:57,260 --> 00:51:59,313
+is, is it nature
+or is it nurture?
+
+1022
+00:51:59,313 --> 00:52:00,480
+It's never one or the other.
+
+1023
+00:52:00,480 --> 00:52:02,143
+It's always a
+combination of the two.
+
+1024
+00:52:02,143 --> 00:52:04,060
+And that's essentially
+what the interactionist
+
+1025
+00:52:04,060 --> 00:52:07,100
+or the third viewpoint says.
+
+1026
+00:52:07,100 --> 00:52:09,760
+It's not all genetic
+or biological.
+
+1027
+00:52:09,760 --> 00:52:12,040
+It's not all learning
+or environmental.
+
+1028
+00:52:12,040 --> 00:52:15,260
+It's a combination of the two.
+
+1029
+00:52:15,260 --> 00:52:18,280
+So again, if you just look
+at the nativist viewpoint,
+
+1030
+00:52:18,280 --> 00:52:19,200
+everything's genetic.
+
+1031
+00:52:19,200 --> 00:52:21,127
+It's all just pre-programmed in.
+
+1032
+00:52:21,127 --> 00:52:23,460
+That, in and of itself, that
+extreme end doesn't explain
+
+1033
+00:52:23,460 --> 00:52:31,640
+things, OK, meaning nativism
+alone, for instance,
+
+1034
+00:52:31,640 --> 00:52:35,160
+doesn't explain why the
+sensitive period exists.
+
+1035
+00:52:35,160 --> 00:52:37,500
+The sensitive period
+is basically saying,
+
+1036
+00:52:37,500 --> 00:52:40,160
+well, you might have
+to have some inborn,
+
+1037
+00:52:40,160 --> 00:52:44,220
+innate hardwired capabilities
+to start out with,
+
+1038
+00:52:44,220 --> 00:52:46,080
+but then during your
+sensitive period,
+
+1039
+00:52:46,080 --> 00:52:48,660
+you have to have environmental
+exposure to language.
+
+1040
+00:52:48,660 --> 00:52:51,120
+And you have to have
+particular types of exposure.
+
+1041
+00:52:51,120 --> 00:52:53,460
+There is the nurture part.
+
+1042
+00:52:53,460 --> 00:52:56,440
+Maybe it's not a specific
+operant conditioning process,
+
+1043
+00:52:56,440 --> 00:52:58,680
+but you have to have
+environmental input.
+
+1044
+00:52:58,680 --> 00:53:00,860
+And then you put
+those two together
+
+1045
+00:53:00,860 --> 00:53:02,500
+and then you get language.
+
+1046
+00:53:02,500 --> 00:53:04,200
+So the interactionist
+approach, again,
+
+1047
+00:53:04,200 --> 00:53:06,380
+very common that we
+would adhere to that
+
+1048
+00:53:06,380 --> 00:53:08,460
+for many different
+topics is it's
+
+1049
+00:53:08,460 --> 00:53:12,140
+got to be some combination of
+nature and nurture or biology
+
+1050
+00:53:12,140 --> 00:53:13,660
+and environment.
+
+1051
+00:53:13,660 --> 00:53:16,940
+Do those approaches make sense?
+
+1052
+00:53:16,940 --> 00:53:19,860
+Questions?
+
+1053
+00:53:19,860 --> 00:53:25,020
+OK, now let's switch over to
+a couple of studies that look
+
+1054
+00:53:25,020 --> 00:53:26,940
+at adult language learning.
+
+1055
+00:53:26,940 --> 00:53:32,460
+If you have been involved
+with any language learning
+
+1056
+00:53:32,460 --> 00:53:36,960
+once you are beyond
+about six or now,
+
+1057
+00:53:36,960 --> 00:53:39,820
+again, if you're taking a
+language learning class now,
+
+1058
+00:53:39,820 --> 00:53:42,628
+you probably realize that
+it's a little bit different.
+
+1059
+00:53:42,628 --> 00:53:44,420
+That typically, again,
+although some people
+
+1060
+00:53:44,420 --> 00:53:46,128
+are really gifted with
+learning languages
+
+1061
+00:53:46,128 --> 00:53:48,280
+and do really well with
+it, most of us, again,
+
+1062
+00:53:48,280 --> 00:53:51,140
+we're adults or older
+than our sensitive period.
+
+1063
+00:53:51,140 --> 00:53:53,328
+We can absolutely
+learn language.
+
+1064
+00:53:53,328 --> 00:53:54,120
+People can do that.
+
+1065
+00:53:54,120 --> 00:53:56,738
+But it's just a
+lot harder, meaning
+
+1066
+00:53:56,738 --> 00:53:58,280
+when you're in your
+sensitive period,
+
+1067
+00:53:58,280 --> 00:54:02,300
+you seem to have this natural
+capacity to soak things up.
+
+1068
+00:54:02,300 --> 00:54:03,760
+It just kind of
+happens naturally.
+
+1069
+00:54:03,760 --> 00:54:05,520
+You don't have to put
+in a lot of effort.
+
+1070
+00:54:05,520 --> 00:54:06,562
+And then when you're in--
+
+1071
+00:54:06,562 --> 00:54:09,328
+I'm in college
+Spanish class, now,
+
+1072
+00:54:09,328 --> 00:54:10,620
+I got to really think about it.
+
+1073
+00:54:10,620 --> 00:54:13,540
+Now it's hard.
+
+1074
+00:54:13,540 --> 00:54:15,580
+So we want to look at
+what the process is
+
+1075
+00:54:15,580 --> 00:54:17,580
+for adult language
+learning now that someone's
+
+1076
+00:54:17,580 --> 00:54:20,300
+out of their
+sensitive period, OK?
+
+1077
+00:54:20,300 --> 00:54:24,180
+So a little bit of just
+jargon to keep track of here.
+
+1078
+00:54:24,180 --> 00:54:27,140
+So when we're looking at
+adult language learning,
+
+1079
+00:54:27,140 --> 00:54:29,620
+they're going to refer to
+the person's native language
+
+1080
+00:54:29,620 --> 00:54:34,100
+as the language 1 or L1.
+
+1081
+00:54:34,100 --> 00:54:36,540
+And then we're going to
+consider, again, certainly,
+
+1082
+00:54:36,540 --> 00:54:38,320
+some people are learning
+more than one new language.
+
+1083
+00:54:38,320 --> 00:54:40,112
+But let's consider
+learning a new language.
+
+1084
+00:54:40,112 --> 00:54:42,160
+And we're going to
+refer to that as L2.
+
+1085
+00:54:45,180 --> 00:54:48,148
+So let's say, again,
+we have someone.
+
+1086
+00:54:48,148 --> 00:54:49,940
+Let's say they're a
+native English speaker,
+
+1087
+00:54:49,940 --> 00:54:52,000
+and now they're taking
+Spanish classes.
+
+1088
+00:54:52,000 --> 00:54:53,480
+So English is their L1.
+
+1089
+00:54:53,480 --> 00:54:56,300
+Spanish is their L2, OK?
+
+1090
+00:54:56,300 --> 00:54:59,180
+And it might be--
+the way I originally
+
+1091
+00:54:59,180 --> 00:55:03,220
+thought about it is, well,
+if I was learning Spanish,
+
+1092
+00:55:03,220 --> 00:55:06,420
+and that's my new language,
+that's my L2, that's
+
+1093
+00:55:06,420 --> 00:55:07,320
+not familiar to me.
+
+1094
+00:55:07,320 --> 00:55:08,362
+I'm learning the grammar.
+
+1095
+00:55:08,362 --> 00:55:10,067
+I'm learning the vocabulary.
+
+1096
+00:55:10,067 --> 00:55:11,900
+How is it the same or
+different than English
+
+1097
+00:55:11,900 --> 00:55:13,460
+or whatever language it is?
+
+1098
+00:55:13,460 --> 00:55:17,540
+And then I have to pay a lot of
+attention to my new language,
+
+1099
+00:55:17,540 --> 00:55:18,380
+OK?
+
+1100
+00:55:18,380 --> 00:55:21,020
+And I'm going to make mistakes
+because it's the new one.
+
+1101
+00:55:21,020 --> 00:55:22,600
+I speak English natively.
+
+1102
+00:55:22,600 --> 00:55:23,740
+That's not hard.
+
+1103
+00:55:23,740 --> 00:55:28,560
+So one might expect that
+if you're going to make--
+
+1104
+00:55:35,070 --> 00:55:37,780
+or again, take on
+a new language,
+
+1105
+00:55:37,780 --> 00:55:39,530
+that that's going to
+be difficult for you.
+
+1106
+00:55:39,530 --> 00:55:41,947
+And again, the new language
+is going to be more difficult.
+
+1107
+00:55:41,947 --> 00:55:45,510
+You have to really concentrate
+when you're in Spanish class.
+
+1108
+00:55:45,510 --> 00:55:47,870
+This is actually going
+to link back to something
+
+1109
+00:55:47,870 --> 00:55:51,308
+we talked about during
+our section on attention.
+
+1110
+00:55:51,308 --> 00:55:53,850
+So if you remember, we talked
+about attentional interference.
+
+1111
+00:55:53,850 --> 00:55:55,975
+We were talking about
+multitasking and how the fact
+
+1112
+00:55:55,975 --> 00:55:58,710
+that your brain just is unable
+to do more than one thing
+
+1113
+00:55:58,710 --> 00:55:59,870
+at the same time.
+
+1114
+00:55:59,870 --> 00:56:02,052
+Here's a good example of that.
+
+1115
+00:56:02,052 --> 00:56:04,510
+I'm taking Spanish class, but
+I'm a native English speaker.
+
+1116
+00:56:04,510 --> 00:56:07,490
+Again, except if you're maybe
+in more advanced classes,
+
+1117
+00:56:07,490 --> 00:56:10,032
+you're probably going to get a
+mixture of English and Spanish
+
+1118
+00:56:10,032 --> 00:56:11,510
+during class time.
+
+1119
+00:56:11,510 --> 00:56:14,710
+Now we have that attentional
+interference problem.
+
+1120
+00:56:14,710 --> 00:56:17,450
+I've got English to attend to,
+either listening or speaking,
+
+1121
+00:56:17,450 --> 00:56:19,970
+and then I've got
+Spanish to attend to.
+
+1122
+00:56:19,970 --> 00:56:22,010
+So which one's going to win out?
+
+1123
+00:56:22,010 --> 00:56:25,490
+And rather than these
+intuitive ideas like well,
+
+1124
+00:56:25,490 --> 00:56:28,070
+if I'm an English speaker
+and I'm learning Spanish,
+
+1125
+00:56:28,070 --> 00:56:30,450
+and I have to really
+focus on my Spanish,
+
+1126
+00:56:30,450 --> 00:56:34,390
+does that mean I have to turn
+up the volume on my Spanish
+
+1127
+00:56:34,390 --> 00:56:37,350
+in my head when I'm
+in Spanish class?
+
+1128
+00:56:37,350 --> 00:56:39,610
+It's actually just the opposite.
+
+1129
+00:56:39,610 --> 00:56:42,390
+So that's what's referred to
+on the bottom bullet point,
+
+1130
+00:56:42,390 --> 00:56:44,058
+inhibition of L1.
+
+1131
+00:56:44,058 --> 00:56:46,350
+What we actually know is
+happening when you're juggling
+
+1132
+00:56:46,350 --> 00:56:48,770
+two languages at the same
+time, my native language
+
+1133
+00:56:48,770 --> 00:56:52,670
+plus a new one is in order
+to do well in Spanish class
+
+1134
+00:56:52,670 --> 00:56:56,290
+today, instead of turning up the
+volume on my Spanish in my head,
+
+1135
+00:56:56,290 --> 00:57:00,390
+I have to turn down my English.
+
+1136
+00:57:00,390 --> 00:57:03,590
+So you have to inhibit
+your native language.
+
+1137
+00:57:03,590 --> 00:57:08,470
+And that's what helps you do
+better in your new language.
+
+1138
+00:57:08,470 --> 00:57:11,950
+So that's an important
+concept that isn't necessarily
+
+1139
+00:57:11,950 --> 00:57:13,257
+intuitively obvious.
+
+1140
+00:57:13,257 --> 00:57:15,090
+Does that make sense
+what I'm talking about?
+
+1141
+00:57:19,270 --> 00:57:23,190
+This is a study looking
+at language learners.
+
+1142
+00:57:23,190 --> 00:57:24,970
+So let's see what's
+happening with them.
+
+1143
+00:57:24,970 --> 00:57:26,130
+Again, they're adults.
+
+1144
+00:57:28,830 --> 00:57:32,270
+The participants are bilingual
+in English and Spanish.
+
+1145
+00:57:32,270 --> 00:57:34,288
+But English is their L1.
+
+1146
+00:57:34,288 --> 00:57:36,830
+They're native English speaker,
+and they're learning Spanish.
+
+1147
+00:57:36,830 --> 00:57:39,110
+They know Spanish pretty
+well, but they're still not
+
+1148
+00:57:39,110 --> 00:57:42,990
+perfect at it because it's
+not their original language.
+
+1149
+00:57:42,990 --> 00:57:44,630
+And the researchers
+are going to look
+
+1150
+00:57:44,630 --> 00:57:46,430
+at something called
+intrusion errors, which
+
+1151
+00:57:46,430 --> 00:57:47,950
+I'll explain in a minute.
+
+1152
+00:57:47,950 --> 00:57:51,070
+The task they get
+in the lab is just
+
+1153
+00:57:51,070 --> 00:57:53,150
+to read aloud some paragraphs.
+
+1154
+00:57:53,150 --> 00:57:56,670
+Sometimes they get paragraphs
+that are all in English.
+
+1155
+00:57:56,670 --> 00:57:58,990
+Sometimes they get a paragraph
+that's all in Spanish.
+
+1156
+00:57:58,990 --> 00:58:00,630
+And then the
+paragraph of interest
+
+1157
+00:58:00,630 --> 00:58:03,350
+here is a mixed
+language paragraph
+
+1158
+00:58:03,350 --> 00:58:05,530
+so that it's one paragraph.
+
+1159
+00:58:05,530 --> 00:58:07,610
+It's all grammatically correct.
+
+1160
+00:58:07,610 --> 00:58:09,270
+But it literally
+mixes and matches
+
+1161
+00:58:09,270 --> 00:58:12,870
+English words and Spanish words
+and English and Spanish grammar.
+
+1162
+00:58:12,870 --> 00:58:15,310
+So it just keeps
+flipping back and forth
+
+1163
+00:58:15,310 --> 00:58:17,910
+inside the same paragraph.
+
+1164
+00:58:17,910 --> 00:58:19,930
+Does that make
+sense what that is?
+
+1165
+00:58:19,930 --> 00:58:21,630
+So that's the mixed paragraph.
+
+1166
+00:58:21,630 --> 00:58:27,110
+And the person has to
+read that out loud.
+
+1167
+00:58:27,110 --> 00:58:29,830
+So what the researchers
+are going to measure
+
+1168
+00:58:29,830 --> 00:58:32,190
+is mistakes the person
+makes when they're
+
+1169
+00:58:32,190 --> 00:58:36,610
+trying to do that because
+it's kind of a weird stimulus,
+
+1170
+00:58:36,610 --> 00:58:39,910
+They're going to look at two
+different kinds of errors.
+
+1171
+00:58:39,910 --> 00:58:43,450
+What word choice do people pick?
+
+1172
+00:58:43,450 --> 00:58:44,910
+And then they're
+also going to look
+
+1173
+00:58:44,910 --> 00:58:47,142
+at-- here's a little
+bit at some question
+
+1174
+00:58:47,142 --> 00:58:48,850
+that somebody asked
+earlier in the class,
+
+1175
+00:58:48,850 --> 00:58:50,710
+even though it's
+not about babies.
+
+1176
+00:58:50,710 --> 00:58:53,933
+They actually look at their
+pronunciation and accent,
+
+1177
+00:58:53,933 --> 00:58:55,850
+which I know isn't quite
+the question you had,
+
+1178
+00:58:55,850 --> 00:58:57,430
+but it's a little bit related.
+
+1179
+00:58:57,430 --> 00:59:00,870
+OK, so those were the two
+common types of errors
+
+1180
+00:59:00,870 --> 00:59:03,447
+that these participants
+showed, OK?
+
+1181
+00:59:03,447 --> 00:59:06,030
+And so one type of error that
+was common when they had to read
+
+1182
+00:59:06,030 --> 00:59:08,790
+this mixed around paragraph
+of mixed around English
+
+1183
+00:59:08,790 --> 00:59:11,430
+and Spanish, again, even in the
+same sentence it would be mixed
+
+1184
+00:59:11,430 --> 00:59:16,430
+around, sometimes, even though
+the word was right in front
+
+1185
+00:59:16,430 --> 00:59:20,230
+of them and they had to say
+it, so let's say the word "dog"
+
+1186
+00:59:20,230 --> 00:59:22,110
+is printed in English.
+
+1187
+00:59:22,110 --> 00:59:23,970
+And all I have to do
+is say the word "dog."
+
+1188
+00:59:23,970 --> 00:59:27,652
+They would say the word "dog"
+in Spanish or vice versa.
+
+1189
+00:59:27,652 --> 00:59:29,360
+There would be a word
+printed in Spanish,
+
+1190
+00:59:29,360 --> 00:59:32,080
+and they would say the
+English word for it.
+
+1191
+00:59:32,080 --> 00:59:36,840
+So which word came out of their
+mouth sometimes was a mistake.
+
+1192
+00:59:36,840 --> 00:59:38,720
+And then sometimes,
+the same thing
+
+1193
+00:59:38,720 --> 00:59:40,420
+happened with
+pronunciation or accent,
+
+1194
+00:59:40,420 --> 00:59:42,045
+meaning they would
+read an English word
+
+1195
+00:59:42,045 --> 00:59:45,340
+but put a little Spanish
+accent on it or opposite,
+
+1196
+00:59:45,340 --> 00:59:47,960
+they would read a Spanish word
+and have an English accent
+
+1197
+00:59:47,960 --> 00:59:51,560
+on it, I mean, in an English
+language accent on it.
+
+1198
+00:59:51,560 --> 00:59:57,080
+So they were interested
+in those types of errors.
+
+1199
+00:59:57,080 --> 00:59:59,960
+And here, again, you might
+have an intuitive sense
+
+1200
+00:59:59,960 --> 01:00:02,680
+of, how could we classify
+the types of errors
+
+1201
+01:00:02,680 --> 01:00:04,240
+these people were making?
+
+1202
+01:00:04,240 --> 01:00:07,640
+You might think,
+again, intuitively,
+
+1203
+01:00:07,640 --> 01:00:10,960
+well, even if I'm more
+or less bilingual now
+
+1204
+01:00:10,960 --> 01:00:13,540
+in English and Spanish, I'm
+doing pretty good at my Spanish.
+
+1205
+01:00:13,540 --> 01:00:15,772
+If the Spanish is my L2,
+it's my newer language.
+
+1206
+01:00:15,772 --> 01:00:17,480
+I'm going to make more
+errors in Spanish.
+
+1207
+01:00:17,480 --> 01:00:19,440
+And I'm going to make
+fewer errors in English.
+
+1208
+01:00:19,440 --> 01:00:21,920
+That's not what happened.
+
+1209
+01:00:21,920 --> 01:00:26,440
+The people made more English
+errors than Spanish errors
+
+1210
+01:00:26,440 --> 01:00:29,460
+with these above mistakes.
+
+1211
+01:00:33,060 --> 01:00:34,340
+Why does that happen?
+
+1212
+01:00:34,340 --> 01:00:36,680
+Well, again, it happens
+in lots of different adult
+
+1213
+01:00:36,680 --> 01:00:37,860
+language learning studies.
+
+1214
+01:00:37,860 --> 01:00:40,193
+And that's what's referred
+to at the bottom of the slide
+
+1215
+01:00:40,193 --> 01:00:41,840
+or in the middle of
+the slide, I guess,
+
+1216
+01:00:41,840 --> 01:00:44,680
+called reversed
+dominance effects.
+
+1217
+01:00:44,680 --> 01:00:47,680
+So again, you'd say,
+well, if Spanish
+
+1218
+01:00:47,680 --> 01:00:51,480
+is my newer language, wouldn't
+I make more Spanish errors,
+
+1219
+01:00:51,480 --> 01:00:55,040
+get my Spanish grammar wrong?
+
+1220
+01:00:55,040 --> 01:01:00,040
+Well no, they would make English
+grammar mistakes in this case.
+
+1221
+01:01:00,040 --> 01:01:01,980
+So that's why it's
+called reverse dominance,
+
+1222
+01:01:01,980 --> 01:01:06,280
+meaning you'd expect that
+the dominant language would
+
+1223
+01:01:06,280 --> 01:01:07,360
+be better.
+
+1224
+01:01:07,360 --> 01:01:11,280
+And here, the dominant
+language is worse,
+
+1225
+01:01:11,280 --> 01:01:13,920
+meaning you're making
+more mistakes in your L1.
+
+1226
+01:01:13,920 --> 01:01:16,340
+Why is that happening?
+
+1227
+01:01:16,340 --> 01:01:18,320
+Well, the hypothesis
+is that it links back
+
+1228
+01:01:18,320 --> 01:01:22,560
+to this bottom
+idea on this slide,
+
+1229
+01:01:22,560 --> 01:01:26,360
+that if you have to
+turn the volume down
+
+1230
+01:01:26,360 --> 01:01:28,420
+on your native language,
+in this case English,
+
+1231
+01:01:28,420 --> 01:01:30,480
+so that I can
+focus on my Spanish
+
+1232
+01:01:30,480 --> 01:01:33,877
+because that's newer,
+that people over-inhibit.
+
+1233
+01:01:33,877 --> 01:01:35,960
+They turn down the volume
+on their native language
+
+1234
+01:01:35,960 --> 01:01:38,092
+or their L1 a little too far.
+
+1235
+01:01:38,092 --> 01:01:39,800
+And that's why they
+make so many mistakes
+
+1236
+01:01:39,800 --> 01:01:44,000
+in their native language
+compared to the new one.
+
+1237
+01:01:44,000 --> 01:01:45,840
+So that's what a
+reversed dominance
+
+1238
+01:01:45,840 --> 01:01:48,200
+effect is referring to.
+
+1239
+01:01:48,200 --> 01:01:50,840
+So that's a little bit
+of a look at what's
+
+1240
+01:01:50,840 --> 01:01:53,840
+happening when you're learning
+new languages as an adult.
+
+1241
+01:01:53,840 --> 01:01:58,400
+Any questions about
+those studies?
+
+1242
+01:01:58,400 --> 01:02:02,565
+OK, let's go ahead and deal
+with the Top Hat check in next.
+
+1243
+01:02:02,565 --> 01:02:03,940
+Go ahead and get
+that up for you.
+
+1244
+01:02:50,600 --> 01:02:52,240
+OK, next thing we
+want to look at
+
+1245
+01:02:52,240 --> 01:02:54,000
+is, again, just a kind
+of a small glimpse
+
+1246
+01:02:54,000 --> 01:02:56,460
+into some different
+language disorders.
+
+1247
+01:02:56,460 --> 01:02:59,160
+There's many, many
+language disorders.
+
+1248
+01:02:59,160 --> 01:03:02,080
+There's actually
+a whole department
+
+1249
+01:03:02,080 --> 01:03:05,400
+here at the University that
+studies communication disorders
+
+1250
+01:03:05,400 --> 01:03:06,680
+specifically.
+
+1251
+01:03:06,680 --> 01:03:08,720
+So we're just scratching
+the surface here.
+
+1252
+01:03:08,720 --> 01:03:12,280
+But let's look at three
+language disorders.
+
+1253
+01:03:12,280 --> 01:03:16,000
+One is aphasias,
+one is stuttering,
+
+1254
+01:03:16,000 --> 01:03:17,820
+and then another
+one is dyslexia,
+
+1255
+01:03:17,820 --> 01:03:20,530
+although you'll see that the
+way we categorize dyslexia
+
+1256
+01:03:20,530 --> 01:03:22,170
+is a little bit different.
+
+1257
+01:03:25,770 --> 01:03:29,530
+So in general, what
+does aphasia refer to?
+
+1258
+01:03:29,530 --> 01:03:33,530
+It's the loss of some ability
+to either speak or understand
+
+1259
+01:03:33,530 --> 01:03:34,410
+language.
+
+1260
+01:03:34,410 --> 01:03:37,690
+And again, aphasias can occur
+for many different reasons.
+
+1261
+01:03:37,690 --> 01:03:40,610
+They can be through
+brain injury, illness,
+
+1262
+01:03:40,610 --> 01:03:45,370
+disease process, lots
+of different reasons.
+
+1263
+01:03:45,370 --> 01:03:50,890
+And most of this is going
+to be just quick review.
+
+1264
+01:03:50,890 --> 01:03:54,490
+So here, again, good
+examples of aphasias
+
+1265
+01:03:54,490 --> 01:03:56,690
+are two that we've already
+talked about Broca's and
+
+1266
+01:03:56,690 --> 01:03:58,890
+Wernicke's aphasias.
+
+1267
+01:03:58,890 --> 01:04:01,410
+So let me just recap those
+somewhat quickly since we've
+
+1268
+01:04:01,410 --> 01:04:02,930
+gone through those before.
+
+1269
+01:04:02,930 --> 01:04:07,730
+So remember that someone
+with Broca's aphasia
+
+1270
+01:04:07,730 --> 01:04:12,340
+is a person who,
+again, understands
+
+1271
+01:04:12,340 --> 01:04:13,590
+what's coming into their head.
+
+1272
+01:04:13,590 --> 01:04:15,890
+They hear somebody speaking,
+and their comprehension
+
+1273
+01:04:15,890 --> 01:04:17,070
+is just fine.
+
+1274
+01:04:17,070 --> 01:04:19,090
+But something about
+with their Broca's area
+
+1275
+01:04:19,090 --> 01:04:20,610
+in their brain,
+their frontal lobe
+
+1276
+01:04:20,610 --> 01:04:24,945
+is damaged so that they can't
+produce language properly.
+
+1277
+01:04:24,945 --> 01:04:27,070
+And again, this would be
+a person who maybe, again,
+
+1278
+01:04:27,070 --> 01:04:28,850
+has a whole sentence
+in mind but only can
+
+1279
+01:04:28,850 --> 01:04:32,770
+get out one or two words.
+
+1280
+01:04:32,770 --> 01:04:35,130
+So remember that this
+is a production problem
+
+1281
+01:04:35,130 --> 01:04:37,530
+so that it's also
+called an expressive
+
+1282
+01:04:37,530 --> 01:04:40,570
+aphasia for that reason.
+
+1283
+01:04:40,570 --> 01:04:44,110
+Remember that Wernicke's
+aphasia is the opposite problem.
+
+1284
+01:04:44,110 --> 01:04:46,050
+It deals with
+comprehension problems
+
+1285
+01:04:46,050 --> 01:04:48,090
+instead of production problems.
+
+1286
+01:04:48,090 --> 01:04:51,310
+So that's why it's also
+called a receptive aphasia.
+
+1287
+01:04:51,310 --> 01:04:54,930
+It's being able to take in
+the information coming in.
+
+1288
+01:04:54,930 --> 01:04:57,930
+So again, someone with
+Wernicke's aphasia
+
+1289
+01:04:57,930 --> 01:05:02,650
+has damage to their Wernicke's
+area and their temporal lobe,
+
+1290
+01:05:02,650 --> 01:05:05,850
+that again, when they
+hear, again, they're going
+
+1291
+01:05:05,850 --> 01:05:07,770
+to be able to use language.
+
+1292
+01:05:07,770 --> 01:05:08,950
+Again, their mouth works.
+
+1293
+01:05:08,950 --> 01:05:10,350
+Their motor systems work.
+
+1294
+01:05:10,350 --> 01:05:13,610
+They can, again,
+sometimes talk up a storm,
+
+1295
+01:05:13,610 --> 01:05:17,770
+but what they're saying
+might not make much sense.
+
+1296
+01:05:17,770 --> 01:05:21,670
+So again, you'll see them
+be referred to as fluent.
+
+1297
+01:05:21,670 --> 01:05:23,630
+And that just means
+they can speak.
+
+1298
+01:05:23,630 --> 01:05:25,430
+They can put sentences together.
+
+1299
+01:05:25,430 --> 01:05:28,417
+But what they're saying
+just doesn't make any sense.
+
+1300
+01:05:28,417 --> 01:05:30,250
+And the reason why it
+doesn't make any sense
+
+1301
+01:05:30,250 --> 01:05:32,890
+is because the
+information coming in
+
+1302
+01:05:32,890 --> 01:05:36,210
+is all scrambled to them.
+
+1303
+01:05:36,210 --> 01:05:38,410
+So there's Wernicke's
+aphasia, and then there's
+
+1304
+01:05:38,410 --> 01:05:40,410
+tons and tons of other aphasias.
+
+1305
+01:05:40,410 --> 01:05:41,870
+Here's yet another example.
+
+1306
+01:05:41,870 --> 01:05:44,850
+It's called anomic aphasia.
+
+1307
+01:05:44,850 --> 01:05:46,970
+This person specifically
+has problems
+
+1308
+01:05:46,970 --> 01:05:50,850
+with being able to find words
+to use, especially for whatever
+
+1309
+01:05:50,850 --> 01:05:53,130
+reason with action words.
+
+1310
+01:05:53,130 --> 01:05:57,570
+OK, so there's just
+another example of aphasia.
+
+1311
+01:05:57,570 --> 01:06:02,870
+OK, next thing we want to look
+at a little bit is stuttering.
+
+1312
+01:06:02,870 --> 01:06:04,930
+And this is referring to
+some sort of disruption
+
+1313
+01:06:04,930 --> 01:06:08,590
+in the person's flow of speech.
+
+1314
+01:06:08,590 --> 01:06:11,250
+And here are some common things
+that someone with stuttering
+
+1315
+01:06:11,250 --> 01:06:16,890
+might struggle with, repetition,
+prolongation of sounds
+
+1316
+01:06:16,890 --> 01:06:18,530
+and blocks.
+
+1317
+01:06:18,530 --> 01:06:20,850
+And the little
+illustration at the bottom
+
+1318
+01:06:20,850 --> 01:06:22,490
+gives you examples of that.
+
+1319
+01:06:22,490 --> 01:06:26,050
+So someone who is
+stuttering might end up
+
+1320
+01:06:26,050 --> 01:06:28,210
+getting stuck on
+essentially like a phoneme
+
+1321
+01:06:28,210 --> 01:06:30,190
+and then just repeating
+it over and over.
+
+1322
+01:06:30,190 --> 01:06:32,290
+So let's say they're
+trying to say table
+
+1323
+01:06:32,290 --> 01:06:33,850
+like on the bottom left.
+
+1324
+01:06:33,850 --> 01:06:35,950
+And so they want to say table.
+
+1325
+01:06:35,950 --> 01:06:40,170
+And it comes out like
+ta-ta-ta-ta-ta-ta-table.
+
+1326
+01:06:40,170 --> 01:06:44,610
+That one sound just
+keeps getting repeated.
+
+1327
+01:06:44,610 --> 01:06:47,530
+They can prolong sounds.
+
+1328
+01:06:47,530 --> 01:06:51,490
+So this person in the middle
+is trying to say a dog.
+
+1329
+01:06:51,490 --> 01:06:55,450
+But their vocal system
+gets stuck on the A.
+
+1330
+01:06:55,450 --> 01:07:00,210
+And so it comes out
+as aaaaaaaa dog.
+
+1331
+01:07:00,210 --> 01:07:02,610
+So it's a prolongation of sound.
+
+1332
+01:07:02,610 --> 01:07:05,570
+And then the person also
+might experience a block
+
+1333
+01:07:05,570 --> 01:07:07,990
+where, again, it's supposed
+to be like word one, word two.
+
+1334
+01:07:07,990 --> 01:07:10,770
+And word one just
+never comes out,
+
+1335
+01:07:10,770 --> 01:07:12,750
+and only word two comes out.
+
+1336
+01:07:12,750 --> 01:07:15,460
+So you see a blank on
+that right-hand side
+
+1337
+01:07:15,460 --> 01:07:16,560
+for the first word.
+
+1338
+01:07:20,460 --> 01:07:22,360
+People with stuttering.
+
+1339
+01:07:22,360 --> 01:07:24,100
+Again, there can be
+many different levels
+
+1340
+01:07:24,100 --> 01:07:26,860
+of severity of stuttering.
+
+1341
+01:07:26,860 --> 01:07:29,220
+And often, someone who is
+dealing with stuttering,
+
+1342
+01:07:29,220 --> 01:07:32,380
+how much they stutter
+and whether they stutter
+
+1343
+01:07:32,380 --> 01:07:35,760
+can vary very
+greatly by context.
+
+1344
+01:07:35,760 --> 01:07:37,860
+It also can be often
+affected by things
+
+1345
+01:07:37,860 --> 01:07:42,260
+like anxiety or social pressure,
+such that someone who stutters
+
+1346
+01:07:42,260 --> 01:07:45,880
+might be completely fine if
+they're in their own home
+
+1347
+01:07:45,880 --> 01:07:48,900
+and they're sitting at dinner
+with their family having
+
+1348
+01:07:48,900 --> 01:07:51,300
+a conversation, they
+might not stutter at all.
+
+1349
+01:07:51,300 --> 01:07:54,637
+But the next day when they have
+to give a presentation in class,
+
+1350
+01:07:54,637 --> 01:07:56,220
+when there's a lot
+of pressure, that's
+
+1351
+01:07:56,220 --> 01:07:58,060
+when the stuttering
+might come out.
+
+1352
+01:07:58,060 --> 01:08:00,540
+So it can really vary
+in terms of whether you
+
+1353
+01:08:00,540 --> 01:08:04,820
+see them stuttering or how
+bad the problem is, according
+
+1354
+01:08:04,820 --> 01:08:07,260
+to what context they're in, OK?
+
+1355
+01:08:07,260 --> 01:08:08,860
+In terms of causes,
+we think there
+
+1356
+01:08:08,860 --> 01:08:11,320
+is lots of potential
+causes for stuttering,
+
+1357
+01:08:11,320 --> 01:08:13,020
+but we do know that
+there's a fairly
+
+1358
+01:08:13,020 --> 01:08:16,960
+significant genetic component
+predisposition for stuttering.
+
+1359
+01:08:20,100 --> 01:08:22,700
+And then the third
+disorder we want to look at
+
+1360
+01:08:22,700 --> 01:08:26,420
+is dyslexia, which
+really, it can encompass
+
+1361
+01:08:26,420 --> 01:08:28,740
+a lot of different symptoms.
+
+1362
+01:08:28,740 --> 01:08:32,500
+Essentially, it's talking about
+difficulties with reading.
+
+1363
+01:08:32,500 --> 01:08:35,200
+It's actually classified
+as a learning disorder.
+
+1364
+01:08:39,500 --> 01:08:41,060
+So someone with
+dyslexia could have
+
+1365
+01:08:41,060 --> 01:08:42,160
+a number of different problems.
+
+1366
+01:08:42,160 --> 01:08:44,118
+Again, they might not
+have all of these issues.
+
+1367
+01:08:44,118 --> 01:08:47,020
+But here are some things that
+they might be struggling with.
+
+1368
+01:08:47,020 --> 01:08:52,460
+They might have difficulty
+writing and spelling words.
+
+1369
+01:08:52,460 --> 01:08:55,720
+They often have difficulty
+reading quickly.
+
+1370
+01:08:55,720 --> 01:08:57,972
+So if it's, again, like a
+kid in third grade classroom
+
+1371
+01:08:57,972 --> 01:08:59,680
+or something and they
+have to read aloud,
+
+1372
+01:08:59,680 --> 01:09:02,600
+that might be really not
+only a lot of pressure,
+
+1373
+01:09:02,600 --> 01:09:04,100
+but they might have
+a hard time just
+
+1374
+01:09:04,100 --> 01:09:07,899
+reading real fast that is
+required in that setting.
+
+1375
+01:09:07,899 --> 01:09:10,020
+They might have trouble
+pronouncing words
+
+1376
+01:09:10,020 --> 01:09:13,899
+when reading aloud or
+sounding words out.
+
+1377
+01:09:13,899 --> 01:09:17,380
+We think a lot of the kind of
+problem with dyslexia is, again,
+
+1378
+01:09:17,380 --> 01:09:19,859
+auditory input is a
+little bit scrambled up.
+
+1379
+01:09:19,859 --> 01:09:21,740
+So maybe I don't quite
+know the right way
+
+1380
+01:09:21,740 --> 01:09:23,160
+to sound out this word.
+
+1381
+01:09:23,160 --> 01:09:26,100
+They might have some
+trouble understanding
+
+1382
+01:09:26,100 --> 01:09:28,260
+what they're reading.
+
+1383
+01:09:28,260 --> 01:09:31,340
+They might have some
+difficulty distinguishing
+
+1384
+01:09:31,340 --> 01:09:33,279
+between similar
+sounding phonemes.
+
+1385
+01:09:33,279 --> 01:09:36,620
+So again, that suggests
+an auditory difficulty
+
+1386
+01:09:36,620 --> 01:09:39,700
+with this disorder
+
+1387
+01:09:39,700 --> 01:09:43,819
+OK, dyslexia does not
+seem to be associated
+
+1388
+01:09:43,819 --> 01:09:46,240
+in any way with
+general intelligence.
+
+1389
+01:09:46,240 --> 01:09:48,840
+So this person might be
+a super smart person.
+
+1390
+01:09:48,840 --> 01:09:51,580
+They're just dealing with
+these particular issues.
+
+1391
+01:09:51,580 --> 01:09:53,180
+And again, just
+like stuttering, we
+
+1392
+01:09:53,180 --> 01:09:54,860
+think that there's
+a fairly significant
+
+1393
+01:09:54,860 --> 01:09:57,920
+genetic predisposition
+for dyslexia.
+
+1394
+01:10:01,540 --> 01:10:03,340
+The last thing I want
+to do in this section
+
+1395
+01:10:03,340 --> 01:10:05,060
+is to take a look
+at a study that's
+
+1396
+01:10:05,060 --> 01:10:10,060
+going to investigate the
+use of bias in language.
+
+1397
+01:10:10,060 --> 01:10:12,860
+So if we think back to again
+our Pearson study earlier
+
+1398
+01:10:12,860 --> 01:10:14,960
+in the semester,
+that was, again,
+
+1399
+01:10:14,960 --> 01:10:17,860
+one of our studies that one
+of the takeaway messages was
+
+1400
+01:10:17,860 --> 01:10:21,160
+language matters because
+we found out that, again,
+
+1401
+01:10:21,160 --> 01:10:24,240
+when Mexican immigrants were
+described as, quote unquote,
+
+1402
+01:10:24,240 --> 01:10:28,900
+"illegal aliens," they were
+viewed much more negatively
+
+1403
+01:10:28,900 --> 01:10:32,020
+in terms of emotional coldness
+and stereotyping versus when
+
+1404
+01:10:32,020 --> 01:10:34,340
+they were described as
+undocumented worker.
+
+1405
+01:10:34,340 --> 01:10:37,740
+So again, just the
+difference in two words
+
+1406
+01:10:37,740 --> 01:10:39,940
+ended up really changing
+people's attitudes
+
+1407
+01:10:39,940 --> 01:10:41,100
+in that study.
+
+1408
+01:10:41,100 --> 01:10:44,140
+This next study looks
+at language bias
+
+1409
+01:10:44,140 --> 01:10:46,100
+in terms of gender bias.
+
+1410
+01:10:46,100 --> 01:10:49,060
+So again, this is going
+to be a lab-based study.
+
+1411
+01:10:49,060 --> 01:10:52,260
+It's by Koeser et al.
+
+1412
+01:10:52,260 --> 01:10:53,700
+Participants come into the lab.
+
+1413
+01:10:53,700 --> 01:10:55,300
+And they're going
+to be asked to--
+
+1414
+01:10:55,300 --> 01:10:57,620
+the researchers
+made up a little--
+
+1415
+01:10:57,620 --> 01:10:59,700
+the thing you get if you
+get a prescription drug
+
+1416
+01:10:59,700 --> 01:11:03,660
+and there's a little insert in
+the drug explaining all the side
+
+1417
+01:11:03,660 --> 01:11:05,718
+effects and your dosage
+and all that stuff,
+
+1418
+01:11:05,718 --> 01:11:07,510
+they get one of those
+things that they just
+
+1419
+01:11:07,510 --> 01:11:09,750
+made up for the study.
+
+1420
+01:11:09,750 --> 01:11:13,270
+The independent variable-- so
+this is a true experiment--
+
+1421
+01:11:13,270 --> 01:11:17,230
+is going to be what
+type of little text
+
+1422
+01:11:17,230 --> 01:11:20,150
+they get on this little insert.
+
+1423
+01:11:20,150 --> 01:11:23,990
+In one case, they get what's
+referred to as a gender
+
+1424
+01:11:23,990 --> 01:11:29,670
+fair text that they read,
+OK, meaning any time
+
+1425
+01:11:29,670 --> 01:11:37,750
+a pronoun comes up, either it
+says he/she or it says they.
+
+1426
+01:11:37,750 --> 01:11:40,870
+So it's gender-neutral.
+
+1427
+01:11:40,870 --> 01:11:44,390
+So it's talking about if
+the patient has questions,
+
+1428
+01:11:44,390 --> 01:11:47,390
+it would say like he/she
+should call their provider
+
+1429
+01:11:47,390 --> 01:11:49,710
+or they should call
+their provider.
+
+1430
+01:11:49,710 --> 01:11:51,050
+So that's one condition.
+
+1431
+01:11:51,050 --> 01:11:51,990
+You might get that.
+
+1432
+01:11:51,990 --> 01:11:54,530
+In another condition, every
+time a pronoun comes up,
+
+1433
+01:11:54,530 --> 01:11:55,730
+it's always he or him.
+
+1434
+01:11:55,730 --> 01:11:57,230
+It's always masculine.
+
+1435
+01:11:57,230 --> 01:12:01,870
+If the patient has questions, he
+should always call his provider.
+
+1436
+01:12:01,870 --> 01:12:06,030
+There's a third
+condition where they just
+
+1437
+01:12:06,030 --> 01:12:08,130
+avoided any personal pronouns.
+
+1438
+01:12:08,130 --> 01:12:10,530
+So it might say, if the
+patient has questions,
+
+1439
+01:12:10,530 --> 01:12:14,150
+the patient should call the
+patient's personal provider.
+
+1440
+01:12:14,150 --> 01:12:15,710
+They just get rid
+of the pronouns.
+
+1441
+01:12:15,710 --> 01:12:17,377
+And then they also
+have another control.
+
+1442
+01:12:17,377 --> 01:12:19,130
+So that's essentially
+a control condition.
+
+1443
+01:12:19,130 --> 01:12:20,755
+And they have another
+control condition
+
+1444
+01:12:20,755 --> 01:12:23,610
+that they just read about a
+completely separate topic.
+
+1445
+01:12:26,790 --> 01:12:29,310
+OK so far with
+the manipulations?
+
+1446
+01:12:29,310 --> 01:12:32,295
+So the dependent
+variable is they're
+
+1447
+01:12:32,295 --> 01:12:34,170
+going to get a little
+fill-in-the blank test.
+
+1448
+01:12:34,170 --> 01:12:36,128
+It's basically a number
+of different sentences.
+
+1449
+01:12:36,128 --> 01:12:37,770
+I think, yeah, it
+was 10 sentences.
+
+1450
+01:12:37,770 --> 01:12:40,870
+So it says 10 tasks,
+but it was 10 sentences.
+
+1451
+01:12:40,870 --> 01:12:45,830
+There's a sentence
+with a blank in it.
+
+1452
+01:12:45,830 --> 01:12:49,510
+And the blank requires
+some sort of pronoun.
+
+1453
+01:12:49,510 --> 01:12:52,550
+So the participant's
+goal or task
+
+1454
+01:12:52,550 --> 01:12:56,590
+is just to say put in
+a pronoun in the blank,
+
+1455
+01:12:56,590 --> 01:12:57,970
+whatever you want to use.
+
+1456
+01:12:57,970 --> 01:12:59,470
+And they were asked
+to choose either
+
+1457
+01:12:59,470 --> 01:13:04,390
+between a gender fair pronoun,
+either use he/she or they
+
+1458
+01:13:04,390 --> 01:13:07,310
+or a masculine pronoun.
+
+1459
+01:13:07,310 --> 01:13:10,770
+So those were their options.
+
+1460
+01:13:10,770 --> 01:13:12,190
+OK so far?
+
+1461
+01:13:12,190 --> 01:13:15,170
+So we want to look at two
+different sets of results.
+
+1462
+01:13:15,170 --> 01:13:19,410
+So this is just the general
+category of results.
+
+1463
+01:13:19,410 --> 01:13:23,870
+One result is going to
+look at gender differences.
+
+1464
+01:13:23,870 --> 01:13:26,310
+And then the other
+result is going
+
+1465
+01:13:26,310 --> 01:13:28,990
+to look at differences after
+the participants were made aware
+
+1466
+01:13:28,990 --> 01:13:30,835
+of gender terms.
+
+1467
+01:13:30,835 --> 01:13:33,210
+OK, I think because we just
+got a couple of minutes left,
+
+1468
+01:13:33,210 --> 01:13:35,588
+hang tight because
+sometimes, people
+
+1469
+01:13:35,588 --> 01:13:38,130
+get confused because there's
+lots going on with these slides.
+
+1470
+01:13:38,130 --> 01:13:39,430
+Let's cover the first
+one, and then I'll
+
+1471
+01:13:39,430 --> 01:13:40,630
+leave the second
+one for next time,
+
+1472
+01:13:40,630 --> 01:13:42,350
+just so we don't have
+to rush through it.
+
+1473
+01:13:42,350 --> 01:13:45,650
+OK, so let's consider
+gender differences.
+
+1474
+01:13:45,650 --> 01:13:48,590
+So this is going to refer to
+the gender of the participant,
+
+1475
+01:13:48,590 --> 01:13:50,110
+whether it was a
+male participant
+
+1476
+01:13:50,110 --> 01:13:52,370
+or a female participant.
+
+1477
+01:13:52,370 --> 01:13:55,090
+So just look at the top graph.
+
+1478
+01:13:55,090 --> 01:13:59,550
+Just ignore the bottom
+graph for the time being.
+
+1479
+01:13:59,550 --> 01:14:03,230
+If you can see the captioning,
+the four bars on the left
+
+1480
+01:14:03,230 --> 01:14:05,570
+are the women, the
+female participants,
+
+1481
+01:14:05,570 --> 01:14:08,430
+and the four bars on the right
+are the male participants.
+
+1482
+01:14:08,430 --> 01:14:12,310
+And then the x or the y-axis is
+the number of gender-fair terms
+
+1483
+01:14:12,310 --> 01:14:14,670
+that they used in their
+little fill in the blank task.
+
+1484
+01:14:14,670 --> 01:14:16,045
+So that's what
+they're measuring.
+
+1485
+01:14:16,045 --> 01:14:18,470
+How many gender-fair terms
+of those 10 sentences
+
+1486
+01:14:18,470 --> 01:14:20,750
+do they throw in there?
+
+1487
+01:14:20,750 --> 01:14:24,213
+And then the four
+individual bars
+
+1488
+01:14:24,213 --> 01:14:25,630
+are the four
+individual conditions
+
+1489
+01:14:25,630 --> 01:14:27,150
+we were just referring to.
+
+1490
+01:14:27,150 --> 01:14:31,710
+So let's just process this
+gender difference data first,
+
+1491
+01:14:31,710 --> 01:14:35,030
+and then we'll leave
+the rest till next time.
+
+1492
+01:14:35,030 --> 01:14:39,550
+So what you should notice
+in the first set of bars
+
+1493
+01:14:39,550 --> 01:14:44,950
+top graph left four bars is that
+first bar on the left, which
+
+1494
+01:14:44,950 --> 01:14:48,510
+is the gender-fair
+condition is the highest.
+
+1495
+01:14:48,510 --> 01:14:51,150
+That means when women
+participants were presented
+
+1496
+01:14:51,150 --> 01:14:54,090
+with gender-fair terms
+in their little text
+
+1497
+01:14:54,090 --> 01:14:57,710
+they had to read,
+he/she or they,
+
+1498
+01:14:57,710 --> 01:14:59,750
+they used a lot of
+gender-fair terms
+
+1499
+01:14:59,750 --> 01:15:02,520
+when they were asked
+to fill in the blanks.
+
+1500
+01:15:02,520 --> 01:15:05,900
+So modeling that mean you
+modeled it, I'll do it.
+
+1501
+01:15:05,900 --> 01:15:10,360
+In the other three conditions,
+you give me masculine only terms
+
+1502
+01:15:10,360 --> 01:15:13,040
+or the two control
+conditions, I won't
+
+1503
+01:15:13,040 --> 01:15:18,720
+use as many gender-fair terms
+if you model those situations.
+
+1504
+01:15:18,720 --> 01:15:19,620
+Does that make sense?
+
+1505
+01:15:19,620 --> 01:15:21,370
+So that's what's
+happening with the women.
+
+1506
+01:15:21,370 --> 01:15:23,720
+Notice that the pattern for
+the men is for some reason
+
+1507
+01:15:23,720 --> 01:15:24,640
+different.
+
+1508
+01:15:24,640 --> 01:15:27,160
+Now, you can see that
+on the right-hand side
+
+1509
+01:15:27,160 --> 01:15:30,680
+at the top graph, all the bars
+are almost the same height,
+
+1510
+01:15:30,680 --> 01:15:33,300
+meaning it doesn't
+matter what you give me.
+
+1511
+01:15:33,300 --> 01:15:36,480
+If I'm a male participant,
+you model gender-fair,
+
+1512
+01:15:36,480 --> 01:15:38,720
+you model masculine,
+you model control.
+
+1513
+01:15:38,720 --> 01:15:41,880
+I always use the same
+amount of gender-fair terms.
+
+1514
+01:15:41,880 --> 01:15:44,960
+And it's always not very
+many no matter what.
+
+1515
+01:15:44,960 --> 01:15:48,320
+So they were not as sensitive
+to the modeling type
+
+1516
+01:15:48,320 --> 01:15:49,600
+as the women were.
+
+1517
+01:15:49,600 --> 01:15:50,780
+So we'll stop there.
+
+1518
+01:15:50,780 --> 01:15:53,040
+We'll finish talking about
+this study next time.
+
+1519
+01:15:53,040 --> 01:15:55,690
+Have a great rest
+of your week, guys.

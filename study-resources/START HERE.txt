@@ -1,0 +1,25 @@
+PSYCH 202 STUDY LAB FILES
+December 8, 2026
+
+Open Updated study site/site/offline.html and select Final exam for
+the latest offline study site. It includes the Dec. 1, 3 and 8 lecture
+integration, assigned clip notes and the schizophrenia exam update.
+
+Course materials/Exam 4 has the two Disorders and Treatment decks,
+the earlier final-exam slide decks and review sheet, and the original
+caption files. The new December captions include spoken and visual
+tracks where available, in TXT and SRT formats.
+
+Notes/Exam 4 includes the textbook reading audit, the lecture and
+video source notes, and the instructor’s schizophrenia exam scope.
+Other course materials, earlier notes, working files, and the earlier
+Study site/ snapshot are retained from the prior archive.
+
+Current source snapshot: 317e6f0d25555c897c30f516fb1603498ef23790
+GitHub branch: exam4-disorders-ii-iii
+Live site: https://psych-202-exam-study.juliangarfield.chatgpt.site
+The current snapshot is the branch version. The live site may differ.
+
+The raw lecture files are included here for local study. Linked
+videos and the Cengage reader remain outside the archive. The archive
+contains the original study notes created from those sources.
