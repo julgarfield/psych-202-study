@@ -60,6 +60,7 @@ Sites runtime settings hold:
 - `ACCESS_GATEWAY_SECRET` — secret, identical to the private database configuration value.
 - `SUPABASE_URL` — the existing project endpoint.
 - `SUPABASE_PUBLISHABLE_KEY` — the existing public key, which grants no approval itself.
+- `GROQ_API_KEY` — secret, Groq free-tier key for Ask Study Lab answers. Optional: without it the sidebar shows matching passages only. `/api/assistant/ask` requires approved membership.
 
 No service-role key, database password, new OAuth provider or replacement auth system is required. Browser Supabase public configuration remains intentionally public.
 

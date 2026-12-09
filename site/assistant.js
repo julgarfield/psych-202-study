@@ -1,6 +1,6 @@
 /* Ask Study Lab: a toggleable sidebar that answers from this site's own study notes.
- * The Worker checks approved membership and does the retrieval; this file only renders.
- * Model answers need the visitor's own ChatGPT plan and stay off until OpenAI allows it here. */
+ * The Worker checks approved membership, retrieves passages and asks Groq's free models; this file only renders.
+ * When AI answers are unavailable the Worker returns the matching passages instead. */
 (()=>{
  'use strict';
  if(document.documentElement.dataset.offline==='true'||location.protocol==='file:'||!globalThis.StudyNav)return;
@@ -13,10 +13,10 @@
  <p class="ask-context" id="askContext"></p>
  <div class="ask-log" id="askLog" aria-live="polite"></div>
  <form class="ask-form" id="askForm"><label for="askInput" class="ask-label">Your question</label><textarea id="askInput" rows="3" maxlength="600" placeholder="e.g. What’s the difference between instrumental and relational aggression?" required></textarea><div class="ask-row"><span class="subtle" id="askCount">0 / 600</span><button class="btn" type="submit" id="askSend">Ask</button></div></form>
- <p class="ask-plan subtle" id="askPlan">Answers come from this site’s lesson notes, textbook summaries and instructor scope notes. Your question and the matching passages go to Study Lab’s server, not to an AI model.</p>`;
+ <p class="ask-plan subtle" id="askPlan">Answers come from this site’s lesson notes, textbook summaries and instructor scope notes. To write an answer, your question and matching course excerpts are sent to Groq, a third-party AI service. Your name and email are never sent. Don’t include personal information in questions. If AI answers are unavailable, you’ll see the matching passages instead.</p>`;
  document.body.append(launcher,panel);
  const $=s=>panel.querySelector(s),log=$('#askLog'),input=$('#askInput'),form=$('#askForm'),send=$('#askSend');
- let returnFocus=null,busy=false;
+ let returnFocus=null,busy=false,turns=[];
 
  const context=()=>StudyNav.current();
  function showContext(){const c=context();$('#askContext').textContent=c.lessonId?`Starting with the lesson you have open, then the rest of ${c.examLabel}.`:`Searching ${c.examLabel}. Open a lesson to search it first.`;}
@@ -29,12 +29,20 @@
  input.addEventListener('keydown',e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();form.requestSubmit();}});
 
  const href=c=>'#lesson='+encodeURIComponent(c.examId)+'/'+encodeURIComponent(c.lessonId);
- function citeLinks(list){return list.length?`<p class="ask-sources-label">Lessons used</p><ul class="ask-cites">${list.map(c=>`<li><a href="${href(c)}" data-cite-exam="${esc(c.examId)}" data-cite-lesson="${esc(c.lessonId)}" data-cite-view="${esc(c.view)}">${esc(c.title)}</a> <span class="subtle">${esc(c.unit)}</span></li>`).join('')}</ul>`:'';}
+ function citeLinks(list,label='Lessons used'){return list.length?`<p class="ask-sources-label">${label}</p><ul class="ask-cites">${list.map(c=>`<li><a href="${href(c)}" data-cite-exam="${esc(c.examId)}" data-cite-lesson="${esc(c.lessonId)}" data-cite-view="${esc(c.view)}">${esc(c.title)}</a> <span class="subtle">${esc(c.unit)}</span></li>`).join('')}</ul>`:'';}
  function bubble(cls,html){const d=document.createElement('div');d.className='ask-msg '+cls;d.innerHTML=html;log.append(d);d.scrollIntoView({block:'nearest'});return d;}
+ const cite=(c,label)=>`<a href="${href(c)}" data-cite-exam="${esc(c.examId)}" data-cite-lesson="${esc(c.lessonId)}" data-cite-view="${esc(c.view)}">${label}</a>`;
+ function passagesHTML(r){return r.passages.map((p,i)=>{const c=r.citations.find(c=>c.lessonId===p.lessonId)||{examId:p.examId,lessonId:p.lessonId,view:'learn'};return `<blockquote class="ask-passage" id="askP${i+1}"><p>${esc(p.text)}</p><footer>[${i+1}] ${cite(c,esc(p.title))} · ${esc(KIND[p.kind]||p.kind)}${p.current?' · open lesson':''}</footer></blockquote>`;}).join('');}
+ // [n] markers become links to the lesson that excerpt n came from.
+ function answerHTML(r){const byN=n=>{const p=r.passages[n-1];return p&&{examId:p.examId,lessonId:p.lessonId,view:(r.citations.find(c=>c.lessonId===p.lessonId)||{}).view||'learn'};};
+  return esc(r.answer).replace(/\[(\d+(?:, \d+)*)\]/g,(m,list)=>'['+list.split(', ').map(n=>{const c=byN(+n);return c?cite(c,n):n;}).join(', ')+']').split(/\n{2,}/).map(par=>'<p>'+par.replace(/\n/g,'<br>')+'</p>').join('');}
  function render(r,el){
-  if(r.status==='not_covered'){el.innerHTML='<p><strong>Your study materials don’t cover this.</strong> Nothing in the lessons, textbook summaries or scope notes for this exam matches it. Try other key terms, or check whether it’s on the review sheet.</p>';return;}
-  const passages=r.passages.map(p=>{const n=r.citations.findIndex(c=>c.lessonId===p.lessonId);return `<blockquote class="ask-passage"><p>${esc(p.text)}</p><footer><a href="${href(r.citations[n])}" data-cite-exam="${esc(r.citations[n].examId)}" data-cite-lesson="${esc(p.lessonId)}" data-cite-view="${esc(r.citations[n].view)}">${esc(p.title)}</a> · ${esc(KIND[p.kind]||p.kind)}${p.current?' · open lesson':''}</footer></blockquote>`;}).join('');
-  el.innerHTML=(r.answer?`<div class="ask-answer">${esc(r.answer).replace(/\n/g,'<br>')}</div>`:`<p class="ask-note">${esc(r.plan?.message||'Here are the passages from your study notes that match.')}</p>`)+passages+(r.scope?`<details class="ask-scope"><summary>Instructor scope for this exam</summary><p>${esc(r.scope)}</p></details>`:'')+citeLinks(r.citations);
+  if(r.status==='not_covered'){el.innerHTML='<p><strong>Your study materials don’t cover this.</strong> '+(r.answer?esc(r.answer):'Nothing in the lessons, textbook summaries or scope notes for this exam matches it. Try other key terms, or check whether it’s on the review sheet.')+'</p>'+(r.passages?.length?`<details class="ask-more"><summary>Closest passages</summary>${passagesHTML(r)}</details>`:'');return;}
+  if(r.status==='answered'){
+   el.innerHTML=`<div class="ask-answer">${answerHTML(r)}</div>`+(r.citedOnly?'':'<p class="ask-note">This answer didn’t cite specific excerpts. Check it against the lessons below.</p>')+citeLinks(r.citations,r.citedOnly?'Lessons cited':'Lessons searched')+`<details class="ask-more"><summary>Show the passages used</summary>${passagesHTML(r)}${r.scope?`<p class="subtle"><b>Instructor scope:</b> ${esc(r.scope)}</p>`:''}</details><p class="ask-model subtle">AI answer from course excerpts · Groq ${esc(String(r.model||'').replace('openai/',''))}${r.cached?' · saved answer':''}</p>`;
+   return;
+  }
+  el.innerHTML=`<p class="ask-note">${esc(r.note||'Here are the passages from your study notes that match.')}</p>`+passagesHTML(r)+(r.scope?`<details class="ask-scope"><summary>Instructor scope for this exam</summary><p>${esc(r.scope)}</p></details>`:'')+citeLinks(r.citations);
  }
  form.onsubmit=async e=>{
   e.preventDefault();const question=input.value.trim();if(!question||busy)return;
@@ -42,10 +50,10 @@
   bubble('ask-q','<p>'+esc(question)+'</p>');input.value='';$('#askCount').textContent='0 / 600';
   const reply=bubble('ask-a','<p class="subtle">Searching your notes…</p>');
   try{
-   const r=await fetch('/api/assistant/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,examId:c.examId,lessonId:c.lessonId}),cache:'no-store'});
+   const r=await fetch('/api/assistant/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({question,examId:c.examId,lessonId:c.lessonId,history:turns.filter(t=>t.examId===c.examId).slice(-2).map(({q,a})=>({q,a}))}),cache:'no-store'});
    let data={};try{data=await r.json();}catch{}
    if(!r.ok){reply.innerHTML='<p>'+esc(data.error||'Ask Study Lab is unavailable right now. Your studying and progress aren’t affected.')+'</p>';if(r.status===403)reply.classList.add('ask-error');}
-   else render(data,reply);
+   else{render(data,reply);if(data.status==='answered')turns=[...turns,{q:question,a:data.answer,examId:c.examId}].slice(-4);}
   }catch{reply.innerHTML='<p>Couldn’t reach Study Lab. Check your connection and try again. Your studying and progress aren’t affected.</p>';}
   finally{busy=false;send.disabled=false;}
  };

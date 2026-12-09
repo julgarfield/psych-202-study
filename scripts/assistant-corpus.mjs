@@ -1,6 +1,6 @@
 // Builds the Ask Study Lab retrieval corpus from the same study scripts the site loads.
 // The corpus is embedded in the Worker and is never served as a file.
-import fs from 'node:fs';import path from 'node:path';import vm from 'node:vm';
+import fs from 'node:fs';import path from 'node:path';import vm from 'node:vm';import crypto from 'node:crypto';
 
 const SKIP=new Set(['progress.js','storage.js','exam2-store.js','exam2-review.js','exam2-study.js','contact.js']);
 const MAX=900;
@@ -37,7 +37,8 @@ export function buildCorpus(siteDir){
   const text=clean(s.text);for(let i=0;i<text.length;i+=MAX)add('exam1','reference','textbook',(i?'':clean(s.title)+'. ')+text.slice(i,i+MAX));
  }
  if(ch1.length)lessons.push({examId:'exam1',id:'reference',title:'Assigned textbook notes',unit:'Textbook',source:clean(materials.exam1.textbook.title).slice(0,240),view:'reference'});
- return {version:1,lessons,chunks,scope};
+ const version=crypto.createHash('sha256').update(JSON.stringify(chunks)).digest('hex').slice(0,16);
+ return {version,lessons,chunks,scope};
 }
 
 if(import.meta.url===`file://${process.argv[1]}`){

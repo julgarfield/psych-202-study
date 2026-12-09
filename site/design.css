@@ -427,3 +427,8 @@ main>*{animation:none!important}
 @media(min-width:1101px){:root.ask-open .shell{margin-right:420px}}
 @media(max-width:720px){.ask-launcher{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));padding:12px 16px}.ask-panel{width:100vw;border-left:0;padding:14px 14px calc(12px + env(safe-area-inset-bottom))}:root.ask-open body{overflow:hidden}.ask-form textarea{font-size:16px}}
 @media print{.ask-launcher,.ask-panel{display:none!important}}
+.ask-answer p{font-size:15px;line-height:1.6;margin:0 0 10px}
+.ask-answer a{font-weight:700;text-decoration:none;padding:0 1px}
+.ask-more{margin:10px 0 4px;font-size:13px}
+.ask-more summary{font-size:13px}
+.ask-model{margin:8px 0 0!important;font-size:12px!important}
