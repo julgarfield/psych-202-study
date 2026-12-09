@@ -54,4 +54,11 @@ The Worker requires an **approved** membership for that route, even while enforc
 
 Set the key as the `GROQ_API_KEY` Sites runtime secret. Never put it in source or browser code. Without it, the sidebar shows passages only. Use a Groq **free** account with no payment method: paid usage requires upgrading to the Developer tier, which needs a payment method. Groq does not retain API inputs by default; Zero Data Retention can be enabled under Data Controls.
 
+**Measured on the free account (December 8).**
+- Each model has its own quota: 1,000 requests/day and 8,000 tokens/minute (from Groq's headers and a real 429), plus 200,000 tokens/day per Groq's documentation. The daily token limit isn't reported in headers and wasn't exhausted to test it.
+- A typical answer uses about 950 tokens (about 840 prompt and 110 output); the range was 580–1,250.
+- That gives roughly 210 answers a day on 120b and 215 on 20b, about 400+ in total. Repeats are served from the cache, and passage-only replies cost nothing.
+- Groq responded in 0.25–0.9 s.
+- The account's 429 message offers an upgrade to the "Dev Tier", which confirms it is on the free tier.
+
 To check against the live API, put `GROQ_API_KEY=...` in the untracked `.env` file and run `node scripts/verify-groq.mjs`. It prints real answers, citation checks, fallback behaviour and the account limits Groq reports in its headers.

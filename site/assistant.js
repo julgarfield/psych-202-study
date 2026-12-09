@@ -34,10 +34,16 @@
  const cite=(c,label)=>`<a href="${href(c)}" data-cite-exam="${esc(c.examId)}" data-cite-lesson="${esc(c.lessonId)}" data-cite-view="${esc(c.view)}">${label}</a>`;
  function passagesHTML(r){return r.passages.map((p,i)=>{const c=r.citations.find(c=>c.lessonId===p.lessonId)||{examId:p.examId,lessonId:p.lessonId,view:'learn'};return `<blockquote class="ask-passage" id="askP${i+1}"><p>${esc(p.text)}</p><footer>[${i+1}] ${cite(c,esc(p.title))} · ${esc(KIND[p.kind]||p.kind)}${p.current?' · open lesson':''}</footer></blockquote>`;}).join('');}
  // [n] markers become links to the lesson that excerpt n came from.
+ // Escapes first, then renders the little Markdown the model uses: **bold**, *italic* and "-"/"*"/"1." lists.
  function answerHTML(r){const byN=n=>{const p=r.passages[n-1];return p&&{examId:p.examId,lessonId:p.lessonId,view:(r.citations.find(c=>c.lessonId===p.lessonId)||{}).view||'learn'};};
-  return esc(r.answer).replace(/\[(\d+(?:, \d+)*)\]/g,(m,list)=>'['+list.split(', ').map(n=>{const c=byN(+n);return c?cite(c,n):n;}).join(', ')+']').split(/\n{2,}/).map(par=>'<p>'+par.replace(/\n/g,'<br>')+'</p>').join('');}
+  const inline=t=>t.replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/(^|[\s(])\*(?!\s)(.+?)\*(?=[\s.,;:)]|$)/g,'$1<em>$2</em>').replace(/\[(\d+(?:, \d+)*)\]/g,(m,list)=>'['+list.split(', ').map(n=>{const c=byN(+n);return c?cite(c,n):n;}).join(', ')+']');
+  const out=[];let list=null;
+  for(const line of esc(r.answer).split('\n')){const item=/^\s*(?:[-*•]|\d+[.)])\s+(.*)$/.exec(line);
+   if(item){const tag=/^\s*\d/.test(line)?'ol':'ul';if(!list||list.tag!==tag){list={tag,items:[]};out.push(list);}list.items.push(inline(item[1]));continue;}
+   list=null;if(line.trim())out.push('<p>'+inline(line)+'</p>');}
+  return out.map(b=>typeof b==='string'?b:`<${b.tag}>${b.items.map(i=>'<li>'+i+'</li>').join('')}</${b.tag}>`).join('');}
  function render(r,el){
-  if(r.status==='not_covered'){el.innerHTML='<p><strong>Your study materials don’t cover this.</strong> '+(r.answer?esc(r.answer):'Nothing in the lessons, textbook summaries or scope notes for this exam matches it. Try other key terms, or check whether it’s on the review sheet.')+'</p>'+(r.passages?.length?`<details class="ask-more"><summary>Closest passages</summary>${passagesHTML(r)}</details>`:'');return;}
+  if(r.status==='not_covered'){el.innerHTML='<p>'+(r.hint==='vague'?'<strong>Which topic do you mean?</strong> ':'<strong>Your study materials don’t cover this.</strong> ')+(r.answer?esc(r.answer):r.hint==='vague'?'That question doesn’t say which topic it means. Name the topic, or open the lesson you mean and ask again.':'Nothing in the lessons, textbook summaries or scope notes for this exam matches it. Try other key terms, or check whether it’s on the review sheet.')+'</p>'+(r.passages?.length?`<p class="ask-sources-label">Closest passages in your notes</p>${passagesHTML(r)}`:'');return;}
   if(r.status==='answered'){
    el.innerHTML=`<div class="ask-answer">${answerHTML(r)}</div>`+(r.citedOnly?'':'<p class="ask-note">This answer didn’t cite specific excerpts. Check it against the lessons below.</p>')+citeLinks(r.citations,r.citedOnly?'Lessons cited':'Lessons searched')+`<details class="ask-more"><summary>Show the passages used</summary>${passagesHTML(r)}${r.scope?`<p class="subtle"><b>Instructor scope:</b> ${esc(r.scope)}</p>`:''}</details><p class="ask-model subtle">AI answer from course excerpts · Groq ${esc(String(r.model||'').replace('openai/',''))}${r.cached?' · saved answer':''}</p>`;
    return;

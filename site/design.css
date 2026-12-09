@@ -432,3 +432,5 @@ main>*{animation:none!important}
 .ask-more{margin:10px 0 4px;font-size:13px}
 .ask-more summary{font-size:13px}
 .ask-model{margin:8px 0 0!important;font-size:12px!important}
+.ask-answer ul,.ask-answer ol{margin:0 0 10px;padding-left:20px;font-size:15px;line-height:1.55}
+.ask-answer li{margin:3px 0}

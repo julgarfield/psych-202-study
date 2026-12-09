@@ -33,7 +33,7 @@ export async function signedGateway(env,actor,operation,data={},fetcher=fetch){
 
 // ---- Ask Study Lab: retrieval ----
 export const EXAMS = ['exam1','exam2','exam3','final'];
-const STOP = new Set('a an and are as at be been but by can could did do does for from had has have how i if in into is it its me my of on or our should so than that the their them then there these they this those to was we were what when where which who whom why will with would you your about also any just more most not only other over same some such very vs versus explain describe define tell mean means meaning difference between example examples give lesson lessons exam question please help understand'.split(' '));
+const STOP = new Set('a an and are as at be been but by can could did do does for from had has have how i if in into is it its me my of on or our should so than that the their them then there these they this those to was we were what when where which who whom why will with would you your about also any just more most not only other over same some such very vs versus explain describe define tell mean means meaning difference between example examples give lesson lessons exam question please help understand list short brief briefly description descriptions each summary summarize overview simple simply words'.split(' '));
 export function terms(text){
  return (String(text).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').match(/[a-z0-9]+/g)||[])
   .filter(w=>w.length>1&&!STOP.has(w)).map(w=>w.length>4?w.replace(/(ies)$/,'y').replace(/(ing|ed|es|s)$/,''):w);
@@ -50,12 +50,14 @@ function indexFor(corpus,examId){
 export function retrieve(corpus,{question,examId,lessonId=null,limit=6}){
  const idx=indexFor(corpus,examId),q=[...new Set(terms(question))],lessonOf=c=>corpus.lessons.find(l=>l.examId===c.examId&&l.id===c.lessonId);
  const scored=idx.docs.map(d=>{let s=0;for(const w of q){const f=d.tf.get(w);if(!f)continue;const idf=Math.log(1+(idx.n-idx.df.get(w)+.5)/(idx.df.get(w)+.5));s+=idf*f*2.2/(f+1.2*(.25+.75*d.len/idx.avg));}
+  // Lecture notes set the exam's scope, so they edge out textbook summaries on a tie.
+  if(s>0&&d.chunk.kind==='notes')s*=1.15;
   if(s>0&&lessonId&&d.chunk.lessonId===lessonId)s*=1.6;return {d,s};});
  let hits=scored.filter(x=>x.s>0).sort((a,b)=>b.s-a.s);
  // A question with no searchable words ("what does this mean?") is about the open lesson.
- if(!q.length&&lessonId)hits=idx.docs.filter(d=>d.chunk.lessonId===lessonId&&d.chunk.kind!=='terms').slice(0,3).map(d=>({d,s:1}));
+ if(!q.length&&lessonId)hits=idx.docs.filter(d=>d.chunk.lessonId===lessonId&&d.chunk.kind!=='terms').slice(0,limit).map(d=>({d,s:1}));
  const picked=[],perLesson=new Map();
- for(const h of hits){const n=perLesson.get(h.d.chunk.lessonId)||0;if(n>=3)continue;perLesson.set(h.d.chunk.lessonId,n+1);picked.push(h);if(picked.length>=limit)break;}
+ for(const h of hits){const n=perLesson.get(h.d.chunk.lessonId)||0;if(n>=(q.length?3:limit))continue;perLesson.set(h.d.chunk.lessonId,n+1);picked.push(h);if(picked.length>=limit)break;}
  const found=new Set();for(const h of picked)for(const w of q)if(h.d.tf.has(w))found.add(w);
  const coverage=q.length?found.size/q.length:(picked.length?1:0);
  const covered=picked.length>0&&(!q.length||(q.length===1?picked[0].s>1.5:coverage>=.5));
@@ -70,7 +72,7 @@ export function retrieve(corpus,{question,examId,lessonId=null,limit=6}){
 export const GROQ = Object.freeze({
  url:'https://api.groq.com/openai/v1/chat/completions',
  models:['openai/gpt-oss-120b','openai/gpt-oss-20b'],
- maxCompletion:900, timeoutMs:20000, concurrency:2, queueMs:8000,
+ maxCompletion:600, timeoutMs:20000, concurrency:2, queueMs:8000,
  cacheTtlMs:12*3600000, cacheMax:300,
  perUser:{burst:[10,600000],daily:[60,86400000]}
 });
@@ -85,23 +87,25 @@ const cleanHistory=h=>Array.isArray(h)?h.slice(-2).filter(t=>t&&typeof t.q==='st
 export function chatRequest(model,question,result,history=[]){
  const sources=result.passages.map((p,i)=>`[${i+1}] ${p.title} — ${p.kind==='textbook'?'textbook summary':p.kind==='terms'?'key terms':'lesson notes'}${p.current?' (open lesson)':''}\n${p.text}`).join('\n\n');
  const prior=history.map(t=>`Student: ${t.q}\nStudy Lab: ${t.a}`).join('\n');
- return {model,temperature:0.4,reasoning_effort:'low',include_reasoning:false,max_completion_tokens:GROQ.maxCompletion,service_tier:'on_demand',
+ return {model,temperature:0.2,reasoning_effort:'low',include_reasoning:false,max_completion_tokens:GROQ.maxCompletion,service_tier:'on_demand',
   messages:[
-   {role:'system',content:`You are Ask Study Lab, a study helper for one Psych 202 course. Use ONLY the numbered course excerpts and the instructor scope note. Do not use outside knowledge, even if you know the answer. Cite every claim with the excerpt number in square brackets, like [2]. Be concise: at most about 150 words, plain text, short paragraphs or a short list. If something is outside the instructor's scope, say so. If the excerpts do not contain the answer, reply with ${NOT_COVERED} on the first line, then one sentence saying what the materials do cover, if anything.`},
+   {role:'system',content:`You are Ask Study Lab, a study helper for one Psych 202 course. Use ONLY the numbered course excerpts and the instructor scope note. Do not use outside knowledge, even if you know the answer. If an excerpt defines, describes or explains what is asked, that is an answer: use it. Ignore excerpts that are about a different topic. Stay close to the excerpts' own wording. Do not add details, examples, descriptions or adjectives the excerpts do not state (including ages, numbers, causes or study results), even if they are standard textbook content; if the excerpts give only part of what was asked, answer that part and say the notes don't go further. Cite every claim with the excerpt number in plain square brackets, like [2]. Earlier conversation turns are context only; cite excerpts, not earlier answers. Be concise: at most about 150 words, plain text, short paragraphs or a short list. If something is outside the instructor's scope, say so. Only if the excerpts contain nothing that helps answer the question, reply with ${NOT_COVERED} on the first line, then one sentence saying what the materials do cover, if anything. If they answer part of it, give that part instead of ${NOT_COVERED}.`},
    {role:'user',content:`Instructor scope: ${(result.scope||'none').slice(0,600)}\n\nCourse excerpts:\n${sources}${prior?`\n\nEarlier in this conversation:\n${prior}`:''}\n\nQuestion: ${question}`}
   ]};
 }
 // Keeps only citation numbers that exist; reports which lessons the answer actually cites.
 export function groundAnswer(text,result){
- const raw=String(text||'').trim();
+ // gpt-oss often writes 【1】 or 【1†L3】; normalise to [1] before checking numbers.
+ const raw=String(text||'').replace(/[【［]\s*(\d+(?:\s*[,，、]\s*\d+)*)[^】］]*[】］]/g,(_m,l)=>'['+l.replace(/[，、]/g,',')+']').trim();
  if(!raw)return null;
  if(raw.startsWith(NOT_COVERED))return {notCovered:true,answer:raw.slice(NOT_COVERED.length).replace(/^[\s:.-]+/,'').trim()};
  const used=new Set();
- const answer=raw.replace(/\[(\d+(?:\s*[,–-]\s*\d+)*)\]/g,(_m,list)=>{const ns=list.split(/\s*[,–-]\s*/).map(Number).filter(n=>n>=1&&n<=result.passages.length);ns.forEach(n=>used.add(n));return ns.length?'['+ns.join(', ')+']':'';}).replace(/[ \t]+\n/g,'\n').trim();
+ const answer=raw.replace(/\[(\d+(?:\s*[,–-]\s*\d+)*)\]/g,(_m,list)=>{const ns=list.split(/\s*[,–-]\s*/).map(Number).filter(n=>n>=1&&n<=result.passages.length);ns.forEach(n=>used.add(n));return ns.length?'['+ns.join(', ')+']':'';}).replace(/(\w)\[(?=\d)/g,'$1 [').replace(/ {2,}/g,' ').replace(/ +([.,;:])/g,'$1').replace(/[ \t]+\n/g,'\n').trim();
  const cited=[...used].sort((a,b)=>a-b);
  return {notCovered:false,answer,cited,citations:result.citations.filter(c=>cited.some(n=>result.passages[n-1].lessonId===c.lessonId))};
 }
-const estimateTokens=req=>Math.ceil(JSON.stringify(req.messages).length/3.6)+req.max_completion_tokens;
+// Measured live: ~100–150 completion tokens per answer at low effort, so budget 300 on top of the prompt.
+const estimateTokens=req=>Math.ceil(JSON.stringify(req.messages).length/3.6)+300;
 function parseReset(v){if(!v)return 0;let ms=0;for(const [,n,u] of String(v).matchAll(/([\d.]+)(ms|h|m|s)/g))ms+=Number(n)*({ms:1,s:1000,m:60000,h:3600000})[u];return ms;}
 // Per-isolate state: model cool-downs, a small cache, in-flight sharing and a concurrency gate.
 const groqState={cool:new Map(),remaining:new Map(),cache:new Map(),inflight:new Map(),active:0,waiters:[]};
@@ -109,13 +113,15 @@ export function resetGroqState(){groqState.cool.clear();groqState.remaining.clea
 async function acquire(){if(groqState.active<GROQ.concurrency){groqState.active++;return true;}
  return new Promise(res=>{const w={res};w.timer=setTimeout(()=>{groqState.waiters=groqState.waiters.filter(x=>x!==w);res(false);},GROQ.queueMs);groqState.waiters.push(w);});}
 function release(){const w=groqState.waiters.shift();if(w){clearTimeout(w.timer);w.res(true);}else groqState.active--;}
-function available(model,need,now){if((groqState.cool.get(model)||0)>now)return false;const r=groqState.remaining.get(model);return !(r&&r.until>now&&r.tokens<need);}
+// Groq refills the per-minute token budget continuously, so estimate what has come back since the last reply.
+function available(model,need,now){if((groqState.cool.get(model)||0)>now)return false;const r=groqState.remaining.get(model);if(!r)return true;
+ const back=r.limit>r.tokens?(now-r.at)/(r.reset||60000)*(r.limit-r.tokens):Infinity;return r.tokens+back>=need;}
 async function callModel(model,req,{env,fetcher,now}){
  let r;
  try{r=await fetcher(GROQ.url,{method:'POST',headers:{'Authorization':'Bearer '+env.GROQ_API_KEY,'Content-Type':'application/json'},body:JSON.stringify(req),signal:AbortSignal.timeout(GROQ.timeoutMs)});}
  catch{return {retry:true,reason:'timeout'};}
- const tokens=Number(r.headers.get('x-ratelimit-remaining-tokens')),reset=parseReset(r.headers.get('x-ratelimit-reset-tokens'));
- if(Number.isFinite(tokens))groqState.remaining.set(model,{tokens,until:now+Math.max(reset,1000)});
+ const tokens=Number(r.headers.get('x-ratelimit-remaining-tokens')),limit=Number(r.headers.get('x-ratelimit-limit-tokens')),reset=parseReset(r.headers.get('x-ratelimit-reset-tokens'));
+ if(Number.isFinite(tokens))groqState.remaining.set(model,{tokens,limit:Number.isFinite(limit)?limit:8000,reset,at:now});
  if(r.ok){let data;try{data=await r.json();}catch{return {retry:true,reason:'bad_response'};}
   const text=data?.choices?.[0]?.message?.content;return text?{text,usage:data.usage}:{retry:true,reason:'empty'};}
  let err={};try{err=(await r.json()).error||{};}catch{}
@@ -157,7 +163,9 @@ export async function answerWithGroq({question,result,history,examId,lessonId,ac
    for(const [i,model] of GROQ.models.entries()){
     if(!available(model,estimateTokens(reqs[i]),Date.now())){last='rate_limited';continue;}
     const out=await callModel(model,reqs[i],{env,fetcher,now:Date.now()});
-    if(out.text){const g=groundAnswer(out.text,result);if(g){const value={...g,model};groqState.cache.set(key,{value,expires:Date.now()+GROQ.cacheTtlMs});if(groqState.cache.size>GROQ.cacheMax)groqState.cache.delete(groqState.cache.keys().next().value);return value;}}
+    if(out.text){const g=groundAnswer(out.text,result);if(g){const value={...g,model};
+     // A 'not covered' from the smaller fallback model is less reliable, so it is not kept.
+     if(!(g.notCovered&&i>0))groqState.cache.set(key,{value,expires:Date.now()+GROQ.cacheTtlMs});if(groqState.cache.size>GROQ.cacheMax)groqState.cache.delete(groqState.cache.keys().next().value);return value;}}
     last=out.reason||'empty';if(out.retry===false)break;
    }
   }finally{release();}
@@ -189,10 +197,13 @@ export async function askStudyLab(input,{actor,env,gateway,corpus,fetcher=fetch}
  const lessonId=corpus.lessons.some(l=>l.examId===input.examId&&l.id===input.lessonId)?input.lessonId:null;
  const question=input.question.trim(),history=cleanHistory(input.history);
  // Short follow-ups ("why?", "give an example") borrow search words from the previous question.
- const query=terms(question).length<3&&history.length?question+' '+history.at(-1).q:question;
- const result=retrieve(corpus,{question:query,examId:input.examId,lessonId,limit:5});
+ const query=history.length?question+' '+history.at(-1).q:question;
+ let result=retrieve(corpus,{question:query,examId:input.examId,lessonId,limit:5});
+ // "Explain this more simply" with a lesson open is about that lesson.
+ const vague=terms(question).length<=2||/\b(this|that|it|these|those|here)\b/i.test(question);
+ if(!result.covered&&lessonId&&vague)result=retrieve(corpus,{question:'',examId:input.examId,lessonId,limit:5});
  const base={examId:input.examId,lessonId,passages:result.passages,citations:result.citations,scope:result.covered?result.scope:''};
- if(!result.covered)return [{...base,status:'not_covered'},200];
+ if(!result.covered)return [{...base,status:'not_covered',...(vague&&!lessonId?{hint:'vague'}:{})},200];
  const ai=await answerWithGroq({question,result,history,examId:input.examId,lessonId,actorId:actor.id,env,fetcher,version:corpus.version});
  if(ai.fallback)return [{...base,status:'notes',note:FALLBACK_NOTE[ai.fallback]||'AI answers are unavailable right now. Here are the matching passages from your study notes.'},200];
  if(ai.notCovered)return [{...base,status:'not_covered',answer:ai.answer,model:ai.model},200];

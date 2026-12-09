@@ -131,3 +131,23 @@ test('follow-ups send at most two short prior turns and redact personal details'
  assert(JSON.stringify(req.messages).length<9000,'prompt stays well under the 8K TPM budget');
  assert.match(req.messages[0].content,/ONLY the numbered course excerpts/);
 });
+
+test('live findings: 【n】 citations are recognised; vague questions use the open lesson or ask for a topic',async()=>{
+ const r=retrieve(corpus,{question:'testosterone aggression',examId:'final',lessonId:'final-aggression',limit:5});
+ const g=groundAnswer('Linked【1】【2】. More【1†L3-L5】 and 【1, 3】.',r);assert.deepEqual(g.cited,[1,2,3]);assert(!/[【】]/.test(g.answer));
+ resetGroqState();const sent=[];
+ let out=await askWith(async(_u,init)=>{sent.push(JSON.parse(init.body));return groqReply('Traits are stable dispositions [1].');},{question:'Can you explain this more simply?',examId:'final',lessonId:'final-traits'});
+ assert.equal(out.body.status,'answered');assert(out.body.passages.every(p=>p.lessonId==='final-traits'));assert.equal(sent.length,1);
+ out=await askWith(async()=>{throw Error('should not call');},{question:'What does it mean?',examId:'final'});
+ assert.equal(out.body.status,'not_covered');assert.equal(out.body.hint,'vague');
+});
+
+test('a nearly spent per-minute budget routes to 20b, and refills over time back to 120b',async()=>{
+ resetGroqState();const models=[];let t0=Date.now();
+ const f=async(_u,init)=>{const m=JSON.parse(init.body).model;models.push(m);return groqReply('Answer [1].',200,{'x-ratelimit-remaining-tokens':m.includes('120b')?'200':'7000','x-ratelimit-limit-tokens':'8000','x-ratelimit-reset-tokens':'0.05s'});};
+ await askWith(f,{question:'What is a trait?',examId:'final'});
+ await askWith(f,{question:'What is temperament?',examId:'final'});
+ assert.deepEqual(models,['openai/gpt-oss-120b','openai/gpt-oss-20b']);
+ await new Promise(r=>setTimeout(r,80));
+ await askWith(f,{question:'What is neuroticism?',examId:'final'});assert.equal(models.at(-1),'openai/gpt-oss-120b');
+});
