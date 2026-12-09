@@ -132,7 +132,7 @@ function createStudySpace(examId, material, store) {
     }
   }
   function renderView(root,mode){({today,[reviewView]:reviewSheet,learn,cards:cardsView,groups,practice,diagrams,labs,reference,coverage})[mode]?.(root);}
-  return {lessonStatus,render:renderView,sidebar:sidebarView,updateProgress:update,openLesson:open,resume,metrics,resetSession(){lesson='';deck=[];cardIndex=0;flipped=false;quiz=null;},isActive:active};
+  return {lessonStatus,render:renderView,sidebar:sidebarView,updateProgress:update,openLesson:open,currentLessonId:()=>currentLesson()?.id||null,resume,metrics,resetSession(){lesson='';deck=[];cardIndex=0;flipped=false;quiz=null;},isActive:active};
 }
 globalThis.Exam3Study = createStudySpace('exam3', () => globalThis.EXAM3_CONTENT, Exam3Store);
 globalThis.Exam4Study = createStudySpace('final', () => globalThis.EXAM4_CONTENT, Exam4Store);

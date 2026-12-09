@@ -37,3 +37,9 @@ Includes the October 22, 2026 audit of all five Exam 2 slide decks, 87 review pr
 The sign-in and access pages served by `worker/` are unchanged.
 
 Sites project: `appgprj_6abc330e6534819199785fbb210e759b`.
+
+## Ask Study Lab (December 8)
+
+`site/assistant.js` adds a toggleable sidebar (a right-hand drawer on desktop, a full-screen sheet on phones) to every exam space. It posts the question, the selected exam and the open lesson to `/api/assistant/ask`. The Worker requires an **approved** membership for that route, even while enforcement is off. It rate-limits each visitor and searches a corpus that `scripts/assistant-corpus.mjs` builds from the lesson notes, textbook summaries and instructor scope notes. Results from the open lesson rank first. The Worker returns matching passages with clickable lesson citations (`#lesson=<exam>/<lesson>` links also work in a new tab), or says that the materials don't cover the question. The corpus is embedded in the Worker and is never served as a file. The offline edition leaves the sidebar out.
+
+**Model answers are off.** They must use each visitor's own ChatGPT plan, with no API key, shared account or paid fallback. OpenAI documents plan usage ("Sign in with ChatGPT" with `chatgpt.tokens.use.direct`) only for local and open-source apps that use a loopback sign-in. Its terms require that plan requests come from a runtime the user controls and that tokens are stored locally. A remotely hosted site needs approval through OpenAI's interest form first. The Sites platform does not currently offer visitor plan usage. Until approval, `PLAN.state` stays `unavailable`, and `modelInput()` in `worker/index.js` defines the exact request: question and excerpts only, `store:false`.

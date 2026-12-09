@@ -599,6 +599,41 @@ main>*{animation:none!important}
 .brand .mark{width:36px;height:36px;padding:0;display:block;background:none;border-radius:0;flex:0 0 36px}
 .brand .mark svg{display:block;width:100%;height:100%}
 @media(max-width:700px){.brand .mark{width:32px;height:32px;flex-basis:32px}}
+
+/* Ask Study Lab sidebar (December 8). A drawer on the right on desktop, a full-height sheet on phones. */
+.ask-launcher{position:fixed;right:20px;bottom:20px;z-index:30;padding:12px 18px;border-radius:999px;background:var(--accent);color:var(--on-accent);font:700 15px/1 var(--ui);box-shadow:var(--shadow-lg)}
+.ask-launcher[aria-expanded="true"]{display:none}
+.ask-panel{position:fixed;top:0;right:0;bottom:0;z-index:40;width:min(420px,100vw);display:flex;flex-direction:column;gap:12px;padding:18px 18px calc(16px + env(safe-area-inset-bottom));background:var(--surface);color:var(--text);border-left:1px solid var(--rule);box-shadow:var(--shadow-lg);overflow:hidden;max-height:none;border-right:0;align-self:auto}
+.ask-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.ask-head h2{margin:0;font-size:20px;color:var(--heading)}
+.ask-head .eyebrow{margin-bottom:4px}
+.ask-close{background:none;color:var(--text);font-size:28px;line-height:1;width:44px;height:44px;border-radius:var(--r-ctl);flex:none}
+.ask-close:hover{background:var(--rule-soft)}
+.ask-context{margin:0;font-size:13px;line-height:1.5;color:var(--muted)}
+.ask-log{flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:12px;padding-right:4px;overscroll-behavior:contain}
+.ask-msg p{font-size:14px;line-height:1.6;margin:0 0 8px}
+.ask-q{align-self:flex-end;max-width:88%;background:var(--accent);color:var(--on-accent);padding:10px 12px;border-radius:12px 12px 2px 12px}
+.ask-q p{margin:0;overflow-wrap:anywhere}
+.ask-a{padding:12px;border:1px solid var(--rule);border-radius:12px 12px 12px 2px;background:var(--paper)}
+.ask-a.ask-error{border-color:var(--bad);background:var(--bad-bg)}
+.ask-note{color:var(--muted)}
+.ask-passage{margin:10px 0;padding:8px 0 8px 12px;border-left:3px solid var(--accent);font-family:var(--read)}
+.ask-passage p{font-size:14px}
+.ask-passage footer{font:600 12px/1.5 var(--ui);color:var(--muted)}
+.ask-sources-label{font-weight:800;font-size:12px!important;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:12px!important}
+.ask-cites{margin:0;padding-left:18px;font-size:14px;line-height:1.6}
+.ask-panel a{color:var(--accent);text-underline-offset:3px}
+.ask-scope{margin:8px 0;font-size:13px}
+.ask-scope p{font-size:13px}
+.ask-form{display:grid;gap:6px}
+.ask-label{font-size:13px;font-weight:700}
+.ask-form textarea{width:100%;resize:vertical;min-height:68px;max-height:30vh;padding:10px;border:1px solid var(--rule);border-radius:var(--r-ctl);background:var(--surface);color:var(--text);font:15px/1.5 var(--ui)}
+.ask-row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.ask-row .subtle{white-space:nowrap}
+.ask-plan{margin:0;font-size:12px!important;line-height:1.5!important}
+@media(min-width:1101px){:root.ask-open .shell{margin-right:420px}}
+@media(max-width:720px){.ask-launcher{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));padding:12px 16px}.ask-panel{width:100vw;border-left:0;padding:14px 14px calc(12px + env(safe-area-inset-bottom))}:root.ask-open body{overflow:hidden}.ask-form textarea{font-size:16px}}
+@media print{.ask-launcher,.ask-panel{display:none!important}}
 </style></head>
 <body><a class="skip" href="#main">Skip to study content</a><header><div class="brand"><span class="mark" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" rx="15" fill="#eee8f5"/>
@@ -27271,7 +27306,7 @@ globalThis.Exam4Store=createExamStore('final');
   function reference(root){root.innerHTML=`<p class="eyebrow">EXAM 02 / SOURCE NOTES</p><h1>Find the lecture and textbook detail.</h1><div class="notice">Chapters 7–9 textbook summaries are now available alongside these lecture notes. Chapter 10 is grouped with Exam 3. <button class="text-btn" data-view="textbook">Open searchable Chapters 7–10</button> The notes below combine mapped textbook additions with the five supplied slide decks.</div><label>Search Exam 2 notes<input type="search" id="exam2Search" placeholder="Try: empathy, chunking, retrieval…" value="${esc(search)}"></label><p id="exam2SearchCount" role="status" class="subtle"></p><div id="exam2Notes"></div>`;const results=()=>{const found=material().lessons.filter(l=>(l.title+' '+l.body.join(' ')+' '+l.terms.map(t=>t.term+' '+t.definition).join(' ')).toLowerCase().includes(search.toLowerCase()));$('#exam2SearchCount').textContent=found.length+' matching topics';$('#exam2Notes').innerHTML=found.map(l=>`<details class="reference-section" ${search?'open':''}><summary>${esc(l.title)}</summary>${l.body.map(t=>'<p>'+esc(t)+'</p>').join('')}${source(l.source)}${l.auditSource?source(l.auditSource):''}${l.textbookSource&&l.kind!=='textbook'?source(l.textbookSource):''}<button class="text-btn" data-exam2-lesson="${l.id}">Study this topic</button></details>`).join('')||'<p>No matching notes. Try a shorter term.</p>';wireLessons($('#exam2Notes'));};$('#exam2Search').oninput=e=>{search=e.target.value;results();};results();}
   function coverage(root){const data=material(),p=progress();root.innerHTML=`<p class="eyebrow">EXAM 02 / SOURCE COVERAGE</p><h1>Your Exam 2 study path.</h1><p>${data.lessons.length} lessons · ${qs().length} practice questions · ${cs().length} flashcards. Chapters 7–9 textbook explanations and original practice are integrated with the lecture path. Optional enrichment is labeled and excluded from default practice; Chapter 10 remains in Exam 3.</p><div class="grid">${data.sources.map(s=>`<section class="panel"><h2>${esc(s.title)}</h2><p>${s.slides?s.slides+' slides supplied.':s.textbook?'Condensed textbook summaries integrated.':'Instructor review sheet supplied.'}</p><p class="subtle">${esc(s.file)}</p></section>`).join('')}</div><div class="notice"><strong>Lecture + textbook study is now integrated.</strong> Condensed Chapters 7–9 textbook summaries are available in <button class="text-btn" data-view="textbook">Chapters 7–10</button>. Chapter 10 belongs to Exam 3. Use the instructor checklist below for scope; textbook coverage does not establish exam weighting. The actual exam question format and weighting are also still unknown.</div><div id="courseSourceAudit"></div><section id="exam2ReviewAgenda" class="exam2-review-agenda"></section><h2>Every topic in this exam</h2><div class="map-list">${data.lessons.map(l=>`<div class="map-item"><div><span class="title">${esc(l.title)}</span><p class="subtle">${esc(l.source)}</p></div><button class="btn secondary" data-exam2-lesson="${l.id}">${p.completed.includes(l.id)?'Revisit':'Study'}</button></div>`).join('')}</div><h2>Assigned clips from these slides</h2><p class="subtle">The slides link these clips; their transcripts were not supplied. After watching, connect your observations to the slide concept.</p>${data.videos.map((v,i)=>`<section class="video-item"><h3><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.title)}</a></h3><p>${esc(v.prompt)}</p>${source(v.source)}<button class="btn secondary" data-exam2-video="${i}">${p.videos.includes(i)?'Reviewed ✓':'Mark video reviewed'}</button></section>`).join('')}`;CourseSourceAudit.render(root.querySelector('#courseSourceAudit'),esc);Exam2Review.render(root.querySelector('#exam2ReviewAgenda'),esc);wireLessons(root);root.querySelectorAll('[data-exam2-video]').forEach(b=>b.onclick=()=>{const n=+b.dataset.exam2Video;write('video',String(n),{value:!progress().videos.includes(n)});b.textContent=progress().videos.includes(n)?'Reviewed ✓':'Mark video reviewed';});}
   function renderView(root,mode){({learn,cards:cardsView,groups,practice,diagrams,labs,reference,coverage})[mode]?.(root);}
-  globalThis.Exam2Study={render:renderView,sidebar:sidebarView,updateProgress:update,openLesson:open,resume,metrics,resetSession(){lesson='';deck=[];cardIndex=0;flipped=false;quiz=null;},isActive:active};
+  globalThis.Exam2Study={render:renderView,sidebar:sidebarView,updateProgress:update,openLesson:open,currentLessonId:()=>currentLesson()?.id||null,resume,metrics,resetSession(){lesson='';deck=[];cardIndex=0;flipped=false;quiz=null;},isActive:active};
 })();
 </script><script>(() => {
 const m=EXAM3_CONTENT;
@@ -31027,7 +31062,7 @@ function createStudySpace(examId, material, store) {
     }
   }
   function renderView(root,mode){({today,[reviewView]:reviewSheet,learn,cards:cardsView,groups,practice,diagrams,labs,reference,coverage})[mode]?.(root);}
-  return {lessonStatus,render:renderView,sidebar:sidebarView,updateProgress:update,openLesson:open,resume,metrics,resetSession(){lesson='';deck=[];cardIndex=0;flipped=false;quiz=null;},isActive:active};
+  return {lessonStatus,render:renderView,sidebar:sidebarView,updateProgress:update,openLesson:open,currentLessonId:()=>currentLesson()?.id||null,resume,metrics,resetSession(){lesson='';deck=[];cardIndex=0;flipped=false;quiz=null;},isActive:active};
 }
 globalThis.Exam3Study = createStudySpace('exam3', () => globalThis.EXAM3_CONTENT, Exam3Store);
 globalThis.Exam4Study = createStudySpace('final', () => globalThis.EXAM4_CONTENT, Exam4Store);
@@ -31246,6 +31281,8 @@ function showQuizQuestion(){document.querySelector('.question')?.scrollIntoView(
 function feedbackHTML(q,chosen){const l=lessons.find(l=>l.id===q.lessonId),why=q.choiceExplanations?.[chosen.original],references=[...new Set([q.source||l.source,...(q.supportingSources||[])])].join('; ');return '<strong>'+(chosen.correct?'Correct.':'Let’s repair this.')+'</strong><p><b>Why the correct answer is right:</b> '+esc(q.explanation)+'</p>'+(!chosen.correct?'<p><b>Why your answer is wrong:</b> '+esc(why||('The selected answer, “'+chosen.label+'”, does not fit this question. '+q.explanation))+'</p><p><b>Misconception to check:</b> '+esc(q.misconception||'Separate the roles and evidence described in this lesson; a related concept does not necessarily answer this particular question.')+'</p>':'')+'<p class="subtle">Source: '+esc(references)+'</p><button class="text-btn" data-lesson="'+q.lessonId+'">Revisit '+esc(l.title)+'</button>';}
 function addQuestionRetry(container,q){const b=document.createElement('button');b.type='button';b.className='btn secondary question-retry';b.textContent='Retry question';container.querySelector('.feedback').append(b);b.onclick=()=>{delete container.dataset.answered;container.querySelectorAll('[data-answer]').forEach(x=>{x.disabled=false;x.classList.remove('correct','wrong');});container.querySelector('.feedback').hidden=true;container.querySelector('[data-answer]').focus({preventScroll:true});};}
 function registerStudyTools(){const context=document.modelContext;if(!context?.registerTool)return;const lifetime=new AbortController();const register=t=>{try{Promise.resolve(context.registerTool(t,{signal:lifetime.signal})).catch(()=>{})}catch(e){}};register({name:'read_study_progress',description:'Read lesson review counts and question accuracy for this browser.',inputSchema:{type:'object',properties:{},additionalProperties:false},annotations:{readOnlyHint:true},execute:()=>chapterStudy()?chapterStudy().metrics():({exam:ExamSpaces.get(selectedExamId).label,completedLessons:selectedExamId==='exam1'?state.completed.filter(id=>lessons.some(l=>l.id===id)).length:0,totalLessons:selectedExamId==='exam1'?lessons.length:0,missedQuestions:selectedExamId==='exam1'?questions.filter(q=>state.questions[q.id]&&!state.questions[q.id].lastCorrect).length:0,missingSources:selectedExamId==='exam1'?CONTENT.update.remaining:[]})});register({name:'open_study_lesson',description:'Open an Exam 1 lesson by ID, switching to Exam 1; does not mark it reviewed.',inputSchema:{type:'object',properties:{lessonId:{type:'string',enum:lessons.map(l=>l.id)}},required:['lessonId'],additionalProperties:false},annotations:{readOnlyHint:false},execute:input=>{if(!input||typeof input.lessonId!=='string'||!lessons.some(l=>l.id===input.lessonId))throw Error('Unknown lesson');openLesson(input.lessonId);return {opened:input.lessonId,title:lessons.find(l=>l.id===input.lessonId).title}}});window.addEventListener('pagehide',()=>lifetime.abort(),{once:true})}
+// Ask Study Lab reads the open lesson and opens cited lessons through this narrow interface.
+globalThis.StudyNav={current(){const lesson=view!=='learn'?null:chapterStudy()?chapterStudy().currentLessonId?.():selectedExamId==='exam1'?lessonId:null;return {examId:selectedExamId,lessonId:lesson||null,examLabel:ExamSpaces.get(selectedExamId).label};},open(examId,id,mode='learn'){if(mode==='reference'&&examId==='exam1'){if(selectedExamId!=='exam1')chooseExam('exam1');setView('reference');return true;}if(examId==='exam1'){if(!lessons.some(l=>l.id===id))return false;openLesson(id);return true;}if(selectedExamId!==examId)chooseExam(examId);chapterStudy()?.openLesson(id);return true;}};
 render();registerStudyTools();if(!storageOK)toast('Browser saving is unavailable. Export progress before leaving.');
 </script><script>/* Shared interface features for every exam space: theme switch, the section track in the progress strip,
  * and keyboard shortcuts. Loaded after app.js; it only reads the page and clicks controls that already exist,

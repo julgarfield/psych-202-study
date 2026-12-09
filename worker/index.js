@@ -1,6 +1,8 @@
 // Sites Dispatch supplies these identity headers after its existing ChatGPT login.
 // Never deploy this module behind a proxy that forwards caller-supplied identity headers.
 const ASSETS = /* INJECT_ASSETS */ {};
+// Retrieval corpus for Ask Study Lab, built from the study scripts. Never served as a file.
+const CORPUS = /* INJECT_CORPUS */ {lessons:[],chunks:[],scope:{}};
 const PUBLIC = new Set(['/access.js','/access.css','/auth-sdk.js']);
 const enc = new TextEncoder();
 export const escapeHTML = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -28,8 +30,68 @@ export async function signedGateway(env,actor,operation,data={},fetcher=fetch){
  if(!r.ok){let code='';try{code=(await r.json()).code;}catch{}const e=Error(code==='42501'?(operation.startsWith('progress_')?'Study access required':'Administrator access required'):code==='23505'?(operation.startsWith('progress_')?'ChatGPT account changed. Reload to continue.':'This progress account is already linked. Use its original ChatGPT account.'):code==='40001'?'Status changed. Refresh and try again.':'Could not verify access. Please retry.');e.status=code==='42501'?403:code==='22023'?400:code==='23505'||code==='40001'?409:503;throw e;}
  return r.json();
 }
+
+// ---- Ask Study Lab ----
+// Model calls must use the visitor's own ChatGPT plan. OpenAI documents that path only for local and
+// open-source apps; a remotely hosted site needs OpenAI's approval first. Until then no model is called.
+// There is deliberately no API key, shared account or other paid fallback.
+export const PLAN = Object.freeze({state:'unavailable',message:'Answers from your own ChatGPT plan aren’t available on this site yet. OpenAI has to approve hosted sites first. Here are the passages from your study notes that match.'});
+export const EXAMS = ['exam1','exam2','exam3','final'];
+const STOP = new Set('a an and are as at be been but by can could did do does for from had has have how i if in into is it its me my of on or our should so than that the their them then there these they this those to was we were what when where which who whom why will with would you your about also any just more most not only other over same some such very vs versus explain describe define tell mean means meaning difference between example examples give lesson lessons exam question please help understand'.split(' '));
+export function terms(text){
+ return (String(text).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').match(/[a-z0-9]+/g)||[])
+  .filter(w=>w.length>1&&!STOP.has(w)).map(w=>w.length>4?w.replace(/(ies)$/,'y').replace(/(ing|ed|es|s)$/,''):w);
+}
+const indexCache = new WeakMap();
+function indexFor(corpus,examId){
+ let byExam=indexCache.get(corpus);if(!byExam){byExam=new Map();indexCache.set(corpus,byExam);}
+ if(byExam.has(examId))return byExam.get(examId);
+ const docs=corpus.chunks.filter(c=>c.examId===examId).map(c=>{const t=terms(c.text+' '+(corpus.lessons.find(l=>l.examId===examId&&l.id===c.lessonId)?.title||''));const tf=new Map();for(const w of t)tf.set(w,(tf.get(w)||0)+1);return {chunk:c,tf,len:t.length};});
+ const df=new Map();for(const d of docs)for(const w of d.tf.keys())df.set(w,(df.get(w)||0)+1);
+ const avg=docs.reduce((a,d)=>a+d.len,0)/(docs.length||1),idx={docs,df,avg,n:docs.length};byExam.set(examId,idx);return idx;
+}
+// BM25 over the selected exam, favouring the lesson the student has open.
+export function retrieve(corpus,{question,examId,lessonId=null,limit=6}){
+ const idx=indexFor(corpus,examId),q=[...new Set(terms(question))],lessonOf=c=>corpus.lessons.find(l=>l.examId===c.examId&&l.id===c.lessonId);
+ const scored=idx.docs.map(d=>{let s=0;for(const w of q){const f=d.tf.get(w);if(!f)continue;const idf=Math.log(1+(idx.n-idx.df.get(w)+.5)/(idx.df.get(w)+.5));s+=idf*f*2.2/(f+1.2*(.25+.75*d.len/idx.avg));}
+  if(s>0&&lessonId&&d.chunk.lessonId===lessonId)s*=1.6;return {d,s};});
+ let hits=scored.filter(x=>x.s>0).sort((a,b)=>b.s-a.s);
+ // A question with no searchable words ("what does this mean?") is about the open lesson.
+ if(!q.length&&lessonId)hits=idx.docs.filter(d=>d.chunk.lessonId===lessonId&&d.chunk.kind!=='terms').slice(0,3).map(d=>({d,s:1}));
+ const picked=[],perLesson=new Map();
+ for(const h of hits){const n=perLesson.get(h.d.chunk.lessonId)||0;if(n>=3)continue;perLesson.set(h.d.chunk.lessonId,n+1);picked.push(h);if(picked.length>=limit)break;}
+ const found=new Set();for(const h of picked)for(const w of q)if(h.d.tf.has(w))found.add(w);
+ const coverage=q.length?found.size/q.length:(picked.length?1:0);
+ const covered=picked.length>0&&(!q.length||(q.length===1?picked[0].s>1.5:coverage>=.5));
+ const passages=picked.map(h=>{const l=lessonOf(h.d.chunk);return {examId,lessonId:h.d.chunk.lessonId,title:l?.title||'',unit:l?.unit||'',kind:h.d.chunk.kind,text:h.d.chunk.text,current:h.d.chunk.lessonId===lessonId};});
+ const citations=[];for(const p of passages)if(!citations.some(c=>c.lessonId===p.lessonId)){const l=lessonOf(p);citations.push({examId,lessonId:p.lessonId,title:p.title,unit:p.unit,view:l?.view||'learn'});}
+ return {covered,coverage:Math.round(coverage*100)/100,passages:covered?passages:[],citations:covered?citations:[],scope:corpus.scope?.[examId]||''};
+}
+// The exact model input, for when OpenAI approves plan usage on this site: only the question and excerpts.
+export function modelInput(question,result){
+ const sources=result.passages.map((p,i)=>`[${i+1}] ${p.title} (${p.kind}${p.current?', open lesson':''})\n${p.text}`).join('\n\n');
+ return {instructions:'You are Ask Study Lab, a study helper for one Psych 202 course. Answer only from the numbered course excerpts and scope guidance. Cite excerpts as [n]. If they do not answer the question, say the study materials do not cover it; do not use outside knowledge.',
+  input:[{role:'user',content:`Instructor scope guidance:\n${result.scope||'(none)'}\n\nCourse excerpts:\n${sources||'(none)'}\n\nQuestion: ${question}`}],store:false,stream:true};
+}
+const recent = new Map();
+export function rateLimited(id,now=Date.now(),max=30,windowMs=600000){
+ const list=(recent.get(id)||[]).filter(t=>now-t<windowMs);if(list.length>=max){recent.set(id,list);return true;}
+ list.push(now);recent.set(id,list);if(recent.size>5000)recent.delete(recent.keys().next().value);return false;
+}
+export async function askStudyLab(input,{actor,env,gateway,corpus}){
+ if(!input||typeof input.question!=='string'||!input.question.trim()||input.question.length>600)return [{error:'Ask a question of up to 600 characters.'},400];
+ if(!EXAMS.includes(input.examId))return [{error:'Choose an exam first.'},400];
+ if(input.lessonId!=null&&(typeof input.lessonId!=='string'||input.lessonId.length>160))return [{error:'Invalid lesson.'},400];
+ // Approved membership is required even while enforcement is off.
+ const access=await gateway(env,actor,'status');
+ if(access.state!=='approved')return [{error:'Study Lab approval is required to ask questions.'},403];
+ if(rateLimited(actor.id))return [{error:'You’ve asked a lot of questions in the last few minutes. Try again shortly.'},429];
+ const lessonId=corpus.lessons.some(l=>l.examId===input.examId&&l.id===input.lessonId)?input.lessonId:null;
+ const result=retrieve(corpus,{question:input.question.trim(),examId:input.examId,lessonId});
+ return [{status:result.covered?'notes':'not_covered',plan:PLAN,examId:input.examId,lessonId,passages:result.passages,citations:result.citations,scope:result.covered?result.scope:''},200];
+}
 async function readJSON(request,maxBytes=8192){if(!request.headers.get('content-type')?.startsWith('application/json'))throw Object.assign(Error('JSON required'),{status:415});const reader=request.body?.getReader();let raw='',size=0;if(reader){const decoder=new TextDecoder();while(true){const {done,value}=await reader.read();if(done)break;size+=value.length;if(size>maxBytes){await reader.cancel();throw Object.assign(Error('Request too large'),{status:413});}raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();}if(enc.encode(raw).length>maxBytes)throw Object.assign(Error('Request too large'),{status:413});try{return JSON.parse(raw);}catch{throw Object.assign(Error('Invalid request'),{status:400});}}
-export function makeApp({assets=ASSETS,gateway=signedGateway,fetcher=fetch}={}) {
+export function makeApp({assets=ASSETS,gateway=signedGateway,fetcher=fetch,corpus=CORPUS}={}) {
  return {async fetch(request,env={}){
   const url=new URL(request.url),pathname=url.pathname;const actor=identity(request);
   try{
@@ -60,6 +122,7 @@ export function makeApp({assets=ASSETS,gateway=signedGateway,fetcher=fetch}={}) 
      if(!/^[0-9a-f-]{36}$/i.test(user.id||'')||!user.email_confirmed_at||user.is_anonymous)return json({error:'A verified email is required.'},403);
      return json(await gateway(env,actor,'link',{auth_user_id:user.id}));
     }
+    if(pathname==='/api/assistant/ask'){const [body,status]=await askStudyLab(input,{actor,env,gateway,corpus});return json(body,status);}
     if(pathname==='/api/admin/action')return json(await gateway(env,actor,'admin_action',input));
     return json({error:'Not found'},404);
    }
@@ -89,7 +152,7 @@ export function makeOffline(assets){
   return '<style>'+css+'</style>';
  });
  html=html.replace(/<script src="([^"]+)"><\/script>/g,(_all,src)=>{
-  const name=src.split('?')[0];if(['assets/supabase.js','access-monitor.js'].includes(name))return '';
+  const name=src.split('?')[0];if(['assets/supabase.js','access-monitor.js','assistant.js'].includes(name))return '';
   let code=assetText(assets['/'+name]);for(const [p,a] of Object.entries(assets))if(/\.(png|jpg|docx)$/.test(p))code=code.split(p.slice(1)).join('data:'+a.type+';base64,'+a.body);
   return '<script>'+code.replace(/<\/script/gi,'<\\/script')+'</script>';
  });

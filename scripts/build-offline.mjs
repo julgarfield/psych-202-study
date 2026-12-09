@@ -8,5 +8,5 @@ const assets=new Map(fs.readdirSync(path.join(dist,'assets'),{recursive:true})
   .filter(n=>mediaTypes[path.extname(n)])
   .map(n=>['assets/'+n,'data:'+mediaTypes[path.extname(n)]+';base64,'+fs.readFileSync(path.join(dist,'assets',n)).toString('base64')]));
 
-html=html.replace(/<script src="([^"]+)"><\/script>/g,(_all,src)=>{const name=src.split('?')[0];if(['assets/supabase.js','access-monitor.js'].includes(name))return '';let code=fs.readFileSync(path.join(dist,name),'utf8');for(const [ref,data] of assets)code=code.split(ref).join(data);return '<script>'+code.replace(/<\/script/gi,'<\\/script')+'</script>';});
+html=html.replace(/<script src="([^"]+)"><\/script>/g,(_all,src)=>{const name=src.split('?')[0];if(['assets/supabase.js','access-monitor.js','assistant.js'].includes(name))return '';let code=fs.readFileSync(path.join(dist,name),'utf8');for(const [ref,data] of assets)code=code.split(ref).join(data);return '<script>'+code.replace(/<\/script/gi,'<\\/script')+'</script>';});
 html=html.replace('id="offlineDownload"','id="offlineDownload" hidden');fs.writeFileSync(path.join(dist,'offline.html'),html);console.log('Updated self-contained offline edition ('+Math.round(Buffer.byteLength(html)/1024)+' KB).');
