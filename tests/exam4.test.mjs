@@ -58,7 +58,14 @@ test('Exam 4 review prompts, source assets, and practice resolve in page load or
   assert.ok(slideFigures.every(f=>slideLessons.some(l=>l.extraFigures?.includes(f))));
   for (const figure of material.diagrams) assert.ok(fs.existsSync(new URL(figure.image,site)));
   assert.equal(material.videos.length,9);
-  for (const video of material.videos) assert.ok(lessonIds.has(video.lessonId));
+  for (const video of material.videos) {
+    assert.ok(lessonIds.has(video.lessonId));
+    assert.ok(video.detail && video.prompt);
+  }
+  const defenses = material.lessons.find(l=>l.id==='final-defenses-stages');
+  assert.match(defenses.examNote,/Individual stages, order and ages are optional/);
+  assert.ok(!defenses.questions.some(q=>q.id==='final-defenses-stages-q3'));
+  assert.ok(defenses.questions.some(q=>q.choices[q.correct]==='Rationalization'));
   const questions = material.lessons.flatMap(l=>l.questions);
   assert.ok(questions.length >= 56);
   assert.equal(new Set(questions.map(q=>q.id)).size,questions.length);
@@ -100,6 +107,9 @@ test('The schizophrenia email sets the review and practice scope', () => {
   const root = {innerHTML:'',querySelectorAll:()=>[]};
   Exam4ReviewSheet.render(root, text=>text, outsideScope.map(p=>material.promptId(p.text)), ()=>{}, ()=>{});
   assert.match(root.innerHTML,/Outside the exam scope.*slide 55.*slide 56/);
+  assert.match(root.innerHTML,/Lecture 2 meets Monday, December 14, 7:25/);
+  assert.match(root.innerHTML,/Kyle completes a count and receives the ball/);
+  assert.match(root.innerHTML,/Dec\. 8 · Disorders and Treatment II and III/);
   for (const prompt of outsideScope) {
     assert.ok(root.innerHTML.includes(prompt.text));
     assert.ok(!root.innerHTML.includes(`data-review-prompt="${material.promptId(prompt.text)}"`));

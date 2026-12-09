@@ -5,18 +5,18 @@
   const promptId = text => 'final-review-' + StudyProgress.fingerprint(text);
   const reviewPath = 'assets/exam4/exam-4-review.docx';
   const scope = 'Social Psychology 13-10 and 13-11, Stress and Health ch. 16 (skip 16-5), Personality ch. 12 (skip 12-7), and Disorders and Treatment chs. 14–15.';
-  const coverageNote = 'Disorders and Treatment I covers diagnosis, neurodevelopmental disorders, anxiety, OCD and PTSD. Parts II and III cover mood and personality disorders through slide 43. Use Becky A.’s exam update on the review sheet for the assigned schizophrenia material.';
+  const coverageNote = 'Disorders and Treatment I covers diagnosis, neurodevelopmental disorders, anxiety, OCD and PTSD. The Dec. 1, 3 and 8 lecture notes add examples and study emphasis. Parts II and III cover mood and personality disorders through slide 43. Use Becky A.’s exam update on the review sheet for the assigned schizophrenia material.';
   const videos = [
-    ['How to make stress your friend', 'https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend', 'Which cardiovascular result was measured in a lab? Which findings came from observation?', 'body-social', 1],
-    ['ASD repetitive behavior (stimming)', 'https://www.youtube.com/watch?v=4ALy6I1J1uo', 'Describe the repeated movement and a possible sensory or regulatory function.', 'asd', 3],
-    ['Autistic savant · Stephen Wiltshire', 'https://www.youtube.com/watch?v=CqKRfZHpYBs', 'What narrow skill is demonstrated and why does it illustrate savantism?', 'asd', 3],
-    ['ABA treatment for ASD', 'http://go.wisc.edu/965559', 'Identify an antecedent, an observable skill and the consequence that follows it.', 'asd', 3],
-    ['Obsessive-compulsive disorder', 'https://www.youtube.com/watch?v=obJMeV_ESj8', 'Distinguish the intrusive thought from the behavior or ritual that follows.', 'anxiety', 3],
-    ['Systematic desensitization for snake phobia', 'http://go.wisc.edu/cw53kd', 'Identify the fear hierarchy and the response paired with each step.', 'anxiety-treatment', 3],
-    ['Virtual reality treatment for phobia', 'http://go.wisc.edu/xb2636', 'How does the virtual setting let a clinician vary the level of exposure?', 'anxiety-treatment', 3],
-    ['Manic episode', 'http://go.wisc.edu/00m3b9', 'Which changes in activity, speech or judgment distinguish the example from ordinary good mood?', 'mood', 3],
-    ['Narcissistic personality disorder', 'http://go.wisc.edu/su472a', 'What enduring interpersonal patterns does the clip illustrate?', 'personality-disorders', 3]
-  ].map(([title,url,prompt,lesson,chapter]) => ({title,url,prompt,lessonId:'final-'+lesson,chapter,source:'Exam 4 review sheet'}));
+    ['How to make stress your friend', 'https://www.ted.com/talks/kelly_mcgonigal_how_to_make_stress_your_friend', 'Which cardiovascular result was measured in a lab? Which findings came from observation?', 'body-social', 1, 'The class playback distinguishes the lab stress task, in which reframing stress changed the blood-vessel response, from observational findings about beliefs, helping and mortality.'],
+    ['ASD repetitive behavior (stimming)', 'https://www.youtube.com/watch?v=4ALy6I1J1uo', 'Describe the repeated movement and a possible sensory or regulatory function.', 'asd', 3, 'In the recorded classroom clip, children repeatedly move their hands or fingers and one repeatedly jumps. The lecture discusses sensory regulation as one possible function.'],
+    ['Autistic savant · Stephen Wiltshire', 'https://www.youtube.com/watch?v=CqKRfZHpYBs', 'What narrow skill is demonstrated and why does it illustrate savantism?', 'asd', 3, 'The class clip shows Wiltshire sketching the London Eye and working on a panorama after observing Mexico City from the air. It illustrates unusually strong visual memory and drawing skill.'],
+    ['ABA treatment for ASD', 'http://go.wisc.edu/965559', 'Identify an antecedent, an observable skill and the consequence that follows it.', 'asd', 3, 'The historical classroom clip shows a therapist praising Austin after counting beans. In a separate exercise, Kyle completes a count and receives the ball. Identify the prompt, target response and reinforcement.'],
+    ['Obsessive-compulsive disorder', 'https://www.youtube.com/watch?v=obJMeV_ESj8', 'Distinguish the intrusive thought from the behavior or ritual that follows.', 'anxiety', 3, 'The instructor describes a woman distressed by recurring intrusive thoughts and rituals that feel difficult to control. Identify which experience is an obsession and which action is a compulsion while viewing.'],
+    ['Systematic desensitization for snake phobia', 'http://go.wisc.edu/cw53kd', 'Identify the fear hierarchy and the response paired with each step.', 'anxiety-treatment', 3, 'The Dec. 8 lecture describes the clip as an example of counterconditioning. Look for progressively harder snake cues paired with relaxation.'],
+    ['Virtual reality treatment for phobia', 'http://go.wisc.edu/xb2636', 'How does the virtual setting let a clinician vary the level of exposure?', 'anxiety-treatment', 3, 'The instructor describes using simulated height or flight situations in small, adjustable steps. Observe how a simulation can prepare someone for the real situation.'],
+    ['Manic episode', 'http://go.wisc.edu/00m3b9', 'Which changes in activity, speech or judgment distinguish the example from ordinary good mood?', 'mood', 3, 'The lecture points to this assigned example for independent viewing. Look for a cluster such as a decreased need for sleep, rapid speech, grandiosity, high activity or risky decisions.'],
+    ['Narcissistic personality disorder', 'http://go.wisc.edu/su472a', 'What enduring interpersonal patterns does the clip illustrate?', 'personality-disorders', 3, 'The lecture points to this assigned example for independent viewing. Compare the patterns you see with the course’s three anchors: grandiosity, need for admiration and limited empathy.']
+  ].map(([title,url,prompt,lesson,chapter,detail]) => ({title,url,prompt,detail,lessonId:'final-'+lesson,chapter,source:'Exam 4 review sheet'}));
 
   const diagrams = [];
   function figure(id, lesson, title, image, source, alt, prompt, answer, choice, distractors) {
@@ -144,8 +144,8 @@
   const sources = [
     {title:'Social Psychology III', detail:'Slides, two caption tracks and textbook §§13-10–13-11'},
     {title:'Stress and Health', detail:'Slides, two caption tracks including the in-class TED talk, and textbook §§16-1–16-4 and 16-6'},
-    {title:'Personality', detail:'Slides and textbook §§12-1–12-6'},
-    {title:'Disorders and Treatment', detail:'Disorders and Treatment I–III slides, Becky A.’s schizophrenia exam update, the review sheet and textbook Chapters 14–15'}
+    {title:'Personality', detail:'Slides, Dec. 1 spoken captions and visual descriptions, and textbook §§12-1–12-6'},
+    {title:'Disorders and Treatment', detail:'Disorders and Treatment I–III slides, Dec. 3 and 8 lecture tracks, assigned clip notes, Becky A.’s exam update and textbook Chapters 14–15'}
   ];
 
   globalThis.EXAM4_CONTENT = {lessons,groups,diagrams,videos,sources,prompts,promptId,scope,coverageNote,reviewPath};
@@ -158,7 +158,7 @@
       const note = p.examNote ? `<p class="subtle">${esc(p.examNote)}</p>` : '';
       return `<li>${prompt}${note}<div class="review-links">${p.lessons.map(id => `<button class="text-btn" data-review-lesson="${id}">Study ${esc(byId.get(id).title)}</button>`).join('')}</div></li>`;
     }).join('')}</ol></div>` : '';
-    const displayVideos = chapter => videos.filter(v => v.chapter === chapter).map(v => `<li><a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a><p>${esc(v.prompt)}</p></li>`).join('');
+    const displayVideos = chapter => videos.filter(v => v.chapter === chapter).map(v => `<li><a href="${esc(v.url)}" target="_blank" rel="noopener noreferrer">${esc(v.title)}</a><p>${esc(v.detail)}</p><p class="subtle">${esc(v.prompt)}</p></li>`).join('');
     const download = `<a class="btn review-download" href="${reviewPath}" download="Exam 4 review sheet.docx">Download original review sheet</a>`;
     const schizophreniaUpdate = `<section class="review-scope" id="final-schizophrenia-scope">
       <h3>Becky A.’s exam update · Schizophrenia</h3>
@@ -174,13 +174,20 @@
       <p class="review-exclusion"><strong>Outside the exam scope</strong>Specific delusion types (slide 50), all of slides 52–53 and 58, concordance rates (slide 55), the schizovirus theory (slide 56), and historical schizophrenia subtypes listed on the original review sheet.</p>
     </section>`;
     root.innerHTML = `<div class="exam3-review"><h1>Exam 4 review sheet</h1>
-      <p>Monday, December 14, 7:25–9:25 p.m. Central in the regular classroom. 56 questions. Exam 4 is noncumulative.</p>
+      <p>Lecture 2 meets Monday, December 14, 7:25–9:25 p.m. Central in the regular classroom. 56 questions. Exam 4 is noncumulative.</p>
       ${download}
-      <section class="review-scope"><h2>Exam scope</h2><p>${esc(scope)}</p><p>These instructor prompts are a sample of the material. Check an item when you can explain it from memory.</p><a href="#final-schizophrenia-scope">Schizophrenia exam update</a></section>
+      <section class="review-scope"><h2>Exam scope</h2><p>${esc(scope)}</p><p>These instructor prompts are a sample of the material. Check an item when you can explain it from memory.</p><a href="#final-schizophrenia-scope">Schizophrenia exam update</a>
+      <p class="subtle">The linked recordings are from Lecture 1 and announce that section’s exam time. The exam time above comes from the Lecture 2 review sheet.</p></section>
       <nav class="review-jump" aria-label="Jump to a chapter">${chapters.map((c,i) => `<a href="#final-review-ch-${i}">${esc(c.title.split(': ')[1].split(' (')[0])}</a>`).join('')}</nav>
       ${chapters.map((c,i) => {
+        const recordings = {
+          2: [['Dec. 1 · Personality','https://mediaspace.wisc.edu/media/1_2l0gup98']],
+          3: [['Dec. 3 · Disorders and Treatment I','https://mediaspace.wisc.edu/media/1_2l49lpbx'],
+              ['Dec. 8 · Disorders and Treatment II and III','https://mediaspace.wisc.edu/media/1_tnlhx4xf']]
+        }[i];
         const clips = displayVideos(i);
         return `<section class="review-chapter" id="final-review-ch-${i}"><h2>${esc(c.title)}</h2>
+          ${recordings ? `<p class="topic-source">Lecture recordings · ${recordings.map(([title,url]) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>`).join(' · ')}</p>` : ''}
           ${i === 3 ? schizophreniaUpdate : ''}
           ${section('Lecture questions',c.lecture)}
           ${section('Textbook questions',c.text)}

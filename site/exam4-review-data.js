@@ -239,6 +239,7 @@ globalThis.EXAM4_REVIEW = [
       },
       {
         "text": "What is Freud’s theory of psychosexual development?  What is a Freudian slip?",
+        "examNote": "Know the general theory and a Freudian slip. The Dec. 1 lecture treats individual stages, order and ages as optional.",
         "lessons": [
           "final-defenses-stages",
           "final-freud"
